@@ -1,0 +1,56 @@
+---
+id: GB254652010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铝工业污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铝工业污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission Standard of Pollutants from Aluminium Industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission Standard of Pollutants from Aluminium Industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=98C9B291E162B2293CD0726760638DFD
+docidentifier:
+- content: GB 25465-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB 25465-2010
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z61
+    text: 矿区、原材料等工业污染物排放标准
+  plannumber: GB 25465

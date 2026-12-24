@@ -1,0 +1,59 @@
+---
+id: GBT2212000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢铁产品牌号表示方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢铁产品牌号表示方法
+  type: main
+- language: en
+  script: Latn
+  content: Notations for designations of iron and steel
+  type: title-main
+- language: en
+  script: Latn
+  content: Notations for designations of iron and steel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EE742A90D260BD3B9A5926F2DBADDD58
+docidentifier:
+- content: GB/T 221-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.01
+    text: Iron and steel products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 221-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H40
+    text: 钢铁产品综合
+  plannumber: GB/T 221

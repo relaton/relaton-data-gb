@@ -1,0 +1,60 @@
+---
+id: GBT1974912016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 耦合电容器和电容分压器  第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 耦合电容器和电容分压器  第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: Coupling capacitors and capacitor dividers
+  type: title-main
+- language: en
+  script: Latn
+  content: Coupling capacitors and capacitor dividers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=11D0FFAACC0479914E6E99E457E8900A
+docidentifier:
+- content: GB/T 19749.1-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2016'
+      content: GB/T 19749.1-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB/T 19749

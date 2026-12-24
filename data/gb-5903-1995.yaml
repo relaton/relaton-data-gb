@@ -1,0 +1,59 @@
+---
+id: GB59031995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业闭式齿轮油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业闭式齿轮油
+  type: main
+- language: en
+  script: Latn
+  content: Gear oils for industrial enclosed gear drives
+  type: title-main
+- language: en
+  script: Latn
+  content: Gear oils for industrial enclosed gear drives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=191663DE2EBBE877F9F29E2ADB158E0F
+docidentifier:
+- content: GB 5903-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-06-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.20
+    text: Rolling, extruding and drawing equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 5903-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E34
+    text: 润滑油
+  plannumber: GB 5903

@@ -1,0 +1,71 @@
+---
+id: GB383672004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 爆炸性气体环境用电气设备  第7部分:充砂型“q”
+  type: title-main
+- language: zh
+  script: Hans
+  content: 爆炸性气体环境用电气设备  第7部分:充砂型“q”
+  type: main
+- language: en
+  script: Latn
+  content: Electrical apparatus for explosive gas atmospheres
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical apparatus for explosive gas atmospheres
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=380A9486046A22EBF863E6B668F0E83E
+docidentifier:
+- content: GB 3836.7-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2004'
+      content: GB 3836.7-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K35
+    text: 防爆电器
+  plannumber: GB 3836

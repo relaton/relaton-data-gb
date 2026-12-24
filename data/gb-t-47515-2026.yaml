@@ -1,0 +1,69 @@
+---
+id: GBT475152026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属磁粉心材料分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属磁粉心材料分类
+  type: main
+- language: en
+  script: Latn
+  content: Classification of metallic magnetic powder cores materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of metallic magnetic powder cores materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4C312E3A9AB79A86D4B9C57A380E1A2E
+docidentifier:
+- content: GB/T 47515-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.030'
+    text: Magnetic materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47515-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L 19
+  plannumber: GB/T 47515

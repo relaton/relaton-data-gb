@@ -1,0 +1,57 @@
+---
+id: GBT534311993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可转位车刀及刀夹型号表示规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可转位车刀及刀夹型号表示规则
+  type: main
+- language: en
+  script: Latn
+  content: Turning toolholders and cartridges for indexable inserts
+  type: title-main
+- language: en
+  script: Latn
+  content: Turning toolholders and cartridges for indexable inserts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CCE7555ADDC7D3FEDE4C69F236293562
+docidentifier:
+- content: GB/T 5343.1-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-10-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1993'
+      content: GB/T 5343.1-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 5343

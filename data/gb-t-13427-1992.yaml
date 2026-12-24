@@ -1,0 +1,59 @@
+---
+id: GBT134271992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 增量调制终端设备技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 增量调制终端设备技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Performance requirement of the delta medulation equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance requirement of the delta medulation equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1E647E2C978F2AFB070189368B9B3E3D
+docidentifier:
+- content: GB/T 13427-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-03-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13427-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 13427

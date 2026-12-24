@@ -1,0 +1,60 @@
+---
+id: GBT1817212000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 百菌清烟粉粒剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 百菌清烟粉粒剂
+  type: main
+- language: en
+  script: Latn
+  content: Chlorothalonil smoke powder
+  type: title-main
+- language: en
+  script: Latn
+  content: Chlorothalonil smoke powder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8DB9524B5CA11A53C6CEE4BC3B03C871
+docidentifier:
+- content: GB/T 18172.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 18172.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 18172

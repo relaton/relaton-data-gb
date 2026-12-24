@@ -1,0 +1,59 @@
+---
+id: GBT176901999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土工合成材料  塑料扁丝编织土工布
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土工合成材料  塑料扁丝编织土工布
+  type: main
+- language: en
+  script: Latn
+  content: Geosynthetics
+  type: title-main
+- language: en
+  script: Latn
+  content: Geosynthetics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD22D5394B059A0DE987F0DB7E56A246
+docidentifier:
+- content: GB/T 17690-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17690-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 17690

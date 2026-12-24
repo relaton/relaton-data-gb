@@ -1,0 +1,58 @@
+---
+id: GBT140131992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 移动通信设备  运输包装
+  type: title-main
+- language: zh
+  script: Hans
+  content: 移动通信设备  运输包装
+  type: main
+- language: en
+  script: Latn
+  content: Mobile communication equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Mobile communication equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=688F3EF1C112A40842D5E27977989604
+docidentifier:
+- content: GB/T 14013-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.50
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 14013-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M37
+    text: 移动通信设备
+  plannumber: GB/T 14013

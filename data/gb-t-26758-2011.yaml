@@ -1,0 +1,70 @@
+---
+id: GBT267582011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铅、锌冶炼企业节能规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铅、锌冶炼企业节能规范
+  type: main
+- language: en
+  script: Latn
+  content: The specification for energy conservation of lead
+  type: title-main
+- language: en
+  script: Latn
+  content: The specification for energy conservation of lead
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3A77841D44D9F8F62EC2323CB6A5E55
+docidentifier:
+- content: GB/T 26758-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.01
+    text: Non-ferrous metals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26758-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H01
+    text: 技术管理
+  plannumber: GB/T 26758

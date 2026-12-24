@@ -1,0 +1,72 @@
+---
+id: GBT248342009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 1000kV交流架空输电线路金具技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 1000kV交流架空输电线路金具技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for fittings of 1000kV AC overhead transmission
+    line
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for fittings of 1000kV AC overhead transmission
+    line
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=74B93F68A27BA8C5D7FAF8E43AFE783F
+docidentifier:
+- content: GB/T 24834-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24834-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K47
+    text: 输电线路器材
+  plannumber: GB/T 24834

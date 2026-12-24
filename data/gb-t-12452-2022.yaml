@@ -1,0 +1,70 @@
+---
+id: GBT124522022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水平衡测试通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水平衡测试通则
+  type: main
+- language: en
+  script: Latn
+  content: General principles of water balance test
+  type: title-main
+- language: en
+  script: Latn
+  content: General principles of water balance test
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA6554B484D81862B2C8F624E92203FA
+docidentifier:
+- content: GB/T 12452-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.120.01
+    text: Measurement of fluid flow in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 12452-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F04
+    text: 基础标准与通用方法
+  plannumber: GB/T 12452

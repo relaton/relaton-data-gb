@@ -1,0 +1,59 @@
+---
+id: GBT246192009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 曲线齿同步带传动
+  type: title-main
+- language: zh
+  script: Hans
+  content: 曲线齿同步带传动
+  type: main
+- language: en
+  script: Latn
+  content: Curvilinear toothed synchronous belt drives
+  type: title-main
+- language: en
+  script: Latn
+  content: Curvilinear toothed synchronous belt drives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=16DDD15547A36472C5048FE1C2D54CFF
+docidentifier:
+- content: GB/T 24619-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24619-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 24619

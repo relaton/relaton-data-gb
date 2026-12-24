@@ -1,0 +1,71 @@
+---
+id: GBT77812018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饮用冷水水表和热水水表 第1部分：计量要求和技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饮用冷水水表和热水水表 第1部分：计量要求和技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Meters for cold potable water and hot water
+  type: title-main
+- language: en
+  script: Latn
+  content: Meters for cold potable water and hot water
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58B373B24ED60E8D12BD0C55FC832B2F
+docidentifier:
+- content: GB/T 778.1-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.60
+    text: Water supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2018'
+      content: GB/T 778.1-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N12
+    text: 流量与物位仪表
+  plannumber: GB/T 778

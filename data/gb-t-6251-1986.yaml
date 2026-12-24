@@ -1,0 +1,61 @@
+---
+id: GBT62511986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液晶显示器件外形尺寸标注及引线排布规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液晶显示器件外形尺寸标注及引线排布规则
+  type: main
+- language: en
+  script: Latn
+  content: Dimensionsing of outline and rule of terminals alignment for liquid crystal
+    displays
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensionsing of outline and rule of terminals alignment for liquid crystal
+    displays
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=47189AE639ACE54697B416AF58CC57B7
+docidentifier:
+- content: GB/T 6251-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-04-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.120'
+    text: Electronic display devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6251-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L38
+    text: 电子束管
+  plannumber: GB/T 6251

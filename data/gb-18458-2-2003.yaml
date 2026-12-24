@@ -1,0 +1,60 @@
+---
+id: GB1845822003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '专用输液器  第2部分: 一次性使用滴定管式输液器'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '专用输液器  第2部分: 一次性使用滴定管式输液器'
+  type: main
+- language: en
+  script: Latn
+  content: Special infusion sets
+  type: title-main
+- language: en
+  script: Latn
+  content: Special infusion sets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5373DA2A77C9844F19046FAFF6090AC4
+docidentifier:
+- content: GB 18458.2-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2003'
+      content: GB 18458.2-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C31
+    text: 一般与显微外科器械
+  plannumber: GB 18458

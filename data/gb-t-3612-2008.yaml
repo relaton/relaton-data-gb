@@ -1,0 +1,70 @@
+---
+id: GBT36122008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 量规、量具用硬质合金毛坯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 量规、量具用硬质合金毛坯
+  type: main
+- language: en
+  script: Latn
+  content: Cemented carbide blanks for gauge blocks or measuring tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Cemented carbide blanks for gauge blocks or measuring tools
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14A8CE6E92A5A9DCA70712ADDD15A2FA
+docidentifier:
+- content: GB/T 3612-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 3612-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H72
+    text: 粉末冶金材料与制品
+  plannumber: GB/T 3612

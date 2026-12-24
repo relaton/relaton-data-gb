@@ -1,0 +1,60 @@
+---
+id: GBT1094122013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力变压器  第12部分：干式电力变压器负载导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力变压器  第12部分：干式电力变压器负载导则
+  type: main
+- language: en
+  script: Latn
+  content: Power transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Power transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=312559A90905F52389D1E321A04CB5FB
+docidentifier:
+- content: GB/T 1094.12-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2013'
+      content: GB/T 1094.12-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 1094

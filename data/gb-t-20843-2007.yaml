@@ -1,0 +1,59 @@
+---
+id: GBT208432007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 造船  吸入滤箱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 造船  吸入滤箱
+  type: main
+- language: en
+  script: Latn
+  content: 'Shipbuilding '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Shipbuilding '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C5885DBCEF2958B09D3F39C3A91AF806
+docidentifier:
+- content: GB/T 20843-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-03-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.30
+    text: Piping systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 20843-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U55
+    text: 船用管件
+  plannumber: GB/T 20843

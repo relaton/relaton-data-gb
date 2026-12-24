@@ -1,0 +1,71 @@
+---
+id: GBT367222025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶制品的公差 第2部分：几何公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶制品的公差 第2部分：几何公差
+  type: main
+- language: en
+  script: Latn
+  content: Tolerances for rubber products
+  type: title-main
+- language: en
+  script: Latn
+  content: Tolerances for rubber products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=780F2AADC0DF3A241C0292F1265ED57A
+docidentifier:
+- content: GB/T 3672.2-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.01
+    text: Rubber and plastics products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2025'
+      content: GB/T 3672.2-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G43
+    text: 橡胶密封件
+  plannumber: GB/T 3672

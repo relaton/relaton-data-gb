@@ -1,0 +1,60 @@
+---
+id: GB4706321996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  热泵、空调器和除湿机的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  热泵、空调器和除湿机的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95BE7AF30A40B510D3531E4FEC7C0F8B
+docidentifier:
+- content: GB 4706.32-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 32
+      origyr: '1996'
+      content: GB 4706.32-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 4706

@@ -1,0 +1,70 @@
+---
+id: GB144442006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 涂装作业安全规程  喷漆室安全技术规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 涂装作业安全规程  喷漆室安全技术规定
+  type: main
+- language: en
+  script: Latn
+  content: 'Safety code for painting '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety code for painting '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4BF65640C0040BB666F6383E45B649F5
+docidentifier:
+- content: GB 14444-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB 14444-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C65
+    text: 劳动安全技术综合
+  plannumber: GB 14444

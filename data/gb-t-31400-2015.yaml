@@ -1,0 +1,70 @@
+---
+id: GBT314002015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 氟代烷烃  不凝性气体(NCG)的测定  气相色谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 氟代烷烃  不凝性气体(NCG)的测定  气相色谱法
+  type: main
+- language: en
+  script: Latn
+  content: Fluorinated alkane
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluorinated alkane
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B2BBB9B01730524E3705B4070A75D6A
+docidentifier:
+- content: GB/T 31400-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.20
+    text: Halogenated hydrocarbons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31400-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G17
+    text: 一般有机化工原料
+  plannumber: GB/T 31400

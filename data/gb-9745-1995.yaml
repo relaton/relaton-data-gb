@@ -1,0 +1,59 @@
+---
+id: GB97451995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航空轮胎
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航空轮胎
+  type: main
+- language: en
+  script: Latn
+  content: Aircraft tyre
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft tyre
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A006FE7B5320AE767EC20BB06A14E3A3
+docidentifier:
+- content: GB 9745-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.20
+    text: Aircraft tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 9745-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB 9745

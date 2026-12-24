@@ -1,0 +1,59 @@
+---
+id: GBT31671993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属切削机床  操作指示形象化符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属切削机床  操作指示形象化符号
+  type: main
+- language: en
+  script: Latn
+  content: Symbols for indications appearing on machine tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Symbols for indications appearing on machine tools
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A979C5C8DA0CD5AA0585FA662A914499
+docidentifier:
+- content: GB/T 3167-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-07-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.080'
+    text: Machine tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 3167-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J50
+    text: 机床综合
+  plannumber: GB/T 3167

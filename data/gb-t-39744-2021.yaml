@@ -1,0 +1,70 @@
+---
+id: GBT397442021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基于三维模型的机械产品电子手册编制通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基于三维模型的机械产品电子手册编制通用要求
+  type: main
+- language: en
+  script: Latn
+  content: General requirements of mechanical product electronic manual based on three
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements of mechanical product electronic manual based on three
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AFB1E554ED35A533BFE651E31358D28D
+docidentifier:
+- content: GB/T 39744-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.100.01
+    text: Technical drawings in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 39744-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 39744

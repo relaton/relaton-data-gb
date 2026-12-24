@@ -1,0 +1,70 @@
+---
+id: GBT214042022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内燃机 发动机功率的确定和测量方法 一般要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内燃机 发动机功率的确定和测量方法 一般要求
+  type: main
+- language: en
+  script: Latn
+  content: Internal combustion engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Internal combustion engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=537170DF8FA3885F72B175E83CE21D59
+docidentifier:
+- content: GB/T 21404-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 21404-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J90
+    text: 活塞式内燃机与其它动力设备综合
+  plannumber: GB/T 21404

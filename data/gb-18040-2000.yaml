@@ -1,0 +1,61 @@
+---
+id: GB180402000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用航空运输机场应急救护设备配备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用航空运输机场应急救护设备配备
+  type: main
+- language: en
+  script: Latn
+  content: Provision of emergency medical supplies and equipment at civil aviation
+    transportation airport
+  type: title-main
+- language: en
+  script: Latn
+  content: Provision of emergency medical supplies and equipment at civil aviation
+    transportation airport
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=486D901FCAD8800A17784A1C8DED240A
+docidentifier:
+- content: GB 18040-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.160'
+    text: First aid
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18040-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C46
+    text: 手术室设备
+  plannumber: GB 18040

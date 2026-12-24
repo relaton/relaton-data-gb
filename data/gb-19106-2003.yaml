@@ -1,0 +1,59 @@
+---
+id: GB191062003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 次氯酸钠溶液
+  type: title-main
+- language: zh
+  script: Hans
+  content: 次氯酸钠溶液
+  type: main
+- language: en
+  script: Latn
+  content: Solution of sodium hypochlorite
+  type: title-main
+- language: en
+  script: Latn
+  content: Solution of sodium hypochlorite
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=97CF73AEEA712D8DC09C3ADE3C5C3D2A
+docidentifier:
+- content: GB 19106-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19106-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB 19106

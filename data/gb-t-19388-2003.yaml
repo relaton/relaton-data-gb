@@ -1,0 +1,59 @@
+---
+id: GBT193882003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轿车轮胎滚动周长试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轿车轮胎滚动周长试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test methods of measuring rolling circumference for passenger car tyres
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods of measuring rolling circumference for passenger car tyres
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C32A9894B1AF36F031C50A4C0E51DA0
+docidentifier:
+- content: GB/T 19388-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19388-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB/T 19388

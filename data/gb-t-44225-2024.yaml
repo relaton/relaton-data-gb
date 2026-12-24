@@ -1,0 +1,72 @@
+---
+id: GBT442252024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力光传输系统安全防护技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力光传输系统安全防护技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for security protection of electric power optical  transmission
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for security protection of electric power optical  transmission
+    systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2EB0C8A81639B8A58F46A1F7E5061A67
+docidentifier:
+- content: GB/T 44225-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-07-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44225-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 44225

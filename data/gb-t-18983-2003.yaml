@@ -1,0 +1,59 @@
+---
+id: GBT189832003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 油淬火-回火弹簧钢丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 油淬火-回火弹簧钢丝
+  type: main
+- language: en
+  script: Latn
+  content: Oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=104DC9A71718F6C91D28B756C3705F57
+docidentifier:
+- content: GB/T 18983-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.65
+    text: Steel wire, wire ropes and link chains
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 18983-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB/T 18983

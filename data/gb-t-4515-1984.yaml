@@ -1,0 +1,59 @@
+---
+id: GBT45151984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 线迹的分类和术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 线迹的分类和术语
+  type: main
+- language: en
+  script: Latn
+  content: Stitch types
+  type: title-main
+- language: en
+  script: Latn
+  content: Stitch types
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE6FC72FEB711B70ACBC3A59351F8856
+docidentifier:
+- content: GB/T 4515-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-06-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.080'
+    text: Sewing machines and other equipment for the clothing industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4515-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y17
+    text: 缝纫机
+  plannumber: GB/T 4515

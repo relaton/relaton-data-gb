@@ -1,0 +1,59 @@
+---
+id: GBT37911999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 盒式录音磁带尺寸及机械特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 盒式录音磁带尺寸及机械特性
+  type: main
+- language: en
+  script: Latn
+  content: Cassette for tape records
+  type: title-main
+- language: en
+  script: Latn
+  content: Cassette for tape records
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5178F934EDA287684183679A5E78B242
+docidentifier:
+- content: GB/T 3791-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.30
+    text: Audio systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 3791-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M71
+    text: 录制设备
+  plannumber: GB/T 3791

@@ -1,0 +1,71 @@
+---
+id: GBT1995522005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蒸汽流真空泵性能测量方法  第2部分：临界前级压力的测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蒸汽流真空泵性能测量方法  第2部分：临界前级压力的测量
+  type: main
+- language: en
+  script: Latn
+  content: Vapour vacuum pumps
+  type: title-main
+- language: en
+  script: Latn
+  content: Vapour vacuum pumps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=85271B257A072D690983B42503919E00
+docidentifier:
+- content: GB/T 19955.2-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.160'
+    text: Vacuum technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2005'
+      content: GB/T 19955.2-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J78
+    text: 真空技术与设备
+  plannumber: GB/T 19955

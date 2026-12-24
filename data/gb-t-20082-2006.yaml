@@ -1,0 +1,70 @@
+---
+id: GBT200822006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压传动  液体污染  采用光学显微镜测定颗粒污染度的方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压传动  液体污染  采用光学显微镜测定颗粒污染度的方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Hydraulic fluid power '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Hydraulic fluid power '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=68F6F44DA17EF24B7D918444F8B803A3
+docidentifier:
+- content: GB/T 20082-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20082-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 20082

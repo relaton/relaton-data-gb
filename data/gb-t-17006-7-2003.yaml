@@ -1,0 +1,60 @@
+---
+id: GBT1700672003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '医用成像部门的评价及例行试验  第2-7部分: 稳定性试验  口内牙科X射线摄影设备不包括牙科全景设备'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '医用成像部门的评价及例行试验  第2-7部分: 稳定性试验  口内牙科X射线摄影设备不包括牙科全景设备'
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=03F814AF3C46AE7E81C43771FC680EDB
+docidentifier:
+- content: GB/T 17006.7-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2003'
+      content: GB/T 17006.7-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C43
+    text: 医用射线设备
+  plannumber: GB/T 17006

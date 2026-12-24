@@ -1,0 +1,70 @@
+---
+id: GBT285272012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途的带或不带过电流保护的插座式剩余电流电器（SRCD）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途的带或不带过电流保护的插座式剩余电流电器（SRCD）
+  type: main
+- language: en
+  script: Latn
+  content: Residual current devices with or without overcurrent protection for socket
+  type: title-main
+- language: en
+  script: Latn
+  content: Residual current devices with or without overcurrent protection for socket
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8DEE8D5CF36A749EB6C74563E8589312
+docidentifier:
+- content: GB/T 28527-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28527-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 28527

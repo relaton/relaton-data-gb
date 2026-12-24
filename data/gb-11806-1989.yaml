@@ -1,0 +1,56 @@
+---
+id: GB118061989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 放射性物质安全运输规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 放射性物质安全运输规定
+  type: main
+- language: en
+  script: Latn
+  content: Regulations for the safe transport of radioactive material
+  type: title-main
+- language: en
+  script: Latn
+  content: Regulations for the safe transport of radioactive material
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71F64D6B2331F71C3194E66AD3A162BF
+docidentifier:
+- content: GB 11806-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-10-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11806-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F08
+    text: 标志、包装、运输、贮存
+  plannumber: GB 11806

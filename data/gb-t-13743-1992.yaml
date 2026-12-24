@@ -1,0 +1,59 @@
+---
+id: GBT137431992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 直流磁电系检流计
+  type: title-main
+- language: zh
+  script: Hans
+  content: 直流磁电系检流计
+  type: main
+- language: en
+  script: Latn
+  content: D
+  type: title-main
+- language: en
+  script: Latn
+  content: D
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0EBC765354FC78A897B51A94CE6B6BF0
+docidentifier:
+- content: GB/T 13743-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13743-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N25
+    text: 交直流电工仪器记录仪器
+  plannumber: GB/T 13743

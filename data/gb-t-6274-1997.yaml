@@ -1,0 +1,59 @@
+---
+id: GBT62741997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 肥料和土壤调理剂  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 肥料和土壤调理剂  术语
+  type: main
+- language: en
+  script: Latn
+  content: Fertilizers and soil conditioners
+  type: title-main
+- language: en
+  script: Latn
+  content: Fertilizers and soil conditioners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DE326B8D5B7234DD278E82740AF68E5B
+docidentifier:
+- content: GB/T 6274-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 6274-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB/T 6274

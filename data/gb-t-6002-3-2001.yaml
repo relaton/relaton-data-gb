@@ -1,0 +1,60 @@
+---
+id: GBT600232001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械术语  环锭纺纱、捻线锭子  术语对照表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械术语  环锭纺纱、捻线锭子  术语对照表
+  type: main
+- language: en
+  script: Latn
+  content: Textile machinery terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F55A2FC75C82752A873A80FF2F5673DD
+docidentifier:
+- content: GB/T 6002.3-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.10
+    text: Spinning, twisting and texturing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2001'
+      content: GB/T 6002.3-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 6002

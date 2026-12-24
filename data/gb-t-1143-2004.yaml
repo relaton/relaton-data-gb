@@ -1,0 +1,59 @@
+---
+id: GBT11432004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 60°、90°、120°莫氏锥柄锥面锪钻
+  type: title-main
+- language: zh
+  script: Hans
+  content: 60°、90°、120°莫氏锥柄锥面锪钻
+  type: main
+- language: en
+  script: Latn
+  content: Morse taper shank countersinks for angles 60
+  type: title-main
+- language: en
+  script: Latn
+  content: Morse taper shank countersinks for angles 60
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=44D1DF9425DA72653C5DA2060A38A658
+docidentifier:
+- content: GB/T 1143-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.30
+    text: Drills, countersinks, reamers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 1143-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 1143

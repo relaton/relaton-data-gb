@@ -1,0 +1,71 @@
+---
+id: GBT95351012025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地面用光伏组件 设计鉴定和定型 第1-1部分：晶体硅光伏组件测试的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地面用光伏组件 设计鉴定和定型 第1-1部分：晶体硅光伏组件测试的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Terrestrial photovoltaic '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Terrestrial photovoltaic '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2D53AAFC03F52A184B8538A730015E77
+docidentifier:
+- content: GB/T 9535.101-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 101
+      origyr: '2025'
+      content: GB/T 9535.101-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F12
+    text: 太阳能
+  plannumber: GB/T 9535

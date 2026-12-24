@@ -1,0 +1,60 @@
+---
+id: GBT2154722008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: VME总线对仪器的扩展  第2部分：TCP/IP-VXI总线接口规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: VME总线对仪器的扩展  第2部分：TCP/IP-VXI总线接口规范
+  type: main
+- language: en
+  script: Latn
+  content: 'VMEbus Extensions for instrumentation '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'VMEbus Extensions for instrumentation '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D65305392A6936C58296A5E6A54E8570
+docidentifier:
+- content: GB/T 21547.2-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2008'
+      content: GB/T 21547.2-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N20
+    text: 电工仪器、仪表综合
+  plannumber: GB/T 21547

@@ -1,0 +1,59 @@
+---
+id: GBT72211987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 现场平衡设备的说明和评价
+  type: title-main
+- language: zh
+  script: Hans
+  content: 现场平衡设备的说明和评价
+  type: main
+- language: en
+  script: Latn
+  content: Field balancing equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Field balancing equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BD0AB81F35ABD847F33D8C3774BE58B2
+docidentifier:
+- content: GB/T 7221-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-01-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.40
+    text: Balancing and balancing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7221-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 7221

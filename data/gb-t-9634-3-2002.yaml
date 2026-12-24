@@ -1,0 +1,60 @@
+---
+id: GBT963432002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁氧体磁心表面缺陷极限导则  第3部分:ETD和E形磁心
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁氧体磁心表面缺陷极限导则  第3部分:ETD和E形磁心
+  type: main
+- language: en
+  script: Latn
+  content: Ferrite cores
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferrite cores
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8CC3E67B3448D018C34D47EAAE28ADAB
+docidentifier:
+- content: GB/T 9634.3-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2002'
+      content: GB/T 9634.3-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L19
+    text: 磁性元器件
+  plannumber: GB/T 9634

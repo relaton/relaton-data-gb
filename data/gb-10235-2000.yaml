@@ -1,0 +1,59 @@
+---
+id: GB102352000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 弧焊变压器防触电装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 弧焊变压器防触电装置
+  type: main
+- language: en
+  script: Latn
+  content: Arc welding transformer hazard reducing device
+  type: title-main
+- language: en
+  script: Latn
+  content: Arc welding transformer hazard reducing device
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71E698597732E98361C99FE934E672F3
+docidentifier:
+- content: GB 10235-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 10235-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J64
+    text: 焊接与切割设备
+  plannumber: GB 10235

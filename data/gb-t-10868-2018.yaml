@@ -1,0 +1,70 @@
+---
+id: GBT108682018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电站减温减压阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电站减温减压阀
+  type: main
+- language: en
+  script: Latn
+  content: Steam converting valves for power station
+  type: title-main
+- language: en
+  script: Latn
+  content: Steam converting valves for power station
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=15A07A12FF6D3236348CE3E47BDC1FD3
+docidentifier:
+- content: GB/T 10868-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 10868-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J98
+    text: 锅炉及其辅助设备
+  plannumber: GB/T 10868

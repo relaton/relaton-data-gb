@@ -1,0 +1,59 @@
+---
+id: GBT94811988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中小型轴流泵  型式与基本尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中小型轴流泵  型式与基本尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Axial
+  type: title-main
+- language: en
+  script: Latn
+  content: Axial
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2A0D3AAF2BAA9B9DDCFBD2B4F2AED5D8
+docidentifier:
+- content: GB/T 9481-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.080'
+    text: Pumps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9481-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 9481

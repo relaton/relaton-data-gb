@@ -1,0 +1,60 @@
+---
+id: GBT4588122000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 预制内层层压板规范(半制成多层印制板)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 预制内层层压板规范(半制成多层印制板)
+  type: main
+- language: en
+  script: Latn
+  content: 'Specification for mass laminationpanels '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Specification for mass laminationpanels '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D05925F46D440E60856F271471C1A056
+docidentifier:
+- content: GB/T 4588.12-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2000'
+      content: GB/T 4588.12-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 4588

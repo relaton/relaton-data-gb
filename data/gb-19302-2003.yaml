@@ -1,0 +1,59 @@
+---
+id: GB193022003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 酸乳卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 酸乳卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for yoghurt
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for yoghurt
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=18CF2B6F5D4F9AF7A7CA2F0568582176
+docidentifier:
+- content: GB 19302-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19302-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 19302

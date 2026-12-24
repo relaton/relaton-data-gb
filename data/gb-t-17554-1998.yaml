@@ -1,0 +1,59 @@
+---
+id: GBT175541998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 识别卡  测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 识别卡  测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Identification cards
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification cards
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8B9BC358EDEA6F6FD1AEA9DB2BACF58F
+docidentifier:
+- content: GB/T 17554-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17554-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 17554

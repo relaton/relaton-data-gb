@@ -1,0 +1,56 @@
+---
+id: GBT140891993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用卤代烷灭火装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用卤代烷灭火装置
+  type: main
+- language: en
+  script: Latn
+  content: Marine halon fire extinguishing unit
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine halon fire extinguishing unit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D275B202DD4BEAED1DF22A1C4E58C9B2
+docidentifier:
+- content: GB/T 14089-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14089-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U55
+    text: 船用管件
+  plannumber: GB/T 14089

@@ -1,0 +1,70 @@
+---
+id: GBT526732008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件  热浸镀锌层
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件  热浸镀锌层
+  type: main
+- language: en
+  script: Latn
+  content: 'Fasteners '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fasteners '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C3CF0511089920DE01097CAA26F6DD55
+docidentifier:
+- content: GB/T 5267.3-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.40;21.060.01
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2008'
+      content: GB/T 5267.3-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 5267

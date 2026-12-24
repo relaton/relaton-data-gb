@@ -1,0 +1,71 @@
+---
+id: GBT37751332019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途的剩余电流动作断路器 第3-3部分：具有连接外部未经处理铝导线的螺纹型接线端子和连接铜或铝导线的铝制螺纹型接线端子RCD的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途的剩余电流动作断路器 第3-3部分：具有连接外部未经处理铝导线的螺纹型接线端子和连接铜或铝导线的铝制螺纹型接线端子RCD的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Residual current operated circuit
+  type: title-main
+- language: en
+  script: Latn
+  content: Residual current operated circuit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82F31B73D083523DDAA95C59E2938E88
+docidentifier:
+- content: GB/T 37751.33-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 33
+      origyr: '2019'
+      content: GB/T 37751.33-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 37751

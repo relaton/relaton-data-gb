@@ -1,0 +1,70 @@
+---
+id: GBT153282019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 普通V带疲劳试验方法 无扭矩法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 普通V带疲劳试验方法 无扭矩法
+  type: main
+- language: en
+  script: Latn
+  content: Classical V
+  type: title-main
+- language: en
+  script: Latn
+  content: Classical V
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=00AF339EC6525697D654A5A53B65B1EB
+docidentifier:
+- content: GB/T 15328-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 15328-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/T 15328

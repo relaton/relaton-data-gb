@@ -1,0 +1,60 @@
+---
+id: GBT426811984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业机械图形符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业机械图形符号
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols for agricultural machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for agricultural machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=926F358111CFAEDDBC81FA358148BE20
+docidentifier:
+- content: GB/T 4268.1-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.060'
+    text: Agricultural machines, implements and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1984'
+      content: GB/T 4268.1-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 4268

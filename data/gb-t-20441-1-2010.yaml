@@ -1,0 +1,60 @@
+---
+id: GBT2044112010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电声学  测量传声器  第1部分：实验室标准传声器规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电声学  测量传声器  第1部分：实验室标准传声器规范
+  type: main
+- language: en
+  script: Latn
+  content: 'Electroacoustics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electroacoustics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=92D23A62DA068CFDF777E58BB57B6CE2
+docidentifier:
+- content: GB/T 20441.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 20441.1-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/T 20441

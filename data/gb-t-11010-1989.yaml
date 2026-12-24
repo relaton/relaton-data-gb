@@ -1,0 +1,59 @@
+---
+id: GBT110101989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光谱标准太阳电池
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光谱标准太阳电池
+  type: main
+- language: en
+  script: Latn
+  content: Spectrum standard solar cell
+  type: title-main
+- language: en
+  script: Latn
+  content: Spectrum standard solar cell
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=24A4EF1F741EA13B2323F61AF9273F15
+docidentifier:
+- content: GB/T 11010-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11010-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K83
+    text: 物理电源
+  plannumber: GB/T 11010

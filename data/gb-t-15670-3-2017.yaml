@@ -1,0 +1,71 @@
+---
+id: GBT1567032017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药登记毒理学试验方法 第3部分：急性经口毒性试验 序贯法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药登记毒理学试验方法 第3部分：急性经口毒性试验 序贯法
+  type: main
+- language: en
+  script: Latn
+  content: Toxicological test methods for pesticides registration
+  type: title-main
+- language: en
+  script: Latn
+  content: Toxicological test methods for pesticides registration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8C736B21C74D64C135AF49AE4D5A417F
+docidentifier:
+- content: GB/T 15670.3-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2017'
+      content: GB/T 15670.3-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B17
+    text: 农药管理与使用方法
+  plannumber: GB/T 15670

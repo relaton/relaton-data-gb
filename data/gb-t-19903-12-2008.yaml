@@ -1,0 +1,60 @@
+---
+id: GBT19903122008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化系统与集成  物理设备控制  计算机数值控制器用的数据模型  第12部分：车削用工艺数据
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化系统与集成  物理设备控制  计算机数值控制器用的数据模型  第12部分：车削用工艺数据
+  type: main
+- language: en
+  script: Latn
+  content: 'Industrial automation systems and integration '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial automation systems and integration '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B0A0FAD17CA765BC86F4D97E4D74F6A
+docidentifier:
+- content: GB/T 19903.12-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2008'
+      content: GB/T 19903.12-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 19903

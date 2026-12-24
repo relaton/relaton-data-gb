@@ -1,0 +1,59 @@
+---
+id: GBT56911985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据处理用的模块化仪器系统  CAMAC 系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据处理用的模块化仪器系统  CAMAC 系统
+  type: main
+- language: en
+  script: Latn
+  content: A modular instrumentation system for data handling
+  type: title-main
+- language: en
+  script: Latn
+  content: A modular instrumentation system for data handling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E2F4D2FBF9F76AA64DF7F8904CF12609
+docidentifier:
+- content: GB/T 5691-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5691-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N26
+    text: 综合测试系统
+  plannumber: GB/T 5691

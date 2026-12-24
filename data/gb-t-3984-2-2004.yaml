@@ -1,0 +1,71 @@
+---
+id: GBT398422004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 感应加热装置用电力电容器  第2部分:老化试验、破坏试验和内部熔丝隔离要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 感应加热装置用电力电容器  第2部分:老化试验、破坏试验和内部熔丝隔离要求
+  type: main
+- language: en
+  script: Latn
+  content: Power capacitors for induction heating installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Power capacitors for induction heating installations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0C8266673DF36CF6BA8E01104CA9AFB7
+docidentifier:
+- content: GB/T 3984.2-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2004'
+      content: GB/T 3984.2-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB/T 3984

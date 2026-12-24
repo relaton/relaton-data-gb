@@ -1,0 +1,59 @@
+---
+id: GBT172081998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用固定电容器  第18部分:空白详细规范  非固体电解质片式铝固定电容器  评定水平E
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用固定电容器  第18部分:空白详细规范  非固体电解质片式铝固定电容器  评定水平E
+  type: main
+- language: en
+  script: Latn
+  content: Fixed capacitors for use in electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed capacitors for use in electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=30C10CE2810C9C48E36CA448C6826096
+docidentifier:
+- content: GB/T 17208-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-01-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.50
+    text: Aluminium electrolytic capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17208-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L11
+    text: 电容器
+  plannumber: GB/T 17208

@@ -1,0 +1,71 @@
+---
+id: GBT1869612004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  阻抗管中吸声系数和声阻抗的测量  第1部分:驻波比法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  阻抗管中吸声系数和声阻抗的测量  第1部分:驻波比法
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=89C7A58D86FCF931A2B3300F38E46F80
+docidentifier:
+- content: GB/T 18696.1-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2004'
+      content: GB/T 18696.1-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/T 18696

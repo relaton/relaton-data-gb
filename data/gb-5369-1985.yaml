@@ -1,0 +1,56 @@
+---
+id: GB53691985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用饮水舱涂料通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用饮水舱涂料通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Shipbuilding
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipbuilding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F2AF02F43E427F46AEA1D58EFF35A8AD
+docidentifier:
+- content: GB 5369-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB 5369-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G51
+    text: 涂料
+  plannumber: GB 5369

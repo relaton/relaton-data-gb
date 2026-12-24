@@ -1,0 +1,60 @@
+---
+id: GBT30742012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚动轴承  公差  第4部分：推力轴承公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚动轴承  公差  第4部分：推力轴承公差
+  type: main
+- language: en
+  script: Latn
+  content: 'Rolling bearings '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rolling bearings '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=64AB42CC395292C934BC1B236C939CC5
+docidentifier:
+- content: GB/T 307.4-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2012'
+      content: GB/T 307.4-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 307

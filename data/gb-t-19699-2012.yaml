@@ -1,0 +1,59 @@
+---
+id: GBT196992012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  液货舱压力/真空阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  液货舱压力/真空阀
+  type: main
+- language: en
+  script: Latn
+  content: 'Ships and marine technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ships and marine technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B3F26B4E4A04CBE3FF78B4B1012FDA7
+docidentifier:
+- content: GB/T 19699-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.30
+    text: Piping systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 19699-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U52
+    text: 船用阀件
+  plannumber: GB/T 19699

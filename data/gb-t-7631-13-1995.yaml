@@ -1,0 +1,60 @@
+---
+id: GBT7631131995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 润滑剂和有关产品(L类)的分类  第十三部分:A组(全损耗系统)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 润滑剂和有关产品(L类)的分类  第十三部分:A组(全损耗系统)
+  type: main
+- language: en
+  script: Latn
+  content: 'Lubricants andrelated products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Lubricants andrelated products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B88BAC0625F823DD67A69E5389DC7F36
+docidentifier:
+- content: GB/T 7631.13-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '1995'
+      content: GB/T 7631.13-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 7631

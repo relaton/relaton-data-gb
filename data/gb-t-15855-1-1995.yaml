@@ -1,0 +1,60 @@
+---
+id: GBT1585511995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 扁圆头击芯铆钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 扁圆头击芯铆钉
+  type: main
+- language: en
+  script: Latn
+  content: Flat round head drive rivets
+  type: title-main
+- language: en
+  script: Latn
+  content: Flat round head drive rivets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6BAFC2EDA256B325A87F921772AFC4CA
+docidentifier:
+- content: GB/T 15855.1-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.40
+    text: Rivets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1995'
+      content: GB/T 15855.1-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 15855

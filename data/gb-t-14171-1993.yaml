@@ -1,0 +1,59 @@
+---
+id: GBT141711993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车气制动系管路螺纹孔和管接头外螺纹
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车气制动系管路螺纹孔和管接头外螺纹
+  type: main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E16AA56A273AE0B66539F8580C580794
+docidentifier:
+- content: GB/T 14171-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14171-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T24
+    text: 制动系统
+  plannumber: GB/T 14171

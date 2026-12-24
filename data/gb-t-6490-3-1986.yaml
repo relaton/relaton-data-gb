@@ -1,0 +1,60 @@
+---
+id: GBT649031986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水轮泵型式与基本参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水轮泵型式与基本参数
+  type: main
+- language: en
+  script: Latn
+  content: Types and basic parameters of water
+  type: title-main
+- language: en
+  script: Latn
+  content: Types and basic parameters of water
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EFC00259CB8DE08AF0230D4FD45B42A7
+docidentifier:
+- content: GB/T 6490.3-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.080'
+    text: Pumps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1986'
+      content: GB/T 6490.3-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 6490

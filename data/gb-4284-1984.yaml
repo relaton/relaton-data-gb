@@ -1,0 +1,59 @@
+---
+id: GB42841984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农用污泥中污染物控制标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农用污泥中污染物控制标准
+  type: main
+- language: en
+  script: Latn
+  content: Control standards for pollutants in sludges from agricultural use
+  type: title-main
+- language: en
+  script: Latn
+  content: Control standards for pollutants in sludges from agricultural use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6ACA659BC447B6DB58140D3ADAC03C32
+docidentifier:
+- content: GB 4284-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-05-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 4284-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z71
+    text: 一般固体废弃物控制标准
+  plannumber: GB 4284

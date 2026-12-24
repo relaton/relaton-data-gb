@@ -1,0 +1,70 @@
+---
+id: GBT467522025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑整体式高效空调冷源系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑整体式高效空调冷源系统
+  type: main
+- language: en
+  script: Latn
+  content: Integrated high
+  type: title-main
+- language: en
+  script: Latn
+  content: Integrated high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=417DF9B7F006FA05A234EF58A0962B95
+docidentifier:
+- content: GB/T 46752-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 46752-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P48
+    text: 通风、空调工程
+  plannumber: GB/T 46752

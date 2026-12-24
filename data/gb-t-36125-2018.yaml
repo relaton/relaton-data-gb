@@ -1,0 +1,70 @@
+---
+id: GBT361252018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 行动不便人员运送车
+  type: title-main
+- language: zh
+  script: Hans
+  content: 行动不便人员运送车
+  type: main
+- language: en
+  script: Latn
+  content: Vehicle for passenger with reduced mobility
+  type: title-main
+- language: en
+  script: Latn
+  content: Vehicle for passenger with reduced mobility
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5F93C0A72450EED9A1D88310DF582EDB
+docidentifier:
+- content: GB/T 36125-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36125-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T59
+    text: 其他专用汽车
+  plannumber: GB/T 36125

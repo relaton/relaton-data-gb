@@ -1,0 +1,70 @@
+---
+id: GBT448702024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纤维碳化生产成套装备的术语、分类及型号编制方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纤维碳化生产成套装备的术语、分类及型号编制方法
+  type: main
+- language: en
+  script: Latn
+  content: Terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BFD22E207C3341AB74D1CE1BFA7BB957
+docidentifier:
+- content: GB/T 44870-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.01
+    text: Textile machinery in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44870-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 44870

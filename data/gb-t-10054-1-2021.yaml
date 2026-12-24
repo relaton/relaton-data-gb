@@ -1,0 +1,70 @@
+---
+id: GBT1005412021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 货用施工升降机  第1部分：运载装置可进人的升降机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 货用施工升降机  第1部分：运载装置可进人的升降机
+  type: main
+- language: en
+  script: Latn
+  content: Builders
+  type: title-main
+- language: en
+  script: Latn
+  content: Builders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F24A835556F6C480B6391EA270E08916
+docidentifier:
+- content: GB/T 10054.1-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-08-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.99;91.140.90
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2021'
+      content: GB/T 10054.1-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 10054

@@ -1,0 +1,59 @@
+---
+id: GB96801988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品容器漆酚涂料卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品容器漆酚涂料卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard of phenol lacquer for food con
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard of phenol lacquer for food con
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DECBC4FB369A26590D51C24953141482
+docidentifier:
+- content: GB 9680-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 9680-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 9680

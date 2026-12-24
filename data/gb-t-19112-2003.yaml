@@ -1,0 +1,59 @@
+---
+id: GBT191122003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 米糠油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 米糠油
+  type: main
+- language: en
+  script: Latn
+  content: Rice bran oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Rice bran oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE2D0848268F09B0847F5DDCD21E2A8C
+docidentifier:
+- content: GB/T 19112-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.200.10
+    text: Animal and vegetable fats and oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19112-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X14
+    text: 油脂加工与制品
+  plannumber: GB/T 19112

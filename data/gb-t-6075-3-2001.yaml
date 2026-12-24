@@ -1,0 +1,60 @@
+---
+id: GBT607532001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 在非旋转部件上测量和评价机器的机械振动  第3部分:额定功率大于15kW额定转速在120r/min至15000r/min之间的在现场测量的工业机器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 在非旋转部件上测量和评价机器的机械振动  第3部分:额定功率大于15kW额定转速在120r/min至15000r/min之间的在现场测量的工业机器
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical vibration
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8EFE3B55E2531F2B13E2B4EA62050D79
+docidentifier:
+- content: GB/T 6075.3-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-02-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2001'
+      content: GB/T 6075.3-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 6075

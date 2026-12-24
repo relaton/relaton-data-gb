@@ -1,0 +1,60 @@
+---
+id: GBT366722016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流电动机电容器  第2部分：电动机起动电容器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流电动机电容器  第2部分：电动机起动电容器
+  type: main
+- language: en
+  script: Latn
+  content: AC motor capacitors
+  type: title-main
+- language: en
+  script: Latn
+  content: AC motor capacitors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E44399C5BD3EB6034B9159EA7D71334
+docidentifier:
+- content: GB/T 3667.2-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2016'
+      content: GB/T 3667.2-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB/T 3667

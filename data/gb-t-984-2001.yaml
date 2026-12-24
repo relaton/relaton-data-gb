@@ -1,0 +1,59 @@
+---
+id: GBT9842001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 堆焊焊条
+  type: title-main
+- language: zh
+  script: Hans
+  content: 堆焊焊条
+  type: main
+- language: en
+  script: Latn
+  content: Hardfacing electrodes for shielded metal arc welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Hardfacing electrodes for shielded metal arc welding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=616C8B8E2EC8C2059859BC0895363546
+docidentifier:
+- content: GB/T 984-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 984-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 984

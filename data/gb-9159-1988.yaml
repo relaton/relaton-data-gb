@@ -1,0 +1,59 @@
+---
+id: GB91591988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无线电发射设备安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无线电发射设备安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for radio transmitting equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for radio transmitting equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=87B1BF42A51DC24F7EF1070E61EDA5B8
+docidentifier:
+- content: GB 9159-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 9159-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 9159

@@ -1,0 +1,71 @@
+---
+id: GBT208401032020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 互感器  第103部分：互感器在电能质量测量中的应用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 互感器  第103部分：互感器在电能质量测量中的应用
+  type: main
+- language: en
+  script: Latn
+  content: Instrument transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Instrument transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D943A2892413CF2428ED6D43F5175F58
+docidentifier:
+- content: GB/T 20840.103-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 103
+      origyr: '2020'
+      content: GB/T 20840.103-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 20840

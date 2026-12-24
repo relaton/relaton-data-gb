@@ -1,0 +1,70 @@
+---
+id: GBT434992023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机动车检测系统软件测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机动车检测系统软件测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Testing methods for the software of motor vehicle inspection system
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing methods for the software of motor vehicle inspection system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=03D948225EFAFBB74A53E833CFC28E07
+docidentifier:
+- content: GB/T 43499-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 43499-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R86
+    text: 交通安全检测器材
+  plannumber: GB/T 43499

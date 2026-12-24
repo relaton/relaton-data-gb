@@ -1,0 +1,59 @@
+---
+id: GBT139651992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 仪表元器件术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 仪表元器件术语
+  type: main
+- language: en
+  script: Latn
+  content: Instrument components
+  type: title-main
+- language: en
+  script: Latn
+  content: Instrument components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=480F3EA8DA7C00F9FB93A22B8FF1BC67
+docidentifier:
+- content: GB/T 13965-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13965-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N04
+    text: 基础标准与通用方法
+  plannumber: GB/T 13965

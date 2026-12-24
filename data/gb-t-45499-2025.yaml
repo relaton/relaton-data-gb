@@ -1,0 +1,70 @@
+---
+id: GBT454992025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 乡镇（街道）综合文化站图书室管理与服务
+  type: title-main
+- language: zh
+  script: Hans
+  content: 乡镇（街道）综合文化站图书室管理与服务
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for library management and service in township
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for library management and service in township
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D6677A7BE879FC0D5FA4AC3473B29B4A
+docidentifier:
+- content: GB/T 45499-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-03-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45499-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/T 45499

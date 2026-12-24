@@ -1,0 +1,59 @@
+---
+id: GB181922000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液体食品无菌包装用纸基复合材料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液体食品无菌包装用纸基复合材料
+  type: main
+- language: en
+  script: Latn
+  content: Paper based laminated material using for aseptic package of liquid food
+  type: title-main
+- language: en
+  script: Latn
+  content: Paper based laminated material using for aseptic package of liquid food
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4AB87A829A34B86C83B8ECFE20EA05D9
+docidentifier:
+- content: GB 18192-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.040'
+    text: Packaging materials and accessories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18192-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB 18192

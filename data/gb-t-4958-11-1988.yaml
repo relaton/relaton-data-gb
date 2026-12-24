@@ -1,0 +1,60 @@
+---
+id: GBT4958111988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地面无线电接力系统所用设备的测量方法  第三部分:仿真系统的测量  第三节  黑白和彩色电视传输的测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地面无线电接力系统所用设备的测量方法  第三部分:仿真系统的测量  第三节  黑白和彩色电视传输的测量
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measurement for aquipment used in terrestrial radio
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement for aquipment used in terrestrial radio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19E8D83218230D00692FF2F25F4648F6
+docidentifier:
+- content: GB/T 4958.11-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '1988'
+      content: GB/T 4958.11-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M34
+    text: 微波通信设备
+  plannumber: GB/T 4958

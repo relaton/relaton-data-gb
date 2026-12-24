@@ -1,0 +1,70 @@
+---
+id: GBT398992021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车零部件再制造产品技术规范 自动变速器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车零部件再制造产品技术规范 自动变速器
+  type: main
+- language: en
+  script: Latn
+  content: The technical specifications for remanufactured automotive components
+  type: title-main
+- language: en
+  script: Latn
+  content: The technical specifications for remanufactured automotive components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=30A0BB8C1055B7196554D08231AE2F9B
+docidentifier:
+- content: GB/T 39899-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 39899-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T63
+    text: 传动系统
+  plannumber: GB/T 39899

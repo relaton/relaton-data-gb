@@ -1,0 +1,60 @@
+---
+id: GBT1887452002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机  供需双方应提供的资料  第5部分:桥式和门式起重机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机  供需双方应提供的资料  第5部分:桥式和门式起重机
+  type: main
+- language: en
+  script: Latn
+  content: Cranes
+  type: title-main
+- language: en
+  script: Latn
+  content: Cranes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C089689DB4FE52982C5D3EEBC9C61CDB
+docidentifier:
+- content: GB/T 18874.5-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-11-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2002'
+      content: GB/T 18874.5-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 18874

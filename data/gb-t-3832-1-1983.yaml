@@ -1,0 +1,57 @@
+---
+id: GBT383211983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 拉刀矩形柄  型式和基本尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 拉刀矩形柄  型式和基本尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Rectangular shanks for broaches
+  type: title-main
+- language: en
+  script: Latn
+  content: Rectangular shanks for broaches
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=879BCB47A36CE5F4DD0EB3FAB62DFFC7
+docidentifier:
+- content: GB/T 3832.1-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-08-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.25
+    text: Tools for planing and broaching machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1983'
+      content: GB/T 3832.1-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 3832

@@ -1,0 +1,59 @@
+---
+id: GBT6841999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  甲苯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  甲苯
+  type: main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BD12E468E7E086FF3DE31B619AF81B9A
+docidentifier:
+- content: GB/T 684-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 684-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G63
+    text: 一般有机试剂、有机溶剂
+  plannumber: GB/T 684

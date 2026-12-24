@@ -1,0 +1,59 @@
+---
+id: GB161641996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小容积溶解乙炔气瓶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小容积溶解乙炔气瓶
+  type: main
+- language: en
+  script: Latn
+  content: Small volume dissolved acetylene cylinders
+  type: title-main
+- language: en
+  script: Latn
+  content: Small volume dissolved acetylene cylinders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1DB536E5EC44F86631E2F3F0DCB7C3DE
+docidentifier:
+- content: GB 16164-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-01-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16164-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C68
+    text: 生产设备安全技术
+  plannumber: GB 16164

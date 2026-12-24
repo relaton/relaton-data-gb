@@ -1,0 +1,70 @@
+---
+id: GBT439282024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 宇航用商业现货（COTS）器件保证指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 宇航用商业现货（COTS）器件保证指南
+  type: main
+- language: en
+  script: Latn
+  content: Guide for commercial off
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for commercial off
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1A0BED80E9ED5FE659E18EDA25B3CDA6
+docidentifier:
+- content: GB/T 43928-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 43928-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V25
+    text: 电子元器件
+  plannumber: GB/T 43928

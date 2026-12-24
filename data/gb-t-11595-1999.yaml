@@ -1,0 +1,59 @@
+---
+id: GBT115951999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用专用电路连接到公用数据网上的分组式数据终端设备(DTE)与数据电路终接设备(DCE)之间的接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用专用电路连接到公用数据网上的分组式数据终端设备(DTE)与数据电路终接设备(DCE)之间的接口
+  type: main
+- language: en
+  script: Latn
+  content: Interface between data terminal equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface between data terminal equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D6984D77A4D505FBCBFE8C764EED2C9E
+docidentifier:
+- content: GB/T 11595-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.01
+    text: Telecommunication systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 11595-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 11595

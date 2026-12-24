@@ -1,0 +1,70 @@
+---
+id: GBT237722009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无机化工产品中总氮含量测定的通用方法  蒸馏-纳氏试剂比色法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无机化工产品中总氮含量测定的通用方法  蒸馏-纳氏试剂比色法
+  type: main
+- language: en
+  script: Latn
+  content: 'Inorganic chemicals for industrial use '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Inorganic chemicals for industrial use '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=045B168E1002B58D7230B208D3A8D328
+docidentifier:
+- content: GB/T 23772-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.01
+    text: Inorganic chemicals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23772-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G10
+    text: 无机化工原料综合
+  plannumber: GB/T 23772

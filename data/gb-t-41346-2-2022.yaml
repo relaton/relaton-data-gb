@@ -1,0 +1,71 @@
+---
+id: GBT4134622022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全 机械装备转运安全防护 第2部分：拉紧装置安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全 机械装备转运安全防护 第2部分：拉紧装置安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CC03DE135C1276E1C3E0B31A2392B269
+docidentifier:
+- content: GB/T 41346.2-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2022'
+      content: GB/T 41346.2-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 41346

@@ -1,0 +1,59 @@
+---
+id: GBT145841993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空气中碘-131的取样与测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空气中碘-131的取样与测定
+  type: main
+- language: en
+  script: Latn
+  content: Sampling and determination of 131Iin air
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling and determination of 131Iin air
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC43C9A41039B621E304006135795E96
+docidentifier:
+- content: GB/T 14584-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14584-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z33
+    text: 放射性物质与放射强度分析测试方法
+  plannumber: GB/T 14584

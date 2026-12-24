@@ -1,0 +1,70 @@
+---
+id: GBT245042025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤层气井注入/压降试井方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤层气井注入/压降试井方法
+  type: main
+- language: en
+  script: Latn
+  content: Method of injection
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of injection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9704EABEC6C05C9CD63EF4B3201A643C
+docidentifier:
+- content: GB/T 24504-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 24504-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D20
+    text: 固体燃料矿综合
+  plannumber: GB/T 24504

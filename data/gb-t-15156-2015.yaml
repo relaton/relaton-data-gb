@@ -1,0 +1,70 @@
+---
+id: GBT151562015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压电陶瓷换能元件总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压电陶瓷换能元件总规范
+  type: main
+- language: en
+  script: Latn
+  content: Generic specification for piezoelectric ceramic transducing elements
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification for piezoelectric ceramic transducing elements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43577CA00958EA6FA73881A07888E804
+docidentifier:
+- content: GB/T 15156-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 15156-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L21
+    text: 石英晶体、压电元件
+  plannumber: GB/T 15156

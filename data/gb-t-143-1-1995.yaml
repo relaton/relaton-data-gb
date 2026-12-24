@@ -1,0 +1,60 @@
+---
+id: GBT14311995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锯切用原木树种、主要用途
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锯切用原木树种、主要用途
+  type: main
+- language: en
+  script: Latn
+  content: Ripping logs
+  type: title-main
+- language: en
+  script: Latn
+  content: Ripping logs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A4E9D1A5704614E4BEAB0B5BD2B81928
+docidentifier:
+- content: GB/T 143.1-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1995'
+      content: GB/T 143.1-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B68
+    text: 原条与原木
+  plannumber: GB/T 143

@@ -1,0 +1,71 @@
+---
+id: GBT15651112026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件 第5-11部分：光电子器件 发光二极管 辐射和非辐射电流的测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件 第5-11部分：光电子器件 发光二极管 辐射和非辐射电流的测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C4DEF9498FF669CA9EF35840BA2C3DCD
+docidentifier:
+- content: GB/T 15651.11-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '2026'
+      content: GB/T 15651.11-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L53
+    text: 半导体发光器件
+  plannumber: GB/T 15651

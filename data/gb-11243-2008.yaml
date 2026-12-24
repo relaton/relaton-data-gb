@@ -1,0 +1,70 @@
+---
+id: GB112432008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用电气设备  第2部分：婴儿培养箱安全专用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用电气设备  第2部分：婴儿培养箱安全专用要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC828B64438DAA7F3953F3902CE45A37
+docidentifier:
+- content: GB 11243-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.55
+    text: Diagnostic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 11243-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C39
+    text: 医用电子仪器设备
+  plannumber: GB 11243

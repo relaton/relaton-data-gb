@@ -1,0 +1,59 @@
+---
+id: GBT192012003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热带气旋等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热带气旋等级
+  type: main
+- language: en
+  script: Latn
+  content: Grade of tropical cyclones
+  type: title-main
+- language: en
+  script: Latn
+  content: Grade of tropical cyclones
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7A7566A1506A30819BE58706B71D8B5A
+docidentifier:
+- content: GB/T 19201-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19201-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A47
+    text: 气象学
+  plannumber: GB/T 19201

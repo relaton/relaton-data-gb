@@ -1,0 +1,59 @@
+---
+id: GBT34282012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 架空绞线用镀锌钢线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 架空绞线用镀锌钢线
+  type: main
+- language: en
+  script: Latn
+  content: Zinc
+  type: title-main
+- language: en
+  script: Latn
+  content: Zinc
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9F617F5B628074ACA55D9910BDF79B88
+docidentifier:
+- content: GB/T 3428-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 3428-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K11
+    text: 裸电线
+  plannumber: GB/T 3428

@@ -1,0 +1,70 @@
+---
+id: GBT393322020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高精度齿轮抗疲劳制造通用技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高精度齿轮抗疲劳制造通用技术要求
+  type: main
+- language: en
+  script: Latn
+  content: General requirements for the anti
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements for the anti
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=505C182C19BE6CB90581FD83CC985490
+docidentifier:
+- content: GB/T 39332-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39332-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/T 39332

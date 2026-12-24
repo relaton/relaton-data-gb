@@ -1,0 +1,69 @@
+---
+id: GBT133172024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路运输词汇 旅客运输
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路运输词汇 旅客运输
+  type: main
+- language: en
+  script: Latn
+  content: Vocabulary for railway transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary for railway transport
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=182BC7AD7F0E9FE73CB3B13AEB01FB22
+docidentifier:
+- content: GB/T 13317-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.30
+    text: Transport by rail
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 13317-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S 90
+  plannumber: GB/T 13317

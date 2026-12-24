@@ -1,0 +1,72 @@
+---
+id: GBT400912021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 智能变电站继电保护和电网安全自动装置安全措施要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 智能变电站继电保护和电网安全自动装置安全措施要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements for safety measures of relaying protection and security automatic
+    equipment in smart substation
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for safety measures of relaying protection and security automatic
+    equipment in smart substation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3110ECC91FE0D2D958E2E2847C851575
+docidentifier:
+- content: GB/T 40091-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40091-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K45
+    text: 继电保护及自动装置
+  plannumber: GB/T 40091

@@ -1,0 +1,60 @@
+---
+id: GB1247612000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可燃性粉尘环境用电气设备  第1部分:用外壳和限制表面温度保护的电气设备  第1节:电气设备的技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可燃性粉尘环境用电气设备  第1部分:用外壳和限制表面温度保护的电气设备  第1节:电气设备的技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Electrical apparatus for use in the presence of combustible dust
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical apparatus for use in the presence of combustible dust
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1CAF265621AB3DE51525D44D135FC65A
+docidentifier:
+- content: GB 12476.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB 12476.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K35
+    text: 防爆电器
+  plannumber: GB 12476

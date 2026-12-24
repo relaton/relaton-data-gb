@@ -1,0 +1,59 @@
+---
+id: GBT305602014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电梯操作装置、信号及附件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电梯操作装置、信号及附件
+  type: main
+- language: en
+  script: Latn
+  content: Lift
+  type: title-main
+- language: en
+  script: Latn
+  content: Lift
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A3D545BCDCD1B74F73EA118B6F12441
+docidentifier:
+- content: GB/T 30560-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30560-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB/T 30560

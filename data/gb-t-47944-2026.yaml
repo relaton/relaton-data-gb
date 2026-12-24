@@ -1,0 +1,70 @@
+---
+id: GBT479442026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冷链运输电子运单技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冷链运输电子运单技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for electronic waybill of cold chain transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for electronic waybill of cold chain transport
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A254C6D86B07EF2ED1CA1F0AD8F048F5
+docidentifier:
+- content: GB/T 47944-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47944-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R07
+    text: 电子计算机应用
+  plannumber: GB/T 47944

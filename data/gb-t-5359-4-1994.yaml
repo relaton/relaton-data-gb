@@ -1,0 +1,62 @@
+---
+id: GBT535941994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 摩托车和轻便摩托车  两轮车零部件名称
+  type: title-main
+- language: zh
+  script: Hans
+  content: 摩托车和轻便摩托车  两轮车零部件名称
+  type: main
+- language: en
+  script: Latn
+  content: Motorcycles and mopeds part and component designations for vehicle with
+    two wheels
+  type: title-main
+- language: en
+  script: Latn
+  content: Motorcycles and mopeds part and component designations for vehicle with
+    two wheels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=993527B1EF93FA6665D8A793414C414C
+docidentifier:
+- content: GB/T 5359.4-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1994'
+      content: GB/T 5359.4-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T80
+    text: 摩托车综合
+  plannumber: GB/T 5359

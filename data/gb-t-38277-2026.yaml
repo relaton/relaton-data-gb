@@ -1,0 +1,70 @@
+---
+id: GBT382772026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用高强度止裂钢板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用高强度止裂钢板
+  type: main
+- language: en
+  script: Latn
+  content: Brittle crack arrest high strength steel plate for ship
+  type: title-main
+- language: en
+  script: Latn
+  content: Brittle crack arrest high strength steel plate for ship
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=32963D6A79A1B5D31660384534F174F0
+docidentifier:
+- content: GB/T 38277-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 38277-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 38277

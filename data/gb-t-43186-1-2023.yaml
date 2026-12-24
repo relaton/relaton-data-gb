@@ -1,0 +1,71 @@
+---
+id: GBT4318612023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 有质量评定的声表面波（SAW）和体声波（BAW）双工器 第1部分 ：总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 有质量评定的声表面波（SAW）和体声波（BAW）双工器 第1部分 ：总规范
+  type: main
+- language: en
+  script: Latn
+  content: 'Surface acoustic wave '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Surface acoustic wave '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DB5909A6B3A58BDF57AD7E36E9EFC667
+docidentifier:
+- content: GB/T 43186.1-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2023'
+      content: GB/T 43186.1-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L21
+    text: 石英晶体、压电元件
+  plannumber: GB/T 43186

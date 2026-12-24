@@ -1,0 +1,60 @@
+---
+id: GBT1761311998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用称重法测量封闭管道中的液体流量  装置的检验程序  第1部分:静态称重系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用称重法测量封闭管道中的液体流量  装置的检验程序  第1部分:静态称重系统
+  type: main
+- language: en
+  script: Latn
+  content: Measurement of liquid flow in closed conduits by weighing method
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of liquid flow in closed conduits by weighing method
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=278BE9CFF221A61D34C7C7CE2B7176C3
+docidentifier:
+- content: GB/T 17613.1-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1998'
+      content: GB/T 17613.1-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N12
+    text: 流量与物位仪表
+  plannumber: GB/T 17613

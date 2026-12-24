@@ -1,0 +1,70 @@
+---
+id: GBT401282021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 表面化学分析  原子力显微术  二硫化钼片层材料厚度测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 表面化学分析  原子力显微术  二硫化钼片层材料厚度测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Surface chemical analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface chemical analysis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D7BF2D38F43F5888B7BF4A9113689A1
+docidentifier:
+- content: GB/T 40128-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40128-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G04
+    text: 基础标准与通用方法
+  plannumber: GB/T 40128

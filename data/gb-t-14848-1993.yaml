@@ -1,0 +1,59 @@
+---
+id: GBT148481993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地下水质量标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地下水质量标准
+  type: main
+- language: en
+  script: Latn
+  content: Quality standard for ground water
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality standard for ground water
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=733283A9CB09F9A48719CA8484DB4B05
+docidentifier:
+- content: GB/T 14848-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14848-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z50
+    text: 大气、水、土壤环境质量标准
+  plannumber: GB/T 14848

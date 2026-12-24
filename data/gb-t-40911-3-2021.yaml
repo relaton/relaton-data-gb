@@ -1,0 +1,71 @@
+---
+id: GBT4091132021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料制品  聚甲基丙烯酸甲酯板材  类型、尺寸和特性  第3部分：连续浇铸板材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料制品  聚甲基丙烯酸甲酯板材  类型、尺寸和特性  第3部分：连续浇铸板材
+  type: main
+- language: en
+  script: Latn
+  content: Plastics
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF88FA069276AAB31330E218AA0EEC22
+docidentifier:
+- content: GB/T 40911.3-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-11-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2021'
+      content: GB/T 40911.3-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 40911

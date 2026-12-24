@@ -1,0 +1,60 @@
+---
+id: GBT1380732008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 腰状杆螺柱连接副  螺母、受力套管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 腰状杆螺柱连接副  螺母、受力套管
+  type: main
+- language: en
+  script: Latn
+  content: 'Connections with waisted stud '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connections with waisted stud '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A1C43E50B208A41D7BAB28D3445A4BA5
+docidentifier:
+- content: GB/T 13807.3-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2008'
+      content: GB/T 13807.3-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 13807

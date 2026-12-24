@@ -1,0 +1,59 @@
+---
+id: GBT223812008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压 72.5kV 及以上气体绝缘金属封闭开关设备与充流体及挤包绝缘电力电缆的连接  充流体及干式电缆终端
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压 72.5kV 及以上气体绝缘金属封闭开关设备与充流体及挤包绝缘电力电缆的连接  充流体及干式电缆终端
+  type: main
+- language: en
+  script: Latn
+  content: Cable connections for gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable connections for gas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3AEFAE2D69F14D568D432D2FCAC2FC3E
+docidentifier:
+- content: GB/T 22381-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22381-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB/T 22381

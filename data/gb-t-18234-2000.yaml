@@ -1,0 +1,59 @@
+---
+id: GBT182342000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  CASE工具的评价与选择指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  CASE工具的评价与选择指南
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=93494E6065EE6D0EE283650D5694C737
+docidentifier:
+- content: GB/T 18234-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18234-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L77
+    text: 软件工程
+  plannumber: GB/T 18234

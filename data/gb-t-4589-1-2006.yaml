@@ -1,0 +1,60 @@
+---
+id: GBT458912006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件 第10部分：分立器件和集成电路总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件 第10部分：分立器件和集成电路总规范
+  type: main
+- language: en
+  script: Latn
+  content: 'Semiconductor devices '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Semiconductor devices '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82E78ADAB2F7DCFEBD4F2806FAEA6C39
+docidentifier:
+- content: GB/T 4589.1-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2006'
+      content: GB/T 4589.1-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L40
+    text: 半导体分立器件综合
+  plannumber: GB/T 4589

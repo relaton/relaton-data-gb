@@ -1,0 +1,67 @@
+---
+id: GB20171980
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中波广播网覆盖技术
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中波广播网覆盖技术
+  type: main
+- language: en
+  script: Latn
+  content: Covering technique of the medium
+  type: title-main
+- language: en
+  script: Latn
+  content: Covering technique of the medium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=69E6CDCD8720B3FF0E8C5C178506BBAC
+docidentifier:
+- content: GB 2017-1980
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1980-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1980'
+      content: GB 2017-1980
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M60
+    text: 广播、电视网综合
+  plannumber: GB 2017

@@ -1,0 +1,59 @@
+---
+id: GB49141985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海洋石油开发工业含油污水排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海洋石油开发工业含油污水排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Effluent standards for oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Effluent standards for oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B046874B8F08C29A2DE403D589179554
+docidentifier:
+- content: GB 4914-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-01-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB 4914-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z61
+    text: 矿区、原材料等工业污染物排放标准
+  plannumber: GB 4914

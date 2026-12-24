@@ -1,0 +1,56 @@
+---
+id: GBT29011992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 书目信息交换用磁带格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 书目信息交换用磁带格式
+  type: main
+- language: en
+  script: Latn
+  content: Format for bibliographic information interchange on magnetic tape
+  type: title-main
+- language: en
+  script: Latn
+  content: Format for bibliographic information interchange on magnetic tape
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C22768A761C4C25ED6D5074EF5CC0026
+docidentifier:
+- content: GB/T 2901-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-04-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 2901-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L75
+    text: 标号和文卷结构
+  plannumber: GB/T 2901

@@ -1,0 +1,60 @@
+---
+id: GBT742211987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息交换用蒙古文16×12、16×8、16×4点阵字模集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息交换用蒙古文16×12、16×8、16×4点阵字模集
+  type: main
+- language: en
+  script: Latn
+  content: '16'
+  type: title-main
+- language: en
+  script: Latn
+  content: '16'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58DBAB4B199B2F50C62B46E51C3FB8EA
+docidentifier:
+- content: GB/T 7422.1-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1987'
+      content: GB/T 7422.1-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 7422

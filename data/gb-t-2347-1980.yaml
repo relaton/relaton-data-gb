@@ -1,0 +1,70 @@
+---
+id: GBT23471980
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压泵及马达公称排量系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压泵及马达公称排量系列
+  type: main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D21CA6D889274DC35CEA1F9F7831CA19
+docidentifier:
+- content: GB/T 2347-1980
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1980-12-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.100'
+    text: Fluid power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1980'
+      content: GB/T 2347-1980
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 2347

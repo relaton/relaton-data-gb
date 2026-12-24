@@ -1,0 +1,73 @@
+---
+id: GBT3296032016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车远程服务与管理系统技术规范  第3部分：通信协议及数据格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车远程服务与管理系统技术规范  第3部分：通信协议及数据格式
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications of remote service and management system for electric
+    vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications of remote service and management system for electric
+    vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=674DE45C0AD3DE2CD75B9C4CD8ED57C1
+docidentifier:
+- content: GB/T 32960.3-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.99
+    text: Other road vehicle systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2016'
+      content: GB/T 32960.3-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T35
+    text: 车用电子、电气设备与仪表综合
+  plannumber: GB/T 32960

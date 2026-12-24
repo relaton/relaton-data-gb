@@ -1,0 +1,71 @@
+---
+id: GBT3982712021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料 用过的聚对苯二甲酸乙二醇酯(PET)瓶回收物 第1部分：命名系统和分类基础
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料 用过的聚对苯二甲酸乙二醇酯(PET)瓶回收物 第1部分：命名系统和分类基础
+  type: main
+- language: en
+  script: Latn
+  content: Plastics
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=83763803B738B5FB846FA545C1E98CCB
+docidentifier:
+- content: GB/T 39827.1-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2021'
+      content: GB/T 39827.1-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G31
+    text: 合成树脂、塑料基础标准与通用方法
+  plannumber: GB/T 39827

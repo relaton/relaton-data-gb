@@ -1,0 +1,60 @@
+---
+id: GBT365321983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硼铁化学分析方法  气体容量法测定碳量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硼铁化学分析方法  气体容量法测定碳量
+  type: main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of ferroboron
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of ferroboron
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3DAE0571CB2B5CD90DAB612FE5EE3DC8
+docidentifier:
+- content: GB/T 3653.2-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-05-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1983'
+      content: GB/T 3653.2-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 3653

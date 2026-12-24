@@ -1,0 +1,72 @@
+---
+id: GBT475812026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用轻小型旋翼无人机降落伞系统通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用轻小型旋翼无人机降落伞系统通用要求
+  type: main
+- language: en
+  script: Latn
+  content: General requirements for civil  small and light unmanned rotor aircraft
+    parachute system
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements for civil  small and light unmanned rotor aircraft
+    parachute system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=36C6EE4585B4DAFC10290237D4592233
+docidentifier:
+- content: GB/T 47581-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47581-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V44
+    text: 生命保障系统与设备
+  plannumber: GB/T 47581

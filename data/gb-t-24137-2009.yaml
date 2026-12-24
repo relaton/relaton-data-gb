@@ -1,0 +1,59 @@
+---
+id: GBT241372009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木塑装饰板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木塑装饰板
+  type: main
+- language: en
+  script: Latn
+  content: Wood
+  type: title-main
+- language: en
+  script: Latn
+  content: Wood
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A91937C9D9B483563191AC0DE0B4F88
+docidentifier:
+- content: GB/T 24137-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-06-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.99
+    text: Other construction materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24137-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q18
+    text: 装修材料
+  plannumber: GB/T 24137

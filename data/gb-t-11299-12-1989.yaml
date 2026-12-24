@@ -1,0 +1,60 @@
+---
+id: GBT11299121989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卫星通信地球站无线电设备测量方法  第三部分:分系统组合测量  第二节:4～6 GHz接收系统品质因数(G/T)测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卫星通信地球站无线电设备测量方法  第三部分:分系统组合测量  第二节:4～6 GHz接收系统品质因数(G/T)测量
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measurement for radio equipment used insatellite earth stations
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement for radio equipment used insatellite earth stations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B3A8F740352E7CF6B3A3B2D49DF54F9
+docidentifier:
+- content: GB/T 11299.12-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '1989'
+      content: GB/T 11299.12-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M04
+    text: 基础标准和通用方法
+  plannumber: GB/T 11299

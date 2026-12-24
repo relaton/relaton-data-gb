@@ -1,0 +1,58 @@
+---
+id: GBT219202008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 岸边集装箱起重机安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 岸边集装箱起重机安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety code for the quayside container crane
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety code for the quayside container crane
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC6A9A4017A4E7228CCAABD26F823C17
+docidentifier:
+- content: GB/T 21920-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40;53.020.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21920-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R46
+    text: 港口装卸机械及属具
+  plannumber: GB/T 21920

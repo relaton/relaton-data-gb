@@ -1,0 +1,60 @@
+---
+id: GBT1824132000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶衬里  第3部分:浮选机衬里
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶衬里  第3部分:浮选机衬里
+  type: main
+- language: en
+  script: Latn
+  content: Rubber lining
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber lining
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E129C6BC830BE2AE44B56900DA9D45C5
+docidentifier:
+- content: GB/T 18241.3-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.99
+    text: Other rubber and plastics products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2000'
+      content: GB/T 18241.3-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G40
+    text: 橡胶制品综合
+  plannumber: GB/T 18241

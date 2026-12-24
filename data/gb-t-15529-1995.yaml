@@ -1,0 +1,59 @@
+---
+id: GBT155291995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体发光数码管空白详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体发光数码管空白详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Blank detail specification for LED numeric displays
+  type: title-main
+- language: en
+  script: Latn
+  content: Blank detail specification for LED numeric displays
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B0E28A75850DEC4C5A2ACDC4A88FDEAC
+docidentifier:
+- content: GB/T 15529-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-04-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15529-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L45
+    text: 微波、毫米波二、三极管
+  plannumber: GB/T 15529

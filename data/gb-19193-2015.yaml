@@ -1,0 +1,70 @@
+---
+id: GB191932015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 疫源地消毒总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 疫源地消毒总则
+  type: main
+- language: en
+  script: Latn
+  content: General principle on disinfection for infectious focus
+  type: title-main
+- language: en
+  script: Latn
+  content: General principle on disinfection for infectious focus
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1FEE405AE7AA6A3EAA7DE54CDF58EC26
+docidentifier:
+- content: GB 19193-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.080'
+    text: Sterilization and disinfection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB 19193-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C50
+    text: 卫生综合
+  plannumber: GB 19193

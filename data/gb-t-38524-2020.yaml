@@ -1,0 +1,59 @@
+---
+id: GBT385242020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铪棒和铪丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铪棒和铪丝
+  type: main
+- language: en
+  script: Latn
+  content: Hafnium bars and hafnium wires
+  type: title-main
+- language: en
+  script: Latn
+  content: Hafnium bars and hafnium wires
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=53C1B5B041DAD2A8ED4F1C9802A24F59
+docidentifier:
+- content: GB/T 38524-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.99
+    text: Other products of non-ferrous metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38524-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H63
+    text: 稀有高熔点金属及其合金
+  plannumber: GB/T 38524

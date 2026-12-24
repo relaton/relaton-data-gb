@@ -1,0 +1,59 @@
+---
+id: GBT8501988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锥面垫圈
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锥面垫圈
+  type: main
+- language: en
+  script: Latn
+  content: Washers with cone face
+  type: title-main
+- language: en
+  script: Latn
+  content: Washers with cone face
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7EC09824C9A8CB18F74D38EB3FA31284
+docidentifier:
+- content: GB/T 850-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.30
+    text: Washers, locking elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 850-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 850

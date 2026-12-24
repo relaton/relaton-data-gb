@@ -1,0 +1,59 @@
+---
+id: GBT308892014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冻虾
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冻虾
+  type: main
+- language: en
+  script: Latn
+  content: Quick frozen shrimps or prawns
+  type: title-main
+- language: en
+  script: Latn
+  content: Quick frozen shrimps or prawns
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5AC3F6EA333139BD1977DD183C1F1C43
+docidentifier:
+- content: GB/T 30889-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.30
+    text: Fish and fishery products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30889-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X20
+    text: 水产加工与制品
+  plannumber: GB/T 30889

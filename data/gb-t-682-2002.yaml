@@ -1,0 +1,59 @@
+---
+id: GBT6822002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  三氯甲烷
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  三氯甲烷
+  type: main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90B60FB7032E841EC7D251A3E481F533
+docidentifier:
+- content: GB/T 682-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-05-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 682-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G63
+    text: 一般有机试剂、有机溶剂
+  plannumber: GB/T 682

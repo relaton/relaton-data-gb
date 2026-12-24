@@ -1,0 +1,59 @@
+---
+id: GB166921996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 便携灶用丁烷气瓶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 便携灶用丁烷气瓶
+  type: main
+- language: en
+  script: Latn
+  content: Butane cylinders for portable butane cooker
+  type: title-main
+- language: en
+  script: Latn
+  content: Butane cylinders for portable butane cooker
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A6F064385786193312349DA6694E01C5
+docidentifier:
+- content: GB 16692-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16692-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q82
+    text: 供气器材设备
+  plannumber: GB 16692

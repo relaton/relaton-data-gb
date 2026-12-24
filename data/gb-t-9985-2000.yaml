@@ -1,0 +1,59 @@
+---
+id: GBT99852000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手洗餐具用洗涤剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手洗餐具用洗涤剂
+  type: main
+- language: en
+  script: Latn
+  content: Detergents for hand dishwashing
+  type: title-main
+- language: en
+  script: Latn
+  content: Detergents for hand dishwashing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE3AF7454E3D3C1E0FC10477639555D6
+docidentifier:
+- content: GB/T 9985-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-11-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.40
+    text: Surface active agents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 9985-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y43
+    text: 牙膏、肥皂、洗涤剂
+  plannumber: GB/T 9985

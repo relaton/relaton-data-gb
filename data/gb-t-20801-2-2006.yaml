@@ -1,0 +1,60 @@
+---
+id: GBT2080122006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压力管道规范 工业管道 第2部分：材料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压力管道规范 工业管道 第2部分：材料
+  type: main
+- language: en
+  script: Latn
+  content: 'pressure piping code '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'pressure piping code '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=76183CFA5A3902C071C1EB8EDD805085
+docidentifier:
+- content: GB/T 20801.2-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.040'
+    text: Pipeline components and pipelines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2006'
+      content: GB/T 20801.2-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB/T 20801

@@ -1,0 +1,72 @@
+---
+id: GBT2025742007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家基本比例尺地图图式 第4部分：1:250 000 1:500 000 1:1000 000地形图图式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家基本比例尺地图图式 第4部分：1:250 000 1:500 000 1:1000 000地形图图式
+  type: main
+- language: en
+  script: Latn
+  content: 'Cartographic symbols for national fundamental scale maps '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cartographic symbols for national fundamental scale maps '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4AC811D986669ED9B2CE22EF79F6F73C
+docidentifier:
+- content: GB/T 20257.4-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.30
+    text: Graphical symbols for use on mechanical engineering and construction drawings,
+      diagrams, plans, maps and in relevant technical product documentation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2007'
+      content: GB/T 20257.4-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A79
+    text: 地图制印
+  plannumber: GB/T 20257

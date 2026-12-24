@@ -1,0 +1,72 @@
+---
+id: GB384482025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 智能坐便器能效水效限定值及等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 智能坐便器能效水效限定值及等级
+  type: main
+- language: en
+  script: Latn
+  content: Minimum allowable values and grades of the energy efficiency and water
+    efficiency for smart toilets
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum allowable values and grades of the energy efficiency and water
+    efficiency for smart toilets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C480041B00069A4461473136914D4057
+docidentifier:
+- content: GB 38448-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB 38448-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 38448

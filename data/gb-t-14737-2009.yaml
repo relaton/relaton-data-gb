@@ -1,0 +1,69 @@
+---
+id: GBT147372009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 港口装卸用吊索使用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 港口装卸用吊索使用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specification for the operation of sling used in the port for cargo handling
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for the operation of sling used in the port for cargo handling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E1588F87714F6C592F84B4CCC0C59A17
+docidentifier:
+- content: GB/T 14737-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40;53.020.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 14737-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R46
+    text: 港口装卸机械及属具
+  plannumber: GB/T 14737

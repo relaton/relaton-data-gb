@@ -1,0 +1,59 @@
+---
+id: GBT67851999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: M12×1.25平座火花塞及其气缸盖安装孔
+  type: title-main
+- language: zh
+  script: Hans
+  content: M12×1.25平座火花塞及其气缸盖安装孔
+  type: main
+- language: en
+  script: Latn
+  content: M12
+  type: title-main
+- language: en
+  script: Latn
+  content: M12
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D24FAA7023CABA1E8BE4166B94E630BF
+docidentifier:
+- content: GB/T 6785-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.060.50
+    text: Electrical and electronic equipment. Control systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 6785-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T37
+    text: 点火装置
+  plannumber: GB/T 6785

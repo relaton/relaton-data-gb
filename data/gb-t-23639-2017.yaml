@@ -1,0 +1,70 @@
+---
+id: GBT236392017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 节能耐腐蚀钢制电缆桥架
+  type: title-main
+- language: zh
+  script: Hans
+  content: 节能耐腐蚀钢制电缆桥架
+  type: main
+- language: en
+  script: Latn
+  content: Energy conservation and corrosion
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy conservation and corrosion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ECE55E3BC380F8650F6BAC5EB73D4A01
+docidentifier:
+- content: GB/T 23639-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.10
+    text: Conduits for electrical purposes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 23639-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K65
+    text: 其它电气器具
+  plannumber: GB/T 23639

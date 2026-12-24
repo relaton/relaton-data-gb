@@ -1,0 +1,59 @@
+---
+id: GB279992011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 乘用车燃料消耗量评价方法及指标
+  type: title-main
+- language: zh
+  script: Hans
+  content: 乘用车燃料消耗量评价方法及指标
+  type: main
+- language: en
+  script: Latn
+  content: Fuel consumption evaluation methods and targets for passenger cars
+  type: title-main
+- language: en
+  script: Latn
+  content: Fuel consumption evaluation methods and targets for passenger cars
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=837E66B0DDB028E355294EC3B0447577
+docidentifier:
+- content: GB 27999-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB 27999-2011
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T40
+    text: 汽车综合
+  plannumber: GB 27999

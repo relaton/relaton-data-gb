@@ -1,0 +1,59 @@
+---
+id: GBT84562003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械  针织机  圆机的公称直径
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械  针织机  圆机的公称直径
+  type: main
+- language: en
+  script: Latn
+  content: Textile machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=03F9F687E56115967E835811AA52EF11
+docidentifier:
+- content: GB/T 8456-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.40
+    text: Knitting machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 8456-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 8456

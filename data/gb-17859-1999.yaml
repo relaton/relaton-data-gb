@@ -1,0 +1,59 @@
+---
+id: GB178591999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 计算机信息系统  安全保护等级划分准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 计算机信息系统  安全保护等级划分准则
+  type: main
+- language: en
+  script: Latn
+  content: Classified criteria for security protection of computer information system
+  type: title-main
+- language: en
+  script: Latn
+  content: Classified criteria for security protection of computer information system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=814B9ED6130F17C4B53EF6AA98BCD5A7
+docidentifier:
+- content: GB 17859-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 17859-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 17859

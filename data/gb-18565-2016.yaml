@@ -1,0 +1,72 @@
+---
+id: GB185652016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路运输车辆综合性能要求和检验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路运输车辆综合性能要求和检验方法
+  type: main
+- language: en
+  script: Latn
+  content: Composite performance requirement and detecting methods for road transport
+    vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Composite performance requirement and detecting methods for road transport
+    vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8ACF74A75E3F36035788422C4DE988BB
+docidentifier:
+- content: GB 18565-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-06-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB 18565-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R16
+    text: 公路车辆使用、维护与修理
+  plannumber: GB 18565

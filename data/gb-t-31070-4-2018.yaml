@@ -1,0 +1,71 @@
+---
+id: GBT3107042018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 楼寓对讲系统  第4部分：应用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 楼寓对讲系统  第4部分：应用指南
+  type: main
+- language: en
+  script: Latn
+  content: Building intercom systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Building intercom systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=23CAB63AA7EECB80D6A81032D7F22CB2
+docidentifier:
+- content: GB/T 31070.4-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2018'
+      content: GB/T 31070.4-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB/T 31070

@@ -1,0 +1,59 @@
+---
+id: GBT62381986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业拖拉机驾驶室的门道、紧急出口与驾驶员的工作位置尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业拖拉机驾驶室的门道、紧急出口与驾驶员的工作位置尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural tractors
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural tractors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C420A5FC535DBBECF057DCFC762F6BCF
+docidentifier:
+- content: GB/T 6238-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6238-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T62
+    text: 液压悬挂系统
+  plannumber: GB/T 6238

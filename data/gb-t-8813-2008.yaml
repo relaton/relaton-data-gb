@@ -1,0 +1,70 @@
+---
+id: GBT88132008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质泡沫塑料压缩性能的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质泡沫塑料压缩性能的测定
+  type: main
+- language: en
+  script: Latn
+  content: 'Rigid cellular plastics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rigid cellular plastics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=888767AA1E041AC8E14A913970A3331E
+docidentifier:
+- content: GB/T 8813-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.100'
+    text: Cellular materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 8813-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G31
+    text: 合成树脂、塑料基础标准与通用方法
+  plannumber: GB/T 8813

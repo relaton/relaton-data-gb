@@ -1,0 +1,70 @@
+---
+id: GBT338642017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 质谱仪通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 质谱仪通用规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for mass spectrometer
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for mass spectrometer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33DE75CB15F05A1E786E94007B7AA673
+docidentifier:
+- content: GB/T 33864-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33864-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N60
+    text: 实验室仪器与真空仪器综合
+  plannumber: GB/T 33864

@@ -1,0 +1,70 @@
+---
+id: GBT281212011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 非热封型茶叶滤纸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 非热封型茶叶滤纸
+  type: main
+- language: en
+  script: Latn
+  content: Tea bag paper of non heat seal type
+  type: title-main
+- language: en
+  script: Latn
+  content: Tea bag paper of non heat seal type
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F95A8B04616DED694041E7220C9BDD49
+docidentifier:
+- content: GB/T 28121-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 28121-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y32
+    text: 纸
+  plannumber: GB/T 28121

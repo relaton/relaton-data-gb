@@ -1,0 +1,59 @@
+---
+id: GBT172501998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  市区行驶条件下轿车噪声的测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  市区行驶条件下轿车噪声的测量
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C5DA27A06314F7C4D7902A89A22A9704
+docidentifier:
+- content: GB/T 17250-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17250-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB/T 17250

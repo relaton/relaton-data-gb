@@ -1,0 +1,59 @@
+---
+id: GBT127201991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工频电场测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工频电场测量
+  type: main
+- language: en
+  script: Latn
+  content: Measurement of power
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0929A268BCD69DA9CCC4E8F028784952
+docidentifier:
+- content: GB/T 12720-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-02-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12720-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K40
+    text: 输变电设备综合
+  plannumber: GB/T 12720

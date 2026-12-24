@@ -1,0 +1,59 @@
+---
+id: GB136141992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 短波无线电测向台(站)电磁环境要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 短波无线电测向台(站)电磁环境要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements of the electromagnetic environment for short
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements of the electromagnetic environment for short
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CA0B27CE7B77ADCD34ED68331BFC1878
+docidentifier:
+- content: GB 13614-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13614-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M50
+    text: 雷达、导航、遥控、遥测、天线综合
+  plannumber: GB 13614

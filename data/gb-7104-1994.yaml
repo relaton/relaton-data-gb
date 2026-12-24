@@ -1,0 +1,59 @@
+---
+id: GB71041994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品中苯并(a)芘限量卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品中苯并(a)芘限量卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Tolerance limit of benzo
+  type: title-main
+- language: en
+  script: Latn
+  content: Tolerance limit of benzo
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0E25739D6390F8C85C998B816A221F6E
+docidentifier:
+- content: GB 7104-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-12-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.120'
+    text: Meat, meat products and other animal produce
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 7104-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 7104

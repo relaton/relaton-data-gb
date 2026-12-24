@@ -1,0 +1,60 @@
+---
+id: GBT1911512003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 离网型户用风光互补发电系统  第1部分:技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 离网型户用风光互补发电系统  第1部分:技术条件
+  type: main
+- language: en
+  script: Latn
+  content: 'Off'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Off'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F7C522616826F7DBD0D31770F3C1853
+docidentifier:
+- content: GB/T 19115.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 19115.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F11
+    text: 风能
+  plannumber: GB/T 19115

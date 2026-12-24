@@ -1,0 +1,70 @@
+---
+id: GBT290572023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用区熔拉晶法和光谱分析法评价多晶硅棒的规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用区熔拉晶法和光谱分析法评价多晶硅棒的规程
+  type: main
+- language: en
+  script: Latn
+  content: Practice for evaluation of polocrystalline silicon rods by float
+  type: title-main
+- language: en
+  script: Latn
+  content: Practice for evaluation of polocrystalline silicon rods by float
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C62A11E9A1DDEBE7465BBD1D57BEB8BD
+docidentifier:
+- content: GB/T 29057-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.040'
+    text: Testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 29057-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H80
+    text: 半金属与半导体材料综合
+  plannumber: GB/T 29057

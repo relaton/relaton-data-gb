@@ -1,0 +1,60 @@
+---
+id: GB1640811996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用航空飞行人员体格检查鉴定标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用航空飞行人员体格检查鉴定标准
+  type: main
+- language: en
+  script: Latn
+  content: Appraisal standard of physical examination for civil aviation aircrew
+  type: title-main
+- language: en
+  script: Latn
+  content: Appraisal standard of physical examination for civil aviation aircrew
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A068733FB86EEC6CD56A44EDF71B768D
+docidentifier:
+- content: GB 16408.1-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1996'
+      content: GB 16408.1-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C05
+    text: 医学
+  plannumber: GB 16408

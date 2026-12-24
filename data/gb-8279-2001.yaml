@@ -1,0 +1,59 @@
+---
+id: GB82792001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用X射线诊断放射卫生防护要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用X射线诊断放射卫生防护要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements for radiological protectionin medical X
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for radiological protectionin medical X
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FF50AD18CC0CC927C03FB8CFF063E7A4
+docidentifier:
+- content: GB 8279-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-10-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 8279-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C57
+    text: 放射卫生防护
+  plannumber: GB 8279

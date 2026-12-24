@@ -1,0 +1,70 @@
+---
+id: GBT357342017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 便携式管激发X射线荧光分析仪 分类、安全要求及其试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 便携式管激发X射线荧光分析仪 分类、安全要求及其试验
+  type: main
+- language: en
+  script: Latn
+  content: Portable tube
+  type: title-main
+- language: en
+  script: Latn
+  content: Portable tube
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0DC03FE91A83FFF397AAEFF9EA858C8E
+docidentifier:
+- content: GB/T 35734-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.120'
+    text: Nuclear energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 35734-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F86
+    text: 放射性同位素应用仪器
+  plannumber: GB/T 35734

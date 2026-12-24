@@ -1,0 +1,57 @@
+---
+id: GBT3102111993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 物理科学和技术中使用的数学符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 物理科学和技术中使用的数学符号
+  type: main
+- language: en
+  script: Latn
+  content: Mathematical signs and symbols for use in the physical sciences and technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Mathematical signs and symbols for use in the physical sciences and technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3DE79450D562E62D41CB6E79FF411054
+docidentifier:
+- content: GB/T 3102.11-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-07-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '1993'
+      content: GB/T 3102.11-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A51
+    text: 量和单位
+  plannumber: GB/T 3102

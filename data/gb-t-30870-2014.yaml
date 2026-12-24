@@ -1,0 +1,59 @@
+---
+id: GBT308702014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 特种致密定形耐火制品分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 特种致密定形耐火制品分类
+  type: main
+- language: en
+  script: Latn
+  content: Classification of special dense shaped refractory products
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of special dense shaped refractory products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1FEC3218333E20F883F83B201B94C7F1
+docidentifier:
+- content: GB/T 30870-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-07-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.080'
+    text: Refractories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30870-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q40
+    text: 耐火材料综合
+  plannumber: GB/T 30870

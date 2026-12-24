@@ -1,0 +1,59 @@
+---
+id: GBT140311992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体集成电路模拟锁相环测试方法的基本原理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体集成电路模拟锁相环测试方法的基本原理
+  type: main
+- language: en
+  script: Latn
+  content: General principles of measuring methods of analogue phase
+  type: title-main
+- language: en
+  script: Latn
+  content: General principles of measuring methods of analogue phase
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F6046F19305ED5864CC2DD1F8C4018AB
+docidentifier:
+- content: GB/T 14031-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 14031-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L55
+    text: 微电路综合
+  plannumber: GB/T 14031

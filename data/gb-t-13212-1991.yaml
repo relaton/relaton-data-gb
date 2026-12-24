@@ -1,0 +1,59 @@
+---
+id: GBT132121991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 清水荸荠罐头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 清水荸荠罐头
+  type: main
+- language: en
+  script: Latn
+  content: Canned water chestnuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Canned water chestnuts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B3F03ECC6C063D6664D1B2081A72B16
+docidentifier:
+- content: GB/T 13212-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-09-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.10
+    text: Fruits and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13212-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X77
+    text: 蔬菜罐头
+  plannumber: GB/T 13212

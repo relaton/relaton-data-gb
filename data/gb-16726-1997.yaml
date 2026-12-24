@@ -1,0 +1,59 @@
+---
+id: GB167261997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢筋混凝土开间梁、进深梁
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢筋混凝土开间梁、进深梁
+  type: main
+- language: en
+  script: Latn
+  content: Reinforced concrete horizontal beam and longitudinal beam
+  type: title-main
+- language: en
+  script: Latn
+  content: Reinforced concrete horizontal beam and longitudinal beam
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=452D22F2129ED03E4D907FDBD5B96C86
+docidentifier:
+- content: GB 16726-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-01-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.060.99
+    text: Other elements of buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 16726-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: P32
+    text: 建筑构造与装饰工程
+  plannumber: GB 16726

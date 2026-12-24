@@ -1,0 +1,59 @@
+---
+id: GB166901996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 香港特别行政区区徽
+  type: title-main
+- language: zh
+  script: Hans
+  content: 香港特别行政区区徽
+  type: main
+- language: en
+  script: Latn
+  content: Regional emblem of Hong Kong special administrativeregion
+  type: title-main
+- language: en
+  script: Latn
+  content: Regional emblem of Hong Kong special administrativeregion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C0E65BC913199A3A8E8D453E7ADD6420
+docidentifier:
+- content: GB 16690-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16690-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB 16690

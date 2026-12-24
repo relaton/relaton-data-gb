@@ -1,0 +1,59 @@
+---
+id: GBT39342003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 普通螺纹量规  技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 普通螺纹量规  技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specification of gauges for general purpose screw threads
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of gauges for general purpose screw threads
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58E267A24FD785299650CE011D854AF0
+docidentifier:
+- content: GB/T 3934-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.040'
+    text: Linear and angular measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 3934-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J42
+    text: 量具与量仪
+  plannumber: GB/T 3934

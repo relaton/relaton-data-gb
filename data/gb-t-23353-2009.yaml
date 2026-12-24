@@ -1,0 +1,59 @@
+---
+id: GBT233532009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 梨干  技术规格和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 梨干  技术规格和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Dried pears '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Dried pears '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FA05B7A71A73A48DE6F7289BD4ABB395
+docidentifier:
+- content: GB/T 23353-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.10
+    text: Fruits and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23353-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B31
+    text: 爪果、蔬菜种植与产品
+  plannumber: GB/T 23353

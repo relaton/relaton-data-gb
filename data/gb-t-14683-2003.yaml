@@ -1,0 +1,59 @@
+---
+id: GBT146832003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硅酮建筑密封胶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硅酮建筑密封胶
+  type: main
+- language: en
+  script: Latn
+  content: Silicone sealant for building
+  type: title-main
+- language: en
+  script: Latn
+  content: Silicone sealant for building
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81BA51C814766122F8BFD75D8E24DDA3
+docidentifier:
+- content: GB/T 14683-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.50
+    text: Binders. Sealing materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 14683-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q24
+    text: 密封材料
+  plannumber: GB/T 14683

@@ -1,0 +1,59 @@
+---
+id: GB67222003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 爆破安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 爆破安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety regulations for blasting
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety regulations for blasting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=37A9A4ADDCC65C5317B7AE824B6FE5FC
+docidentifier:
+- content: GB 6722-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 6722-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C72
+    text: 生产环境安全卫生设施
+  plannumber: GB 6722

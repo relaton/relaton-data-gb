@@ -1,0 +1,70 @@
+---
+id: GBT301092013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流损耗测量  液氦温度下横向交变磁场中圆形截面超导线总交流损耗的探测线圈测量法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流损耗测量  液氦温度下横向交变磁场中圆形截面超导线总交流损耗的探测线圈测量法
+  type: main
+- language: en
+  script: Latn
+  content: AC loss measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: AC loss measurements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=820FB3480AC0C36F2CAC062DCAD52D75
+docidentifier:
+- content: GB/T 30109-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30109-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A55
+    text: 电磁计量
+  plannumber: GB/T 30109

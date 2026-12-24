@@ -1,0 +1,59 @@
+---
+id: GBT139981992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电信线路磁感应纵电动势和对地电压、电感应电流及杂音计电压的测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电信线路磁感应纵电动势和对地电压、电感应电流及杂音计电压的测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Measuring methods of the magnetic induced longitudinal EMF
+  type: title-main
+- language: en
+  script: Latn
+  content: Measuring methods of the magnetic induced longitudinal EMF
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01DCD9482E4313FE5839DAD3EB90B8FB
+docidentifier:
+- content: GB/T 13998-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13998-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M15
+    text: 通信网性能指标及测试
+  plannumber: GB/T 13998

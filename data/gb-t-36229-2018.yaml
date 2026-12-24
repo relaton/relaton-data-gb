@@ -1,0 +1,70 @@
+---
+id: GBT362292018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光电保护装置可靠性考核方法和指标
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光电保护装置可靠性考核方法和指标
+  type: main
+- language: en
+  script: Latn
+  content: Reliability assessment method and index of active opto
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability assessment method and index of active opto
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5B273ECCED0D57EE228DCE76CC88B54B
+docidentifier:
+- content: GB/T 36229-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.01
+    text: Chipless working equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36229-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J62
+    text: 锻压机械
+  plannumber: GB/T 36229

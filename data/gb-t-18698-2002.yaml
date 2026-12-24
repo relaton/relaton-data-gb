@@ -1,0 +1,59 @@
+---
+id: GBT186982002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  信息技术设备和通信设备噪声发射值的标示
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  信息技术设备和通信设备噪声发射值的标示
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AAAEBF4BECEA7B89FC15E8319116084F
+docidentifier:
+- content: GB/T 18698-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18698-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB/T 18698

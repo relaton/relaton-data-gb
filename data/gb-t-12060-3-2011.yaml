@@ -1,0 +1,71 @@
+---
+id: GBT1206032011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声系统设备  第3部分：声频放大器测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声系统设备  第3部分：声频放大器测量方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Sound system equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Sound system equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=608869D12906093672E4208961DC3589
+docidentifier:
+- content: GB/T 12060.3-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.10
+    text: Amplifiers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2011'
+      content: GB/T 12060.3-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M72
+    text: 音响、电声设备
+  plannumber: GB/T 12060

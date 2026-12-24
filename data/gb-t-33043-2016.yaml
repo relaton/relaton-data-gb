@@ -1,0 +1,72 @@
+---
+id: GBT330432016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人造板甲醛释放量测定大气候箱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人造板甲醛释放量测定大气候箱法
+  type: main
+- language: en
+  script: Latn
+  content: Standard test method for determining formaldehyde concentrations in air
+    and emission rates from wood products using a large chamber
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard test method for determining formaldehyde concentrations in air
+    and emission rates from wood products using a large chamber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4144C5618643904FFB8F713DEC591363
+docidentifier:
+- content: GB/T 33043-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.060.01
+    text: Wood-based panels in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 33043-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B70
+    text: 人造板
+  plannumber: GB/T 33043

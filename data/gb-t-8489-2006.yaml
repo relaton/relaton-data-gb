@@ -1,0 +1,59 @@
+---
+id: GBT84892006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 精细陶瓷压缩强度试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 精细陶瓷压缩强度试验方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Test method for compressive strength of fine ceramics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test method for compressive strength of fine ceramics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=13807210DDF4988E098BD8BA98B3AEBA
+docidentifier:
+- content: GB/T 8489-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-02-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.060.20
+    text: Ceramic products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 8489-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q31
+    text: 建筑卫生陶瓷
+  plannumber: GB/T 8489

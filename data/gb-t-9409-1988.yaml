@@ -1,0 +1,59 @@
+---
+id: GBT94091988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 长距离地面模拟微波接力系统  彩色电视解调机 (一路电视一路伴音) 技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 长距离地面模拟微波接力系统  彩色电视解调机 (一路电视一路伴音) 技术条件
+  type: main
+- language: en
+  script: Latn
+  content: 'Specifications for colour TV demodulation equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Specifications for colour TV demodulation equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71BC93AA4E7C2C826C6B8575D12417FD
+docidentifier:
+- content: GB/T 9409-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9409-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M34
+    text: 微波通信设备
+  plannumber: GB/T 9409

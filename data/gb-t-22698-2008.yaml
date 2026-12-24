@@ -1,0 +1,59 @@
+---
+id: GBT226982008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 多媒体设备安全指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 多媒体设备安全指南
+  type: main
+- language: en
+  script: Latn
+  content: Guide on the safety of multimedia equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide on the safety of multimedia equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4865B0B0597C5C34096C85117E7AFA08
+docidentifier:
+- content: GB/T 22698-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22698-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 22698

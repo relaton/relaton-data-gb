@@ -1,0 +1,59 @@
+---
+id: GBT41881984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钼杆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钼杆
+  type: main
+- language: en
+  script: Latn
+  content: Molybdenum rods
+  type: title-main
+- language: en
+  script: Latn
+  content: Molybdenum rods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D861448A75A61B7041BC932725D0DDF8
+docidentifier:
+- content: GB/T 4188-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-03-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.080'
+    text: Ferrous metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4188-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H63
+    text: 稀有高熔点金属及其合金
+  plannumber: GB/T 4188

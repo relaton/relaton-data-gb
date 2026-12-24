@@ -1,0 +1,60 @@
+---
+id: GBT1675121997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中医临床诊疗术语  症候部分
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中医临床诊疗术语  症候部分
+  type: main
+- language: en
+  script: Latn
+  content: Clinic terminology of traditional Chinese medical diagnosis and treatment
+  type: title-main
+- language: en
+  script: Latn
+  content: Clinic terminology of traditional Chinese medical diagnosis and treatment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=91C7CFD75D24C43F0BCB136C26BE6345
+docidentifier:
+- content: GB/T 16751.2-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-03-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.020'
+    text: Medical sciences and health care facilities in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1997'
+      content: GB/T 16751.2-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C05
+    text: 医学
+  plannumber: GB/T 16751

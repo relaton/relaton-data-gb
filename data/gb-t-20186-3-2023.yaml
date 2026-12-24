@@ -1,0 +1,71 @@
+---
+id: GBT2018632023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光纤用二次被覆材料  第3部分：改性聚碳酸酯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光纤用二次被覆材料  第3部分：改性聚碳酸酯
+  type: main
+- language: en
+  script: Latn
+  content: Secondary coating materials used for optical fibre
+  type: title-main
+- language: en
+  script: Latn
+  content: Secondary coating materials used for optical fibre
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8FF5CC5C998BCBD42FEA2FEE1DB0F86E
+docidentifier:
+- content: GB/T 20186.3-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2023'
+      content: GB/T 20186.3-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 20186

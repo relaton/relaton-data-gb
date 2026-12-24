@@ -1,0 +1,70 @@
+---
+id: GB185972023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 危险废物贮存污染控制标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 危险废物贮存污染控制标准
+  type: main
+- language: en
+  script: Latn
+  content: Standard for pollution control on hazardous waste storage
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for pollution control on hazardous waste storage
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ABC96AD5640339CA228C384D6843CDEF
+docidentifier:
+- content: GB 18597-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.10
+    text: Solid wastes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB 18597-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z70
+    text: 有毒害固体废弃物控制标准
+  plannumber: GB 18597

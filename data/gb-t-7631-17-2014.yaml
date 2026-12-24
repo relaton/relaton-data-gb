@@ -1,0 +1,71 @@
+---
+id: GBT7631172014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 润滑剂、工业用油和相关产品（L类）的分类  第17部分：E组(内燃机油)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 润滑剂、工业用油和相关产品（L类）的分类  第17部分：E组(内燃机油)
+  type: main
+- language: en
+  script: Latn
+  content: Lubricants
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7DD27E221F0B38E6E247B10A8C650AEF
+docidentifier:
+- content: GB/T 7631.17-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 17
+      origyr: '2014'
+      content: GB/T 7631.17-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 7631

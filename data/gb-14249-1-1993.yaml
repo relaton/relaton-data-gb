@@ -1,0 +1,60 @@
+---
+id: GB1424911993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子衡器安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子衡器安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for electronic weighing instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for electronic weighing instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9A9E008BECE6FD3401BD8C3EF7A8755
+docidentifier:
+- content: GB 14249.1-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1993'
+      content: GB 14249.1-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: N13
+    text: 机械量仪表、自动秤重装置与其他检测仪表
+  plannumber: GB 14249

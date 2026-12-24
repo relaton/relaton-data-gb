@@ -1,0 +1,59 @@
+---
+id: GB144501993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 胎圈用钢丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 胎圈用钢丝
+  type: main
+- language: en
+  script: Latn
+  content: Bead wire
+  type: title-main
+- language: en
+  script: Latn
+  content: Bead wire
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EEF4D779FBD1ABBC44E6E7EF1A76E78E
+docidentifier:
+- content: GB 14450-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14450-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB 14450

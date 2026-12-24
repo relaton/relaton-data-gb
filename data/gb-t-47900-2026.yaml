@@ -1,0 +1,70 @@
+---
+id: GBT479002026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高分子烧结微滤膜元件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高分子烧结微滤膜元件
+  type: main
+- language: en
+  script: Latn
+  content: Sintered polymer microporous membrane element
+  type: title-main
+- language: en
+  script: Latn
+  content: Sintered polymer microporous membrane element
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90A6EAC0A27FE9902CFC1BE9E1DADF9E
+docidentifier:
+- content: GB/T 47900-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47900-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J77
+    text: 分离机械
+  plannumber: GB/T 47900

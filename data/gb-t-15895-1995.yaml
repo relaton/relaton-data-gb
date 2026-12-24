@@ -1,0 +1,59 @@
+---
+id: GBT158951995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  1，2-二氯乙烷
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  1，2-二氯乙烷
+  type: main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=067012218A258BEE57E64C9737D9DEF7
+docidentifier:
+- content: GB/T 15895-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15895-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C63
+    text: 妇幼卫生、计划生育技术
+  plannumber: GB/T 15895

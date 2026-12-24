@@ -1,0 +1,70 @@
+---
+id: GBT295512013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑用太阳能光伏夹层玻璃
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑用太阳能光伏夹层玻璃
+  type: main
+- language: en
+  script: Latn
+  content: Laminated solar PV glazing materials in building
+  type: title-main
+- language: en
+  script: Latn
+  content: Laminated solar PV glazing materials in building
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3EE1345AD37C53A40F471CAB6E5CA23B
+docidentifier:
+- content: GB/T 29551-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.20
+    text: Glass in building
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29551-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q33
+    text: 建筑玻璃
+  plannumber: GB/T 29551

@@ -1,0 +1,59 @@
+---
+id: GB195172004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家电气设备安全技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家电气设备安全技术规范
+  type: main
+- language: en
+  script: Latn
+  content: National safety technical code for electric equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: National safety technical code for electric equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BFC2AA1620A9710A945EA12BF790B966
+docidentifier:
+- content: GB 19517-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 19517-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 19517

@@ -1,0 +1,59 @@
+---
+id: GBT95511999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 百菌清原药
+  type: title-main
+- language: zh
+  script: Hans
+  content: 百菌清原药
+  type: main
+- language: en
+  script: Latn
+  content: Chlorothalonil technical
+  type: title-main
+- language: en
+  script: Latn
+  content: Chlorothalonil technical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B7287D3F67B8D19FD2E905D8B4ADBA4
+docidentifier:
+- content: GB/T 9551-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 9551-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 9551

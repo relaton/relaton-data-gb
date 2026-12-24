@@ -1,0 +1,59 @@
+---
+id: GBT161591996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汉语拼音正词法基本规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汉语拼音正词法基本规则
+  type: main
+- language: en
+  script: Latn
+  content: Basic rules for Hanyu pinyin Orthography
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic rules for Hanyu pinyin Orthography
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BA7C7F9EA79D944ADB19FE27A6748A1E
+docidentifier:
+- content: GB/T 16159-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-01-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.10
+    text: Writing and transliteration
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16159-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/T 16159

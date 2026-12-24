@@ -1,0 +1,59 @@
+---
+id: GB180141999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电雷管引爆用聚氯乙烯绝缘电线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电雷管引爆用聚氯乙烯绝缘电线
+  type: main
+- language: en
+  script: Latn
+  content: PVC insulated wires for ignition of electric detonators
+  type: title-main
+- language: en
+  script: Latn
+  content: PVC insulated wires for ignition of electric detonators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A47C5FF46F892BBB5F5A8F4F44EB5C06
+docidentifier:
+- content: GB 18014-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 18014-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K12
+    text: 带绝缘层电线
+  plannumber: GB 18014

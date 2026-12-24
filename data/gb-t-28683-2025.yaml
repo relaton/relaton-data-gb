@@ -1,0 +1,70 @@
+---
+id: GBT286832025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蝴蝶兰
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蝴蝶兰
+  type: main
+- language: en
+  script: Latn
+  content: Phalaenopsis
+  type: title-main
+- language: en
+  script: Latn
+  content: Phalaenopsis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=885E5B44327F892C4F5F4B71F4B4A5E7
+docidentifier:
+- content: GB/T 28683-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 28683-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B62
+    text: 观赏植物
+  plannumber: GB/T 28683

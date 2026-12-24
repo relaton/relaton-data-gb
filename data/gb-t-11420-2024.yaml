@@ -1,0 +1,69 @@
+---
+id: GBT114202024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 搪瓷制品和瓷釉 光泽度测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 搪瓷制品和瓷釉 光泽度测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Vitreous and porcelain enamels
+  type: title-main
+- language: en
+  script: Latn
+  content: Vitreous and porcelain enamels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=253F83728DC7439FD478ECAC4DC12114
+docidentifier:
+- content: GB/T 11420-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.50
+    text: Enamels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 11420-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y 26
+  plannumber: GB/T 11420

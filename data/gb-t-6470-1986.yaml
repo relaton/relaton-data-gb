@@ -1,0 +1,59 @@
+---
+id: GBT64701986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无心外圆磨床参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无心外圆磨床参数
+  type: main
+- language: en
+  script: Latn
+  content: External cylindrical centerless grinding machines
+  type: title-main
+- language: en
+  script: Latn
+  content: External cylindrical centerless grinding machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95B75E5928F28CCD78FBBB45706E39B2
+docidentifier:
+- content: GB/T 6470-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.50
+    text: Grinding and polishing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6470-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J55
+    text: 磨床
+  plannumber: GB/T 6470

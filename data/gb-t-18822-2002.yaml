@@ -1,0 +1,59 @@
+---
+id: GBT188222002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 艇体长度小于8m的小艇  最大推进额定功率的确定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 艇体长度小于8m的小艇  最大推进额定功率的确定
+  type: main
+- language: en
+  script: Latn
+  content: Small craft less than 8m length of hull
+  type: title-main
+- language: en
+  script: Latn
+  content: Small craft less than 8m length of hull
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=84CD7FFC55397DB234A2F72C40301E78
+docidentifier:
+- content: GB/T 18822-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18822-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U37
+    text: 小型船专用装备
+  plannumber: GB/T 18822

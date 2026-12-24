@@ -1,0 +1,59 @@
+---
+id: GBT182442000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑防水材料老化试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑防水材料老化试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test methods for resistance to weathering of building waterproofing materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for resistance to weathering of building waterproofing materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EB4847D0DE1AF6BDCDF99DC03FE43610
+docidentifier:
+- content: GB/T 18244-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.120.30
+    text: Waterproofing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18244-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q17
+    text: 屋面、铺面防水与防潮材料
+  plannumber: GB/T 18244

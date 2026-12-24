@@ -1,0 +1,59 @@
+---
+id: GBT234272009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 造船与海上结构物  受拉伸负荷的眼板和叉头组件  主要尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 造船与海上结构物  受拉伸负荷的眼板和叉头组件  主要尺寸
+  type: main
+- language: en
+  script: Latn
+  content: 'Shipbuilding and marine structures '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Shipbuilding and marine structures '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FBC311EAFF768AEFBBF5F5249B40577F
+docidentifier:
+- content: GB/T 23427-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23427-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U24
+    text: 船用装置
+  plannumber: GB/T 23427

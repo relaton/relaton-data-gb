@@ -1,0 +1,59 @@
+---
+id: GBT50811985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子产品现场工作可靠性、有效性和维修性数据收集指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子产品现场工作可靠性、有效性和维修性数据收集指南
+  type: main
+- language: en
+  script: Latn
+  content: Guide for the collection of reliability
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for the collection of reliability
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=79AF43DCC06B78C41DAFD9BAA3E00B4B
+docidentifier:
+- content: GB/T 5081-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-04-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5081-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L05
+    text: 可靠性和可维护性
+  plannumber: GB/T 5081

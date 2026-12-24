@@ -1,0 +1,60 @@
+---
+id: GBT6477131986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属切削机床术语  锯床
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属切削机床术语  锯床
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for metal
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for metal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F4EE68559C4FC7725F47466EDC1F22A3
+docidentifier:
+- content: GB/T 6477.13-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.080'
+    text: Machine tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '1986'
+      content: GB/T 6477.13-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J50
+    text: 机床综合
+  plannumber: GB/T 6477

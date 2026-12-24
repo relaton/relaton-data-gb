@@ -1,0 +1,71 @@
+---
+id: GBT3538142017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械 串行控制和通信数据网络 第4部分：网络层
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械 串行控制和通信数据网络 第4部分：网络层
+  type: main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: title-main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EB9AAC0D58D1ABD5802DCEB849751376
+docidentifier:
+- content: GB/T 35381.4-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2017'
+      content: GB/T 35381.4-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 35381

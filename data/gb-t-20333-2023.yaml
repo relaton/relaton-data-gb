@@ -1,0 +1,70 @@
+---
+id: GBT203332023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 圆柱和圆锥管螺纹丝锥的基本尺寸和标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 圆柱和圆锥管螺纹丝锥的基本尺寸和标志
+  type: main
+- language: en
+  script: Latn
+  content: Taps for parallel and taper pipe threads general dimensions and marking
+  type: title-main
+- language: en
+  script: Latn
+  content: Taps for parallel and taper pipe threads general dimensions and marking
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=34E9E58E9BF13BEE80DF575DC827C99C
+docidentifier:
+- content: GB/T 20333-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.50
+    text: Taps and threading dies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 20333-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 20333

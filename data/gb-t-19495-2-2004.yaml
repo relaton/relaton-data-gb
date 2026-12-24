@@ -1,0 +1,71 @@
+---
+id: GBT1949522004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 转基因产品检测  实验室技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 转基因产品检测  实验室技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Detection of genetically modified organisms and derived products
+  type: title-main
+- language: en
+  script: Latn
+  content: Detection of genetically modified organisms and derived products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=10B8F9D4591A0F7E79D33B20AED6BE9C
+docidentifier:
+- content: GB/T 19495.2-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-04-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2004'
+      content: GB/T 19495.2-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B01
+    text: 技术管理
+  plannumber: GB/T 19495

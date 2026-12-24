@@ -1,0 +1,70 @@
+---
+id: GBT453292025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 点火电极用贵金属及其合金加工材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 点火电极用贵金属及其合金加工材
+  type: main
+- language: en
+  script: Latn
+  content: Precious metals and their alloys wrought for ignition electrodes
+  type: title-main
+- language: en
+  script: Latn
+  content: Precious metals and their alloys wrought for ignition electrodes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3BD338921CF1F230860AE638AAE8374
+docidentifier:
+- content: GB/T 45329-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.99
+    text: Other products of non-ferrous metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45329-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H68
+    text: 贵金属及其合金
+  plannumber: GB/T 45329

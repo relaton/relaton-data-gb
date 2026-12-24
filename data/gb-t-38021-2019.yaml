@@ -1,0 +1,70 @@
+---
+id: GBT380212019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 指针式石英钟  走时精度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 指针式石英钟  走时精度
+  type: main
+- language: en
+  script: Latn
+  content: Analogue quartz clocks
+  type: title-main
+- language: en
+  script: Latn
+  content: Analogue quartz clocks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=421785EE8FC94D9B79A5C232EEAC8022
+docidentifier:
+- content: GB/T 38021-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 39.040.20
+    text: Clocks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38021-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y11
+    text: 钟表
+  plannumber: GB/T 38021

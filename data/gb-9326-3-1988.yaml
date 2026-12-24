@@ -1,0 +1,60 @@
+---
+id: GB932631988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流330 kV 及以下油纸绝缘自容式充油电缆及附件  终端
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流330 kV 及以下油纸绝缘自容式充油电缆及附件  终端
+  type: main
+- language: en
+  script: Latn
+  content: Oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FE3F8D69F1601035774F6BD55145559F
+docidentifier:
+- content: GB 9326.3-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1988'
+      content: GB 9326.3-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB 9326

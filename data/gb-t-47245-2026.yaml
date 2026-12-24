@@ -1,0 +1,70 @@
+---
+id: GBT472452026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机器人智能控制系统总体架构
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机器人智能控制系统总体架构
+  type: main
+- language: en
+  script: Latn
+  content: General framework for intelligent control system of robot
+  type: title-main
+- language: en
+  script: Latn
+  content: General framework for intelligent control system of robot
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F1501BB5873DA2AD13DD28B80890384B
+docidentifier:
+- content: GB/T 47245-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47245-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 47245

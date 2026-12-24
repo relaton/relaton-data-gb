@@ -1,0 +1,59 @@
+---
+id: GBT191492003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空载输出电压超过1000V的管形放电灯用变压器(霓虹灯变压器)的一般要求和安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空载输出电压超过1000V的管形放电灯用变压器(霓虹灯变压器)的一般要求和安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Transformers for tubular discharge lamps having a no
+  type: title-main
+- language: en
+  script: Latn
+  content: Transformers for tubular discharge lamps having a no
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F3BEACD97EB1732440114973B737FB11
+docidentifier:
+- content: GB/T 19149-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.10
+    text: Lamp caps and holders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19149-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K74
+    text: 灯具附件
+  plannumber: GB/T 19149

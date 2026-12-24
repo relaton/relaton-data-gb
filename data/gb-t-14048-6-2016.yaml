@@ -1,0 +1,60 @@
+---
+id: GBT1404862016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  第4-2部分：接触器和电动机起动器  交流电动机用半导体控制器和起动器(含软起动器)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  第4-2部分：接触器和电动机起动器  交流电动机用半导体控制器和起动器(含软起动器)
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E9CD7506428A31D26FFA224DC22C39B1
+docidentifier:
+- content: GB/T 14048.6-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2016'
+      content: GB/T 14048.6-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 14048

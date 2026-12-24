@@ -1,0 +1,71 @@
+---
+id: GBT2900392009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  电机、变压器专用设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  电机、变压器专用设备
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrotechnical terminology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrotechnical terminology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90D86449994DDC3750AAD34B58769404
+docidentifier:
+- content: GB/T 2900.39-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.01
+    text: Components for electrical equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 39
+      origyr: '2009'
+      content: GB/T 2900.39-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K97
+    text: 其他电工生产设备
+  plannumber: GB/T 2900

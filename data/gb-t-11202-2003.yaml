@@ -1,0 +1,59 @@
+---
+id: GBT112022003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶中铁含量的测定  1，10-菲啰啉光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶中铁含量的测定  1，10-菲啰啉光度法
+  type: main
+- language: en
+  script: Latn
+  content: Rubber
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B75DEA7981CEC393CCB00791C1AE0A7C
+docidentifier:
+- content: GB/T 11202-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 11202-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G40
+    text: 橡胶制品综合
+  plannumber: GB/T 11202

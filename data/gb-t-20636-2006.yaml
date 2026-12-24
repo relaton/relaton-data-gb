@@ -1,0 +1,59 @@
+---
+id: GBT206362006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 连接器件 电气铜导线 螺纹型和非螺纹型夹紧件的安全要求 适用于35mm2以上至300mm2导线的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 连接器件 电气铜导线 螺纹型和非螺纹型夹紧件的安全要求 适用于35mm2以上至300mm2导线的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Connecting device '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connecting device '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8AB56624A38DAF78EFBDD6408FF42A3E
+docidentifier:
+- content: GB/T 20636-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-11-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20636-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/T 20636

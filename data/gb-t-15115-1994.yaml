@@ -1,0 +1,59 @@
+---
+id: GBT151151994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压铸铝合金
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压铸铝合金
+  type: main
+- language: en
+  script: Latn
+  content: Die casting aluminium alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Die casting aluminium alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=05C8CF3DB18AEB180CFF1E0EC1FD6E2A
+docidentifier:
+- content: GB/T 15115-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15115-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 15115

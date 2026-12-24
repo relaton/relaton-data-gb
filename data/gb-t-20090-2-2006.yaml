@@ -1,0 +1,60 @@
+---
+id: GBT2009022006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术 先进音视频编码 第2部分:视频
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术 先进音视频编码 第2部分:视频
+  type: main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2FFDF32F034F24B66CDD29A7A7A63E1A
+docidentifier:
+- content: GB/T 20090.2-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-02-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2006'
+      content: GB/T 20090.2-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 20090

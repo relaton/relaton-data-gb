@@ -1,0 +1,61 @@
+---
+id: GBT127931991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电连接器接触件嵌卸工具总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电连接器接触件嵌卸工具总规范
+  type: main
+- language: en
+  script: Latn
+  content: Generic specification for installing and removal tools for connectors electrical
+    contact
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification for installing and removal tools for connectors electrical
+    contact
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B2109CE2EE7A088A5558E842BBB3689E
+docidentifier:
+- content: GB/T 12793-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.20
+    text: Head protective equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12793-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 12793

@@ -1,0 +1,59 @@
+---
+id: GBT10382000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料薄膜和薄片气体透过性试验方法  压差法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料薄膜和薄片气体透过性试验方法  压差法
+  type: main
+- language: en
+  script: Latn
+  content: Plastics
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=704469F9EC95A9C4A18B2E43FF7A971B
+docidentifier:
+- content: GB/T 1038-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 1038-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G31
+    text: 合成树脂、塑料基础标准与通用方法
+  plannumber: GB/T 1038

@@ -1,0 +1,70 @@
+---
+id: GBT216712018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基于以太网技术的局域网（LAN）系统验收测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基于以太网技术的局域网（LAN）系统验收测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Ethernet technology based local area network
+  type: title-main
+- language: en
+  script: Latn
+  content: Ethernet technology based local area network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD5A2CF8369330FB689D80B8A7D3ECFC
+docidentifier:
+- content: GB/T 21671-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 21671-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 21671

@@ -1,0 +1,71 @@
+---
+id: GBT2102162026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无源射频和微波元器件的互调电平测量 第6部分：天线的无源互调测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无源射频和微波元器件的互调电平测量 第6部分：天线的无源互调测量
+  type: main
+- language: en
+  script: Latn
+  content: Intermodulation level measurement for passive RF and microwave devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Intermodulation level measurement for passive RF and microwave devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F09B62C7C4CD877F314D82644AD9C49
+docidentifier:
+- content: GB/T 21021.6-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.40
+    text: Aerials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2026'
+      content: GB/T 21021.6-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M51
+    text: 天线及其馈线
+  plannumber: GB/T 21021

@@ -1,0 +1,71 @@
+---
+id: GBT3668131983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 组合机床通用部件  安装多轴箱用的法兰盘和端面传动键尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 组合机床通用部件  安装多轴箱用的法兰盘和端面传动键尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Modular units for machine tool construction
+  type: title-main
+- language: en
+  script: Latn
+  content: Modular units for machine tool construction
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C69D672B26032F9026DDBA40EB635967
+docidentifier:
+- content: GB/T 3668.13-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-05-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.060'
+    text: Machine tool systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '1983'
+      content: GB/T 3668.13-1983
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J58
+    text: 组合机床
+  plannumber: GB/T 3668

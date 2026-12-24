@@ -1,0 +1,59 @@
+---
+id: GB140351993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内河船舶救生浮具  睡垫  枕头  座垫
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内河船舶救生浮具  睡垫  枕头  座垫
+  type: main
+- language: en
+  script: Latn
+  content: Lifesaving appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Lifesaving appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=889EF96484400BE844A265F556747960
+docidentifier:
+- content: GB 14035-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14035-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U27
+    text: 救生设备
+  plannumber: GB 14035

@@ -1,0 +1,70 @@
+---
+id: GBT305782014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 常压储罐基于风险的检验及评价
+  type: title-main
+- language: zh
+  script: Hans
+  content: 常压储罐基于风险的检验及评价
+  type: main
+- language: en
+  script: Latn
+  content: Risk
+  type: title-main
+- language: en
+  script: Latn
+  content: Risk
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DD3CA923E18B4EC9AFC1098687E3D459
+docidentifier:
+- content: GB/T 30578-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.10
+    text: Stationary containers and tanks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30578-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G93
+    text: 化工设备
+  plannumber: GB/T 30578

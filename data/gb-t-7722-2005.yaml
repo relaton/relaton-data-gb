@@ -1,0 +1,59 @@
+---
+id: GBT77222005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子台案秤
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子台案秤
+  type: main
+- language: en
+  script: Latn
+  content: Electronic portable platform and bench scale
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic portable platform and bench scale
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=11D815EF1EDA4BCDDFAB0BBC58265178
+docidentifier:
+- content: GB/T 7722-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 7722-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N13
+    text: 机械量仪表、自动秤重装置与其他检测仪表
+  plannumber: GB/T 7722

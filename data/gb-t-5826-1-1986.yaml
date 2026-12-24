@@ -1,0 +1,60 @@
+---
+id: GBT582611986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 平开钢门基本尺寸系列 (32、40 mm实腹料)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 平开钢门基本尺寸系列 (32、40 mm实腹料)
+  type: main
+- language: en
+  script: Latn
+  content: 'Basic size system of side hung steel door '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Basic size system of side hung steel door '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C370358C9E008D5956891D3A57E58652
+docidentifier:
+- content: GB/T 5826.1-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-01-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.060.50
+    text: Doors and windows
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1986'
+      content: GB/T 5826.1-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q70
+    text: 建筑构配件与设备综合
+  plannumber: GB/T 5826

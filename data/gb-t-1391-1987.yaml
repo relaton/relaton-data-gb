@@ -1,0 +1,59 @@
+---
+id: GBT13911987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 活动踏步钢质舷梯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 活动踏步钢质舷梯
+  type: main
+- language: en
+  script: Latn
+  content: Turnable treads steel gangway ladder
+  type: title-main
+- language: en
+  script: Latn
+  content: Turnable treads steel gangway ladder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A892BAEF26D4735DBE4B7B4C14D91E06
+docidentifier:
+- content: GB/T 1391-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-12-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 1391-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U26
+    text: 舱面属具
+  plannumber: GB/T 1391

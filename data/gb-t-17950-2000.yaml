@@ -1,0 +1,59 @@
+---
+id: GBT179502000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体变流器  第6部分:使用熔断器保护半导体变流器防止过电流的应用导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体变流器  第6部分:使用熔断器保护半导体变流器防止过电流的应用导则
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor converter
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor converter
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B66010236CC99AB08EA0912CD72540AB
+docidentifier:
+- content: GB/T 17950-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 17950-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K46
+    text: 电力半导体器件、部件
+  plannumber: GB/T 17950

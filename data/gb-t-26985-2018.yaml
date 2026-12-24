@@ -1,0 +1,70 @@
+---
+id: GBT269852018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原油倾点的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原油倾点的测定
+  type: main
+- language: en
+  script: Latn
+  content: Standard test method for pour point of crude oils
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard test method for pour point of crude oils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D8F271615DADEA86B4AAD647AABAD245
+docidentifier:
+- content: GB/T 26985-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.040'
+    text: Crude petroleum
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 26985-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E21
+    text: 原油
+  plannumber: GB/T 26985

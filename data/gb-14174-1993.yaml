@@ -1,0 +1,59 @@
+---
+id: GB141741993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大口径液氮容器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大口径液氮容器
+  type: main
+- language: en
+  script: Latn
+  content: Large calibre liquid nitrogen container
+  type: title-main
+- language: en
+  script: Latn
+  content: Large calibre liquid nitrogen container
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AB687C99177A6FA552938471ABD7EE6C
+docidentifier:
+- content: GB 14174-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-02-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.120'
+    text: Cans. Tins. Tubes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14174-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB 14174

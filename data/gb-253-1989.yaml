@@ -1,0 +1,59 @@
+---
+id: GB2531989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤油
+  type: main
+- language: en
+  script: Latn
+  content: Kerosine
+  type: title-main
+- language: en
+  script: Latn
+  content: Kerosine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=330D4A39789503F296041B88F19255CB
+docidentifier:
+- content: GB 253-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 253-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E31
+    text: 燃料油
+  plannumber: GB 253

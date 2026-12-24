@@ -1,0 +1,71 @@
+---
+id: GBT1931452019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小艇 艇体结构和构件尺寸  第5部分：单体船设计压力、设计应力、构件尺寸的确定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小艇 艇体结构和构件尺寸  第5部分：单体船设计压力、设计应力、构件尺寸的确定
+  type: main
+- language: en
+  script: Latn
+  content: Small craft
+  type: title-main
+- language: en
+  script: Latn
+  content: Small craft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1A1D90985B79143641F8E3E7D2C27365
+docidentifier:
+- content: GB/T 19314.5-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-05-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2019'
+      content: GB/T 19314.5-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U18
+    text: 小型船总体
+  plannumber: GB/T 19314

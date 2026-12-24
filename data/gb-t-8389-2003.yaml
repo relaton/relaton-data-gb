@@ -1,0 +1,59 @@
+---
+id: GBT83892003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢斧通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢斧通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Axes
+  type: title-main
+- language: en
+  script: Latn
+  content: Axes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3E52B94CB0F3CEAEEA67C0A2F9A2C894
+docidentifier:
+- content: GB/T 8389-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-01-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 8389-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J47
+    text: 手工工具
+  plannumber: GB/T 8389

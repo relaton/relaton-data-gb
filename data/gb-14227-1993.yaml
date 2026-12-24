@@ -1,0 +1,59 @@
+---
+id: GB142271993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地下铁道车站站台噪声限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地下铁道车站站台噪声限值
+  type: main
+- language: en
+  script: Latn
+  content: Noise limits on platform of subway station
+  type: title-main
+- language: en
+  script: Latn
+  content: Noise limits on platform of subway station
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7CAFD1D26E7955DBF06F4AA4A21EB146
+docidentifier:
+- content: GB 14227-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14227-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: P65
+    text: 铁路工程
+  plannumber: GB 14227

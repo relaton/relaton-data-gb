@@ -1,0 +1,59 @@
+---
+id: GB179302006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车用汽油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车用汽油
+  type: main
+- language: en
+  script: Latn
+  content: Gasoline for motor vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Gasoline for motor vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F6219675C60F1A3C1F431AF5C6F369F
+docidentifier:
+- content: GB 17930-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB 17930-2006
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E31
+    text: 燃料油
+  plannumber: GB 17930

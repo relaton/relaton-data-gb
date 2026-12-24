@@ -1,0 +1,59 @@
+---
+id: GBT183152001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字地形图系列和基本要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字地形图系列和基本要求
+  type: main
+- language: en
+  script: Latn
+  content: Series and basic requirements of digital topographic maps
+  type: title-main
+- language: en
+  script: Latn
+  content: Series and basic requirements of digital topographic maps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=97006475F16788470DE20420572CCDC7
+docidentifier:
+- content: GB/T 18315-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-03-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18315-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A75
+    text: 测绘综合
+  plannumber: GB/T 18315

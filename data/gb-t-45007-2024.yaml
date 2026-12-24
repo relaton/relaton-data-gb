@@ -1,0 +1,70 @@
+---
+id: GBT450072024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 职业健康安全管理体系 小型组织实施GB/T 45001—2020指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 职业健康安全管理体系 小型组织实施GB/T 45001—2020指南
+  type: main
+- language: en
+  script: Latn
+  content: Occupational health and safety management systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Occupational health and safety management systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=182FBFD893CDE6D3047B52625F8A23C6
+docidentifier:
+- content: GB/T 45007-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 45007-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C78
+    text: 安全卫生管理
+  plannumber: GB/T 45007

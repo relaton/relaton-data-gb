@@ -1,0 +1,59 @@
+---
+id: GBT174491998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装  玻璃容器  螺纹瓶口尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装  玻璃容器  螺纹瓶口尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E07F4571CF46E4E94076F1D0F2CD9730
+docidentifier:
+- content: GB/T 17449-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.100'
+    text: Bottles. Pots. Jars
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17449-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 17449

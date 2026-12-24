@@ -1,0 +1,59 @@
+---
+id: GBT151541994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子陶瓷用氧化铝粉体材料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子陶瓷用氧化铝粉体材料
+  type: main
+- language: en
+  script: Latn
+  content: Alumina powders for use in electron ceramics
+  type: title-main
+- language: en
+  script: Latn
+  content: Alumina powders for use in electron ceramics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F82F535608012C994DD62EA93726705
+docidentifier:
+- content: GB/T 15154-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.20
+    text: Oxides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15154-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L90
+    text: 电子技术专用材料
+  plannumber: GB/T 15154

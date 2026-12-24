@@ -1,0 +1,70 @@
+---
+id: GBT329042016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 软件质量量化评价规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 软件质量量化评价规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for the quantitative evaluation of software quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for the quantitative evaluation of software quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0044CA3E7101F59C37CFD47A52E841C9
+docidentifier:
+- content: GB/T 32904-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32904-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L77
+    text: 软件工程
+  plannumber: GB/T 32904

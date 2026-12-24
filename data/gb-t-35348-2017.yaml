@@ -1,0 +1,70 @@
+---
+id: GBT353482017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 柴油机 燃油滤清器 油/水分离效率的评定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 柴油机 燃油滤清器 油/水分离效率的评定方法
+  type: main
+- language: en
+  script: Latn
+  content: Diesel engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Diesel engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D9FA17332C21A9E27D974792E10CF17
+docidentifier:
+- content: GB/T 35348-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 35348-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T13
+    text: 进排气与燃油供给系统
+  plannumber: GB/T 35348

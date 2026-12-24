@@ -1,0 +1,70 @@
+---
+id: GB213782015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低速货车  燃料消耗量限值及测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低速货车  燃料消耗量限值及测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F30F5DB3D33B9546682C4AB4A0FC70BA
+docidentifier:
+- content: GB 21378-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-07-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.060'
+    text: Agricultural machines, implements and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB 21378-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T54
+    text: 农、牧、副、渔用汽车
+  plannumber: GB 21378

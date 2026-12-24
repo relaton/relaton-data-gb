@@ -1,0 +1,68 @@
+---
+id: GBT742311987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件散热器  通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件散热器  通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Heat sink of semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Heat sink of semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1564E8B17E779A6C9EAEF99F6D43AE85
+docidentifier:
+- content: GB/T 7423.1-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1987'
+      content: GB/T 7423.1-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 7423

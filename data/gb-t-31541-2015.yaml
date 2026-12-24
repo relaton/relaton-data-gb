@@ -1,0 +1,70 @@
+---
+id: GBT315412015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 精细陶瓷界面拉伸和剪切粘结强度试验方法  十字交叉法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 精细陶瓷界面拉伸和剪切粘结强度试验方法  十字交叉法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for interfacial bond strength of fine ceramic materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for interfacial bond strength of fine ceramic materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90A54A6DD5DDEF1F1A49D33C64538B61
+docidentifier:
+- content: GB/T 31541-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31541-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q32
+    text: 特种陶瓷
+  plannumber: GB/T 31541

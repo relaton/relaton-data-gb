@@ -1,0 +1,59 @@
+---
+id: GBT143311993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动卷簧机  精度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动卷簧机  精度
+  type: main
+- language: en
+  script: Latn
+  content: Automatic spring winding machine
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic spring winding machine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B6B6851BF617EEEF7A0B0B6038FB4175
+docidentifier:
+- content: GB/T 14331-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-04-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.060'
+    text: Machine tool systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14331-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J62
+    text: 锻压机械
+  plannumber: GB/T 14331

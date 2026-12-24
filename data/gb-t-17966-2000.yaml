@@ -1,0 +1,59 @@
+---
+id: GBT179662000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微处理器系统的二进制浮点运算
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微处理器系统的二进制浮点运算
+  type: main
+- language: en
+  script: Latn
+  content: Binary floating
+  type: title-main
+- language: en
+  script: Latn
+  content: Binary floating
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2986DDD4956D243FDA0FC2ED6AB56007
+docidentifier:
+- content: GB/T 17966-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.160'
+    text: Microprocessor systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 17966-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L62
+    text: 计算机设备
+  plannumber: GB/T 17966

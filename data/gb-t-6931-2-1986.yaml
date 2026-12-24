@@ -1,0 +1,60 @@
+---
+id: GBT693121986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: V 带传动术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: V 带传动术语
+  type: main
+- language: en
+  script: Latn
+  content: Drives using V
+  type: title-main
+- language: en
+  script: Latn
+  content: Drives using V
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CE8CD0060016407BBE48769BC411B3F3
+docidentifier:
+- content: GB/T 6931.2-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-08-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1986'
+      content: GB/T 6931.2-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 6931

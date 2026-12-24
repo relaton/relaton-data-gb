@@ -1,0 +1,71 @@
+---
+id: GBT641722005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属压力焊接头缺欠分类及说明
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属压力焊接头缺欠分类及说明
+  type: main
+- language: en
+  script: Latn
+  content: Classification and explanation of imperfections in pressure welded joints
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification and explanation of imperfections in pressure welded joints
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0EA985551B886F4DD22FD1BB0229A89B
+docidentifier:
+- content: GB/T 6417.2-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-08-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2005'
+      content: GB/T 6417.2-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 6417

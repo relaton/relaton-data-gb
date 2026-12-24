@@ -1,0 +1,59 @@
+---
+id: GB139542004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 特种车辆标志灯具
+  type: title-main
+- language: zh
+  script: Hans
+  content: 特种车辆标志灯具
+  type: main
+- language: en
+  script: Latn
+  content: Emergency vehicle warning lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: Emergency vehicle warning lamps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7516B799D56DB4FBBD4B9C6CC4FECEC4
+docidentifier:
+- content: GB 13954-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-03-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 13954-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A94
+    text: 警用装备与器械
+  plannumber: GB 13954

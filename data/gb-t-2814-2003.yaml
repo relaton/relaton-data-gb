@@ -1,0 +1,59 @@
+---
+id: GBT28142003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 立式钻床  参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 立式钻床  参数
+  type: main
+- language: en
+  script: Latn
+  content: Vertical drilling machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Vertical drilling machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F03DD377BB3CCA41C6D5B6A6FC28F15
+docidentifier:
+- content: GB/T 2814-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.40
+    text: Drilling machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 2814-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J54
+    text: 钻、镗、铣床
+  plannumber: GB/T 2814

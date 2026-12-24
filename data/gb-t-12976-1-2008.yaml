@@ -1,0 +1,60 @@
+---
+id: GBT1297612008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压35kV(Um=40.5kV)及以下纸绝缘电力电缆及其附件  第1部分：额定电压30kV及以下电缆一般规定和结构要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压35kV(Um=40.5kV)及以下纸绝缘电力电缆及其附件  第1部分：额定电压30kV及以下电缆一般规定和结构要求
+  type: main
+- language: en
+  script: Latn
+  content: Paper
+  type: title-main
+- language: en
+  script: Latn
+  content: Paper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=38AB5B4FEF5CDFE0434DDC260CF65944
+docidentifier:
+- content: GB/T 12976.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 12976.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 12976

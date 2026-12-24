@@ -1,0 +1,59 @@
+---
+id: GBT89032005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电梯用钢丝绳
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电梯用钢丝绳
+  type: main
+- language: en
+  script: Latn
+  content: Steel wire ropes for elevators
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel wire ropes for elevators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EC215838E0A754F4DD7D1E3B731EF8E9
+docidentifier:
+- content: GB/T 8903-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.65
+    text: Steel wire, wire ropes and link chains
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 8903-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB/T 8903

@@ -1,0 +1,59 @@
+---
+id: GBT36741993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 酞菁蓝B
+  type: title-main
+- language: zh
+  script: Hans
+  content: 酞菁蓝B
+  type: main
+- language: en
+  script: Latn
+  content: Phthalocyanine blue B
+  type: title-main
+- language: en
+  script: Latn
+  content: Phthalocyanine blue B
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F50DABD7BF0A72C7ACC1CDA538B2339
+docidentifier:
+- content: GB/T 3674-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87.060.10
+    text: Pigments and extenders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 3674-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G54
+    text: 颜料
+  plannumber: GB/T 3674

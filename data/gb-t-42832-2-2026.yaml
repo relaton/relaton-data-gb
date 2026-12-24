@@ -1,0 +1,71 @@
+---
+id: GBT4283222026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 北斗星基增强系统空间信号接口规范 第2部分：双频增强服务信号BDSBAS-B2a
+  type: title-main
+- language: zh
+  script: Hans
+  content: 北斗星基增强系统空间信号接口规范 第2部分：双频增强服务信号BDSBAS-B2a
+  type: main
+- language: en
+  script: Latn
+  content: Interface specification for signal in space of  BeiDou Satellite
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface specification for signal in space of  BeiDou Satellite
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E4D7136DFA6586E1673E63CFBAF8D746
+docidentifier:
+- content: GB/T 42832.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.070.40
+    text: Satellite
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/T 42832.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V70
+    text: 航天器综合
+  plannumber: GB/T 42832

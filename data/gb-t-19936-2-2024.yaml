@@ -1,0 +1,71 @@
+---
+id: GBT1993622024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 齿轮  FZG试验程序  第2部分：高极压油的相对胶合承载能力FZG阶梯加载试验A10/16.6R/120
+  type: title-main
+- language: zh
+  script: Hans
+  content: 齿轮  FZG试验程序  第2部分：高极压油的相对胶合承载能力FZG阶梯加载试验A10/16.6R/120
+  type: main
+- language: en
+  script: Latn
+  content: Gears
+  type: title-main
+- language: en
+  script: Latn
+  content: Gears
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F3BCF9B5311D2C82D18170F77461220
+docidentifier:
+- content: GB/T 19936.2-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2024'
+      content: GB/T 19936.2-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/T 19936

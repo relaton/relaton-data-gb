@@ -1,0 +1,59 @@
+---
+id: GBT85922001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土方机械  轮胎式机器转向尺寸的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土方机械  轮胎式机器转向尺寸的测定
+  type: main
+- language: en
+  script: Latn
+  content: Earth
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E9DE2C892B5BF9BC144BD163AB9CE34B
+docidentifier:
+- content: GB/T 8592-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-05-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 8592-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 8592

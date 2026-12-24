@@ -1,0 +1,60 @@
+---
+id: GBT2549812010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电声学  人头模拟器和耳模拟器  第1部分：校准压耳式耳机用耳模拟器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电声学  人头模拟器和耳模拟器  第1部分：校准压耳式耳机用耳模拟器
+  type: main
+- language: en
+  script: Latn
+  content: 'Electroacoustics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electroacoustics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3B6982CB00E3DBF9F75AA557978960A0
+docidentifier:
+- content: GB/T 25498.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 25498.1-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/T 25498

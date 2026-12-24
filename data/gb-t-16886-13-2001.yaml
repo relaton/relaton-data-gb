@@ -1,0 +1,60 @@
+---
+id: GBT16886132001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗器械生物学评价  第13部分:聚合物医疗器械的降解产物的定性与定量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗器械生物学评价  第13部分:聚合物医疗器械的降解产物的定性与定量
+  type: main
+- language: en
+  script: Latn
+  content: Biological evaluation of medical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Biological evaluation of medical devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=44D01E853A1ADE04DD2F99CE7B0489AD
+docidentifier:
+- content: GB/T 16886.13-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '2001'
+      content: GB/T 16886.13-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 16886

@@ -1,0 +1,71 @@
+---
+id: GBT1779972022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容  通用标准  第7部分：工业场所中用于执行安全相关系统功能（功能安全）设备的抗扰度要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容  通用标准  第7部分：工业场所中用于执行安全相关系统功能（功能安全）设备的抗扰度要求
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6839FB23B0A16E3D217DEEB7B7489663
+docidentifier:
+- content: GB/T 17799.7-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2022'
+      content: GB/T 17799.7-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 17799

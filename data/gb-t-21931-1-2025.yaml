@@ -1,0 +1,71 @@
+---
+id: GBT2193112025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镍铁 碳含量的测定 感应炉燃烧红外线吸收法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镍铁 碳含量的测定 感应炉燃烧红外线吸收法
+  type: main
+- language: en
+  script: Latn
+  content: Ferronickel
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferronickel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3933A36BCBB346359CB5A3CB6272CDE8
+docidentifier:
+- content: GB/T 21931.1-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2025'
+      content: GB/T 21931.1-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 21931

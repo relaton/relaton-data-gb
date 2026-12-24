@@ -1,0 +1,59 @@
+---
+id: GBT124702003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 埋弧焊用低合金钢焊丝和焊剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 埋弧焊用低合金钢焊丝和焊剂
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D303952049E937F9030B3D57617074FF
+docidentifier:
+- content: GB/T 12470-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 12470-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 12470

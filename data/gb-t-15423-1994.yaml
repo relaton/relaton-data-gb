@@ -1,0 +1,59 @@
+---
+id: GBT154231994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国际贸易交货条款代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国际贸易交货条款代码
+  type: main
+- language: en
+  script: Latn
+  content: Codes for terms of delivery
+  type: title-main
+- language: en
+  script: Latn
+  content: Codes for terms of delivery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3A2C43E8EA8CCF49000C16A5C1DFC1A7
+docidentifier:
+- content: GB/T 15423-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15423-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 15423

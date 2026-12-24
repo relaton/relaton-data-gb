@@ -1,0 +1,60 @@
+---
+id: GBT1888412002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用厨房设备  第1部分:术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用厨房设备  第1部分:术语
+  type: main
+- language: en
+  script: Latn
+  content: House hold kitchen
+  type: title-main
+- language: en
+  script: Latn
+  content: House hold kitchen
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D78F1BF42E2C2DB65AD9794A5C24421C
+docidentifier:
+- content: GB/T 18884.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-11-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.040.20
+    text: Cooking ranges, working tables, ovens and similar appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 18884.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y68
+    text: 炊事机具、基础标准与通用方法
+  plannumber: GB/T 18884

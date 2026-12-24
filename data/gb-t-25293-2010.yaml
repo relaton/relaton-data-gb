@@ -1,0 +1,70 @@
+---
+id: GBT252932010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子设备机柜  机械门锁
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子设备机柜  机械门锁
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical door lock for cabinets of electrotechnical and electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical door lock for cabinets of electrotechnical and electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33332AA3303BC56EEED67C848EBC506E
+docidentifier:
+- content: GB/T 25293-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25293-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K05
+    text: 电工产品机械结构
+  plannumber: GB/T 25293

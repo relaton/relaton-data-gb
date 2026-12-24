@@ -1,0 +1,71 @@
+---
+id: GBT335802017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶塑料挤出机能耗检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶塑料挤出机能耗检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Testing and measuring methods of energy consumption for rubber and plastics
+    extruder
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing and measuring methods of energy consumption for rubber and plastics
+    extruder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D1314D7E0B70AF467E6D386DA38F12DA
+docidentifier:
+- content: GB/T 33580-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.120;83.200
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33580-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G95
+    text: 橡胶、塑料用机械
+  plannumber: GB/T 33580

@@ -1,0 +1,71 @@
+---
+id: GBT4260132023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油、重化学和天然气工业   润滑、轴密封和控制油系统及辅助设备  第3部分：一般用途的油系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油、重化学和天然气工业   润滑、轴密封和控制油系统及辅助设备  第3部分：一般用途的油系统
+  type: main
+- language: en
+  script: Latn
+  content: Petroleum
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=253378E4BD9197C594595B1E13574AB6
+docidentifier:
+- content: GB/T 42601.3-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.20
+    text: Processing equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2023'
+      content: GB/T 42601.3-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J72
+    text: 压缩机、风机
+  plannumber: GB/T 42601

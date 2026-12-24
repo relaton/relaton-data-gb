@@ -1,0 +1,59 @@
+---
+id: GBT175961998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织品  织物燃烧试验前的商业洗涤程序
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织品  织物燃烧试验前的商业洗涤程序
+  type: main
+- language: en
+  script: Latn
+  content: Textiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6C46DD49C878900E1BC115AC5393FDBB
+docidentifier:
+- content: GB/T 17596-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17596-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W04
+    text: 基础标准与通用方法
+  plannumber: GB/T 17596

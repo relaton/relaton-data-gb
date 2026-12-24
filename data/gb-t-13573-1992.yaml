@@ -1,0 +1,59 @@
+---
+id: GBT135731992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木工圆锯片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木工圆锯片
+  type: main
+- language: en
+  script: Latn
+  content: Circular saw blades for woodworking
+  type: title-main
+- language: en
+  script: Latn
+  content: Circular saw blades for woodworking
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=462B3D1263F173C2C31FF02D2195A53F
+docidentifier:
+- content: GB/T 13573-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.120.20
+    text: Woodworking tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13573-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J65
+    text: 木工机床及机用工具
+  plannumber: GB/T 13573

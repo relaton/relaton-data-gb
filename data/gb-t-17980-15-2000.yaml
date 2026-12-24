@@ -1,0 +1,60 @@
+---
+id: GBT17980152000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药  田间药效试验准则(一)  杀虫剂防治马铃薯等作物蚜虫
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药  田间药效试验准则(一)  杀虫剂防治马铃薯等作物蚜虫
+  type: main
+- language: en
+  script: Latn
+  content: Pesticide
+  type: title-main
+- language: en
+  script: Latn
+  content: Pesticide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E8EEB74488C4BF38723A9252938525CB
+docidentifier:
+- content: GB/T 17980.15-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-02-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 15
+      origyr: '2000'
+      content: GB/T 17980.15-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B17
+    text: 农药管理与使用方法
+  plannumber: GB/T 17980

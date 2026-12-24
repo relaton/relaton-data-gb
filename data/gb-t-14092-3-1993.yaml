@@ -1,0 +1,60 @@
+---
+id: GBT1409231993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械产品环境条件  高海拔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械产品环境条件  高海拔
+  type: main
+- language: en
+  script: Latn
+  content: Environmental condition for machinery products
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental condition for machinery products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8F19C1F9D52606DFA4BBAD3FA0818986
+docidentifier:
+- content: GB/T 14092.3-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1993'
+      content: GB/T 14092.3-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A21
+    text: 环境条件与通用试验方法
+  plannumber: GB/T 14092

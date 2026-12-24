@@ -1,0 +1,70 @@
+---
+id: GBT430102023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 封闭式干洗机 定义和机器特性的检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 封闭式干洗机 定义和机器特性的检验
+  type: main
+- language: en
+  script: Latn
+  content: Closed
+  type: title-main
+- language: en
+  script: Latn
+  content: Closed
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6C7365332E23E8DA2FC6A489543EF0CE
+docidentifier:
+- content: GB/T 43010-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.060'
+    text: Laundry appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 43010-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y99
+    text: 其他轻工机械
+  plannumber: GB/T 43010

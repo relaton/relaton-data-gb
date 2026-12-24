@@ -1,0 +1,57 @@
+---
+id: GBT2900271995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  小功率电动机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  小功率电动机
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E5F8548F2B6A4C539AD69777D0FB818E
+docidentifier:
+- content: GB/T 2900.27-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-04-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 27
+      origyr: '1995'
+      content: GB/T 2900.27-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2900

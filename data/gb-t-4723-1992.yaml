@@ -1,0 +1,59 @@
+---
+id: GBT47231992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制电路用覆铜箔酚醛纸层压板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制电路用覆铜箔酚醛纸层压板
+  type: main
+- language: en
+  script: Latn
+  content: Phenolic cellulose paper copper
+  type: title-main
+- language: en
+  script: Latn
+  content: Phenolic cellulose paper copper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=09A9F647BD854DD44E746D991345DBA9
+docidentifier:
+- content: GB/T 4723-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 4723-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 4723

@@ -1,0 +1,70 @@
+---
+id: GBT296512013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锰矿石和锰精矿  全铁含量的测定  火焰原子吸收光谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锰矿石和锰精矿  全铁含量的测定  火焰原子吸收光谱法
+  type: main
+- language: en
+  script: Latn
+  content: 'Manganese ores and concentrates '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Manganese ores and concentrates '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=025580DEA02B6147FBF22E811F312507
+docidentifier:
+- content: GB/T 29651-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.060.20
+    text: Manganese ores
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29651-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D32
+    text: 锰矿
+  plannumber: GB/T 29651

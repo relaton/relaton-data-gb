@@ -1,0 +1,59 @@
+---
+id: GBT166931996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 软管快速接头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 软管快速接头
+  type: main
+- language: en
+  script: Latn
+  content: Quick hose
+  type: title-main
+- language: en
+  script: Latn
+  content: Quick hose
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E006AAC307B4802F3C365210520B0F59
+docidentifier:
+- content: GB/T 16693-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.70
+    text: Hoses and hose assemblies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16693-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U55
+    text: 船用管件
+  plannumber: GB/T 16693

@@ -1,0 +1,59 @@
+---
+id: GBT290642012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆  制动衬片摩擦材料  汽车制动系统摩擦性能评价方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆  制动衬片摩擦材料  汽车制动系统摩擦性能评价方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C902C2A27D3E57E20137B56A7DE09E5F
+docidentifier:
+- content: GB/T 29064-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 29064-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q69
+    text: 其他非金属矿制品
+  plannumber: GB/T 29064

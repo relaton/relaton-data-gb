@@ -1,0 +1,67 @@
+---
+id: GBT250222010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机车车辆车端电气通信（控制）连接器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机车车辆车端电气通信（控制）连接器
+  type: main
+- language: en
+  script: Latn
+  content: Vehicle end electric communication
+  type: title-main
+- language: en
+  script: Latn
+  content: Vehicle end electric communication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9010A85FE8BDC9CEF1D1C9B2EE5141B6
+docidentifier:
+- content: GB/T 25022-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25022-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S30
+    text: 机车车辆通用标准综合
+  plannumber: GB/T 25022

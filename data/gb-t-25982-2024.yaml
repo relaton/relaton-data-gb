@@ -1,0 +1,70 @@
+---
+id: GBT259822024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 客车车内噪声限值及测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 客车车内噪声限值及测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for bus interior noise
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for bus interior noise
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9748E646159C753AE951FE60E2CDDAA
+docidentifier:
+- content: GB/T 25982-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.20
+    text: Buses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 25982-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T42
+    text: 客车
+  plannumber: GB/T 25982

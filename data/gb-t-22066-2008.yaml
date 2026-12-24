@@ -1,0 +1,72 @@
+---
+id: GBT220662008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 静力单轴试验机用计算机数据采集系统的评定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 静力单轴试验机用计算机数据采集系统的评定
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation for computerized data acquisition systems for used in static
+    uniaxial testing machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation for computerized data acquisition systems for used in static
+    uniaxial testing machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DB8F8B6762869313CB94EF162196E982
+docidentifier:
+- content: GB/T 22066-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.060'
+    text: Mechanical testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22066-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N71
+    text: 金属材料试验机
+  plannumber: GB/T 22066

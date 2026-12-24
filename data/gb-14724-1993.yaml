@@ -1,0 +1,59 @@
+---
+id: GB147241993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质假眼
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质假眼
+  type: main
+- language: en
+  script: Latn
+  content: Hard ocular prosthesis
+  type: title-main
+- language: en
+  script: Latn
+  content: Hard ocular prosthesis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DBBA58B4786F42501311FB5A4E18062E
+docidentifier:
+- content: GB 14724-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14724-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C45
+    text: 体外循环、人工脏器、假体装置
+  plannumber: GB 14724

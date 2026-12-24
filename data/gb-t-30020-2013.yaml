@@ -1,0 +1,70 @@
+---
+id: GBT300202013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玻璃缺陷检测方法  光弹扫描法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玻璃缺陷检测方法  光弹扫描法
+  type: main
+- language: en
+  script: Latn
+  content: 'Test method for the defects of glass '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test method for the defects of glass '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0EB35983D330E2813E3E7F5AA1168DB0
+docidentifier:
+- content: GB/T 30020-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.10
+    text: Raw materials and raw glass
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30020-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q30
+    text: 陶瓷、玻璃综合
+  plannumber: GB/T 30020

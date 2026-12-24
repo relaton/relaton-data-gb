@@ -1,0 +1,71 @@
+---
+id: GBT123212016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 未硫化橡胶  用圆盘剪切黏度计进行测定  第1部分 ：门尼黏度的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 未硫化橡胶  用圆盘剪切黏度计进行测定  第1部分 ：门尼黏度的测定
+  type: main
+- language: en
+  script: Latn
+  content: Rubber
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A13AE11A8F6DB3CD259A4537EB12A3F5
+docidentifier:
+- content: GB/T 1232.1-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2016'
+      content: GB/T 1232.1-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G40
+    text: 橡胶制品综合
+  plannumber: GB/T 1232

@@ -1,0 +1,59 @@
+---
+id: GBT131512005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件  第6部分:晶闸管  第3篇  电流大于 100A、环境和管壳额定的反向阻断三极晶闸管空白详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件  第6部分:晶闸管  第3篇  电流大于 100A、环境和管壳额定的反向阻断三极晶闸管空白详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices Discrete devices Part 6
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices Discrete devices Part 6
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3622363B935F99F361FDA301E05B15B1
+docidentifier:
+- content: GB/T 13151-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.20
+    text: Thyristors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 13151-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K46
+    text: 电力半导体器件、部件
+  plannumber: GB/T 13151

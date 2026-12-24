@@ -1,0 +1,71 @@
+---
+id: GBT923912006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械振动 恒态（刚性）转子平衡品质要求 第1部分：规范与平衡允差的检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械振动 恒态（刚性）转子平衡品质要求 第1部分：规范与平衡允差的检验
+  type: main
+- language: en
+  script: Latn
+  content: 'Mechanical vibration '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Mechanical vibration '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F5AD77F52F28DA89F28BC437587E696
+docidentifier:
+- content: GB/T 9239.1-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.40
+    text: Balancing and balancing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2006'
+      content: GB/T 9239.1-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N73
+    text: 机械振动、冲击设备与动平衡机
+  plannumber: GB/T 9239

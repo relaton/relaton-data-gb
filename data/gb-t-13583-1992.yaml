@@ -1,0 +1,59 @@
+---
+id: GBT135831992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 红外探测器外形尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 红外探测器外形尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Outline dimension series of infrared detectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Outline dimension series of infrared detectors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7971A2B465E83492070CD3D1886D2971
+docidentifier:
+- content: GB/T 13583-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13583-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L52
+    text: 红外器件
+  plannumber: GB/T 13583

@@ -1,0 +1,71 @@
+---
+id: GBT3826512019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 软钎剂试验方法 第1部分：不挥发物质含量的测定 重量法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 软钎剂试验方法 第1部分：不挥发物质含量的测定 重量法
+  type: main
+- language: en
+  script: Latn
+  content: Test methods for soft soldering fluxes
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for soft soldering fluxes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DEFAB31B7525B5A154DA66D2FC845E93
+docidentifier:
+- content: GB/T 38265.1-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2019'
+      content: GB/T 38265.1-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 38265

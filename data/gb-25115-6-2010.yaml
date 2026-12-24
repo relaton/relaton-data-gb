@@ -1,0 +1,71 @@
+---
+id: GB2511562010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业洗涤机械的安全要求  第6部分：整烫机和粘合机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业洗涤机械的安全要求  第6部分：整烫机和粘合机
+  type: main
+- language: en
+  script: Latn
+  content: 'Safety requirements for industrial laundry machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety requirements for industrial laundry machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE709979E78769B8597B452D05174B7D
+docidentifier:
+- content: GB 25115.6-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.060'
+    text: Laundry appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2010'
+      content: GB 25115.6-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C68
+    text: 生产设备安全技术
+  plannumber: GB 25115

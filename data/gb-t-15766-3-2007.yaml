@@ -1,0 +1,60 @@
+---
+id: GBT1576632007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小型灯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小型灯
+  type: main
+- language: en
+  script: Latn
+  content: Miniature lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: Miniature lamps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A7E2343347A53924C4290447EC8F9495
+docidentifier:
+- content: GB/T 15766.3-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-09-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.20
+    text: Incandescent lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2007'
+      content: GB/T 15766.3-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K71
+    text: 电光源产品
+  plannumber: GB/T 15766

@@ -1,0 +1,70 @@
+---
+id: GBT179262009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车用压缩天然气瓶阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车用压缩天然气瓶阀
+  type: main
+- language: en
+  script: Latn
+  content: Compressed natural gas cylinder valve for vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Compressed natural gas cylinder valve for vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=21BBBB342582899EC67C08B45C56D979
+docidentifier:
+- content: GB/T 17926-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-06-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 17926-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB/T 17926

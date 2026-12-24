@@ -1,0 +1,59 @@
+---
+id: GBT200932006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中文新闻信息分类与编码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中文新闻信息分类与编码
+  type: main
+- language: en
+  script: Latn
+  content: Chinese
+  type: title-main
+- language: en
+  script: Latn
+  content: Chinese
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=85CEE3B33911E6C0469790F297B1D95B
+docidentifier:
+- content: GB/T 20093-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20093-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 20093

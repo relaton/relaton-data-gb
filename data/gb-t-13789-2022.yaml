@@ -1,0 +1,71 @@
+---
+id: GBT137892022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用单片测试仪测量电工钢带(片)磁性能的方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用单片测试仪测量电工钢带(片)磁性能的方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measurement of the magnetic properties of electrical steel strip
+    and sheet by means of a single sheet tester
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement of the magnetic properties of electrical steel strip
+    and sheet by means of a single sheet tester
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8AFC83F59E09EBA462388F07BB0DEA8D
+docidentifier:
+- content: GB/T 13789-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20;29.030
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 13789-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H21
+    text: 金属物理性能试验方法
+  plannumber: GB/T 13789

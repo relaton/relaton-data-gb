@@ -1,0 +1,71 @@
+---
+id: GBT2761212023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业灌溉设备  喷头  第1部分：术语和分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业灌溉设备  喷头  第1部分：术语和分类
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural irrigation equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural irrigation equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=218BD8FDBC49FF28C3EAB013BF8666E1
+docidentifier:
+- content: GB/T 27612.1-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.35
+    text: Irrigation and drainage equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2023'
+      content: GB/T 27612.1-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 27612

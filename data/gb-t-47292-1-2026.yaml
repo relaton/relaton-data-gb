@@ -1,0 +1,71 @@
+---
+id: GBT4729212026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锂离子电池生产质量管理 第1部分：总体要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锂离子电池生产质量管理 第1部分：总体要求
+  type: main
+- language: en
+  script: Latn
+  content: Lithium ion battery good manufacturing practice
+  type: title-main
+- language: en
+  script: Latn
+  content: Lithium ion battery good manufacturing practice
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E89C02BFDD16CAFD4F928527E70CE814
+docidentifier:
+- content: GB/T 47292.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.99
+    text: Other cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 47292.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K82
+    text: 化学电源
+  plannumber: GB/T 47292

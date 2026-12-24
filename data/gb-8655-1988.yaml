@@ -1,0 +1,59 @@
+---
+id: GB86551988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 丁苯橡胶(SBR)1500
+  type: title-main
+- language: zh
+  script: Hans
+  content: 丁苯橡胶(SBR)1500
+  type: main
+- language: en
+  script: Latn
+  content: Rubber
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=246EF43A6A8A9EDF8695508E6E7BD356
+docidentifier:
+- content: GB 8655-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 8655-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G35
+    text: 合成橡胶
+  plannumber: GB 8655

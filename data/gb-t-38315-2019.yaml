@@ -1,0 +1,72 @@
+---
+id: GBT383152019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 社会单位灭火和应急疏散预案编制及实施导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 社会单位灭火和应急疏散预案编制及实施导则
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for preparation and implementation of fire fighting and emergency
+    evacuation plans for workplaces
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for preparation and implementation of fire fighting and emergency
+    evacuation plans for workplaces
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4825B73CC6C1E76A97A43CD1BC1C753F
+docidentifier:
+- content: GB/T 38315-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38315-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C81
+    text: 火警监视、报警与消防调度系统
+  plannumber: GB/T 38315

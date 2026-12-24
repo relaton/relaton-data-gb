@@ -1,0 +1,59 @@
+---
+id: GBT167031996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于行政、商业和运输业电子数据交换  语法实施指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于行政、商业和运输业电子数据交换  语法实施指南
+  type: main
+- language: en
+  script: Latn
+  content: EDIFACT Syntax implementation guidelines
+  type: title-main
+- language: en
+  script: Latn
+  content: EDIFACT Syntax implementation guidelines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C1A45CF4CED8D35BBC200082B63F8AA3
+docidentifier:
+- content: GB/T 16703-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16703-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L70
+    text: 信息处理技术综合
+  plannumber: GB/T 16703

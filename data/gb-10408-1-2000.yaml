@@ -1,0 +1,60 @@
+---
+id: GB1040812000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 入侵探测器  第1部分:通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 入侵探测器  第1部分:通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Detectors for intruder alarm systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Detectors for intruder alarm systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=49C4FCF069EA6C35EB87909C138DCAA9
+docidentifier:
+- content: GB 10408.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB 10408.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB 10408

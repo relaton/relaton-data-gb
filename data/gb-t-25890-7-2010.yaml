@@ -1,0 +1,60 @@
+---
+id: GBT2589072010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通  地面装置  直流开关设备  第7-1部分：直流牵引供电系统专用测量、控制和保护装置  应用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通  地面装置  直流开关设备  第7-1部分：直流牵引供电系统专用测量、控制和保护装置  应用指南
+  type: main
+- language: en
+  script: Latn
+  content: 'Railway applications '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Railway applications '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=581CAF4E676AB033DFE6087BBEA5B39A
+docidentifier:
+- content: GB/T 25890.7-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2010'
+      content: GB/T 25890.7-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S35
+    text: 牵引电气设备
+  plannumber: GB/T 25890

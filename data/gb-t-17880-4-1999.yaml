@@ -1,0 +1,60 @@
+---
+id: GBT1788041999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 120°小沉头铆螺母
+  type: title-main
+- language: zh
+  script: Hans
+  content: 120°小沉头铆螺母
+  type: main
+- language: en
+  script: Latn
+  content: '120'
+  type: title-main
+- language: en
+  script: Latn
+  content: '120'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B01D78433C53145C39B84F6D968AF0F0
+docidentifier:
+- content: GB/T 17880.4-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-10-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1999'
+      content: GB/T 17880.4-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 17880

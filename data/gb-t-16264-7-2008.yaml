@@ -1,0 +1,71 @@
+---
+id: GBT1626472008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '信息技术  开放系统互连  目录  第7部分: 选定的客体类'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '信息技术  开放系统互连  目录  第7部分: 选定的客体类'
+  type: main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDD3E821F532ABDEA3FF977075ED4FBF
+docidentifier:
+- content: GB/T 16264.7-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2008'
+      content: GB/T 16264.7-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 16264

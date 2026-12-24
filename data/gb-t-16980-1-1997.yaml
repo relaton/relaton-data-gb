@@ -1,0 +1,59 @@
+---
+id: GBT1698011997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化  车间生产  第1部分:标准化参考模型和确定需求的方法论
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化  车间生产  第1部分:标准化参考模型和确定需求的方法论
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=198B5CA2C836AE045784F4599BAB6CFA
+docidentifier:
+- content: GB/T 16980.1-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25-010
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1997'
+      content: GB/T 16980.1-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 16980

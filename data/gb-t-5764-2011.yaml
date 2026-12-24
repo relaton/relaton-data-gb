@@ -1,0 +1,59 @@
+---
+id: GBT57642011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车用离合器面片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车用离合器面片
+  type: main
+- language: en
+  script: Latn
+  content: Clutch facings for antomobiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Clutch facings for antomobiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8F73D9B0E6F608002CC415D41A519BD7
+docidentifier:
+- content: GB/T 5764-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 5764-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q69
+    text: 其他非金属矿制品
+  plannumber: GB/T 5764

@@ -1,0 +1,59 @@
+---
+id: GBT290862012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢丝绳  安全  使用和维护
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢丝绳  安全  使用和维护
+  type: main
+- language: en
+  script: Latn
+  content: 'Steel wire ropes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Steel wire ropes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F08828C3D2B22AA7CD833854A608BEE7
+docidentifier:
+- content: GB/T 29086-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.65
+    text: Steel wire, wire ropes and link chains
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 29086-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB/T 29086

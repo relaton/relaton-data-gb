@@ -1,0 +1,60 @@
+---
+id: GBT1823722000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  通用高层安全  第2部分:安全交换服务元素(SESE)服务定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  通用高层安全  第2部分:安全交换服务元素(SESE)服务定义
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9FD29CE5BC7C36A563757AFEB8473580
+docidentifier:
+- content: GB/T 18237.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 18237.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 18237

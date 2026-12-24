@@ -1,0 +1,70 @@
+---
+id: GBT295292013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 泵的噪声测量与评价方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 泵的噪声测量与评价方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measuring and evaluating noise of pumps
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measuring and evaluating noise of pumps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1766C852454D3550055AC593A2993BFE
+docidentifier:
+- content: GB/T 29529-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.080'
+    text: Pumps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29529-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J71
+    text: 泵
+  plannumber: GB/T 29529

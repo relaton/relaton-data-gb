@@ -1,0 +1,60 @@
+---
+id: GB310741991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用手持白光火焰信号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用手持白光火焰信号
+  type: main
+- language: en
+  script: Latn
+  content: Marine white hand flare
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine white hand flare
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1930A2961E36F7191347B18E0D7ED1A5
+docidentifier:
+- content: GB 3107.4-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1991'
+      content: GB 3107.4-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U27
+    text: 救生设备
+  plannumber: GB 3107

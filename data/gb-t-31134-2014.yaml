@@ -1,0 +1,70 @@
+---
+id: GBT311342014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气用纤维增强环氧粉状模塑料（EP-PMC）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气用纤维增强环氧粉状模塑料（EP-PMC）
+  type: main
+- language: en
+  script: Latn
+  content: Fiber reinforced epoxy powder moulding compounds
+  type: title-main
+- language: en
+  script: Latn
+  content: Fiber reinforced epoxy powder moulding compounds
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=79B812227B5B36A4960509BB2D8E188D
+docidentifier:
+- content: GB/T 31134-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.035.20
+    text: Plastics and rubber insulating materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31134-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 31134

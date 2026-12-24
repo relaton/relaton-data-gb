@@ -1,0 +1,60 @@
+---
+id: GB91712000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公路路线标识规则  命名、编号和编码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公路路线标识规则  命名、编号和编码
+  type: main
+- language: en
+  script: Latn
+  content: Mark rules of highway route
+  type: title-main
+- language: en
+  script: Latn
+  content: Mark rules of highway route
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E4525B19116E6FDDC841CD748187527D
+docidentifier:
+- content: GB 917.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB 917.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB 917

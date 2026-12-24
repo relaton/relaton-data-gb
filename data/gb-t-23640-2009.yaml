@@ -1,0 +1,59 @@
+---
+id: GBT236402009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 往复式内燃机(RIC)驱动的交流发电机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 往复式内燃机(RIC)驱动的交流发电机
+  type: main
+- language: en
+  script: Latn
+  content: AC generators for reciprocating internal combustion
+  type: title-main
+- language: en
+  script: Latn
+  content: AC generators for reciprocating internal combustion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=990A36BAF3849A75A94ACC59F774131C
+docidentifier:
+- content: GB/T 23640-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.20
+    text: Generators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23640-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K20
+    text: 旋转电机综合
+  plannumber: GB/T 23640

@@ -1,0 +1,59 @@
+---
+id: GB172851998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气设备电源额定值的标记  安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气设备电源额定值的标记  安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Marking of electrical equipment with ratings related to electrical supply
+  type: title-main
+- language: en
+  script: Latn
+  content: Marking of electrical equipment with ratings related to electrical supply
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8B8FCCCF95057AF06A48941B697DED57
+docidentifier:
+- content: GB 17285-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 17285-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 17285

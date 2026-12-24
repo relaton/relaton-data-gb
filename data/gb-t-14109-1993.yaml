@@ -1,0 +1,59 @@
+---
+id: GBT141091993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电视、调频广播场强测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电视、调频广播场强测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement method of TV
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement method of TV
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54B87E667B4284F0E40AD99A6F18EE95
+docidentifier:
+- content: GB/T 14109-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14109-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M60
+    text: 广播、电视网综合
+  plannumber: GB/T 14109

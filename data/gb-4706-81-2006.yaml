@@ -1,0 +1,60 @@
+---
+id: GB4706812006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全 挥发器的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全 挥发器的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BCAFC9AD5D9F18FBB0A8BCC98A41FF8A
+docidentifier:
+- content: GB 4706.81-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.180'
+    text: Miscellaneous domestic and commercial equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 81
+      origyr: '2006'
+      content: GB 4706.81-2006
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y69
+    text: 其他
+  plannumber: GB 4706

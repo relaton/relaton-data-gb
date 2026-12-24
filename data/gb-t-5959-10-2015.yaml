@@ -1,0 +1,60 @@
+---
+id: GBT5959102015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电热装置的安全  第10部分：对工业和商业用电阻式伴热系统的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电热装置的安全  第10部分：对工业和商业用电阻式伴热系统的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Safety in electroheating installations '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety in electroheating installations '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=908B9ADF22CE7B2EB81C89289E1BA626
+docidentifier:
+- content: GB/T 5959.10-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.180.10
+    text: Electric furnaces
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2015'
+      content: GB/T 5959.10-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K61
+    text: 工业电热设备
+  plannumber: GB/T 5959

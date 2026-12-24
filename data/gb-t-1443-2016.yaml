@@ -1,0 +1,59 @@
+---
+id: GBT14432016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机床和工具柄用自夹圆锥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机床和工具柄用自夹圆锥
+  type: main
+- language: en
+  script: Latn
+  content: Self
+  type: title-main
+- language: en
+  script: Latn
+  content: Self
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A0DBF13FC3F117910833386BC7E86B37
+docidentifier:
+- content: GB/T 1443-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.01
+    text: Cutting tools in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 1443-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 1443

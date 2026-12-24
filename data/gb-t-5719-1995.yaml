@@ -1,0 +1,59 @@
+---
+id: GBT57191995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶密封制品术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶密封制品术语
+  type: main
+- language: en
+  script: Latn
+  content: Rubber sealings articles
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber sealings articles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DA8C3ADE5C9F029A4128A68BE0CFF4B
+docidentifier:
+- content: GB/T 5719-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.140'
+    text: Seals, glands
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 5719-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G43
+    text: 橡胶密封件
+  plannumber: GB/T 5719

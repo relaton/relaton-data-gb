@@ -1,0 +1,71 @@
+---
+id: GBT4033112021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 植物保护机械  大田作物喷雾沉积量的测试  第1部分：在水平地面上的测试
+  type: title-main
+- language: zh
+  script: Hans
+  content: 植物保护机械  大田作物喷雾沉积量的测试  第1部分：在水平地面上的测试
+  type: main
+- language: en
+  script: Latn
+  content: Crop protection equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Crop protection equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5FEB094614A49B45BF6A9FDE2B1DA1C5
+docidentifier:
+- content: GB/T 40331.1-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.40
+    text: Plant care equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2021'
+      content: GB/T 40331.1-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 40331

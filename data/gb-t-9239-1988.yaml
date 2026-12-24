@@ -1,0 +1,59 @@
+---
+id: GBT92391988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 刚性转子平衡品质  许用不平衡的确定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 刚性转子平衡品质  许用不平衡的确定
+  type: main
+- language: en
+  script: Latn
+  content: Balance quality of rigid rotors
+  type: title-main
+- language: en
+  script: Latn
+  content: Balance quality of rigid rotors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81C9EBFEB2A3CB4AF412C287235BA0AF
+docidentifier:
+- content: GB/T 9239-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.40
+    text: Balancing and balancing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9239-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N73
+    text: 机械振动、冲击设备与动平衡机
+  plannumber: GB/T 9239

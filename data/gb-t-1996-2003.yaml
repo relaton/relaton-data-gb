@@ -1,0 +1,59 @@
+---
+id: GBT19962003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冶金焦炭
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冶金焦炭
+  type: main
+- language: en
+  script: Latn
+  content: Coke for metallurgy
+  type: title-main
+- language: en
+  script: Latn
+  content: Coke for metallurgy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E53F63411AFAD64A1F67EF7747CF5677
+docidentifier:
+- content: GB/T 1996-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.10
+    text: Solid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 1996-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H32
+    text: 焦炭
+  plannumber: GB/T 1996

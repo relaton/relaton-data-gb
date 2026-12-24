@@ -1,0 +1,70 @@
+---
+id: GBT4777012026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用快热式电热水器 性能测试方法 第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用快热式电热水器 性能测试方法 第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: Household electric instantaneous water heaters
+  type: title-main
+- language: en
+  script: Latn
+  content: Household electric instantaneous water heaters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33BC658688E6C133868B2EA820977989
+docidentifier:
+- content: GB/T 47770.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.100.10
+    text: Electric heaters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 47770.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y 68
+  plannumber: GB/T 47770

@@ -1,0 +1,59 @@
+---
+id: GBT84871987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 港口装卸术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 港口装卸术语
+  type: main
+- language: en
+  script: Latn
+  content: Terms for port cargo handling
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms for port cargo handling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=993940923012462B6DD87F0862E0F103
+docidentifier:
+- content: GB/T 8487-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-12-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 8487-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R40
+    text: 港口装卸综合
+  plannumber: GB/T 8487

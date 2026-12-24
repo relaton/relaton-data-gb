@@ -1,0 +1,71 @@
+---
+id: GBT4528462025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术 可扩展的生物特征识别数据交换格式 第6部分：虹膜图像数据
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术 可扩展的生物特征识别数据交换格式 第6部分：虹膜图像数据
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D5C91D03074D206FEAF1676B93CD10AC
+docidentifier:
+- content: GB/T 45284.6-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-03-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2025'
+      content: GB/T 45284.6-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 45284

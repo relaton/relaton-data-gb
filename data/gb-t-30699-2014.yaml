@@ -1,0 +1,70 @@
+---
+id: GBT306992014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路交通标志编码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路交通标志编码
+  type: main
+- language: en
+  script: Latn
+  content: Road traffic signs code
+  type: title-main
+- language: en
+  script: Latn
+  content: Road traffic signs code
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C5AF38EDA705FBB2D76F7DB18D49E2C
+docidentifier:
+- content: GB/T 30699-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30699-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R80
+    text: 交通管理综合
+  plannumber: GB/T 30699

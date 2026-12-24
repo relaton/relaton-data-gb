@@ -1,0 +1,70 @@
+---
+id: GBT371102018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农产品基本信息描述  谷物类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农产品基本信息描述  谷物类
+  type: main
+- language: en
+  script: Latn
+  content: Basic information description of agricultural products
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic information description of agricultural products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=77FE3701039FF35C12D99C6067C4B3EC
+docidentifier:
+- content: GB/T 37110-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.020'
+    text: Farming and forestry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 37110-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B01
+    text: 技术管理
+  plannumber: GB/T 37110

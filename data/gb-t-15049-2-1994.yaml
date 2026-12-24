@@ -1,0 +1,57 @@
+---
+id: GBT1504921994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: CAD标准件图形文件  几何图形和特性规范  A类图形构件
+  type: title-main
+- language: zh
+  script: Hans
+  content: CAD标准件图形文件  几何图形和特性规范  A类图形构件
+  type: main
+- language: en
+  script: Latn
+  content: CAD standard parts file
+  type: title-main
+- language: en
+  script: Latn
+  content: CAD standard parts file
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F7F62A5C8DDCC97C7E5CBCE739BCCBE0
+docidentifier:
+- content: GB/T 15049.2-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1994'
+      content: GB/T 15049.2-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A40
+    text: 基础学科综合
+  plannumber: GB/T 15049

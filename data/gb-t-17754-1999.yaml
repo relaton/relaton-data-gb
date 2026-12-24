@@ -1,0 +1,59 @@
+---
+id: GBT177541999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 摩擦学术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 摩擦学术语
+  type: main
+- language: en
+  script: Latn
+  content: Tribology terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Tribology terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F8BF234A7E844DFF7988F16D0746968
+docidentifier:
+- content: GB/T 17754-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.07
+    text: Natural and applied sciences (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17754-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A42
+    text: 物理学与力学
+  plannumber: GB/T 17754

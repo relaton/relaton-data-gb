@@ -1,0 +1,70 @@
+---
+id: GBT198472005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械振动和冲击  评价机械系统冲击阻抗的分析方法  分析的提供者和使用者之间的信息交换
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械振动和冲击  评价机械系统冲击阻抗的分析方法  分析的提供者和使用者之间的信息交换
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical vibration and shock
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration and shock
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1E8DA465E32EF227BAAE38D54867A41B
+docidentifier:
+- content: GB/T 19847-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19847-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 19847

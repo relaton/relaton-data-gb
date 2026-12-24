@@ -1,0 +1,59 @@
+---
+id: GBT134251992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 24路海底同轴电缆载波电话设备测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 24路海底同轴电缆载波电话设备测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement for 24
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement for 24
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E89E7D7A6831681AD2BB87F11EAFD085
+docidentifier:
+- content: GB/T 13425-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-03-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.60
+    text: Powerline telecommunications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13425-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M31
+    text: 载波通信设备
+  plannumber: GB/T 13425

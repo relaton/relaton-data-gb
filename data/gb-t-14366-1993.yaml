@@ -1,0 +1,59 @@
+---
+id: GBT143661993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  职业噪声测量与噪声引起的听力损伤评价
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  职业噪声测量与噪声引起的听力损伤评价
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5A099E0DB140CA398DB9AE8554A6523
+docidentifier:
+- content: GB/T 14366-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14366-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/T 14366

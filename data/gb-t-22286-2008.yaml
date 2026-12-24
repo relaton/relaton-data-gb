@@ -1,0 +1,74 @@
+---
+id: GBT222862008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 动物源性食品中多种B
+  type: title-intro
+- language: zh
+  script: Hans
+  content: 受体激动剂残留量的测定  液相色谱串联质谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 动物源性食品中多种B - 受体激动剂残留量的测定  液相色谱串联质谱法
+  type: main
+- language: en
+  script: Latn
+  content: 'Determination of B '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Determination of B '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=75D664392FABE1D665A329F634863957
+docidentifier:
+- content: GB/T 22286-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.30
+    text: Fish and fishery products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22286-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B50
+    text: 水产、渔业综合
+  plannumber: GB/T 22286

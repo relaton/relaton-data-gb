@@ -1,0 +1,59 @@
+---
+id: GBT153931994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢丝镀锌层
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢丝镀锌层
+  type: main
+- language: en
+  script: Latn
+  content: Zinc coatings for steel wire
+  type: title-main
+- language: en
+  script: Latn
+  content: Zinc coatings for steel wire
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F97E425C37BC43E323B34F79BF61150C
+docidentifier:
+- content: GB/T 15393-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.40
+    text: Metallic coatings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15393-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB/T 15393

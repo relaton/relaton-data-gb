@@ -1,0 +1,59 @@
+---
+id: GBT69812003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬包装容器透湿度试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬包装容器透湿度试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test methods for water vapor transmission of rigid containers
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for water vapor transmission of rigid containers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=592208B1C97D8FFBD4F5DDE36A303CDD
+docidentifier:
+- content: GB/T 6981-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.140'
+    text: Barrels. Drums. Canisters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 6981-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 6981

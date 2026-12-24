@@ -1,0 +1,60 @@
+---
+id: GBT173061998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装标准  消费者的需求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装标准  消费者的需求
+  type: main
+- language: en
+  script: Latn
+  content: Standards for packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Standards for packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B0C0D3F722B33D566857C74B801CFC6F
+docidentifier:
+- content: GB/T 17306-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-04-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.03
+    text: Services. Company organization, management and quality. Administration.
+      Transport. Sociology. (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17306-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A12
+    text: 供应与使用关系
+  plannumber: GB/T 17306

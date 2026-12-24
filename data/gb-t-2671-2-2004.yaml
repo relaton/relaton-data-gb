@@ -1,0 +1,60 @@
+---
+id: GBT267122004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内六角花形圆柱头螺钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内六角花形圆柱头螺钉
+  type: main
+- language: en
+  script: Latn
+  content: Hexalobular socket head cap screws
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexalobular socket head cap screws
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7BF59851CEA9B293559296C81CBF274
+docidentifier:
+- content: GB/T 2671.2-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2004'
+      content: GB/T 2671.2-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 2671

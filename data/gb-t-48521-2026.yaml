@@ -1,0 +1,69 @@
+---
+id: GBT485212026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航空器操纵钢丝绳 耐腐蚀钢压接螺柱 尺寸与载荷
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航空器操纵钢丝绳 耐腐蚀钢压接螺柱 尺寸与载荷
+  type: main
+- language: en
+  script: Latn
+  content: Aircraft control wire rope
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft control wire rope
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E4AAB39F5B93FEB99BEDBD34F135CF56
+docidentifier:
+- content: GB/T 48521-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 48521-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V 22
+  plannumber: GB/T 48521

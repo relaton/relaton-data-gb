@@ -1,0 +1,59 @@
+---
+id: GBT152912015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  第6部分：晶闸管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  第6部分：晶闸管
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72F2F4CB7F73D7E664C934F398E6BF7B
+docidentifier:
+- content: GB/T 15291-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.20
+    text: Thyristors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 15291-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K46
+    text: 电力半导体器件、部件
+  plannumber: GB/T 15291

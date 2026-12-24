@@ -1,0 +1,70 @@
+---
+id: GB384002019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 肥料中有毒有害物质的限量要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 肥料中有毒有害物质的限量要求
+  type: main
+- language: en
+  script: Latn
+  content: Limitation requirements of toxic and harmful substance in fertilizers
+  type: title-main
+- language: en
+  script: Latn
+  content: Limitation requirements of toxic and harmful substance in fertilizers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=76E30A68743B8F552A3EBE6334C7BC07
+docidentifier:
+- content: GB 38400-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB 38400-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G20
+    text: 化肥基础标准与通用方法
+  plannumber: GB 38400

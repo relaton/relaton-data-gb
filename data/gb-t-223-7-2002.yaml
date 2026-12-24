@@ -1,0 +1,60 @@
+---
+id: GBT22372002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁粉  铁含量的测定  重铬酸钾滴定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁粉  铁含量的测定  重铬酸钾滴定法
+  type: main
+- language: en
+  script: Latn
+  content: Iron powder
+  type: title-main
+- language: en
+  script: Latn
+  content: Iron powder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=870C47CBF97DD63463CF511152FC0287
+docidentifier:
+- content: GB/T 223.7-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2002'
+      content: GB/T 223.7-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 223

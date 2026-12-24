@@ -1,0 +1,69 @@
+---
+id: GBT348042017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业社会化服务 农业信息服务组织（站点）基本要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业社会化服务 农业信息服务组织（站点）基本要求
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural services
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural services
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=704C02F6D952BD7A6E1642F96AB5C5A8
+docidentifier:
+- content: GB/T 34804-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.080.01;65.020.01
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34804-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B00
+    text: 标准化、质量管理
+  plannumber: GB/T 34804

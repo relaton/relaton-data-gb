@@ -1,0 +1,59 @@
+---
+id: GB43851995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 防静电鞋、导电鞋  技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 防静电鞋、导电鞋  技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for antistatic footwear and conductive footwear
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for antistatic footwear and conductive footwear
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B17782BAD962BD52DD11A6735918C0E
+docidentifier:
+- content: GB 4385-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 4385-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 4385

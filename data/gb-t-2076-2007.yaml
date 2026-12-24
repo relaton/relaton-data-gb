@@ -1,0 +1,59 @@
+---
+id: GBT20762007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 切削刀具用可转位刀片型号表示规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 切削刀具用可转位刀片型号表示规则
+  type: main
+- language: en
+  script: Latn
+  content: 'Indexable inserts for cutting tools '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Indexable inserts for cutting tools '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F740BD2D3CBD178BBFBD8D233EEA21EA
+docidentifier:
+- content: GB/T 2076-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 2076-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H70
+    text: 粉末冶金综合
+  plannumber: GB/T 2076

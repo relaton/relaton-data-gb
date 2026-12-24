@@ -1,0 +1,60 @@
+---
+id: GB1840612001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农产品安全质量  无公害蔬菜安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农产品安全质量  无公害蔬菜安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety qualification for agricultural product
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety qualification for agricultural product
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C3271B85BEB12F4DD550FAD8F4F87763
+docidentifier:
+- content: GB 18406.1-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-08-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.080'
+    text: Fruits. Vegetables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2001'
+      content: GB 18406.1-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 18406

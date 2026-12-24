@@ -1,0 +1,59 @@
+---
+id: GBT139911992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 立体坐标量测仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 立体坐标量测仪
+  type: main
+- language: en
+  script: Latn
+  content: Stereocomparator
+  type: title-main
+- language: en
+  script: Latn
+  content: Stereocomparator
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2954809E0549089E27191843AFAAC6C6
+docidentifier:
+- content: GB/T 13991-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13991-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N31
+    text: 望远镜、大地测量与航测仪器
+  plannumber: GB/T 13991

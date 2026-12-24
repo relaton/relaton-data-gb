@@ -1,0 +1,59 @@
+---
+id: GBT100711988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城市区域环境振动测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城市区域环境振动测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement method of environmental vibrationof urban area
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement method of environmental vibrationof urban area
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9323C96ED5D4108766C34AE1A0F48163
+docidentifier:
+- content: GB/T 10071-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10071-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB/T 10071

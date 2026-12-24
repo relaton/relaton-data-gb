@@ -1,0 +1,60 @@
+---
+id: GBT379271987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 古籍著录规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 古籍著录规则
+  type: main
+- language: en
+  script: Latn
+  content: Bibliographical description for Chinese antiquarian books
+  type: title-main
+- language: en
+  script: Latn
+  content: Bibliographical description for Chinese antiquarian books
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C1AA982BCF60228B0A21634227B4E9A
+docidentifier:
+- content: GB/T 3792.7-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1987'
+      content: GB/T 3792.7-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/T 3792

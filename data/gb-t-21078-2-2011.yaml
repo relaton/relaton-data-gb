@@ -1,0 +1,71 @@
+---
+id: GBT2107822011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 银行业务  个人识别码的管理与安全  第2部分：ATM和POS系统中脱机PIN处理的要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 银行业务  个人识别码的管理与安全  第2部分：ATM和POS系统中脱机PIN处理的要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Banking '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Banking '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=55028BA8BFFA70AC9ADECE565797F59B
+docidentifier:
+- content: GB/T 21078.2-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.40
+    text: IT applications in banking
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2011'
+      content: GB/T 21078.2-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A11
+    text: 金融、保险
+  plannumber: GB/T 21078

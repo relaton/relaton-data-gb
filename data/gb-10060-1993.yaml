@@ -1,0 +1,59 @@
+---
+id: GB100601993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电梯安装验收规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电梯安装验收规范
+  type: main
+- language: en
+  script: Latn
+  content: Code for acceptance of lifts installation
+  type: title-main
+- language: en
+  script: Latn
+  content: Code for acceptance of lifts installation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=02B9D4A256E386009F17DEF2A1EA0676
+docidentifier:
+- content: GB 10060-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 10060-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB 10060

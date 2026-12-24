@@ -1,0 +1,70 @@
+---
+id: GBT321982015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 红外光谱定量分析技术通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 红外光谱定量分析技术通则
+  type: main
+- language: en
+  script: Latn
+  content: Standard practice for general techniques of infrared quantitative analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard practice for general techniques of infrared quantitative analysis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=418363DF5761432B467E848900D7BC40
+docidentifier:
+- content: GB/T 32198-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32198-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N53
+    text: 电化学、热化学、光学式分析仪器
+  plannumber: GB/T 32198

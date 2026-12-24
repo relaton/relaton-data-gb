@@ -1,0 +1,60 @@
+---
+id: GBT1269241992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油产品  燃料(F类) 分类  第四部分:液化石油气(L组)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油产品  燃料(F类) 分类  第四部分:液化石油气(L组)
+  type: main
+- language: en
+  script: Latn
+  content: Petroleum products
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=891773A40D6A7AD57C0504269E30BB59
+docidentifier:
+- content: GB/T 12692.4-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-01-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.160'
+    text: Fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1992'
+      content: GB/T 12692.4-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E04
+    text: 基础标准与通用方法
+  plannumber: GB/T 12692

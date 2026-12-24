@@ -1,0 +1,59 @@
+---
+id: GBT32771991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 花纹钢板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 花纹钢板
+  type: main
+- language: en
+  script: Latn
+  content: Corrugated steel plates with lath and lentilform
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrugated steel plates with lath and lentilform
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C413161D6F30313846967D59F40AF1AD
+docidentifier:
+- content: GB/T 3277-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 3277-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 3277

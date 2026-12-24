@@ -1,0 +1,70 @@
+---
+id: GBT308232014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 测定工业淬火油冷却性能的镍合金探头试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 测定工业淬火油冷却性能的镍合金探头试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Nickel
+  type: title-main
+- language: en
+  script: Latn
+  content: Nickel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5256FC4B682B2A1F20B9EC4328495FE7
+docidentifier:
+- content: GB/T 30823-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.200'
+    text: Heat treatment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30823-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J36
+    text: 热处理
+  plannumber: GB/T 30823

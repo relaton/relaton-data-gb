@@ -1,0 +1,71 @@
+---
+id: GBT3084512023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压岸电连接系统（HVSC系统）用插头、插座和船用耦合器  第1部分：通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压岸电连接系统（HVSC系统）用插头、插座和船用耦合器  第1部分：通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Plugs
+  type: title-main
+- language: en
+  script: Latn
+  content: Plugs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3878963F4350F7ACC4A835B8BD2C35D8
+docidentifier:
+- content: GB/T 30845.1-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2023'
+      content: GB/T 30845.1-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/T 30845

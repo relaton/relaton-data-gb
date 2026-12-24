@@ -1,0 +1,56 @@
+---
+id: GB27021990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 爆炸品保险箱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 爆炸品保险箱
+  type: main
+- language: en
+  script: Latn
+  content: Safety boxes for explosives
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety boxes for explosives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F50A2F946E9B90A86D441CEDC2AB1C28
+docidentifier:
+- content: GB 2702-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 2702-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB 2702

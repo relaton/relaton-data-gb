@@ -1,0 +1,70 @@
+---
+id: GBT257042010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 溢流型球磨机  金属单耗
+  type: title-main
+- language: zh
+  script: Hans
+  content: 溢流型球磨机  金属单耗
+  type: main
+- language: en
+  script: Latn
+  content: 'Overflow ball mill '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Overflow ball mill '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1B4924A235A0F1F0AE682F43E9CC00F7
+docidentifier:
+- content: GB/T 25704-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.120'
+    text: Equipment for processing of minerals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25704-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D94
+    text: 破碎、粉磨设备
+  plannumber: GB/T 25704

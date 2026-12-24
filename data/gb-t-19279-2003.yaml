@@ -1,0 +1,59 @@
+---
+id: GBT192792003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 聚乙烯管材  耐慢速裂纹增长  锥体试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 聚乙烯管材  耐慢速裂纹增长  锥体试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Polyethylene pipes
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyethylene pipes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=637AB1388FC8959675A2CF3F007DF589
+docidentifier:
+- content: GB/T 19279-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19279-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 19279

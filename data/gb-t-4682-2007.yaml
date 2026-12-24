@@ -1,0 +1,59 @@
+---
+id: GBT46822007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内圆磨床  精度检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内圆磨床  精度检验
+  type: main
+- language: en
+  script: Latn
+  content: 'Internal cylindrical grinding machines with horizontal spindle '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Internal cylindrical grinding machines with horizontal spindle '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C5709A899B0A77BEDD93DD3D2DDF08DC
+docidentifier:
+- content: GB/T 4682-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-07-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.50
+    text: Grinding and polishing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 4682-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J55
+    text: 磨床
+  plannumber: GB/T 4682

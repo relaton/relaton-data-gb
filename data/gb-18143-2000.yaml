@@ -1,0 +1,59 @@
+---
+id: GB181432000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 眼科仪器  试镜架
+  type: title-main
+- language: zh
+  script: Hans
+  content: 眼科仪器  试镜架
+  type: main
+- language: en
+  script: Latn
+  content: Ophthalmic instrument
+  type: title-main
+- language: en
+  script: Latn
+  content: Ophthalmic instrument
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5266B400BB5369D6A083B0A0E855816C
+docidentifier:
+- content: GB 18143-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18143-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C40
+    text: 医用光学仪器设备与内窥镜
+  plannumber: GB 18143

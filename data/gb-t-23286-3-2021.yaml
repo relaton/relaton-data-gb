@@ -1,0 +1,71 @@
+---
+id: GBT2328632021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 文献管理  长期保存的电子文档文件格式  第3部分：支持嵌入式文件的ISO 32000-1 的使用（PDF/A-3）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 文献管理  长期保存的电子文档文件格式  第3部分：支持嵌入式文件的ISO 32000-1 的使用（PDF/A-3）
+  type: main
+- language: en
+  script: Latn
+  content: 'Document management '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Document management '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=563FD6D35991B9C638A8A0CEDE24FE32
+docidentifier:
+- content: GB/T 23286.3-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.080'
+    text: Document imaging applications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2021'
+      content: GB/T 23286.3-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/T 23286

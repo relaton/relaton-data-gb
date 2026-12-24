@@ -1,0 +1,59 @@
+---
+id: GBT292462012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  安全技术  信息安全管理体系  概述和词汇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  安全技术  信息安全管理体系  概述和词汇
+  type: main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=92BEEAE011BF91070BB3B21E7597F074
+docidentifier:
+- content: GB/T 29246-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 29246-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L80
+    text: 数据加密
+  plannumber: GB/T 29246

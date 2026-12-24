@@ -1,0 +1,59 @@
+---
+id: GBT139891992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家基本比例尺地形图分幅和编号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家基本比例尺地形图分幅和编号
+  type: main
+- language: en
+  script: Latn
+  content: Subdivision and numbering for the national primary scale topographic maps
+  type: title-main
+- language: en
+  script: Latn
+  content: Subdivision and numbering for the national primary scale topographic maps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F73A4C30DDC06617F3897E8A52870DA4
+docidentifier:
+- content: GB/T 13989-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13989-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A79
+    text: 地图制印
+  plannumber: GB/T 13989

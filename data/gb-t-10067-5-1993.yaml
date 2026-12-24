@@ -1,0 +1,60 @@
+---
+id: GBT1006751993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电热设备基本技术条件  高频介质加热设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电热设备基本技术条件  高频介质加热设备
+  type: main
+- language: en
+  script: Latn
+  content: Basic specifications for electroheat installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic specifications for electroheat installations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DFBCB52C0DD4FD8E2F57D0C6E3FFBAB8
+docidentifier:
+- content: GB/T 10067.5-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.180.10
+    text: Electric furnaces
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1993'
+      content: GB/T 10067.5-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K61
+    text: 工业电热设备
+  plannumber: GB/T 10067

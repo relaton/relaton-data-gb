@@ -1,0 +1,59 @@
+---
+id: GBT49832003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 真空技术  快卸连接器  尺寸  第2部分:拧紧型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 真空技术  快卸连接器  尺寸  第2部分:拧紧型
+  type: main
+- language: en
+  script: Latn
+  content: Vacuum technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Vacuum technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F1B6DCEE8ADD78C6234DE8D59D45B540
+docidentifier:
+- content: GB/T 4983-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.160'
+    text: Vacuum technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 4983-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J78
+    text: 真空技术与设备
+  plannumber: GB/T 4983

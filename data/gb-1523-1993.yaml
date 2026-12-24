@@ -1,0 +1,59 @@
+---
+id: GB15231993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 绵羊毛
+  type: title-main
+- language: zh
+  script: Hans
+  content: 绵羊毛
+  type: main
+- language: en
+  script: Latn
+  content: wool
+  type: title-main
+- language: en
+  script: Latn
+  content: wool
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E2AEEE1F36CB6BA3235AE135484F315E
+docidentifier:
+- content: GB 1523-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-04-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.060.10
+    text: Natural fibres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 1523-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: W21
+    text: 毛半制品
+  plannumber: GB 1523

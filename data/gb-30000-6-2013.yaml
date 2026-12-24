@@ -1,0 +1,68 @@
+---
+id: GB3000062013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学品分类和标签规范  第6部分：加压气体
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学品分类和标签规范  第6部分：加压气体
+  type: main
+- language: en
+  script: Latn
+  content: 'Rules for classification and labelling of chemicals '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rules for classification and labelling of chemicals '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=466BA2262D9B6E084F9F57F8FDE0AFD4
+docidentifier:
+- content: GB 30000.6-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2013'
+      content: GB 30000.6-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB 30000

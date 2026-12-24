@@ -1,0 +1,59 @@
+---
+id: GB136511998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 翻新航空轮胎
+  type: title-main
+- language: zh
+  script: Hans
+  content: 翻新航空轮胎
+  type: main
+- language: en
+  script: Latn
+  content: Retreaded aircraft tyre
+  type: title-main
+- language: en
+  script: Latn
+  content: Retreaded aircraft tyre
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0592B8EB0E4BCD4B2416DEE6D634818E
+docidentifier:
+- content: GB 13651-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.20
+    text: Aircraft tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 13651-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB 13651

@@ -1,0 +1,70 @@
+---
+id: GBT369192019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 有机发光二极管照明 术语和文字符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 有机发光二极管照明 术语和文字符号
+  type: main
+- language: en
+  script: Latn
+  content: Organic light
+  type: title-main
+- language: en
+  script: Latn
+  content: Organic light
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=462E58FF717DCBABD2CA4585A8F1C435
+docidentifier:
+- content: GB/T 36919-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 36919-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L50
+    text: 光电子器件综合
+  plannumber: GB/T 36919

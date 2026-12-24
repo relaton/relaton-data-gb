@@ -1,0 +1,59 @@
+---
+id: GB121761990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 次氯酸钠发生器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 次氯酸钠发生器
+  type: main
+- language: en
+  script: Latn
+  content: Sodium hypochlorite generator
+  type: title-main
+- language: en
+  script: Latn
+  content: Sodium hypochlorite generator
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA8E539F35BADE571F195C3988C85D74
+docidentifier:
+- content: GB 12176-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-01-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12176-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: P41
+    text: 室外给水、排水工程
+  plannumber: GB 12176

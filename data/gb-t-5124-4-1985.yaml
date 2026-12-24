@@ -1,0 +1,71 @@
+---
+id: GBT512441985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金化学分析方法  过氧化物光度法测定钛量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金化学分析方法  过氧化物光度法测定钛量
+  type: main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of hardmetals
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of hardmetals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A8C14DF91C804DA5BE434D0623E7935B
+docidentifier:
+- content: GB/T 5124.4-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-04-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1985'
+      content: GB/T 5124.4-1985
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H10
+    text: 金属化学分析方法综合
+  plannumber: GB/T 5124

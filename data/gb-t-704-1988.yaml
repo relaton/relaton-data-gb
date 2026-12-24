@@ -1,0 +1,59 @@
+---
+id: GBT7041988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热轧扁钢尺寸、外形、重量及允许偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热轧扁钢尺寸、外形、重量及允许偏差
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43F8F973F8F36878B7565A32632BB484
+docidentifier:
+- content: GB/T 704-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 704-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 704

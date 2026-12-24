@@ -1,0 +1,60 @@
+---
+id: GB522612002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全  机械电气设备  第1部分:通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全  机械电气设备  第1部分:通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D01616673367C1A4F6A8523BDEA702E7
+docidentifier:
+- content: GB 5226.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-10-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB 5226.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J50
+    text: 机床综合
+  plannumber: GB 5226

@@ -1,0 +1,58 @@
+---
+id: GBT142531993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轻工机械通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轻工机械通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specifications for light industry machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: General specifications for light industry machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=287D5DE9C6F8F084BC326CC2CE03D5D2
+docidentifier:
+- content: GB/T 14253-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25-010
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14253-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y90
+    text: 轻工机械综合
+  plannumber: GB/T 14253

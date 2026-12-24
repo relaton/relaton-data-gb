@@ -1,0 +1,59 @@
+---
+id: GBT11272007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半圆键槽铣刀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半圆键槽铣刀
+  type: main
+- language: en
+  script: Latn
+  content: Woodruff keyseat cutters
+  type: title-main
+- language: en
+  script: Latn
+  content: Woodruff keyseat cutters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A6C2581190CE40F48E9DF795598F2F5E
+docidentifier:
+- content: GB/T 1127-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-07-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 1127-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 1127

@@ -1,0 +1,61 @@
+---
+id: GBT23152000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力金具  标称破坏载荷系列及连接型式尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力金具  标称破坏载荷系列及连接型式尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Nominal failing load series and coupling dimensions for electric power
+    fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Nominal failing load series and coupling dimensions for electric power
+    fittings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7E3464EF623C3F95E80E576F3CB9062C
+docidentifier:
+- content: GB/T 2315-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 2315-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K51
+    text: 电站设备自动化装置
+  plannumber: GB/T 2315

@@ -1,0 +1,59 @@
+---
+id: GBT279152011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 组合式塑料托盘
+  type: title-main
+- language: zh
+  script: Hans
+  content: 组合式塑料托盘
+  type: main
+- language: en
+  script: Latn
+  content: Assembled plastic pallet
+  type: title-main
+- language: en
+  script: Latn
+  content: Assembled plastic pallet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=17A38A91D30562D680F9E35724ACA6DD
+docidentifier:
+- content: GB/T 27915-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 55.180.20
+    text: General purpose pallets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 27915-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A85
+    text: 集装箱、托盘、货架
+  plannumber: GB/T 27915

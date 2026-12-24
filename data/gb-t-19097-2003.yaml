@@ -1,0 +1,59 @@
+---
+id: GBT190972003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 技术产品文件  生命周期模型及文档分配
+  type: title-main
+- language: zh
+  script: Hans
+  content: 技术产品文件  生命周期模型及文档分配
+  type: main
+- language: en
+  script: Latn
+  content: Technical product documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical product documentation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B6A52F1CD571D791AEABDAFFBA070097
+docidentifier:
+- content: GB/T 19097-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19097-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 19097

@@ -1,0 +1,59 @@
+---
+id: GBT52972002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 35mm和16mm电影发行影片字幕最大可允许区域的位置和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 35mm和16mm电影发行影片字幕最大可允许区域的位置和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Cinematography
+  type: title-main
+- language: en
+  script: Latn
+  content: Cinematography
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DD5B49583F4F521E5532C8A82377F24A
+docidentifier:
+- content: GB/T 5297-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 5297-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A15
+    text: 电影与摄影技术
+  plannumber: GB/T 5297

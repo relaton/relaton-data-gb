@@ -1,0 +1,59 @@
+---
+id: GBT217102008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蛋制品卫生操作规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蛋制品卫生操作规范
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic practice for egg products
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic practice for egg products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9CEDDC388C766B3EC52C68D01BCD3BE3
+docidentifier:
+- content: GB/T 21710-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.020'
+    text: Processes in the food industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21710-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB/T 21710

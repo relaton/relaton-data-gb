@@ -1,0 +1,59 @@
+---
+id: GBT179081999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机和起重机械  技术性能和验收文件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机和起重机械  技术性能和验收文件
+  type: main
+- language: en
+  script: Latn
+  content: Cranes and lifting appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Cranes and lifting appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CB26AE05B39B3752404FC0698AD2F444
+docidentifier:
+- content: GB/T 17908-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17908-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 17908

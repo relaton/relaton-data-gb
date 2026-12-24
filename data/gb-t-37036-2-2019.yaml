@@ -1,0 +1,71 @@
+---
+id: GBT3703622019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术 移动设备生物特征识别 第2部分：指纹
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术 移动设备生物特征识别 第2部分：指纹
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A8FF3FDDC54AE63432CE8AA12A4FED36
+docidentifier:
+- content: GB/T 37036.2-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2019'
+      content: GB/T 37036.2-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 37036

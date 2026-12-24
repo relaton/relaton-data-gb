@@ -1,0 +1,59 @@
+---
+id: GBT93911988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用雷达技术要求和使用要求  测试方法和要求的测试结果
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用雷达技术要求和使用要求  测试方法和要求的测试结果
+  type: main
+- language: en
+  script: Latn
+  content: Shipborne radar
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipborne radar
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=62A4832188B9C050ABB498C8F735F9D9
+docidentifier:
+- content: GB/T 9391-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9391-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M50
+    text: 雷达、导航、遥控、遥测、天线综合
+  plannumber: GB/T 9391

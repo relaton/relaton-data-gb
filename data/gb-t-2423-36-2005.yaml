@@ -1,0 +1,71 @@
+---
+id: GBT2423362005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品环境试验 第2部分：试验方法 试验Z/BFc：散热和非散热试验样品的高温/振动(正弦)综合试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品环境试验 第2部分：试验方法 试验Z/BFc：散热和非散热试验样品的高温/振动(正弦)综合试验
+  type: main
+- language: en
+  script: Latn
+  content: Environmental testing for electric and electronic products Part 2
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental testing for electric and electronic products Part 2
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3B992F7D3B8C8FDCD2E1DCA4BDB1E0D0
+docidentifier:
+- content: GB/T 2423.36-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-08-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 36
+      origyr: '2005'
+      content: GB/T 2423.36-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2423

@@ -1,0 +1,69 @@
+---
+id: GBT31082026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船体外加电流阴极保护系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船体外加电流阴极保护系统
+  type: main
+- language: en
+  script: Latn
+  content: Impressed current cathodic protection system for ship hull
+  type: title-main
+- language: en
+  script: Latn
+  content: Impressed current cathodic protection system for ship hull
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=04F9A79CF19BBD9D10CBAA23C1DBA1F1
+docidentifier:
+- content: GB/T 3108-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.05
+    text: Materials and components for shipbuilding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 3108-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U 05
+  plannumber: GB/T 3108

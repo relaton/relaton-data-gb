@@ -1,0 +1,59 @@
+---
+id: GBT117511989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用高分子软管  尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用高分子软管  尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Flexible polymeric tubes for medical use
+  type: title-main
+- language: en
+  script: Latn
+  content: Flexible polymeric tubes for medical use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A961694BF0D8E9C01E72F5B9E45A9087
+docidentifier:
+- content: GB/T 11751-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-10-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11751-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C48
+    text: 医用卫生用品
+  plannumber: GB/T 11751

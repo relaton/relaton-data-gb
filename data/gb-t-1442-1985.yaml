@@ -1,0 +1,59 @@
+---
+id: GBT14421985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 直柄工具用传动扁尾及套筒的尺寸和公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 直柄工具用传动扁尾及套筒的尺寸和公差
+  type: main
+- language: en
+  script: Latn
+  content: Driving tenons and sockets for parallel shank tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Driving tenons and sockets for parallel shank tools
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6D3EA62FD9B477B89F2B2309ED8B3AAC
+docidentifier:
+- content: GB/T 1442-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1978-10-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 1442-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 1442

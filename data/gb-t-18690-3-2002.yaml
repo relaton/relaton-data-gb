@@ -1,0 +1,60 @@
+---
+id: GBT1869032002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业灌溉设备  过滤器  自动清洗网式过滤器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业灌溉设备  过滤器  自动清洗网式过滤器
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural irrigation equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural irrigation equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=50B4AAA40317E47C187D054953C6D5B1
+docidentifier:
+- content: GB/T 18690.3-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.35
+    text: Irrigation and drainage equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2002'
+      content: GB/T 18690.3-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 18690

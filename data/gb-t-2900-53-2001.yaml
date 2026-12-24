@@ -1,0 +1,60 @@
+---
+id: GBT2900532001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  风力发电机组
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  风力发电机组
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=027D7F077116EAF2075003E7FEED0293
+docidentifier:
+- content: GB/T 2900.53-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 53
+      origyr: '2001'
+      content: GB/T 2900.53-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F11
+    text: 风能
+  plannumber: GB/T 2900

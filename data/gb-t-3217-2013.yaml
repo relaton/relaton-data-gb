@@ -1,0 +1,70 @@
+---
+id: GBT32172013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 永磁(硬磁)材料  磁性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 永磁(硬磁)材料  磁性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Permanent magnet '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Permanent magnet '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F9322ED6C7547A423A4444EF3203793
+docidentifier:
+- content: GB/T 3217-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.01
+    text: Components for electrical equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 3217-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K14
+    text: 电工合金零件
+  plannumber: GB/T 3217

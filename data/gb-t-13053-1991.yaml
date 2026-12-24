@@ -1,0 +1,59 @@
+---
+id: GBT130531991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 客车驾驶区尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 客车驾驶区尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Bus driver compartment dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Bus driver compartment dimensions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E921F92399CDBA99FE646431B5E64C75
+docidentifier:
+- content: GB/T 13053-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-07-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.20
+    text: Buses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13053-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T26
+    text: 车身（驾驶室）及附件
+  plannumber: GB/T 13053

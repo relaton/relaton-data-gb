@@ -1,0 +1,70 @@
+---
+id: GBT36601983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 测量视频连续随机杂波用的统一加权网络
+  type: title-main
+- language: zh
+  script: Hans
+  content: 测量视频连续随机杂波用的统一加权网络
+  type: main
+- language: en
+  script: Latn
+  content: Unified weighting network for measuring video continuous random noise
+  type: title-main
+- language: en
+  script: Latn
+  content: Unified weighting network for measuring video continuous random noise
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9F6FFBA05691F979A1BDD786DC9B0163
+docidentifier:
+- content: GB/T 3660-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-05-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 3660-1983
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M70
+    text: 广播、电视设备综合
+  plannumber: GB/T 3660

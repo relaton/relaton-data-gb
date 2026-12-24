@@ -1,0 +1,59 @@
+---
+id: GBT175491998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于行政、商业和运输业电子数据交换的业务与信息模型化框架
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于行政、商业和运输业电子数据交换的业务与信息模型化框架
+  type: main
+- language: en
+  script: Latn
+  content: The business and information modelling framework for UN
+  type: title-main
+- language: en
+  script: Latn
+  content: The business and information modelling framework for UN
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B4E10E5B18CD16BC7E30AA48015E9938
+docidentifier:
+- content: GB/T 17549-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17549-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 17549

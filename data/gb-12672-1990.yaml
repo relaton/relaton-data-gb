@@ -1,0 +1,59 @@
+---
+id: GB126721990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 丙烯腈-丁二烯-苯乙烯(ABS)树脂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 丙烯腈-丁二烯-苯乙烯(ABS)树脂
+  type: main
+- language: en
+  script: Latn
+  content: Acrylonitrile
+  type: title-main
+- language: en
+  script: Latn
+  content: Acrylonitrile
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65085DCFDF69460208E3D5A20E2CA7BD
+docidentifier:
+- content: GB 12672-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12672-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G32
+    text: 合成树脂、塑料
+  plannumber: GB 12672

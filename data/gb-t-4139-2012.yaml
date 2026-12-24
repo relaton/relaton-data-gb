@@ -1,0 +1,59 @@
+---
+id: GBT41392012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钒铁
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钒铁
+  type: main
+- language: en
+  script: Latn
+  content: Ferrovanadium
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferrovanadium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5C1ACE7D2F52218DFA8D771E964677CE
+docidentifier:
+- content: GB/T 4139-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 4139-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H42
+    text: 铁合金
+  plannumber: GB/T 4139

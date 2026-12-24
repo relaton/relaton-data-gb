@@ -1,0 +1,59 @@
+---
+id: GBT173001998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土方机械  通道装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土方机械  通道装置
+  type: main
+- language: en
+  script: Latn
+  content: Earth
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CECFC88E0B1FE39C5B560B251B1692B4
+docidentifier:
+- content: GB/T 17300-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17300-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 17300

@@ -1,0 +1,70 @@
+---
+id: GBT149102023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑动轴承 厚壁多层轴承衬背技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑动轴承 厚壁多层轴承衬背技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Plain bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Plain bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AB6191FA1A968F06E62A25C59FEEC701
+docidentifier:
+- content: GB/T 14910-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 14910-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 14910

@@ -1,0 +1,70 @@
+---
+id: GBT261352020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压清洗机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压清洗机
+  type: main
+- language: en
+  script: Latn
+  content: High pressure cleaning unit
+  type: title-main
+- language: en
+  script: Latn
+  content: High pressure cleaning unit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CE2AF48D21589F510B29015FAE4B10FF
+docidentifier:
+- content: GB/T 26135-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.100'
+    text: Fluid power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 26135-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J70
+    text: 通用机械与设备综合
+  plannumber: GB/T 26135

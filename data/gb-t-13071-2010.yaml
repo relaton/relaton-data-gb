@@ -1,0 +1,74 @@
+---
+id: GBT130712010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '地质水样  234U/238U、230Th/232Th  放射性活度比值的测定 '
+  type: title-intro
+- language: zh
+  script: Hans
+  content: " 萃淋树脂萃取色层分离 α 能谱法"
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地质水样  234U/238U、230Th/232Th  放射性活度比值的测定  -  萃淋树脂萃取色层分离 α 能谱法
+  type: main
+- language: en
+  script: Latn
+  content: 'Geological waters samples '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Geological waters samples '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82E1D523CB6292C467761198E5AE4AC5
+docidentifier:
+- content: GB/T 13071-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.020'
+    text: Mining and quarrying
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 13071-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D14
+    text: 水文地质勘察
+  plannumber: GB/T 13071

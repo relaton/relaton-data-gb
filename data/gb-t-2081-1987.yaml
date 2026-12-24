@@ -1,0 +1,59 @@
+---
+id: GBT20811987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金可转位铣刀片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金可转位铣刀片
+  type: main
+- language: en
+  script: Latn
+  content: 'Indexable hardmetal '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Indexable hardmetal '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BCAFD1FC0F6B538A403F5000C91AFA9B
+docidentifier:
+- content: GB/T 2081-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-06-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.100'
+    text: Cutting tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 2081-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H72
+    text: 粉末冶金材料与制品
+  plannumber: GB/T 2081

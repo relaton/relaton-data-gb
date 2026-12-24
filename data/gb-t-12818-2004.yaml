@@ -1,0 +1,61 @@
+---
+id: GBT128182004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁道客车组装后的检查与试验规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁道客车组装后的检查与试验规则
+  type: main
+- language: en
+  script: Latn
+  content: Rules for inspecting and testing of railway passenger car after completion
+    of construction
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules for inspecting and testing of railway passenger car after completion
+    of construction
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9398A7DD3B86185E47F2D0E0A89A6A07
+docidentifier:
+- content: GB/T 12818-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 45.060.20
+    text: Trailing stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 12818-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S50
+    text: 铁路车辆综合
+  plannumber: GB/T 12818

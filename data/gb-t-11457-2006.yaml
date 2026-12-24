@@ -1,0 +1,70 @@
+---
+id: GBT114572006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  软件工程术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  软件工程术语
+  type: main
+- language: en
+  script: Latn
+  content: Information technology Software engineering terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology Software engineering terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07E3E9867D23EA5A74EB525A44622E86
+docidentifier:
+- content: GB/T 11457-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-03-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 11457-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L77
+    text: 软件工程
+  plannumber: GB/T 11457

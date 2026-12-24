@@ -1,0 +1,59 @@
+---
+id: GBT144291993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 远动设备及系统  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 远动设备及系统  术语
+  type: main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=462ADA8AEA1B982D5567F1685621B427
+docidentifier:
+- content: GB/T 14429-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.220'
+    text: Sports equipment and facilities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14429-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 14429

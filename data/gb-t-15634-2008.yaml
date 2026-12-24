@@ -1,0 +1,59 @@
+---
+id: GBT156342008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 行政、商业和运输业电子数据交换  段目录
+  type: title-main
+- language: zh
+  script: Hans
+  content: 行政、商业和运输业电子数据交换  段目录
+  type: main
+- language: en
+  script: Latn
+  content: Electronic data interchange for administration
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic data interchange for administration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8DDBDCA289778881FA652120F2EE614C
+docidentifier:
+- content: GB/T 15634-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 15634-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A10
+    text: 商业、贸易、合同
+  plannumber: GB/T 15634

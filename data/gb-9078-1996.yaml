@@ -1,0 +1,59 @@
+---
+id: GB90781996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业炉窑大气污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业炉窑大气污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutants for industrial kiln and furnace
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutants for industrial kiln and furnace
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDC243BF8034D3B83C1B49513CD56B82
+docidentifier:
+- content: GB 9078-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-03-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 9078-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 9078

@@ -1,0 +1,71 @@
+---
+id: GBT2918022012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气火灾勘验方法和程序  第2部分：物证的溶解分离提取方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气火灾勘验方法和程序  第2部分：物证的溶解分离提取方法
+  type: main
+- language: en
+  script: Latn
+  content: 'The investigative methods and procedures for electrical fire '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'The investigative methods and procedures for electrical fire '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CAC74A2A6EB7EC00F5C33EEA0041BD34
+docidentifier:
+- content: GB/T 29180.2-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2012'
+      content: GB/T 29180.2-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C82
+    text: 防火技术
+  plannumber: GB/T 29180

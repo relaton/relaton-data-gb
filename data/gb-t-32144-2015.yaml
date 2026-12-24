@@ -1,0 +1,70 @@
+---
+id: GBT321442015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 70mm 8齿孔影片可放映画面尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 70mm 8齿孔影片可放映画面尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Projectable image area on 70mm motion
+  type: title-main
+- language: en
+  script: Latn
+  content: Projectable image area on 70mm motion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=265BEB4B80B44B30E6F8E0C70BA7837D
+docidentifier:
+- content: GB/T 32144-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32144-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N42
+    text: 放映设备及其配件
+  plannumber: GB/T 32144

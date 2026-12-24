@@ -1,0 +1,71 @@
+---
+id: GBT435132005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手提式灭火器  第3部分:检验细则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手提式灭火器  第3部分:检验细则
+  type: main
+- language: en
+  script: Latn
+  content: Portable Fire Extinguishers
+  type: title-main
+- language: en
+  script: Latn
+  content: Portable Fire Extinguishers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FC9DA927268A22F30D680369FCD6787B
+docidentifier:
+- content: GB/T 4351.3-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-04-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2005'
+      content: GB/T 4351.3-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB/T 4351

@@ -1,0 +1,59 @@
+---
+id: GBT174891998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压颗粒污染分析  从工作系统管路中提取液样
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压颗粒污染分析  从工作系统管路中提取液样
+  type: main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9F8224CEA71815C766BAE32EB528E964
+docidentifier:
+- content: GB/T 17489-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.01
+    text: Fluid power systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17489-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 17489

@@ -1,0 +1,70 @@
+---
+id: GBT398262021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 精细陶瓷 界面弯曲强度测定 四点弯曲法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 精细陶瓷 界面弯曲强度测定 四点弯曲法
+  type: main
+- language: en
+  script: Latn
+  content: Fine ceramics
+  type: title-main
+- language: en
+  script: Latn
+  content: Fine ceramics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3E63D61F72EA52734153AB76CA75188B
+docidentifier:
+- content: GB/T 39826-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 39826-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q32
+    text: 特种陶瓷
+  plannumber: GB/T 39826

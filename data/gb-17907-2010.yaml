@@ -1,0 +1,70 @@
+---
+id: GB179072010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械式停车设备  通用安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械式停车设备  通用安全要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Mechanical parking systems '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Mechanical parking systems '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F336E6C2038C0997699BBD55C93E4217
+docidentifier:
+- content: GB 17907-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.99
+    text: Other lifting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB 17907-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB 17907

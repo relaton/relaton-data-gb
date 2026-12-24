@@ -1,0 +1,70 @@
+---
+id: GBT209782021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 软冰淇淋机质量要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 软冰淇淋机质量要求
+  type: main
+- language: en
+  script: Latn
+  content: Quality requirement for soft ice cream serving
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality requirement for soft ice cream serving
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BBF321732B6E24999EA47F6BF5BFC4BA
+docidentifier:
+- content: GB/T 20978-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-11-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.260'
+    text: Plants and equipment for the food industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 20978-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X90
+    text: 食品加工机械综合
+  plannumber: GB/T 20978

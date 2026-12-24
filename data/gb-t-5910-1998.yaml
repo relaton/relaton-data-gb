@@ -1,0 +1,59 @@
+---
+id: GBT59101998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轿车  质量分布
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轿车  质量分布
+  type: main
+- language: en
+  script: Latn
+  content: Passenger car
+  type: title-main
+- language: en
+  script: Latn
+  content: Passenger car
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1DDA3C07E9782798CD9E3C4823A4AD48
+docidentifier:
+- content: GB/T 5910-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.20
+    text: Buses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 5910-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T41
+    text: 轿车
+  plannumber: GB/T 5910

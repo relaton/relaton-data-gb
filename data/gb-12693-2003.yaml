@@ -1,0 +1,59 @@
+---
+id: GB126932003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 乳制品企业良好生产规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 乳制品企业良好生产规范
+  type: main
+- language: en
+  script: Latn
+  content: Good manufacturing practice for dairy product factory
+  type: title-main
+- language: en
+  script: Latn
+  content: Good manufacturing practice for dairy product factory
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D9A5C77C615B2013E5BBA98557CE5E9F
+docidentifier:
+- content: GB 12693-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 12693-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 12693

@@ -1,0 +1,59 @@
+---
+id: GBT152601994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镍基合金晶间腐蚀试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镍基合金晶间腐蚀试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Nickel
+  type: title-main
+- language: en
+  script: Latn
+  content: Nickel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CCF5008340E2F8D78CA9EA782B1E87E9
+docidentifier:
+- content: GB/T 15260-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15260-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H25
+    text: 金属化学性能试验方法
+  plannumber: GB/T 15260

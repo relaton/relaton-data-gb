@@ -1,0 +1,59 @@
+---
+id: GB13501999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 稻谷
+  type: title-main
+- language: zh
+  script: Hans
+  content: 稻谷
+  type: main
+- language: en
+  script: Latn
+  content: Paddy
+  type: title-main
+- language: en
+  script: Latn
+  content: Paddy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8B65A6701F7E84733A0E191A3AA38BA4
+docidentifier:
+- content: GB 1350-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 1350-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B22
+    text: 禾谷类作物与产品
+  plannumber: GB 1350

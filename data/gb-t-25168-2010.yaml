@@ -1,0 +1,70 @@
+---
+id: GBT251682010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 畜禽 cDNA 文库构建与保存技术规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 畜禽 cDNA 文库构建与保存技术规程
+  type: main
+- language: en
+  script: Latn
+  content: Technical regulation of farm animals cDNA library construction and preservation
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical regulation of farm animals cDNA library construction and preservation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C5F511FE7F5E0DA0CC8231759414B130
+docidentifier:
+- content: GB/T 25168-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25168-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B40
+    text: 畜牧综合
+  plannumber: GB/T 25168

@@ -1,0 +1,59 @@
+---
+id: GBT72321999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属热处理工艺术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属热处理工艺术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of metal heat treatment
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of metal heat treatment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=495CE11BA0D9A1224712932E347A3B91
+docidentifier:
+- content: GB/T 7232-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.200'
+    text: Heat treatment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 7232-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J36
+    text: 热处理
+  plannumber: GB/T 7232

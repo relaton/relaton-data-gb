@@ -1,0 +1,59 @@
+---
+id: GBT155011995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空气质量  硝基苯类 (一硝基和二硝基化合物)的测定  锌还原-盐酸萘乙二胺分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空气质量  硝基苯类 (一硝基和二硝基化合物)的测定  锌还原-盐酸萘乙二胺分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Air quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Air quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=09D75FA21AA40B8D07191364C0786932
+docidentifier:
+- content: GB/T 15501-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.01
+    text: Air quality in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15501-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z15
+    text: 大气环境有毒害物质分析方法
+  plannumber: GB/T 15501

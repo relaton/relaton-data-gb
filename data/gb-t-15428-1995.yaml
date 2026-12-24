@@ -1,0 +1,59 @@
+---
+id: GBT154281995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用冷板设计导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用冷板设计导则
+  type: main
+- language: en
+  script: Latn
+  content: Cold plate design guideline for electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Cold plate design guideline for electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E2FB46492C18B4AE5A909C1C76100BD1
+docidentifier:
+- content: GB/T 15428-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.220'
+    text: Electromechanical components for electronic and telecommunications equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15428-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L90
+    text: 电子技术专用材料
+  plannumber: GB/T 15428

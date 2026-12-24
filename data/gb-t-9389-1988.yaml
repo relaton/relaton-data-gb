@@ -1,0 +1,59 @@
+---
+id: GBT93891988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用红外辐射的声传输
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用红外辐射的声传输
+  type: main
+- language: en
+  script: Latn
+  content: Sound transmission using infrared radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: Sound transmission using infrared radiation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=66FB0DA24EC495EFFACF364134B8EE13
+docidentifier:
+- content: GB/T 9389-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.50
+    text: Accessories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9389-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M60
+    text: 广播、电视网综合
+  plannumber: GB/T 9389

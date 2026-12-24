@@ -1,0 +1,60 @@
+---
+id: GBT4857221998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装  运输包装件  单元货物稳定性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装  运输包装件  单元货物稳定性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE1A2A2910A3AC55B4BE3DC5A2A8E7B6
+docidentifier:
+- content: GB/T 4857.22-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-04-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 22
+      origyr: '1998'
+      content: GB/T 4857.22-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A83
+    text: 包装方法
+  plannumber: GB/T 4857

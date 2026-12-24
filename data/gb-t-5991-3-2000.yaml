@@ -1,0 +1,60 @@
+---
+id: GBT599132000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 香料烟  检验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 香料烟  检验方法
+  type: main
+- language: en
+  script: Latn
+  content: Aromatic tobacco
+  type: title-main
+- language: en
+  script: Latn
+  content: Aromatic tobacco
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=754A5F5BA0942C4128F024E818602DE8
+docidentifier:
+- content: GB/T 5991.3-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.160'
+    text: Tobacco, tobacco products and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2000'
+      content: GB/T 5991.3-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X87
+    text: 烟草制品
+  plannumber: GB/T 5991

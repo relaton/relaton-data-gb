@@ -1,0 +1,61 @@
+---
+id: GBT237522009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压高于1000V的电器设备用承压和非承压空心瓷和玻璃绝缘子
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压高于1000V的电器设备用承压和非承压空心瓷和玻璃绝缘子
+  type: main
+- language: en
+  script: Latn
+  content: Hollow pressurized and unpressurized ceramic and glass insulators for use
+    in electrical equipment with rated voltages greater than 1 000 V
+  type: title-main
+- language: en
+  script: Latn
+  content: Hollow pressurized and unpressurized ceramic and glass insulators for use
+    in electrical equipment with rated voltages greater than 1 000 V
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3158AB9DD6C4E9FE6295A3DC44B18F55
+docidentifier:
+- content: GB/T 23752-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23752-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K48
+    text: 绝缘子
+  plannumber: GB/T 23752

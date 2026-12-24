@@ -1,0 +1,59 @@
+---
+id: GBT57381995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 瓶装酒、饮料塑料周转箱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 瓶装酒、饮料塑料周转箱
+  type: main
+- language: en
+  script: Latn
+  content: Plastic crates for beverage bottled
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastic crates for beverage bottled
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8887D12261DE525BDA639BA4B6D78EAE
+docidentifier:
+- content: GB/T 5738-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.160'
+    text: Cases. Boxes. Crates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 5738-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 5738

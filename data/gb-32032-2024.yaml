@@ -1,0 +1,70 @@
+---
+id: GB320322024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金矿开采、选冶和金精炼单位产品能源消耗限额
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金矿开采、选冶和金精炼单位产品能源消耗限额
+  type: main
+- language: en
+  script: Latn
+  content: Norm of energy consumption per unit production for gold mining
+  type: title-main
+- language: en
+  script: Latn
+  content: Norm of energy consumption per unit production for gold mining
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B268E46CD43CCE0EF203B95F3993D6FC
+docidentifier:
+- content: GB 32032-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-04-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB 32032-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 32032

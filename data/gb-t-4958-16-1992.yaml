@@ -1,0 +1,60 @@
+---
+id: GBT4958161992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地面无线电接力系统所用设备的测量方法  第二部分:分系统的测量  第三节  射频分支网络
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地面无线电接力系统所用设备的测量方法  第二部分:分系统的测量  第三节  射频分支网络
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measurement for equipment used in terrestrial radio
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement for equipment used in terrestrial radio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=839CD49E8C51081C8C6C1712476EBB29
+docidentifier:
+- content: GB/T 4958.16-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-10-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 16
+      origyr: '1992'
+      content: GB/T 4958.16-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M34
+    text: 微波通信设备
+  plannumber: GB/T 4958

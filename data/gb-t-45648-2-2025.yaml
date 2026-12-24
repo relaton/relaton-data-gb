@@ -1,0 +1,72 @@
+---
+id: GBT4564822025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压直流输电用消能装置技术规范 第2部分：交流可控自恢复消能装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压直流输电用消能装置技术规范 第2部分：交流可控自恢复消能装置
+  type: main
+- language: en
+  script: Latn
+  content: 'Technical specification of energy absorption device for high voltage direct
+    current '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Technical specification of energy absorption device for high voltage direct
+    current '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1B75153832F813BAE8ED6D8951F3163B
+docidentifier:
+- content: GB/T 45648.2-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2025'
+      content: GB/T 45648.2-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K 45
+  plannumber: GB/T 45648

@@ -1,0 +1,71 @@
+---
+id: GBT114712017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中小功率内燃机 第1部分：通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中小功率内燃机 第1部分：通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Small and medium power internal combustion engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Small and medium power internal combustion engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5E3FBA0817C554D053D5CC53DC53341F
+docidentifier:
+- content: GB/T 1147.1-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2017'
+      content: GB/T 1147.1-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J91
+    text: 内燃机与附属装置
+  plannumber: GB/T 1147

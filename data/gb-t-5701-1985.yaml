@@ -1,0 +1,59 @@
+---
+id: GBT57011985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 室内空调至适温度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 室内空调至适温度
+  type: main
+- language: en
+  script: Latn
+  content: Optimum temperature in air
+  type: title-main
+- language: en
+  script: Latn
+  content: Optimum temperature in air
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=291B0F42F29218BDD8FE2976D0C08EDB
+docidentifier:
+- content: GB/T 5701-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.200.10
+    text: Heat. Calorimetry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5701-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 5701

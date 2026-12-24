@@ -1,0 +1,59 @@
+---
+id: GB151971994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 精炼食用植物油卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 精炼食用植物油卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard of refined oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard of refined oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5C7A646D13454C2017E293BD6E2333BC
+docidentifier:
+- content: GB 15197-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.200.10
+    text: Animal and vegetable fats and oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15197-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 15197

@@ -1,0 +1,59 @@
+---
+id: GBT193832003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺纱机械  梳毛机用搓条胶板主要尺寸和标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺纱机械  梳毛机用搓条胶板主要尺寸和标记
+  type: main
+- language: en
+  script: Latn
+  content: Spinning machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Spinning machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E760CD0D736F7F12B9809E94158FEAC
+docidentifier:
+- content: GB/T 19383-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.10
+    text: Spinning, twisting and texturing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19383-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 19383

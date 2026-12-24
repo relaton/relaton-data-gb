@@ -1,0 +1,70 @@
+---
+id: GBT413142022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑光伏组件用镀膜玻璃
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑光伏组件用镀膜玻璃
+  type: main
+- language: en
+  script: Latn
+  content: Coated glass for photovoltaic modules in building
+  type: title-main
+- language: en
+  script: Latn
+  content: Coated glass for photovoltaic modules in building
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E2D7BE35C0D7A2796ACB174F7D2D82BB
+docidentifier:
+- content: GB/T 41314-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.20
+    text: Glass in building
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41314-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q33
+    text: 建筑玻璃
+  plannumber: GB/T 41314

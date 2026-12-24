@@ -1,0 +1,71 @@
+---
+id: GBT3610312018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁氧体磁心 尺寸 第1部分：通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁氧体磁心 尺寸 第1部分：通用规范
+  type: main
+- language: en
+  script: Latn
+  content: Ferrite cores
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferrite cores
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CFAA721DFDB1015847E9C3656C463512
+docidentifier:
+- content: GB/T 36103.1-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2018'
+      content: GB/T 36103.1-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L19
+    text: 磁性元器件
+  plannumber: GB/T 36103

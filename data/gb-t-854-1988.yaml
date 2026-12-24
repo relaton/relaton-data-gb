@@ -1,0 +1,59 @@
+---
+id: GBT8541988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 单耳止动垫圈
+  type: title-main
+- language: zh
+  script: Hans
+  content: 单耳止动垫圈
+  type: main
+- language: en
+  script: Latn
+  content: Tab washers with long tab
+  type: title-main
+- language: en
+  script: Latn
+  content: Tab washers with long tab
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B91E010F2230AD7704DC496F7C372A77
+docidentifier:
+- content: GB/T 854-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.30
+    text: Washers, locking elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 854-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 854

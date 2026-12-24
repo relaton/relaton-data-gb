@@ -1,0 +1,61 @@
+---
+id: GB115571998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 防止汽车转向机构对驾驶员伤害的规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 防止汽车转向机构对驾驶员伤害的规定
+  type: main
+- language: en
+  script: Latn
+  content: The stipulation protecting drivers from being injured by motor vehicle
+    steering mechanism
+  type: title-main
+- language: en
+  script: Latn
+  content: The stipulation protecting drivers from being injured by motor vehicle
+    steering mechanism
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D5F46A82C7CDC98697214761BC41B2EA
+docidentifier:
+- content: GB 11557-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.040'
+    text: Road vehicle systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 11557-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T23
+    text: 转向与操纵系统
+  plannumber: GB 11557

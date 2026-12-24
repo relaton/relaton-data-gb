@@ -1,0 +1,70 @@
+---
+id: GB480062026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤矿井下电磁兼容要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤矿井下电磁兼容要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements of electromagnetic compatibility in underground coal mine
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements of electromagnetic compatibility in underground coal mine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3DEEB0B72B87D1B72C46B0B3BA18076A
+docidentifier:
+- content: GB 48006-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.100.99
+    text: Other mining equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB 48006-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: D98
+    text: 煤矿专用设备器材
+  plannumber: GB 48006

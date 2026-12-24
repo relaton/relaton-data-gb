@@ -1,0 +1,59 @@
+---
+id: GBT8222016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 十字槽圆柱头螺钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 十字槽圆柱头螺钉
+  type: main
+- language: en
+  script: Latn
+  content: Cheese head screws with cross recess
+  type: title-main
+- language: en
+  script: Latn
+  content: Cheese head screws with cross recess
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CE2E30E4A6DFDC165BEABD3CC368C819
+docidentifier:
+- content: GB/T 822-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 822-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 822

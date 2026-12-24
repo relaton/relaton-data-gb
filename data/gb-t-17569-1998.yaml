@@ -1,0 +1,61 @@
+---
+id: GBT175691998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压水堆核电厂物项分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压水堆核电厂物项分级
+  type: main
+- language: en
+  script: Latn
+  content: Classification for the items of pressurized waterreactor nuclear power
+    plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification for the items of pressurized waterreactor nuclear power
+    plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9CE6371E62C9EBC22A4F034EDB52D7BE
+docidentifier:
+- content: GB/T 17569-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17569-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F69
+    text: 核反应堆与核电厂核岛设备
+  plannumber: GB/T 17569

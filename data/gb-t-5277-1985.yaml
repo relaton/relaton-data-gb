@@ -1,0 +1,59 @@
+---
+id: GBT52771985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件  螺栓和螺钉通孔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件  螺栓和螺钉通孔
+  type: main
+- language: en
+  script: Latn
+  content: Fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C6B6039F8E5FB5FD8F318E06BAFB0B5
+docidentifier:
+- content: GB/T 5277-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-08-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5277-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 5277

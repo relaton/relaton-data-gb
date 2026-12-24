@@ -1,0 +1,70 @@
+---
+id: GBT228572009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 筒装桑蚕捻线丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 筒装桑蚕捻线丝
+  type: main
+- language: en
+  script: Latn
+  content: Mulberry thrown silk on cones
+  type: title-main
+- language: en
+  script: Latn
+  content: Mulberry thrown silk on cones
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=370F9B669418EB03B68D0338D23E7E55
+docidentifier:
+- content: GB/T 22857-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.20
+    text: Yarns
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 22857-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W42
+    text: 丝制纱、线
+  plannumber: GB/T 22857

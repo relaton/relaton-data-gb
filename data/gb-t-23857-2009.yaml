@@ -1,0 +1,70 @@
+---
+id: GBT238572009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 生活垃圾填埋场降解治理的监测与检测
+  type: title-main
+- language: zh
+  script: Hans
+  content: 生活垃圾填埋场降解治理的监测与检测
+  type: main
+- language: en
+  script: Latn
+  content: Monitoring and testing in municipal solid waste landfill degradation treatment
+  type: title-main
+- language: en
+  script: Latn
+  content: Monitoring and testing in municipal solid waste landfill degradation treatment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C0CE13C3C593386505EEC8E38530CD34
+docidentifier:
+- content: GB/T 23857-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.99
+    text: Other standards related to wastes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23857-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z68
+    text: 城市生活污染源控制标准
+  plannumber: GB/T 23857

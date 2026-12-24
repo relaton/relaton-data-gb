@@ -1,0 +1,60 @@
+---
+id: GBT1870022002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 远动设备和系统  第6部分:与ISO标准和ITU-T建议兼容的远动协议  第802篇:TASE.2对象模型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 远动设备和系统  第6部分:与ISO标准和ITU-T建议兼容的远动协议  第802篇:TASE.2对象模型
+  type: main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=28EE2DA20898FEFF6E7F392EAD87551C
+docidentifier:
+- content: GB/T 18700.2-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2002'
+      content: GB/T 18700.2-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 18700

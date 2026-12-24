@@ -1,0 +1,59 @@
+---
+id: GBT134741992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用潮汐、潮流图表编制方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用潮汐、潮流图表编制方法
+  type: main
+- language: en
+  script: Latn
+  content: The method of editing tidal tables and tidal stream charts for ship
+  type: title-main
+- language: en
+  script: Latn
+  content: The method of editing tidal tables and tidal stream charts for ship
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C5B9CB29FE9EAB349E35FF0F529C789
+docidentifier:
+- content: GB/T 13474-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-06-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.040'
+    text: Glass
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13474-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A45
+    text: 海洋学
+  plannumber: GB/T 13474

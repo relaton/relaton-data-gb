@@ -1,0 +1,59 @@
+---
+id: GBT138722002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 货运挂车产品质量检查  试验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 货运挂车产品质量检查  试验规程
+  type: main
+- language: en
+  script: Latn
+  content: Test
+  type: title-main
+- language: en
+  script: Latn
+  content: Test
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B66FF103F99190E578952EE75837CFA
+docidentifier:
+- content: GB/T 13872-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.10
+    text: Trucks and trailers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 13872-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T71
+    text: 挂车
+  plannumber: GB/T 13872

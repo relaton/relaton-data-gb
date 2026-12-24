@@ -1,0 +1,72 @@
+---
+id: GBT402352021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低热值煤发电能源监管采集终端技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低热值煤发电能源监管采集终端技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements of energy supervision data acquisition terminal
+    for power generation fueled by coal with low calorific value
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements of energy supervision data acquisition terminal
+    for power generation fueled by coal with low calorific value
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=46E0F2D3932D0120508361C4775C08A4
+docidentifier:
+- content: GB/T 40235-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40235-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F07
+    text: 电子计算机应用
+  plannumber: GB/T 40235

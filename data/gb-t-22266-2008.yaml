@@ -1,0 +1,59 @@
+---
+id: GBT222662008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 咖喱粉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 咖喱粉
+  type: main
+- language: en
+  script: Latn
+  content: Curry powder
+  type: title-main
+- language: en
+  script: Latn
+  content: Curry powder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B044B1C06F39203D6C706742F78EF7EF
+docidentifier:
+- content: GB/T 22266-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22266-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X66
+    text: 调味品
+  plannumber: GB/T 22266

@@ -1,0 +1,59 @@
+---
+id: GBT2002003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中热硅酸盐水泥  低热硅酸盐水泥  低热矿渣硅酸盐水泥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中热硅酸盐水泥  低热硅酸盐水泥  低热矿渣硅酸盐水泥
+  type: main
+- language: en
+  script: Latn
+  content: Moderate heat Portland cement
+  type: title-main
+- language: en
+  script: Latn
+  content: Moderate heat Portland cement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9949C2CEEE5A2022C806C0018C256CCC
+docidentifier:
+- content: GB/T 200-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 200-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q11
+    text: 水泥
+  plannumber: GB/T 200

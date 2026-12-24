@@ -1,0 +1,59 @@
+---
+id: GBT62552001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空间电荷控制电子管总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空间电荷控制电子管总规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for space
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for space
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=91694FA0A81DE9A2BBEAE6FD8E62EC30
+docidentifier:
+- content: GB/T 6255-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.100'
+    text: Electronic tubes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 6255-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L36
+    text: 收、发信管
+  plannumber: GB/T 6255

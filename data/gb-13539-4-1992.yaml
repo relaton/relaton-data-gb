@@ -1,0 +1,60 @@
+---
+id: GB1353941992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压熔断器  半导体器件保护用熔断体的补充要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压熔断器  半导体器件保护用熔断体的补充要求
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=887EEB9F6D036156621E8C621B42B1E2
+docidentifier:
+- content: GB 13539.4-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1992'
+      content: GB 13539.4-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB 13539

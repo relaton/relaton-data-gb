@@ -1,0 +1,56 @@
+---
+id: GBT10481990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 管道元件公称压力
+  type: title-main
+- language: zh
+  script: Hans
+  content: 管道元件公称压力
+  type: main
+- language: en
+  script: Latn
+  content: Nominal pressure for pipe components
+  type: title-main
+- language: en
+  script: Latn
+  content: Nominal pressure for pipe components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E2E395C86E54A494614E9DA2F8133505
+docidentifier:
+- content: GB/T 1048-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1970-11-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 1048-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J15
+    text: 管路附件
+  plannumber: GB/T 1048

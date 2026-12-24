@@ -1,0 +1,59 @@
+---
+id: GBT242592009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气工业  管道输送系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气工业  管道输送系统
+  type: main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C27F3068542147D3BFF166634390CFCB
+docidentifier:
+- content: GB/T 24259-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-07-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24259-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E98
+    text: 油、气集输设备
+  plannumber: GB/T 24259

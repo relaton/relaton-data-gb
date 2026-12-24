@@ -1,0 +1,60 @@
+---
+id: GBT1650611996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  系统间的远程通信和信息交换  提供和支持OSI网络服务的协议组合  第1部分:一般原则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  系统间的远程通信和信息交换  提供和支持OSI网络服务的协议组合  第1部分:一般原则
+  type: main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2BCAB977765B1B944558B5527854FA47
+docidentifier:
+- content: GB/T 16506.1-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1996'
+      content: GB/T 16506.1-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 16506

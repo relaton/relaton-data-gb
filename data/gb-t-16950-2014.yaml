@@ -1,0 +1,59 @@
+---
+id: GBT169502014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地质岩心钻探钻具
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地质岩心钻探钻具
+  type: main
+- language: en
+  script: Latn
+  content: Geological core drilling tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Geological core drilling tools
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A6E14EB5B3C7961754D08EC1A8374FCB
+docidentifier:
+- content: GB/T 16950-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-03-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.100.30
+    text: Equipment for drilling and mine excavation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 16950-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D81
+    text: 地质勘探设备
+  plannumber: GB/T 16950

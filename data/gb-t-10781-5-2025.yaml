@@ -1,0 +1,71 @@
+---
+id: GBT1078152025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 白酒质量要求 第5部分：豉香型白酒
+  type: title-main
+- language: zh
+  script: Hans
+  content: 白酒质量要求 第5部分：豉香型白酒
+  type: main
+- language: en
+  script: Latn
+  content: Quality requirements for baijiu
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality requirements for baijiu
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F3EE8F5B4D6D502EBE30F5611DB2183
+docidentifier:
+- content: GB/T 10781.5-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-03-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.160.10
+    text: Alcoholic beverages
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2025'
+      content: GB/T 10781.5-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X61
+    text: 蒸馏酒
+  plannumber: GB/T 10781

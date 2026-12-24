@@ -1,0 +1,70 @@
+---
+id: GBT135642022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚筒反力式汽车制动检验台
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚筒反力式汽车制动检验台
+  type: main
+- language: en
+  script: Latn
+  content: Roller opposite forces type automobile brake tester
+  type: title-main
+- language: en
+  script: Latn
+  content: Roller opposite forces type automobile brake tester
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3FCB5F41AD7E9EE7B8EAA6653BE9B1F6
+docidentifier:
+- content: GB/T 13564-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 13564-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R17
+    text: 公路车辆维修设备
+  plannumber: GB/T 13564

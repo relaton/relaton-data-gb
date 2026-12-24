@@ -1,0 +1,72 @@
+---
+id: GBT284322012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地面数字电视广播单频网规划准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地面数字电视广播单频网规划准则
+  type: main
+- language: en
+  script: Latn
+  content: Planning criteria for single frequency networks of digital terrestrial
+    television broadcasting
+  type: title-main
+- language: en
+  script: Latn
+  content: Planning criteria for single frequency networks of digital terrestrial
+    television broadcasting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12298AEC4EB396CD7D525A110C2EC1A0
+docidentifier:
+- content: GB/T 28432-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28432-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M63
+    text: 节目传输
+  plannumber: GB/T 28432

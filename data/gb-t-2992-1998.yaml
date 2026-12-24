@@ -1,0 +1,59 @@
+---
+id: GBT29921998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通用耐火砖形状尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通用耐火砖形状尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of general bricks
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of general bricks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C56FC01DBA948790EE56270F0BAC703C
+docidentifier:
+- content: GB/T 2992-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.080'
+    text: Refractories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 2992-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q40
+    text: 耐火材料综合
+  plannumber: GB/T 2992

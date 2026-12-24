@@ -1,0 +1,70 @@
+---
+id: GB252872010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 周界防范高压电网装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 周界防范高压电网装置
+  type: main
+- language: en
+  script: Latn
+  content: Perimeter protection high
+  type: title-main
+- language: en
+  script: Latn
+  content: Perimeter protection high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4FEB3A946921C1C511BC13A84857DA83
+docidentifier:
+- content: GB 25287-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB 25287-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB 25287

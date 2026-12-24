@@ -1,0 +1,70 @@
+---
+id: GBT360032018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镀锡或镀铬薄钢板罐头空罐
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镀锡或镀铬薄钢板罐头空罐
+  type: main
+- language: en
+  script: Latn
+  content: Food can made of tinplate or electrolytic chromium
+  type: title-main
+- language: en
+  script: Latn
+  content: Food can made of tinplate or electrolytic chromium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=953FFF3209632D1A78318A71A51D89ED
+docidentifier:
+- content: GB/T 36003-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.250'
+    text: Materials and articles in contact with foodstuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36003-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 36003

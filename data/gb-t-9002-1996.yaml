@@ -1,0 +1,59 @@
+---
+id: GBT90021996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 音频、视频和视听设备及系统词汇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 音频、视频和视听设备及系统词汇
+  type: main
+- language: en
+  script: Latn
+  content: Vocabulary for audio
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary for audio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=16184000D28B6DF17A05B4448C994753
+docidentifier:
+- content: GB/T 9002-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 9002-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M70
+    text: 广播、电视设备综合
+  plannumber: GB/T 9002

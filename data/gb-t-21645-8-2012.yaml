@@ -1,0 +1,71 @@
+---
+id: GBT2164582012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动交换光网络(ASON）技术要求  第8部分：路由
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动交换光网络(ASON）技术要求  第8部分：路由
+  type: main
+- language: en
+  script: Latn
+  content: 'Technical requirements for automatically switched optical network '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Technical requirements for automatically switched optical network '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BDE50F35F45BA1359D87D52D0BBD921D
+docidentifier:
+- content: GB/T 21645.8-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.01
+    text: Telecommunication systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2012'
+      content: GB/T 21645.8-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 21645

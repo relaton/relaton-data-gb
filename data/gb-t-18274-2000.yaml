@@ -1,0 +1,56 @@
+---
+id: GBT182742000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车鼓式制动器修理技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车鼓式制动器修理技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications for motor vehicle drum brake being overhauled
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications for motor vehicle drum brake being overhauled
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=316AA8B20EEF0D07F115560A5AC3F924
+docidentifier:
+- content: GB/T 18274-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18274-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T24
+    text: 制动系统
+  plannumber: GB/T 18274

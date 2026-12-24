@@ -1,0 +1,70 @@
+---
+id: GBT4275622023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卡及身份识别安全设备 无触点接近式对象 第2部分：射频功率和信号接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卡及身份识别安全设备 无触点接近式对象 第2部分：射频功率和信号接口
+  type: main
+- language: en
+  script: Latn
+  content: Cards and security devices for personal identification
+  type: title-main
+- language: en
+  script: Latn
+  content: Cards and security devices for personal identification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=61D2B3974514A3A16476AA50F8A71E1C
+docidentifier:
+- content: GB/T 42756.2-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2023'
+      content: GB/T 42756.2-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L 70
+  plannumber: GB/T 42756

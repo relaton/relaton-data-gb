@@ -1,0 +1,59 @@
+---
+id: GBT185762001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑施工机械与设备  术语和定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑施工机械与设备  术语和定义
+  type: main
+- language: en
+  script: Latn
+  content: Building construction machinery and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Building construction machinery and equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=292FDB769E3044EDD92DA3963CF8C3D9
+docidentifier:
+- content: GB/T 18576-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.91
+    text: Construction materials and building (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18576-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P95
+    text: 施工机械设备综合
+  plannumber: GB/T 18576

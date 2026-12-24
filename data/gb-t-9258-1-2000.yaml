@@ -1,0 +1,60 @@
+---
+id: GBT925812000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 涂附磨具用磨料  粒度分析  第1部分:粒度组成
+  type: title-main
+- language: zh
+  script: Hans
+  content: 涂附磨具用磨料  粒度分析  第1部分:粒度组成
+  type: main
+- language: en
+  script: Latn
+  content: Coated abrasives
+  type: title-main
+- language: en
+  script: Latn
+  content: Coated abrasives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5CA7E35D7499915C730A7EE7EE9FD99
+docidentifier:
+- content: GB/T 9258.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-02-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 9258.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J43
+    text: 磨料与磨具
+  plannumber: GB/T 9258

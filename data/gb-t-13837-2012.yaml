@@ -1,0 +1,59 @@
+---
+id: GBT138372012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声音和电视广播接收机及有关设备  无线电骚扰特性  限值和测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声音和电视广播接收机及有关设备  无线电骚扰特性  限值和测量方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Sound and television broadcast receivers and associated equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Sound and television broadcast receivers and associated equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A8F6C0853B9CD9A63DB7D642D072B077
+docidentifier:
+- content: GB/T 13837-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 13837-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 13837

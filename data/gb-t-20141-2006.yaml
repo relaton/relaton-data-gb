@@ -1,0 +1,59 @@
+---
+id: GBT201412006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 型线同心绞架空导线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 型线同心绞架空导线
+  type: main
+- language: en
+  script: Latn
+  content: 'Overhead electrical conductors '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Overhead electrical conductors '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F4AF391AE7D87D4CE74663F1AA79A0F6
+docidentifier:
+- content: GB/T 20141-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.060'
+    text: Electrical wires and cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20141-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K11
+    text: 裸电线
+  plannumber: GB/T 20141

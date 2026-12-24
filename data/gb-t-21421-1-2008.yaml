@@ -1,0 +1,62 @@
+---
+id: GBT2142112008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标称电压高于1000V架空线路用复合绝缘子串元件 第1部分：标准强度等级和端部附件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标称电压高于1000V架空线路用复合绝缘子串元件 第1部分：标准强度等级和端部附件
+  type: main
+- language: en
+  script: Latn
+  content: 'Composite string insulator units for overhead lines with a nominal voltage
+    greater than 1000V '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Composite string insulator units for overhead lines with a nominal voltage
+    greater than 1000V '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DFE05F6CDFB3C865EBCA5FD9ED1AD69C
+docidentifier:
+- content: GB/T 21421.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-01-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 21421.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K48
+    text: 绝缘子
+  plannumber: GB/T 21421

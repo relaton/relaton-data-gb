@@ -1,0 +1,71 @@
+---
+id: GBT1507262008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 贵金属合金化学分析方法  铂、钯合金中铱量的测定  硫酸亚铁电流滴定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 贵金属合金化学分析方法  铂、钯合金中铱量的测定  硫酸亚铁电流滴定法
+  type: main
+- language: en
+  script: Latn
+  content: 'Test method of precious metal alloys '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test method of precious metal alloys '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=73FEAE4EF929A1877A7AD826086575C2
+docidentifier:
+- content: GB/T 15072.6-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.99
+    text: Other non-ferrous metals and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2008'
+      content: GB/T 15072.6-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H68
+    text: 贵金属及其合金
+  plannumber: GB/T 15072

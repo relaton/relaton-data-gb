@@ -1,0 +1,70 @@
+---
+id: GBT373082019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 油系针状焦
+  type: title-main
+- language: zh
+  script: Hans
+  content: 油系针状焦
+  type: main
+- language: en
+  script: Latn
+  content: Oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7CB1B95A47C7B8895BEA6DCE5F348CE8
+docidentifier:
+- content: GB/T 37308-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.050'
+    text: Superconductivity and conducting materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37308-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q52
+    text: 炭素材料
+  plannumber: GB/T 37308

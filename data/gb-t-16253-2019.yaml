@@ -1,0 +1,70 @@
+---
+id: GBT162532019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 承压钢铸件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 承压钢铸件
+  type: main
+- language: en
+  script: Latn
+  content: Steel castings for pressure purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel castings for pressure purposes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1C099DFA2816AD2DA1982E6CE880DE59
+docidentifier:
+- content: GB/T 16253-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 16253-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 16253

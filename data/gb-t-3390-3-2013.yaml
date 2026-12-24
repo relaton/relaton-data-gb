@@ -1,0 +1,60 @@
+---
+id: GBT339032013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手动套筒扳手  传动附件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手动套筒扳手  传动附件
+  type: main
+- language: en
+  script: Latn
+  content: 'Hand operated socket wrenches '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Hand operated socket wrenches '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=564BF2D86E7FF7ECF613F257E8ED1915
+docidentifier:
+- content: GB/T 3390.3-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2013'
+      content: GB/T 3390.3-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J47
+    text: 手工工具
+  plannumber: GB/T 3390

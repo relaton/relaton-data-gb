@@ -1,0 +1,59 @@
+---
+id: GBT108212008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业机械用V带和多楔带尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业机械用V带和多楔带尺寸
+  type: main
+- language: en
+  script: Latn
+  content: V
+  type: title-main
+- language: en
+  script: Latn
+  content: V
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=843CC640B9E0DD48CD97D917169F5C81
+docidentifier:
+- content: GB/T 10821-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 10821-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/T 10821

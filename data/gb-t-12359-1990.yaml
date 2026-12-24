@@ -1,0 +1,59 @@
+---
+id: GBT123591990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 梯形螺纹  极限尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 梯形螺纹  极限尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Limits of sizes for metric trapezoidal screw threads
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits of sizes for metric trapezoidal screw threads
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A9A0A8CE5C98C268C10CB4C7B375134E
+docidentifier:
+- content: GB/T 12359-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-06-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.040.30
+    text: Special screw threads
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12359-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 12359

@@ -1,0 +1,70 @@
+---
+id: GBT354102017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液相色谱-串联四极质谱仪性能的测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液相色谱-串联四极质谱仪性能的测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Method of performance testing for liquid chromatography
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of performance testing for liquid chromatography
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3CD3B9322AC502F2ED5524EEAE368B71
+docidentifier:
+- content: GB/T 35410-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 35410-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N54
+    text: 质谱仪、液谱仪、能谱仪及其联用装置
+  plannumber: GB/T 35410

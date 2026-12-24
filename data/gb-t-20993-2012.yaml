@@ -1,0 +1,72 @@
+---
+id: GBT209932012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压直流输电系统用直流滤波电容器及中性母线冲击电容器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压直流输电系统用直流滤波电容器及中性母线冲击电容器
+  type: main
+- language: en
+  script: Latn
+  content: DC filter capacitors and neutral bus surge capacitors for HVDC transmission
+    system
+  type: title-main
+- language: en
+  script: Latn
+  content: DC filter capacitors and neutral bus surge capacitors for HVDC transmission
+    system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=341484D7210C6F7E4D606528B82B6063
+docidentifier:
+- content: GB/T 20993-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 20993-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB/T 20993

@@ -1,0 +1,60 @@
+---
+id: GBT2900542002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  无线电通信:发射机、接收机、网络和运行
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  无线电通信:发射机、接收机、网络和运行
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0821CED5C85E846F24A2A59CE17BA4C7
+docidentifier:
+- content: GB/T 2900.54-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-02-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 54
+      origyr: '2002'
+      content: GB/T 2900.54-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M36
+    text: 无线电通信设备
+  plannumber: GB/T 2900

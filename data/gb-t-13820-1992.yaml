@@ -1,0 +1,59 @@
+---
+id: GBT138201992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镁合金铸件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镁合金铸件
+  type: main
+- language: en
+  script: Latn
+  content: Magnesium alloy castings
+  type: title-main
+- language: en
+  script: Latn
+  content: Magnesium alloy castings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=220D713DEA66B5F3FBF09FDA107E08DA
+docidentifier:
+- content: GB/T 13820-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.20
+    text: Magnesium and magnesium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13820-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 13820

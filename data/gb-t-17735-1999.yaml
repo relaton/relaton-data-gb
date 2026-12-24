@@ -1,0 +1,59 @@
+---
+id: GBT177351999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水路信息分类与代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水路信息分类与代码
+  type: main
+- language: en
+  script: Latn
+  content: Information classification and code for waterway
+  type: title-main
+- language: en
+  script: Latn
+  content: Information classification and code for waterway
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9DB9CBD9644AE7DDF9964D037FCE952
+docidentifier:
+- content: GB/T 17735-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-04-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17735-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R07
+    text: 电子计算机应用
+  plannumber: GB/T 17735

@@ -1,0 +1,60 @@
+---
+id: GBT179622016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轮胎气门嘴  第2部分：胶座气门嘴
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轮胎气门嘴  第2部分：胶座气门嘴
+  type: main
+- language: en
+  script: Latn
+  content: Tyre valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Tyre valves
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B074436C05FF6E90B2E82AB3444905A9
+docidentifier:
+- content: GB/T 1796.2-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.01
+    text: Tyres in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2016'
+      content: GB/T 1796.2-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB/T 1796

@@ -1,0 +1,70 @@
+---
+id: GBT386102020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用电动洗干一体机 性能测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用电动洗干一体机 性能测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Electric clothes washer
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric clothes washer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D2A4366048A6C58DF3FFF68AAE7E6356
+docidentifier:
+- content: GB/T 38610-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.060'
+    text: Laundry appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38610-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y62
+    text: 家用清洁、整容器具
+  plannumber: GB/T 38610

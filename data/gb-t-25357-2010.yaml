@@ -1,0 +1,59 @@
+---
+id: GBT253572010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油、石化及天然气工业流程用容积式回转压缩机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油、石化及天然气工业流程用容积式回转压缩机
+  type: main
+- language: en
+  script: Latn
+  content: Petroleum
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43129690920709FD2866E5B67B6B38ED
+docidentifier:
+- content: GB/T 25357-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25357-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J72
+    text: 压缩机、风机
+  plannumber: GB/T 25357

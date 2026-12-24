@@ -1,0 +1,57 @@
+---
+id: GBT2900171994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  电气继电器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  电气继电器
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5379B404D47200C6C6A91DB909EEF42F
+docidentifier:
+- content: GB/T 2900.17-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 17
+      origyr: '1994'
+      content: GB/T 2900.17-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2900

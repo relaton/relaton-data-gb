@@ -1,0 +1,60 @@
+---
+id: GBT3131988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 六角头螺杆带孔螺栓  细牙  A和B级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 六角头螺杆带孔螺栓  细牙  A和B级
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon bolts with split pin hole on shank
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon bolts with split pin hole on shank
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D0BD59DD48EF42DED42442275A19C823
+docidentifier:
+- content: GB/T 31.3-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1988'
+      content: GB/T 31.3-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 31

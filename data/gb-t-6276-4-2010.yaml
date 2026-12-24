@@ -1,0 +1,71 @@
+---
+id: GBT627642010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用碳酸氢铵的测定方法  第4部分：硫酸盐含量  目视比浊法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用碳酸氢铵的测定方法  第4部分：硫酸盐含量  目视比浊法
+  type: main
+- language: en
+  script: Latn
+  content: 'Determination of ammonium hydrogen carbonate for industrial use '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Determination of ammonium hydrogen carbonate for industrial use '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=52B9491FCE1B6BB27B06BC2D0DCCD6F3
+docidentifier:
+- content: GB/T 6276.4-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2010'
+      content: GB/T 6276.4-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB/T 6276

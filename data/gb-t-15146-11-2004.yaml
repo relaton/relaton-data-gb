@@ -1,0 +1,71 @@
+---
+id: GBT15146112004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 反应堆外易裂变材料的核临界安全  基于限制和控制慢化剂的核临界安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 反应堆外易裂变材料的核临界安全  基于限制和控制慢化剂的核临界安全
+  type: main
+- language: en
+  script: Latn
+  content: Nuclear criticality safety for fissile materials outside reactor
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear criticality safety for fissile materials outside reactor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=140A989FF112585807ED18E49763B3DF
+docidentifier:
+- content: GB/T 15146.11-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '2004'
+      content: GB/T 15146.11-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 15146

@@ -1,0 +1,68 @@
+---
+id: GB1828232009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌　化学指示物　第3部分：用于BD类蒸汽渗透测试的二类指示物系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌　化学指示物　第3部分：用于BD类蒸汽渗透测试的二类指示物系统
+  type: main
+- language: en
+  script: Latn
+  content: 'Sterilization of health care products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Sterilization of health care products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F117BFF72A314B2627FF1CAB4389FEA2
+docidentifier:
+- content: GB 18282.3-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2009'
+      content: GB 18282.3-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C47
+    text: 公共医疗设备
+  plannumber: GB 18282

@@ -1,0 +1,59 @@
+---
+id: GBT182002000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 职业性放射性疾病报告格式与内容
+  type: title-main
+- language: zh
+  script: Hans
+  content: 职业性放射性疾病报告格式与内容
+  type: main
+- language: en
+  script: Latn
+  content: Report form and contents for radiation induced occupational diseases
+  type: title-main
+- language: en
+  script: Latn
+  content: Report form and contents for radiation induced occupational diseases
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F50EF7C8E80D5A35B510C3A713A41F44
+docidentifier:
+- content: GB/T 18200-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-09-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.020'
+    text: Medical sciences and health care facilities in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18200-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C60
+    text: 职业病诊断标准
+  plannumber: GB/T 18200

@@ -1,0 +1,71 @@
+---
+id: GB465202025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑用绝热材料及制品燃烧性能安全技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑用绝热材料及制品燃烧性能安全技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Burning behavior safety technical specification of thermal insulation materials
+    and products for building
+  type: title-main
+- language: en
+  script: Latn
+  content: Burning behavior safety technical specification of thermal insulation materials
+    and products for building
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54C5C627A28805F687FC767379A5E99A
+docidentifier:
+- content: GB 46520-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.60
+    text: Thermal and sound insulating materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB 46520-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q 25
+  plannumber: GB 46520

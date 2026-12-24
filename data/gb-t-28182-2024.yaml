@@ -1,0 +1,72 @@
+---
+id: GBT281822024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压52 kV及以下带串联间隙避雷器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压52 kV及以下带串联间隙避雷器
+  type: main
+- language: en
+  script: Latn
+  content: Surge arresters containing series gapped structures with rated voltage
+    52 kV and less
+  type: title-main
+- language: en
+  script: Latn
+  content: Surge arresters containing series gapped structures with rated voltage
+    52 kV and less
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=52CA8EC203C8DFF4B05A77A41E60B22F
+docidentifier:
+- content: GB/T 28182-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.99
+    text: Other standards related to insulation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 28182-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K49
+    text: 避雷器
+  plannumber: GB/T 28182

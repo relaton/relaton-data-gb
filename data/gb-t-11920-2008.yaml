@@ -1,0 +1,72 @@
+---
+id: GBT119202008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电站电气部分集中控制设备及系统通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电站电气部分集中控制设备及系统通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification of central control equipment and system for electrical
+    parts in power stations and substations
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification of central control equipment and system for electrical
+    parts in power stations and substations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3629C321EFC0EAE8EBB7ABCD4A39A724
+docidentifier:
+- content: GB/T 11920-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 11920-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K51
+    text: 电站设备自动化装置
+  plannumber: GB/T 11920

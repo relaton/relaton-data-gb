@@ -1,0 +1,70 @@
+---
+id: GBT337332017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 厨卫五金产品术语与分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 厨卫五金产品术语与分类
+  type: main
+- language: en
+  script: Latn
+  content: Terminology and classification for the kitchen and sanitary ware fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology and classification for the kitchen and sanitary ware fittings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5AF72D882FBB9B023E799CFD2FA33E78
+docidentifier:
+- content: GB/T 33733-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.97
+    text: Domestic and commercial equipment. Entertainment. Sports (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33733-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y70
+    text: 五金制品综合
+  plannumber: GB/T 33733

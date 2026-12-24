@@ -1,0 +1,70 @@
+---
+id: GBT113622021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 同步带传动 节距型号MXL，XXL，XL，L，H，XH和XXH梯形齿同步带额定功率和传动中心距计算
+  type: title-main
+- language: zh
+  script: Hans
+  content: 同步带传动 节距型号MXL，XXL，XL，L，H，XH和XXH梯形齿同步带额定功率和传动中心距计算
+  type: main
+- language: en
+  script: Latn
+  content: Synchronous belt drives
+  type: title-main
+- language: en
+  script: Latn
+  content: Synchronous belt drives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8C80515010617F720EF3C4B2FDCA251A
+docidentifier:
+- content: GB/T 11362-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 11362-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 11362

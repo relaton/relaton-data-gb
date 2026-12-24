@@ -1,0 +1,59 @@
+---
+id: GBT253562010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机场道面除冰防冰液
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机场道面除冰防冰液
+  type: main
+- language: en
+  script: Latn
+  content: 'Airport pavement deicing '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Airport pavement deicing '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E6B0F976685AB76C41977FC5C5B804F0
+docidentifier:
+- content: GB/T 25356-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.40
+    text: Surface active agents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25356-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G73
+    text: 表面活性剂
+  plannumber: GB/T 25356

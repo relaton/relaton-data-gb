@@ -1,0 +1,59 @@
+---
+id: GBT303802013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 多香果
+  type: title-main
+- language: zh
+  script: Hans
+  content: 多香果
+  type: main
+- language: en
+  script: Latn
+  content: Pimento
+  type: title-main
+- language: en
+  script: Latn
+  content: Pimento
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=13D5B9324BDF5DE059EF77C1A159BADA
+docidentifier:
+- content: GB/T 30380-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30380-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X44
+    text: 食用香料
+  plannumber: GB/T 30380

@@ -1,0 +1,59 @@
+---
+id: GBT200872006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土壤耕作机械  旋转式中耕机刀片  安装尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土壤耕作机械  旋转式中耕机刀片  安装尺寸
+  type: main
+- language: en
+  script: Latn
+  content: 'Equipment for working the soil '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Equipment for working the soil '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=61F31150441D76A5FCA96DCE4F040EB1
+docidentifier:
+- content: GB/T 20087-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.20
+    text: Soil-working equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20087-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 20087

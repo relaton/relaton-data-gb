@@ -1,0 +1,59 @@
+---
+id: GBT69991986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 环境试验用相对湿度查算表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 环境试验用相对湿度查算表
+  type: main
+- language: en
+  script: Latn
+  content: Relative humidity tables for environmental test
+  type: title-main
+- language: en
+  script: Latn
+  content: Relative humidity tables for environmental test
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=94E1443E07FC88D81C3B07F7EE795945
+docidentifier:
+- content: GB/T 6999-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-11-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6999-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 6999

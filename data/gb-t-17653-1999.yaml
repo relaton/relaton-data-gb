@@ -1,0 +1,59 @@
+---
+id: GBT176531999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车  柴油机旋装式燃油滤清器  安装和连接尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车  柴油机旋装式燃油滤清器  安装和连接尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8C855D5A523BAE803B350AB37D956B95
+docidentifier:
+- content: GB/T 17653-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-01-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17653-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T13
+    text: 进排气与燃油供给系统
+  plannumber: GB/T 17653

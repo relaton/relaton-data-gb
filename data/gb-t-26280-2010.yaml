@@ -1,0 +1,59 @@
+---
+id: GBT262802010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 凿岩用硬质合金整体钎
+  type: title-main
+- language: zh
+  script: Hans
+  content: 凿岩用硬质合金整体钎
+  type: main
+- language: en
+  script: Latn
+  content: Integral drill steels for rock drilling
+  type: title-main
+- language: en
+  script: Latn
+  content: Integral drill steels for rock drilling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A2EF1E9A5D112A6C1633F37681A574C
+docidentifier:
+- content: GB/T 26280-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26280-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 26280

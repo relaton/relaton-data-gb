@@ -1,0 +1,60 @@
+---
+id: GB1576612000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路机动车辆灯丝灯泡  尺寸、光电性能要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路机动车辆灯丝灯泡  尺寸、光电性能要求
+  type: main
+- language: en
+  script: Latn
+  content: Filament lamps for road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Filament lamps for road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=617682D43429866E08A3A9924A7E484A
+docidentifier:
+- content: GB 15766.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.20
+    text: Incandescent lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB 15766.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K71
+    text: 电光源产品
+  plannumber: GB 15766

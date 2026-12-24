@@ -1,0 +1,59 @@
+---
+id: GBT115981999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 提供数据传输业务的公用网之间的分组交换信令系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 提供数据传输业务的公用网之间的分组交换信令系统
+  type: main
+- language: en
+  script: Latn
+  content: Packet
+  type: title-main
+- language: en
+  script: Latn
+  content: Packet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=42E7EF80F102173997964DF0DB6840CF
+docidentifier:
+- content: GB/T 11598-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.01
+    text: Telecommunication systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 11598-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 11598

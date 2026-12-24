@@ -1,0 +1,71 @@
+---
+id: GBT1325542009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用己内酰胺试验方法  第4部分：挥发性碱含量的测定  蒸馏后滴定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用己内酰胺试验方法  第4部分：挥发性碱含量的测定  蒸馏后滴定法
+  type: main
+- language: en
+  script: Latn
+  content: 'Test methods of caprolactam for industrial use '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test methods of caprolactam for industrial use '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=88A62A5156C55729A0FB9A649681AF80
+docidentifier:
+- content: GB/T 13255.4-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.080'
+    text: Organic chemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2009'
+      content: GB/T 13255.4-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G15
+    text: 有机化工原料综合
+  plannumber: GB/T 13255

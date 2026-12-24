@@ -1,0 +1,59 @@
+---
+id: GBT74861987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  氰化物的测定  第一部分:总氰化物的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  氰化物的测定  第一部分:总氰化物的测定
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=36CD6E47354924E3B6C4EFCC0F7404ED
+docidentifier:
+- content: GB/T 7486-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7486-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z16
+    text: 水环境有毒害物质分析方法
+  plannumber: GB/T 7486

@@ -1,0 +1,60 @@
+---
+id: GBT600251986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械术语  络筒机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械术语  络筒机
+  type: main
+- language: en
+  script: Latn
+  content: Textile machinery terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=651FF8AD8F8835F5098791802CC76AE5
+docidentifier:
+- content: GB/T 6002.5-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-04-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '59.120'
+    text: Textile machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1986'
+      content: GB/T 6002.5-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 6002

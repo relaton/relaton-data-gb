@@ -1,0 +1,71 @@
+---
+id: GBT469837032025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光伏组件用材料测试程序 第7-3部分：加速压力测试 光伏组件外表面的磨损测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光伏组件用材料测试程序 第7-3部分：加速压力测试 光伏组件外表面的磨损测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement procedures for materials used in photovoltaic modules
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement procedures for materials used in photovoltaic modules
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4D1507019B73418F13340A0A67D582C2
+docidentifier:
+- content: GB/T 46983.703-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 703
+      origyr: '2025'
+      content: GB/T 46983.703-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K83
+    text: 物理电源
+  plannumber: GB/T 46983

@@ -1,0 +1,59 @@
+---
+id: GBT1011986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 开槽半沉头木螺钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 开槽半沉头木螺钉
+  type: main
+- language: en
+  script: Latn
+  content: Slotted raised countersunk head wood screws
+  type: title-main
+- language: en
+  script: Latn
+  content: Slotted raised countersunk head wood screws
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F9C350872FF8D18FFAC320A2663866CD
+docidentifier:
+- content: GB/T 101-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 101-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 101

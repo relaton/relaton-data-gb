@@ -1,0 +1,71 @@
+---
+id: GBT3102102026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 量和单位 第10部分：原子物理学和核物理学
+  type: title-main
+- language: zh
+  script: Hans
+  content: 量和单位 第10部分：原子物理学和核物理学
+  type: main
+- language: en
+  script: Latn
+  content: Quantities and units
+  type: title-main
+- language: en
+  script: Latn
+  content: Quantities and units
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=678A122D7C473D3A771A7C38B9849DBB
+docidentifier:
+- content: GB/T 3102.10-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.060'
+    text: Quantities and units
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2026'
+      content: GB/T 3102.10-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A51
+    text: 量和单位
+  plannumber: GB/T 3102

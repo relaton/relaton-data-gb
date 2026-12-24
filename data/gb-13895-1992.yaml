@@ -1,0 +1,59 @@
+---
+id: GB138951992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 重负荷车辆齿轮油(GL-5)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 重负荷车辆齿轮油(GL-5)
+  type: main
+- language: en
+  script: Latn
+  content: Heavy duty gear oil for automobile
+  type: title-main
+- language: en
+  script: Latn
+  content: Heavy duty gear oil for automobile
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=669DCF51CA3D8B8CFA34B1F62950EA3A
+docidentifier:
+- content: GB 13895-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13895-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E34
+    text: 润滑油
+  plannumber: GB 13895

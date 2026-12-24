@@ -1,0 +1,71 @@
+---
+id: GBT3883412020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机器人 服务机器人性能规范及其试验方法 第1部分：轮式机器人运动
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机器人 服务机器人性能规范及其试验方法 第1部分：轮式机器人运动
+  type: main
+- language: en
+  script: Latn
+  content: Robotics
+  type: title-main
+- language: en
+  script: Latn
+  content: Robotics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82E64573734AFDF53E6D73C93D92776E
+docidentifier:
+- content: GB/T 38834.1-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2020'
+      content: GB/T 38834.1-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J28
+    text: 自动化物流装置
+  plannumber: GB/T 38834

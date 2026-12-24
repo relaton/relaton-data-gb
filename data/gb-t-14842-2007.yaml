@@ -1,0 +1,70 @@
+---
+id: GBT148422007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铌及铌合金棒材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铌及铌合金棒材
+  type: main
+- language: en
+  script: Latn
+  content: Niobium and niobium alloys rods and bars
+  type: title-main
+- language: en
+  script: Latn
+  content: Niobium and niobium alloys rods and bars
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0F936BF50461A2FDFB2CAA3278B5518C
+docidentifier:
+- content: GB/T 14842-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.99
+    text: Other products of non-ferrous metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 14842-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H63
+    text: 稀有高熔点金属及其合金
+  plannumber: GB/T 14842

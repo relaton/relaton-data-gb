@@ -1,0 +1,60 @@
+---
+id: GBT10395222010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农林机械  安全  第22部分：前装载装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农林机械  安全  第22部分：前装载装置
+  type: main
+- language: en
+  script: Latn
+  content: 'Agricultural and forestry machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Agricultural and forestry machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CAEE33B9D0F3C8E4AB4287A21661771B
+docidentifier:
+- content: GB/T 10395.22-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 22
+      origyr: '2010'
+      content: GB/T 10395.22-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 10395

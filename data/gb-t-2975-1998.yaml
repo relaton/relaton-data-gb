@@ -1,0 +1,59 @@
+---
+id: GBT29751998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢及钢产品  力学性能试验取样位置及试样制备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢及钢产品  力学性能试验取样位置及试样制备
+  type: main
+- language: en
+  script: Latn
+  content: Steel and steel products
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel and steel products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6DB127F840A1D681FADF0969C4D40937
+docidentifier:
+- content: GB/T 2975-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 2975-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H20
+    text: 金属理化性能试验方法综合
+  plannumber: GB/T 2975

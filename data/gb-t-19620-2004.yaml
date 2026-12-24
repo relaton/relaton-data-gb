@@ -1,0 +1,72 @@
+---
+id: GBT196202004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城市轨道交通电力牵引供电工程  劳动定员定额
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城市轨道交通电力牵引供电工程  劳动定员定额
+  type: main
+- language: en
+  script: Latn
+  content: Labor force quota for locomotive power supply engineering in city transit
+    system
+  type: title-main
+- language: en
+  script: Latn
+  content: Labor force quota for locomotive power supply engineering in city transit
+    system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C8B56D875F72F4DA99915904A443F231
+docidentifier:
+- content: GB/T 19620-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 19620-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S02
+    text: 经济管理
+  plannumber: GB/T 19620

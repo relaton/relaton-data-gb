@@ -1,0 +1,60 @@
+---
+id: GBT1513011994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理  数据交换用90 mm改进调频制记录的位密度为15916 磁通翻转/弧度、每面80条磁道的软磁盘  第一部分:尺寸、物理性能和磁性能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理  数据交换用90 mm改进调频制记录的位密度为15916 磁通翻转/弧度、每面80条磁道的软磁盘  第一部分:尺寸、物理性能和磁性能
+  type: main
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=23B2E86CAFCE25F199A8199FAC2ADF3B
+docidentifier:
+- content: GB/T 15130.1-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.220.20
+    text: Magnetic storage devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1994'
+      content: GB/T 15130.1-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 15130

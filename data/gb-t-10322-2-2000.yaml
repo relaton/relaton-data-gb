@@ -1,0 +1,60 @@
+---
+id: GBT1032222000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁矿石  评定品质波动的实验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁矿石  评定品质波动的实验方法
+  type: main
+- language: en
+  script: Latn
+  content: Iron ores
+  type: title-main
+- language: en
+  script: Latn
+  content: Iron ores
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14EA6255F2147BA1F30EC4CE88326D58
+docidentifier:
+- content: GB/T 10322.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.060.10
+    text: Iron ores
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 10322.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D31
+    text: 铁矿
+  plannumber: GB/T 10322

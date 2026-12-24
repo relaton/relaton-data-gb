@@ -1,0 +1,71 @@
+---
+id: GBT1330422008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢分类  第2部分：按主要质量等级和主要性能或使用特性的分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢分类  第2部分：按主要质量等级和主要性能或使用特性的分类
+  type: main
+- language: en
+  script: Latn
+  content: 'Steels classification '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Steels classification '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDA5E5BD8333CBA17677BD6426E901A2
+docidentifier:
+- content: GB/T 13304.2-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.01
+    text: Iron and steel products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2008'
+      content: GB/T 13304.2-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H40
+    text: 钢铁产品综合
+  plannumber: GB/T 13304

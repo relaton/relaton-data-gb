@@ -1,0 +1,58 @@
+---
+id: GBT69682011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 膜式燃气表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 膜式燃气表
+  type: main
+- language: en
+  script: Latn
+  content: Diaphragm gas meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Diaphragm gas meters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D2C6ECA4DA304386D83224BC4424A5F
+docidentifier:
+- content: GB/T 6968-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.40;75.180.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 6968-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N12
+    text: 流量与物位仪表
+  plannumber: GB/T 6968

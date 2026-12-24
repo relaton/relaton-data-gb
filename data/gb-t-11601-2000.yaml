@@ -1,0 +1,61 @@
+---
+id: GBT116012000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集装箱进出港站检查交接要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集装箱进出港站检查交接要求
+  type: main
+- language: en
+  script: Latn
+  content: The rule for inspection and exchange of container of port or station for
+    in or out
+  type: title-main
+- language: en
+  script: Latn
+  content: The rule for inspection and exchange of container of port or station for
+    in or out
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F191A45E35C60BF22C90A57D6C6243C
+docidentifier:
+- content: GB/T 11601-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-05-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 11601-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R15
+    text: 仓库、堆场作业及管理
+  plannumber: GB/T 11601

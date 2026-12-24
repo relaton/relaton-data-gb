@@ -1,0 +1,60 @@
+---
+id: GB1482111993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑物的电气装置  电击防护
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑物的电气装置  电击防护
+  type: main
+- language: en
+  script: Latn
+  content: Electrical installations of buildings Protection against electric shock
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations of buildings Protection against electric shock
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C6B59C368539F687341B749F1A101E5
+docidentifier:
+- content: GB 14821.1-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.120.40
+    text: Lightning protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1993'
+      content: GB 14821.1-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 14821

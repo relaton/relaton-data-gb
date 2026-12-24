@@ -1,0 +1,60 @@
+---
+id: GBT1918332003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备机械结构  户外机壳  第2-1部分:机柜尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备机械结构  户外机壳  第2-1部分:机柜尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical structuresfor electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical structuresfor electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CDD9099FF7573BAF27BA46E13D5AA80C
+docidentifier:
+- content: GB/T 19183.3-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2003'
+      content: GB/T 19183.3-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K05
+    text: 电工产品机械结构
+  plannumber: GB/T 19183

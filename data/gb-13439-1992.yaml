@@ -1,0 +1,59 @@
+---
+id: GB134391992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液氯瓶阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液氯瓶阀
+  type: main
+- language: en
+  script: Latn
+  content: Valves for liquid chlorine cylinders
+  type: title-main
+- language: en
+  script: Latn
+  content: Valves for liquid chlorine cylinders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3AE11B2DE7B65E5AFABAA65C94163CE0
+docidentifier:
+- content: GB 13439-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-04-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13439-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J76
+    text: 气体分离与液化设备
+  plannumber: GB 13439

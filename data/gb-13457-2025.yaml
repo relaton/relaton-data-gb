@@ -1,0 +1,72 @@
+---
+id: GB134572025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 屠宰及肉类加工工业水污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 屠宰及肉类加工工业水污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Discharge standard of water pollutants for slaughter and meat  processing
+    industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Discharge standard of water pollutants for slaughter and meat  processing
+    industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F9F49A5B23C556B3CD1B5530F94CBED
+docidentifier:
+- content: GB 13457-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB 13457-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 13457

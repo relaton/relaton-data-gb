@@ -1,0 +1,60 @@
+---
+id: GBT2433822011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通  电磁兼容  第2部分：整个轨道系统对外界的发射
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通  电磁兼容  第2部分：整个轨道系统对外界的发射
+  type: main
+- language: en
+  script: Latn
+  content: 'Railway applications '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Railway applications '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D8445C0F26C7516D94D415C6B3380055
+docidentifier:
+- content: GB/T 24338.2-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2011'
+      content: GB/T 24338.2-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S35
+    text: 牵引电气设备
+  plannumber: GB/T 24338

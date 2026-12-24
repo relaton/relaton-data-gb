@@ -1,0 +1,59 @@
+---
+id: GBT98851988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品用及医用橡胶制品术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品用及医用橡胶制品术语
+  type: main
+- language: en
+  script: Latn
+  content: Terms of rubber products for foodstuff and medicine
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms of rubber products for foodstuff and medicine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC42D1C5702E4F713A6CCBBBEBB02103
+docidentifier:
+- content: GB/T 9885-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-09-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.140'
+    text: Rubber and plastics products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9885-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G40
+    text: 橡胶制品综合
+  plannumber: GB/T 9885

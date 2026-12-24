@@ -1,0 +1,70 @@
+---
+id: GBT232892009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 术语工作  文后参考文献及源标识符
+  type: title-main
+- language: zh
+  script: Hans
+  content: 术语工作  文后参考文献及源标识符
+  type: main
+- language: en
+  script: Latn
+  content: Bibliographic references and source identifiers for terminology work
+  type: title-main
+- language: en
+  script: Latn
+  content: Bibliographic references and source identifiers for terminology work
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=262BE8873D1E506BDF9B727F5FF3199E
+docidentifier:
+- content: GB/T 23289-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.020'
+    text: Terminology (principles and coordination)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23289-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 23289

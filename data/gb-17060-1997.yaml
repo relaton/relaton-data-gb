@@ -1,0 +1,59 @@
+---
+id: GB170601997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: X射线行李包检查系统的放射卫生防护标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: X射线行李包检查系统的放射卫生防护标准
+  type: main
+- language: en
+  script: Latn
+  content: Radiological protection standards for X
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiological protection standards for X
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9F4978CD8B3840F472A8850AB908423
+docidentifier:
+- content: GB 17060-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 17060-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C57
+    text: 放射卫生防护
+  plannumber: GB 17060

@@ -1,0 +1,61 @@
+---
+id: GBT73492002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压架空送电线、变电站无线电干扰测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压架空送电线、变电站无线电干扰测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measur ement of radio interference from high voltage overhead
+    power transmission line and substation
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measur ement of radio interference from high voltage overhead
+    power transmission line and substation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01CEB8485910E0E3775DDB21BF8D75F2
+docidentifier:
+- content: GB/T 7349-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-01-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 7349-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 7349

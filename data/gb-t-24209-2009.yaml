@@ -1,0 +1,70 @@
+---
+id: GBT242092009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 洗油粘度的测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 洗油粘度的测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of the viscosity of washing oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of the viscosity of washing oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9538B2C2C04D0EC238BE979FC2D3A6E9
+docidentifier:
+- content: GB/T 24209-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.99
+    text: Other organic chemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24209-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G18
+    text: 煤焦油加工产品
+  plannumber: GB/T 24209

@@ -1,0 +1,59 @@
+---
+id: GBT385102020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 涂覆式刺扎自密封轮胎自密封性能评价
+  type: title-main
+- language: zh
+  script: Hans
+  content: 涂覆式刺扎自密封轮胎自密封性能评价
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation of self
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation of self
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=911A9104E6EC7F2A245FFDDB041D7815
+docidentifier:
+- content: GB/T 38510-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38510-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB/T 38510

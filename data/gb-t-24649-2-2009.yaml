@@ -1,0 +1,71 @@
+---
+id: GBT2464922009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 拖拉机挂车气制动系统分配阀  技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 拖拉机挂车气制动系统分配阀  技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Distributor of pneumatic braking system of tractor
+  type: title-main
+- language: en
+  script: Latn
+  content: Distributor of pneumatic braking system of tractor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=11C45BAF0A063112579C2411647D7E34
+docidentifier:
+- content: GB/T 24649.2-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2009'
+      content: GB/T 24649.2-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T66
+    text: 制动系统
+  plannumber: GB/T 24649

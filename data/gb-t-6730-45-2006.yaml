@@ -1,0 +1,71 @@
+---
+id: GBT6730452006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁矿石 砷含量的测定 砷化氢分离-砷钼蓝分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁矿石 砷含量的测定 砷化氢分离-砷钼蓝分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: 'Iron ores '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Iron ores '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B2314B50A86837EE9023A687D356C40B
+docidentifier:
+- content: GB/T 6730.45-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.060.10
+    text: Iron ores
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 45
+      origyr: '2006'
+      content: GB/T 6730.45-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D31
+    text: 铁矿
+  plannumber: GB/T 6730

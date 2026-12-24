@@ -1,0 +1,71 @@
+---
+id: GB1081012005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 眼镜镜片 第一部分:单光和多焦点镜片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 眼镜镜片 第一部分:单光和多焦点镜片
+  type: main
+- language: en
+  script: Latn
+  content: Uncut finished Spectacle lenses Part1
+  type: title-main
+- language: en
+  script: Latn
+  content: Uncut finished Spectacle lenses Part1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BAD5218DB585E41F9B748802D3446945
+docidentifier:
+- content: GB 10810.1-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-11-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2005'
+      content: GB 10810.1-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y89
+    text: 其他日用品
+  plannumber: GB 10810

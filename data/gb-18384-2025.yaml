@@ -1,0 +1,70 @@
+---
+id: GB183842025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Electric vehicles safety requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric vehicles safety requirements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=36F2726143479B33E76BACB6BD2AF4B0
+docidentifier:
+- content: GB 18384-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB 18384-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T47
+    text: 新能源汽车及其他类型汽车
+  plannumber: GB 18384

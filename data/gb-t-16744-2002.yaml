@@ -1,0 +1,59 @@
+---
+id: GBT167442002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热喷涂  自熔合金喷涂与重熔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热喷涂  自熔合金喷涂与重熔
+  type: main
+- language: en
+  script: Latn
+  content: Thermal spraying
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal spraying
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=584A3847795C7691FBED35D176DC2200
+docidentifier:
+- content: GB/T 16744-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-04-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.20
+    text: Surface treatment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 16744-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A29
+    text: 材料防护
+  plannumber: GB/T 16744

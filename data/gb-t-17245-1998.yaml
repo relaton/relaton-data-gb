@@ -1,0 +1,59 @@
+---
+id: GBT172451998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 成年人人体质心
+  type: title-main
+- language: zh
+  script: Hans
+  content: 成年人人体质心
+  type: main
+- language: en
+  script: Latn
+  content: Mass center of the adult human body
+  type: title-main
+- language: en
+  script: Latn
+  content: Mass center of the adult human body
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EB4DFC5BDC99B7CE00E12DFAB5E63D76
+docidentifier:
+- content: GB/T 17245-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17245-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 17245

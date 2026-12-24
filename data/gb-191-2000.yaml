@@ -1,0 +1,59 @@
+---
+id: GB1912000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装储运图示标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装储运图示标志
+  type: main
+- language: en
+  script: Latn
+  content: Packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=963085C0A6CA0806B74B131B1EF1FCEE
+docidentifier:
+- content: GB 191-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 191-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB 191

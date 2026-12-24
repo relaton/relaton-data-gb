@@ -1,0 +1,60 @@
+---
+id: GBT1796952000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  OSI登记机构的操作规程  第5部分:VT控制客体定义的登记表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  OSI登记机构的操作规程  第5部分:VT控制客体定义的登记表
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DD80DA7712409C215783FFC6592E9660
+docidentifier:
+- content: GB/T 17969.5-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2000'
+      content: GB/T 17969.5-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 17969

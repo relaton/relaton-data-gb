@@ -1,0 +1,72 @@
+---
+id: GBT127862021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动化内燃机电站通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动化内燃机电站通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General technical conditions for automatic internal combustion engine power
+    stations
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical conditions for automatic internal combustion engine power
+    stations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7E1A952EB824AB4980ADBF7FB59D8334
+docidentifier:
+- content: GB/T 12786-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.40
+    text: Generating sets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 12786-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K52
+    text: 发电机组
+  plannumber: GB/T 12786

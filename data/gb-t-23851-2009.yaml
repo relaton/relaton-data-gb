@@ -1,0 +1,70 @@
+---
+id: GBT238512009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路除冰融雪剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路除冰融雪剂
+  type: main
+- language: en
+  script: Latn
+  content: Salt of ice and snow melting for road
+  type: title-main
+- language: en
+  script: Latn
+  content: Salt of ice and snow melting for road
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A86204009EC618123855F7E2893E51FD
+docidentifier:
+- content: GB/T 23851-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.99
+    text: Other inorganic chemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23851-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G14
+    text: 其他无机化工原料
+  plannumber: GB/T 23851

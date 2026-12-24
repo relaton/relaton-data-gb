@@ -1,0 +1,59 @@
+---
+id: GBT182552000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焦化粘油类产品馏程的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焦化粘油类产品馏程的测定
+  type: main
+- language: en
+  script: Latn
+  content: Coking viscous oil products
+  type: title-main
+- language: en
+  script: Latn
+  content: Coking viscous oil products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=40D1D18CD54D623C6ABE48269C17D313
+docidentifier:
+- content: GB/T 18255-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-11-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.080.01
+    text: Ferrous metals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18255-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G15
+    text: 有机化工原料综合
+  plannumber: GB/T 18255

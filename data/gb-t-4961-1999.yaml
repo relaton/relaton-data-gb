@@ -1,0 +1,59 @@
+---
+id: GBT49611999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 广播报时信号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 广播报时信号
+  type: main
+- language: en
+  script: Latn
+  content: Time signal in radio broadcasting
+  type: title-main
+- language: en
+  script: Latn
+  content: Time signal in radio broadcasting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B567D1A58F5E19BA40D8EA622B51038
+docidentifier:
+- content: GB/T 4961-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 4961-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M70
+    text: 广播、电视设备综合
+  plannumber: GB/T 4961

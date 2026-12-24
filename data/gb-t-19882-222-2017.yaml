@@ -1,0 +1,71 @@
+---
+id: GBT198822222017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动抄表系统 第222部分：无线通信抄表系统 物理层规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动抄表系统 第222部分：无线通信抄表系统 物理层规范
+  type: main
+- language: en
+  script: Latn
+  content: Automatic meter reading system
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic meter reading system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D3526D0203B45C55C54661E2CD7CB09
+docidentifier:
+- content: GB/T 19882.222-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 222
+      origyr: '2017'
+      content: GB/T 19882.222-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 19882

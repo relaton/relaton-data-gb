@@ -1,0 +1,59 @@
+---
+id: GBT188322002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 箱式、立柱式托盘
+  type: title-main
+- language: zh
+  script: Hans
+  content: 箱式、立柱式托盘
+  type: main
+- language: en
+  script: Latn
+  content: Box pallet and post pallet
+  type: title-main
+- language: en
+  script: Latn
+  content: Box pallet and post pallet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=42A22E0759F4A212BEC4FFE2E3D20E73
+docidentifier:
+- content: GB/T 18832-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 55.180.20
+    text: General purpose pallets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18832-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A85
+    text: 集装箱、托盘、货架
+  plannumber: GB/T 18832

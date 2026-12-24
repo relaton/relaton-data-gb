@@ -1,0 +1,70 @@
+---
+id: GBT314642022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电网运行准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电网运行准则
+  type: main
+- language: en
+  script: Latn
+  content: The grid operation code
+  type: title-main
+- language: en
+  script: Latn
+  content: The grid operation code
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E138E6A6D540124290DBBA47FFA1E14
+docidentifier:
+- content: GB/T 31464-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 31464-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F20
+    text: 电力综合
+  plannumber: GB/T 31464

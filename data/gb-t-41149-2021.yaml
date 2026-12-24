@@ -1,0 +1,72 @@
+---
+id: GBT411492021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基础地理信息数据质量要求与评定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基础地理信息数据质量要求与评定
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for quality requirements and evaluation of fundamental geographic
+    information data
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for quality requirements and evaluation of fundamental geographic
+    information data
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5D6AD91EF9C1EDEBE25D1A7F8502F579
+docidentifier:
+- content: GB/T 41149-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 41149-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A75
+    text: 测绘综合
+  plannumber: GB/T 41149

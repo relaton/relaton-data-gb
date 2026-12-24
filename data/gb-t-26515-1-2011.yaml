@@ -1,0 +1,71 @@
+---
+id: GBT2651512011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 精油  气相色谱图像通用指南  第1部分：标准中气相色谱图像的建立
+  type: title-main
+- language: zh
+  script: Hans
+  content: 精油  气相色谱图像通用指南  第1部分：标准中气相色谱图像的建立
+  type: main
+- language: en
+  script: Latn
+  content: 'Essential oils '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Essential oils '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=49F7DF78B4475FCFA4EA7EFE1E25AA8A
+docidentifier:
+- content: GB/T 26515.1-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2011'
+      content: GB/T 26515.1-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y41
+    text: 香精、香料
+  plannumber: GB/T 26515

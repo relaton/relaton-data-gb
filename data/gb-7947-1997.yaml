@@ -1,0 +1,59 @@
+---
+id: GB79471997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 导体的颜色或数字标识
+  type: title-main
+- language: zh
+  script: Hans
+  content: 导体的颜色或数字标识
+  type: main
+- language: en
+  script: Latn
+  content: Identification of conductors by colous or numerals
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification of conductors by colous or numerals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4459EDB6FC688F6FD3210EEF4E71877A
+docidentifier:
+- content: GB 7947-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 7947-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 7947

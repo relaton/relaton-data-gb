@@ -1,0 +1,60 @@
+---
+id: GBT2495522010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶和海上技术  艏向发送设备（THDs） 第2部分：地磁原理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶和海上技术  艏向发送设备（THDs） 第2部分：地磁原理
+  type: main
+- language: en
+  script: Latn
+  content: 'Ship and marine technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ship and marine technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4EF0703D7CB39D647A2C0CBA31B5F6CA
+docidentifier:
+- content: GB/T 24955.2-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-08-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2010'
+      content: GB/T 24955.2-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U65
+    text: 导航设备
+  plannumber: GB/T 24955

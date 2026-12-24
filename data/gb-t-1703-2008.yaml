@@ -1,0 +1,59 @@
+---
+id: GBT17032008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 力车内胎
+  type: title-main
+- language: zh
+  script: Hans
+  content: 力车内胎
+  type: main
+- language: en
+  script: Latn
+  content: Cycle inner tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: Cycle inner tubes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4753947FF7C195CE4149A9F011A2B281
+docidentifier:
+- content: GB/T 1703-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 1703-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB/T 1703

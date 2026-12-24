@@ -1,0 +1,59 @@
+---
+id: GBT104681989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水果和蔬菜产品pH值的测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水果和蔬菜产品pH值的测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Fruit and vegetable products
+  type: title-main
+- language: en
+  script: Latn
+  content: Fruit and vegetable products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FE8991FCA9FCC0003E021314F65CEA6E
+docidentifier:
+- content: GB/T 10468-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.080'
+    text: Fruits. Vegetables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 10468-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B30
+    text: 经济作物综合
+  plannumber: GB/T 10468

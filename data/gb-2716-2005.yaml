@@ -1,0 +1,70 @@
+---
+id: GB27162005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食用植物油卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食用植物油卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for edible vegetable oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for edible vegetable oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A01020A6A4558F0A8F8F60264D9B5E86
+docidentifier:
+- content: GB 2716-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 2716-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 2716

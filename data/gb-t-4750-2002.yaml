@@ -1,0 +1,59 @@
+---
+id: GBT47502002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 户用沼气池标准图集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 户用沼气池标准图集
+  type: main
+- language: en
+  script: Latn
+  content: The collection of standard design drawings for household anerobie digesters
+  type: title-main
+- language: en
+  script: Latn
+  content: The collection of standard design drawings for household anerobie digesters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D703D86735D1E6AF7D2820990ED9636C
+docidentifier:
+- content: GB/T 4750-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 4750-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F19
+    text: 新能源及其他
+  plannumber: GB/T 4750

@@ -1,0 +1,71 @@
+---
+id: GBT4081632025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业炉及相关工艺设备 能量平衡测试及能效计算方法 第3部分：间歇式熔铝炉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业炉及相关工艺设备 能量平衡测试及能效计算方法 第3部分：间歇式熔铝炉
+  type: main
+- language: en
+  script: Latn
+  content: Industrial furnaces and associated processing equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial furnaces and associated processing equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=774627D0CC0AD91BA1B174294FA2CA2C
+docidentifier:
+- content: GB/T 40816.3-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.180.10
+    text: Electric furnaces
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2025'
+      content: GB/T 40816.3-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K61
+    text: 工业电热设备
+  plannumber: GB/T 40816

@@ -1,0 +1,60 @@
+---
+id: GB1356111992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 港口连续装卸设备安全规程  散粮筒仓系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 港口连续装卸设备安全规程  散粮筒仓系统
+  type: main
+- language: en
+  script: Latn
+  content: Safety rules on port
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety rules on port
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E1010921FAE8BFE40F23A2E53D4E853C
+docidentifier:
+- content: GB 13561.1-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.080'
+    text: Storage equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1992'
+      content: GB 13561.1-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C68
+    text: 生产设备安全技术
+  plannumber: GB 13561

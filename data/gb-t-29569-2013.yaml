@@ -1,0 +1,70 @@
+---
+id: GBT295692013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 桑蚕原种产地环境要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 桑蚕原种产地环境要求
+  type: main
+- language: en
+  script: Latn
+  content: Environmental requirements for producing parent eggs of silkworm
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental requirements for producing parent eggs of silkworm
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D68792B54A75282A7FF5ACE6FBE24789
+docidentifier:
+- content: GB/T 29569-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29569-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B05
+    text: 农林技术
+  plannumber: GB/T 29569

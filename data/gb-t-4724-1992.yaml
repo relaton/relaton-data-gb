@@ -1,0 +1,59 @@
+---
+id: GBT47241992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制电路用覆铜箔环氧纸层压板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制电路用覆铜箔环氧纸层压板
+  type: main
+- language: en
+  script: Latn
+  content: Epoxide cellulose paper copper
+  type: title-main
+- language: en
+  script: Latn
+  content: Epoxide cellulose paper copper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6DD77FB0C1C5A91CEFCE2CE013E2FE17
+docidentifier:
+- content: GB/T 4724-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 4724-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 4724

@@ -1,0 +1,70 @@
+---
+id: GBT48731985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理用连续格式纸  尺寸和输送孔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理用连续格式纸  尺寸和输送孔
+  type: main
+- language: en
+  script: Latn
+  content: Continuous forms used for information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Continuous forms used for information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=93B6F76FF78E806C228151CD9F212A81
+docidentifier:
+- content: GB/T 4873-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 4873-1985
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 4873

@@ -1,0 +1,60 @@
+---
+id: GBT1788621999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标称电压1 kV及以下交流电力系统用非自愈式并联电容器  第2部分:老化试验和破坏试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标称电压1 kV及以下交流电力系统用非自愈式并联电容器  第2部分:老化试验和破坏试验
+  type: main
+- language: en
+  script: Latn
+  content: Shunt power capacitors of the non
+  type: title-main
+- language: en
+  script: Latn
+  content: Shunt power capacitors of the non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9799A0FF6AF9AC8498C239DD49A27475
+docidentifier:
+- content: GB/T 17886.2-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1999'
+      content: GB/T 17886.2-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB/T 17886

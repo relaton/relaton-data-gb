@@ -1,0 +1,59 @@
+---
+id: GBT31081999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船体外加电流阴极保护系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船体外加电流阴极保护系统
+  type: main
+- language: en
+  script: Latn
+  content: Impressed current cathodic protection system for ship hull
+  type: title-main
+- language: en
+  script: Latn
+  content: Impressed current cathodic protection system for ship hull
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D1A8E3F473EAC33EA732DDCB4B0B15E
+docidentifier:
+- content: GB/T 3108-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.05
+    text: Materials and components for shipbuilding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 3108-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U05
+    text: 船舶用材料及其检验方法
+  plannumber: GB/T 3108

@@ -1,0 +1,59 @@
+---
+id: GBT14151992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 米制锥螺纹
+  type: title-main
+- language: zh
+  script: Hans
+  content: 米制锥螺纹
+  type: main
+- language: en
+  script: Latn
+  content: Metric tape screw thread
+  type: title-main
+- language: en
+  script: Latn
+  content: Metric tape screw thread
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=790854CD5C4748E273F5E0328973C232
+docidentifier:
+- content: GB/T 1415-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-02-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.040.10
+    text: Metric screw threads
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 1415-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 1415

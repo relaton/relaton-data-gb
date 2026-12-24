@@ -1,0 +1,60 @@
+---
+id: GB16895112001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑物电气装置  第4部分:安全防护  第44章:过电压保护  第442节:低压电气装置对暂时过电压和高压系统与地之间的故障的防护
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑物电气装置  第4部分:安全防护  第44章:过电压保护  第442节:低压电气装置对暂时过电压和高压系统与地之间的故障的防护
+  type: main
+- language: en
+  script: Latn
+  content: Electrical installations of buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations of buildings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B947BBC89A1E4027F1F4E92F7EDBE099
+docidentifier:
+- content: GB 16895.11-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '2001'
+      content: GB 16895.11-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q77
+    text: 建筑电器与防火器材设备
+  plannumber: GB 16895

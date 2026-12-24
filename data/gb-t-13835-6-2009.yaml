@@ -1,0 +1,71 @@
+---
+id: GBT1383562009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 兔毛纤维试验方法  第6部分：直径  投影显微镜法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 兔毛纤维试验方法  第6部分：直径  投影显微镜法
+  type: main
+- language: en
+  script: Latn
+  content: 'Test method for rabbit hair '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test method for rabbit hair '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED7347F3846BAC10A6749082F030C2CA
+docidentifier:
+- content: GB/T 13835.6-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.060.01
+    text: Textile fibres in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2009'
+      content: GB/T 13835.6-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W20
+    text: 毛纺织综合
+  plannumber: GB/T 13835

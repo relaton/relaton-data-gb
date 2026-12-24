@@ -1,0 +1,59 @@
+---
+id: GBT18042000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 一般公差  未注公差的线性和角度尺寸的公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 一般公差  未注公差的线性和角度尺寸的公差
+  type: main
+- language: en
+  script: Latn
+  content: General tolerances
+  type: title-main
+- language: en
+  script: Latn
+  content: General tolerances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1BF8CFBC644315488F68433EEC2F9D58
+docidentifier:
+- content: GB/T 1804-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 1804-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 1804

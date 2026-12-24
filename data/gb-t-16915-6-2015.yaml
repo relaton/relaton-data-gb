@@ -1,0 +1,60 @@
+---
+id: GBT1691562015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的开关  第2-5部分：住宅和楼宇电子系统（HBES）用开关及有关附件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的开关  第2-5部分：住宅和楼宇电子系统（HBES）用开关及有关附件
+  type: main
+- language: en
+  script: Latn
+  content: Switches for household and similar fixed electrical installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Switches for household and similar fixed electrical installations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BAE3041F29098D75B5F1D78C81B89CAF
+docidentifier:
+- content: GB/T 16915.6-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2015'
+      content: GB/T 16915.6-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K60
+    text: 电气设备与器具综合
+  plannumber: GB/T 16915

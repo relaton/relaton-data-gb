@@ -1,0 +1,59 @@
+---
+id: GBT131341991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息交换用彝文编码字符集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息交换用彝文编码字符集
+  type: main
+- language: en
+  script: Latn
+  content: Yi coded character set for information interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Yi coded character set for information interchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8612493FEBD5BFFA95905D839A90BDC
+docidentifier:
+- content: GB/T 13134-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-08-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13134-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 13134

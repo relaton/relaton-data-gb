@@ -1,0 +1,59 @@
+---
+id: GB179882000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食具消毒柜安全和卫生要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食具消毒柜安全和卫生要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety and sanitation requirements for Disinfection tableware cabinet
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety and sanitation requirements for Disinfection tableware cabinet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A6CAD4FA1982ED76D5E4090FBA4637F4
+docidentifier:
+- content: GB 17988-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.040.40
+    text: Dishwashers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 17988-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 17988

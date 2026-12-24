@@ -1,0 +1,70 @@
+---
+id: GBT421552023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压传动  旋装滤检验方法  承压壳体额定疲劳寿命和额定静态爆破压力
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压传动  旋装滤检验方法  承压壳体额定疲劳寿命和额定静态爆破压力
+  type: main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3865A7CBFF761DE949BA9BCF1EB0B30C
+docidentifier:
+- content: GB/T 42155-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 42155-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 42155

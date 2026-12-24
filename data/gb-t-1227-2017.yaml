@@ -1,0 +1,70 @@
+---
+id: GBT12272017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 精密压力表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 精密压力表
+  type: main
+- language: en
+  script: Latn
+  content: Accurate pressure gauge
+  type: title-main
+- language: en
+  script: Latn
+  content: Accurate pressure gauge
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED07DD8077CDDDF84DA8117F328CB66C
+docidentifier:
+- content: GB/T 1227-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 1227-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N11
+    text: 温度与压力仪表
+  plannumber: GB/T 1227

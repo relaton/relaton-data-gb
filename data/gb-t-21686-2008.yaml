@@ -1,0 +1,59 @@
+---
+id: GBT216862008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木工机床　卧式榫槽机　术语和精度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木工机床　卧式榫槽机　术语和精度
+  type: main
+- language: en
+  script: Latn
+  content: 'Woodworking machines '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Woodworking machines '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AFD6973BE80C0B2278DA27F89DBDCCB0
+docidentifier:
+- content: GB/T 21686-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.120.10
+    text: Woodworking machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21686-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J65
+    text: 木工机床及机用工具
+  plannumber: GB/T 21686

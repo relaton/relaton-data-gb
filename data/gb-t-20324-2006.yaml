@@ -1,0 +1,59 @@
+---
+id: GBT203242006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: G系列圆柱管螺纹圆板牙
+  type: title-main
+- language: zh
+  script: Hans
+  content: G系列圆柱管螺纹圆板牙
+  type: main
+- language: en
+  script: Latn
+  content: 'Circular dies for parallel pipe threads '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Circular dies for parallel pipe threads '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D64BF32D9880A67AAE9A3DE0884217A8
+docidentifier:
+- content: GB/T 20324-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.50
+    text: Taps and threading dies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20324-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 20324

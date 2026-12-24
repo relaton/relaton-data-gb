@@ -1,0 +1,59 @@
+---
+id: GBT640331986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚花
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚花
+  type: main
+- language: en
+  script: Latn
+  content: Knurl
+  type: title-main
+- language: en
+  script: Latn
+  content: Knurl
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6EC2316347FE30ACBC4CE3B9291E206E
+docidentifier:
+- content: GB/T 6403.3-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25-010
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1986'
+      content: GB/T 6403.3-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J05
+    text: 结构要素
+  plannumber: GB/T 6403

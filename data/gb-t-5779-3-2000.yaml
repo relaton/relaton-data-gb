@@ -1,0 +1,60 @@
+---
+id: GBT577932000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件表面缺陷  螺栓、螺钉和螺柱  特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件表面缺陷  螺栓、螺钉和螺柱  特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD49B96A76FEA40FB4B71623A707AF3D
+docidentifier:
+- content: GB/T 5779.3-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2000'
+      content: GB/T 5779.3-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 5779

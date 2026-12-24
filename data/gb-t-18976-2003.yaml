@@ -1,0 +1,59 @@
+---
+id: GBT189762003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 以人为中心的交互系统设计过程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 以人为中心的交互系统设计过程
+  type: main
+- language: en
+  script: Latn
+  content: Human
+  type: title-main
+- language: en
+  script: Latn
+  content: Human
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=98083A05355C1312C8088C80F5679527
+docidentifier:
+- content: GB/T 18976-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-02-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 18976-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 18976

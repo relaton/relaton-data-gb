@@ -1,0 +1,71 @@
+---
+id: GBT1779952012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容  通用标准  室内设备高空电磁脉冲(HEMP)抗扰度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容  通用标准  室内设备高空电磁脉冲(HEMP)抗扰度
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19DB02C423954A417ECDBEBDAB45E1DE
+docidentifier:
+- content: GB/T 17799.5-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2012'
+      content: GB/T 17799.5-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 17799

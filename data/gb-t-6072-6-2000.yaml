@@ -1,0 +1,60 @@
+---
+id: GBT607262000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 往复式内燃机  性能  第6部分:超速保护
+  type: title-main
+- language: zh
+  script: Hans
+  content: 往复式内燃机  性能  第6部分:超速保护
+  type: main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustionengines
+  type: title-main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustionengines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D83C43822D7C7AF869E22E96C0C45548
+docidentifier:
+- content: GB/T 6072.6-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2000'
+      content: GB/T 6072.6-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J91
+    text: 内燃机与附属装置
+  plannumber: GB/T 6072

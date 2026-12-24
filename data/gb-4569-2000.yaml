@@ -1,0 +1,59 @@
+---
+id: GB45692000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 摩托车噪声限值及测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 摩托车噪声限值及测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Limits and measurement of noise emitted by motorcycles
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and measurement of noise emitted by motorcycles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2EAE0C8AB67A3D633B87928EC01B2CA5
+docidentifier:
+- content: GB 4569-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-07-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 4569-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T80
+    text: 摩托车综合
+  plannumber: GB 4569

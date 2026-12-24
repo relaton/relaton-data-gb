@@ -1,0 +1,59 @@
+---
+id: GBT179231999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海洋石油开发工业含油污水分析方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海洋石油开发工业含油污水分析方法
+  type: main
+- language: en
+  script: Latn
+  content: Analysis method for oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Analysis method for oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=888BFF34C9FBEF7719AAA25C3FDA5E24
+docidentifier:
+- content: GB/T 17923-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-12-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.20
+    text: Liquid wastes. Sludge
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17923-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z17
+    text: 海洋环境物质分析方法
+  plannumber: GB/T 17923

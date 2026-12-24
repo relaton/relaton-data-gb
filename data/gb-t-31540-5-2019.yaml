@@ -1,0 +1,71 @@
+---
+id: GBT3154052019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防安全工程指南 第5部分：火灾烟气运动
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防安全工程指南 第5部分：火灾烟气运动
+  type: main
+- language: en
+  script: Latn
+  content: Fire safety engineering guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire safety engineering guide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D00B854B400C134CA6A5A34657A2D7C
+docidentifier:
+- content: GB/T 31540.5-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2019'
+      content: GB/T 31540.5-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C80
+    text: 消防综合
+  plannumber: GB/T 31540

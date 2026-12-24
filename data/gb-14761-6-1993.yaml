@@ -1,0 +1,62 @@
+---
+id: GB1476161993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 柴油车自由加速烟度排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 柴油车自由加速烟度排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard for smoke at free acceleration from vehicle with diesel
+    engine
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard for smoke at free acceleration from vehicle with diesel
+    engine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4EEB023D6A875E2822B11952E6BB54A9
+docidentifier:
+- content: GB 14761.6-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-11-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '1993'
+      content: GB 14761.6-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 14761

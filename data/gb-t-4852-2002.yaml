@@ -1,0 +1,59 @@
+---
+id: GBT48522002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压敏胶粘带初粘性试验方法(滚球法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压敏胶粘带初粘性试验方法(滚球法)
+  type: main
+- language: en
+  script: Latn
+  content: Test method for tack of pressure sensitive adhesive tapes by rolling ball
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for tack of pressure sensitive adhesive tapes by rolling ball
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95017AEF8DA427528E892458C4DE22C6
+docidentifier:
+- content: GB/T 4852-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-05-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 4852-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G38
+    text: 胶粘剂基础标准与通用方法
+  plannumber: GB/T 4852

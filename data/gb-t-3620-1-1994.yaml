@@ -1,0 +1,60 @@
+---
+id: GBT362011994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钛及钛合金牌号和化学成分
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钛及钛合金牌号和化学成分
+  type: main
+- language: en
+  script: Latn
+  content: Designation and composition of titanium and titanium alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Designation and composition of titanium and titanium alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E465135D1FE0104561D976E9683F27EC
+docidentifier:
+- content: GB/T 3620.1-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-02-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.50
+    text: Titanium and titanium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1994'
+      content: GB/T 3620.1-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H64
+    text: 稀有轻金属及其合金
+  plannumber: GB/T 3620

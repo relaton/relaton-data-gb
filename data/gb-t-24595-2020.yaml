@@ -1,0 +1,59 @@
+---
+id: GBT245952020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车调质曲轴用热轧钢棒
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车调质曲轴用热轧钢棒
+  type: main
+- language: en
+  script: Latn
+  content: Hot
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D73A51B9BE805FC13C46937348321095
+docidentifier:
+- content: GB/T 24595-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 24595-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H54
+    text: 其他钢铁产品
+  plannumber: GB/T 24595

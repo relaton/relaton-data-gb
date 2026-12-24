@@ -1,0 +1,70 @@
+---
+id: GBT177602019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印染布布面疵点检验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印染布布面疵点检验方法
+  type: main
+- language: en
+  script: Latn
+  content: Inspection method for printed or dyed fabric surface defects
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection method for printed or dyed fabric surface defects
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B981E1E185963E31F909D3AE5181A104
+docidentifier:
+- content: GB/T 17760-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 17760-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W70
+    text: 印染制品综合
+  plannumber: GB/T 17760

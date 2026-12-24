@@ -1,0 +1,59 @@
+---
+id: GBT199262005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压传动  充气式蓄能器  气口尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压传动  充气式蓄能器  气口尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F1BB695197DE5B6E09A44ACA8D0516B5
+docidentifier:
+- content: GB/T 19926-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.01
+    text: Fluid power systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19926-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 19926

@@ -1,0 +1,59 @@
+---
+id: GB75431996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶医用手套
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶医用手套
+  type: main
+- language: en
+  script: Latn
+  content: Rubber surgical gloves
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber surgical gloves
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=245946144BF1C5F337176FA8E84D4C6F
+docidentifier:
+- content: GB 7543-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.140'
+    text: Hospital equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 7543-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G45
+    text: 医用和食品工业用橡胶制品
+  plannumber: GB 7543

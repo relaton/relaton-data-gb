@@ -1,0 +1,59 @@
+---
+id: GB289372012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 毛纺工业水污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 毛纺工业水污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Discharge standards of water pollutants for woolen textile industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Discharge standards of water pollutants for woolen textile industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1D1E7A65938AE401B51E25BCD2F4E4C9
+docidentifier:
+- content: GB 28937-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB 28937-2012
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 28937

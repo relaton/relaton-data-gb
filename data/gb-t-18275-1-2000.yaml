@@ -1,0 +1,60 @@
+---
+id: GBT1827512000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车制动传动装置修理技术条件  气压制动
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车制动传动装置修理技术条件  气压制动
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for automobile braking transmission device being overhauled
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for automobile braking transmission device being overhauled
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72188A72E517ADC6C4F7BB5A673D673D
+docidentifier:
+- content: GB/T 18275.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 18275.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T24
+    text: 制动系统
+  plannumber: GB/T 18275

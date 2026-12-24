@@ -1,0 +1,59 @@
+---
+id: GBT167021996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压水堆核电厂核岛机械设备设计规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压水堆核电厂核岛机械设备设计规范
+  type: main
+- language: en
+  script: Latn
+  content: Design rules for mechanical components of PWR nuclear islands
+  type: title-main
+- language: en
+  script: Latn
+  content: Design rules for mechanical components of PWR nuclear islands
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A03F91C0C3CC0248FBF0B8E8D7978BA3
+docidentifier:
+- content: GB/T 16702-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16702-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F69
+    text: 核反应堆与核电厂核岛设备
+  plannumber: GB/T 16702

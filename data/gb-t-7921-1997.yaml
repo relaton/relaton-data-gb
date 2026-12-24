@@ -1,0 +1,59 @@
+---
+id: GBT79211997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 均匀色空间和色差公式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 均匀色空间和色差公式
+  type: main
+- language: en
+  script: Latn
+  content: Uniform colour space and colour difference formula
+  type: title-main
+- language: en
+  script: Latn
+  content: Uniform colour space and colour difference formula
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F4A2B0E6985F9AA0DCF69D807FBA5ED7
+docidentifier:
+- content: GB/T 7921-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-05-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 7921-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A26
+    text: 颜色
+  plannumber: GB/T 7921

@@ -1,0 +1,59 @@
+---
+id: GBT62321998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械车轮在轮毂上安装尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械车轮在轮毂上安装尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: title-main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9FCFF025F345F2761BD3EEDB22994E7C
+docidentifier:
+- content: GB/T 6232-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 6232-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T64
+    text: 行走系统
+  plannumber: GB/T 6232

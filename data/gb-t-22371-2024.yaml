@@ -1,0 +1,70 @@
+---
+id: GBT223712024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 传真机、多功能复合型传真机环境保护要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 传真机、多功能复合型传真机环境保护要求
+  type: main
+- language: en
+  script: Latn
+  content: Environmental protection requirements for facsimile machines and multi
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental protection requirements for facsimile machines and multi
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=167A7C2342FD8938048F5A7D9E048550
+docidentifier:
+- content: GB/T 22371-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.050.30
+    text: Equipment for telex, teletext, telefax
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 22371-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M39
+    text: 传真电报设备
+  plannumber: GB/T 22371

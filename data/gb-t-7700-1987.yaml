@@ -1,0 +1,59 @@
+---
+id: GBT77001987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 16mm电影放映机片轴  尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 16mm电影放映机片轴  尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Bobbins for 16mm motion picture projectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Bobbins for 16mm motion picture projectors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9119D8D331D9EF74B5362C5B972196B2
+docidentifier:
+- content: GB/T 7700-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-04-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7700-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N42
+    text: 放映设备及其配件
+  plannumber: GB/T 7700

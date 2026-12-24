@@ -1,0 +1,59 @@
+---
+id: GBT126491990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气象雷达参数测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气象雷达参数测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Measuring methods for meteorological radar parameters
+  type: title-main
+- language: en
+  script: Latn
+  content: Measuring methods for meteorological radar parameters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9BEB6A6F10590B7D98C4C9592F53F37
+docidentifier:
+- content: GB/T 12649-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12649-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M53
+    text: 雷达、导航设备与系统
+  plannumber: GB/T 12649

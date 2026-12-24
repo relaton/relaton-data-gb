@@ -1,0 +1,59 @@
+---
+id: GBT176181998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术设备抗扰度限值和测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术设备抗扰度限值和测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Information technology equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A1A2455AA96A5EBC8C92CC3352AD68D
+docidentifier:
+- content: GB/T 17618-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17618-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 17618

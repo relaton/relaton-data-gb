@@ -1,0 +1,71 @@
+---
+id: GBT4578822025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属材料电阻焊质量要求 第2部分：基本质量要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属材料电阻焊质量要求 第2部分：基本质量要求
+  type: main
+- language: en
+  script: Latn
+  content: Quality requirements for resistance welding of metallic
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality requirements for resistance welding of metallic
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=132D24CCDE73E00FFC01BB967C579262
+docidentifier:
+- content: GB/T 45788.2-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-05-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2025'
+      content: GB/T 45788.2-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 45788

@@ -1,0 +1,60 @@
+---
+id: GB1404891998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  多功能电器(设备)  第2部分:控制与保护开关电器(设备)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  多功能电器(设备)  第2部分:控制与保护开关电器(设备)
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=75729968B1F98AAD02F57B334B28A8A0
+docidentifier:
+- content: GB 14048.9-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '1998'
+      content: GB 14048.9-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K32
+    text: 控制电器
+  plannumber: GB 14048

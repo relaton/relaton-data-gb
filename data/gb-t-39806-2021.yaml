@@ -1,0 +1,70 @@
+---
+id: GBT398062021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 悬空地板、踏步、步道及栈道玻璃安全性能评价
+  type: title-main
+- language: zh
+  script: Hans
+  content: 悬空地板、踏步、步道及栈道玻璃安全性能评价
+  type: main
+- language: en
+  script: Latn
+  content: Safety performance evaluation of suspended floor
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety performance evaluation of suspended floor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=23EF5B56B63C22BFB39563AEB0AAA6BB
+docidentifier:
+- content: GB/T 39806-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.20
+    text: Glass in building
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 39806-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q33
+    text: 建筑玻璃
+  plannumber: GB/T 39806

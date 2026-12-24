@@ -1,0 +1,59 @@
+---
+id: GBT171821997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 峰值节目电平表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 峰值节目电平表
+  type: main
+- language: en
+  script: Latn
+  content: Peak programme level meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Peak programme level meters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1463F7949AA0E235446482F2F79FE2D7
+docidentifier:
+- content: GB/T 17182-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.140'
+    text: Special measuring equipment for use in telecommunications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 17182-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L88
+    text: 其他电子仪器设备
+  plannumber: GB/T 17182

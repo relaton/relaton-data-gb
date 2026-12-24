@@ -1,0 +1,71 @@
+---
+id: GBT4768012026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 区块链和分布式记账技术 互操作 第1部分：跨链通用技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 区块链和分布式记账技术 互操作 第1部分：跨链通用技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Blockchain and distributed ledger technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Blockchain and distributed ledger technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=998EE2A2B31E0B01603CE430C754FDD3
+docidentifier:
+- content: GB/T 47680.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.240'
+    text: Applications of information technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 47680.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L70
+    text: 信息处理技术综合
+  plannumber: GB/T 47680

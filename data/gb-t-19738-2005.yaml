@@ -1,0 +1,59 @@
+---
+id: GBT197382005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玻璃设备、管道和配件--玻璃设备组件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玻璃设备、管道和配件--玻璃设备组件
+  type: main
+- language: en
+  script: Latn
+  content: Glass plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Glass plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F4312C04CA5B388E6BBD6BB4079A4CD
+docidentifier:
+- content: GB/T 19738-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-05-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.30
+    text: Glass products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19738-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G90
+    text: 化工机械与设备综合
+  plannumber: GB/T 19738

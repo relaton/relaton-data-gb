@@ -1,0 +1,59 @@
+---
+id: GBT152792002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动电话机技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动电话机技术条件
+  type: main
+- language: en
+  script: Latn
+  content: The specifications of automatic telephone set
+  type: title-main
+- language: en
+  script: Latn
+  content: The specifications of automatic telephone set
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0E9C5A858476F2675853F187E1FFF7E1
+docidentifier:
+- content: GB/T 15279-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-07-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.040'
+    text: Telecommunication systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 15279-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M40
+    text: 电话通信设备
+  plannumber: GB/T 15279

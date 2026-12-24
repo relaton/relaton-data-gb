@@ -1,0 +1,56 @@
+---
+id: GB147461993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 儿童自行车安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 儿童自行车安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for bicycles for young children
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for bicycles for young children
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B4395E56B086014D76E155DFEBDBFE33
+docidentifier:
+- content: GB 14746-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14746-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y57
+    text: 玩具
+  plannumber: GB 14746

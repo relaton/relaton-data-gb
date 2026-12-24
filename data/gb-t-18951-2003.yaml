@@ -1,0 +1,59 @@
+---
+id: GBT189512003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶配合剂  氧化锌  试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶配合剂  氧化锌  试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Rubber compounding ingredients
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber compounding ingredients
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=96779A967F7265BA78CB5ED4E0641B27
+docidentifier:
+- content: GB/T 18951-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.040.20
+    text: Rubber compounding ingredients
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 18951-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G70
+    text: 化学助剂基础标准与通用方法
+  plannumber: GB/T 18951

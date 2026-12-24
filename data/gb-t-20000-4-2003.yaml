@@ -1,0 +1,60 @@
+---
+id: GBT2000042003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准化工作指南  第4部分:标准中涉及安全的内容
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准化工作指南  第4部分:标准中涉及安全的内容
+  type: main
+- language: en
+  script: Latn
+  content: Guide for standardization
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for standardization
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C4592B11C7D635B6E9B62B08FCC91D2
+docidentifier:
+- content: GB/T 20000.4-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2003'
+      content: GB/T 20000.4-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 20000

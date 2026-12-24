@@ -1,0 +1,59 @@
+---
+id: GBT191362003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药热贮稳定性测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药热贮稳定性测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Testing method for the storage stability at elevated temperature of pesticides
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing method for the storage stability at elevated temperature of pesticides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B6A364831B6E15DC89FD3A18D9361C4C
+docidentifier:
+- content: GB/T 19136-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19136-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G23
+    text: 农药基础标准与通用方法
+  plannumber: GB/T 19136

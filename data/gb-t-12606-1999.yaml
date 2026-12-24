@@ -1,0 +1,59 @@
+---
+id: GBT126061999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢管漏磁探伤方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢管漏磁探伤方法
+  type: main
+- language: en
+  script: Latn
+  content: Steel tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel tubes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95E243BFD7708668A602BD9A7DB2B176
+docidentifier:
+- content: GB/T 12606-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.20
+    text: Non-destructive testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 12606-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H26
+    text: 金属无损检验方法
+  plannumber: GB/T 12606

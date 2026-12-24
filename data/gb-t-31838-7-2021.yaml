@@ -1,0 +1,71 @@
+---
+id: GBT3183872021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固体绝缘材料 介电和电阻特性 第7部分：电阻特性(DC方法) 高温下测量体积电阻和体积电阻率
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固体绝缘材料 介电和电阻特性 第7部分：电阻特性(DC方法) 高温下测量体积电阻和体积电阻率
+  type: main
+- language: en
+  script: Latn
+  content: Solid insulating materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid insulating materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DE941E899253E2004DF3CD6878810084
+docidentifier:
+- content: GB/T 31838.7-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2021'
+      content: GB/T 31838.7-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 31838

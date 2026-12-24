@@ -1,0 +1,59 @@
+---
+id: GBT7472003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸浆  酸不溶木素的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸浆  酸不溶木素的测定
+  type: main
+- language: en
+  script: Latn
+  content: Pulps
+  type: title-main
+- language: en
+  script: Latn
+  content: Pulps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F2C8D4753FDEC8D7B4C4CDE21815BF5
+docidentifier:
+- content: GB/T 747-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 747-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y31
+    text: 纸浆与纸板
+  plannumber: GB/T 747

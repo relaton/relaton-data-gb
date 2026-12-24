@@ -1,0 +1,56 @@
+---
+id: GBT33041991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国各民族名称的罗马字母拼写法和代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国各民族名称的罗马字母拼写法和代码
+  type: main
+- language: en
+  script: Latn
+  content: Names of nationalities of China in romanization with codes
+  type: title-main
+- language: en
+  script: Latn
+  content: Names of nationalities of China in romanization with codes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E5C3271B62636C5DA6853A0DA23EBBA9
+docidentifier:
+- content: GB/T 3304-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-08-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 3304-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 3304

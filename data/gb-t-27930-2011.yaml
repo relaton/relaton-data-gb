@@ -1,0 +1,59 @@
+---
+id: GBT279302011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车非车载传导式充电机与电池管理系统之间的通信协议
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车非车载传导式充电机与电池管理系统之间的通信协议
+  type: main
+- language: en
+  script: Latn
+  content: Communication protocols between off
+  type: title-main
+- language: en
+  script: Latn
+  content: Communication protocols between off
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71C626AEDA86E2175E8A7CFF5E360E50
+docidentifier:
+- content: GB/T 27930-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 27930-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K81
+    text: 交直流电源装置
+  plannumber: GB/T 27930

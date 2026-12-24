@@ -1,0 +1,59 @@
+---
+id: GB116071989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 渔业水质标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 渔业水质标准
+  type: main
+- language: en
+  script: Latn
+  content: Water quality standard for fisheries
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality standard for fisheries
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6D05F0255394F993F1824840927F98B0
+docidentifier:
+- content: GB 11607-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11607-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z51
+    text: 专业环境质量标准
+  plannumber: GB 11607

@@ -1,0 +1,58 @@
+---
+id: GBT286112012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 邻、对硝基甲苯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 邻、对硝基甲苯
+  type: main
+- language: en
+  script: Latn
+  content: o
+  type: title-main
+- language: en
+  script: Latn
+  content: o
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9E156BC219B23CDFB22FCBB6EA29DCC7
+docidentifier:
+- content: GB/T 28611-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87.060.10;71.100.01
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28611-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G56
+    text: 染料中间体
+  plannumber: GB/T 28611

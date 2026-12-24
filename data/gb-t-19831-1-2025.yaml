@@ -1,0 +1,71 @@
+---
+id: GBT1983112025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气工业 套管扶正器 第1部分：弓形弹簧套管扶正器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气工业 套管扶正器 第1部分：弓形弹簧套管扶正器
+  type: main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industreis
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industreis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=16EDE6B63938667B60E0E3611C5CD2B2
+docidentifier:
+- content: GB/T 19831.1-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2025'
+      content: GB/T 19831.1-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E92
+    text: 石油钻采设备与仪器
+  plannumber: GB/T 19831

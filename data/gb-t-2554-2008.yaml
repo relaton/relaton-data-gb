@@ -1,0 +1,59 @@
+---
+id: GBT25542008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械分度头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械分度头
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical dividing heads
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical dividing heads
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=88BEB2833B99FA1E2674D49F53359C15
+docidentifier:
+- content: GB/T 2554-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.060.20
+    text: Dividing and tool-workpiece holding devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 2554-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J52
+    text: 机床辅具与附件
+  plannumber: GB/T 2554

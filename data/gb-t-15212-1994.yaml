@@ -1,0 +1,59 @@
+---
+id: GBT152121994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 广播及类似声系统用连接器的应用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 广播及类似声系统用连接器的应用
+  type: main
+- language: en
+  script: Latn
+  content: Application of connectors for broadcastand similar sound system
+  type: title-main
+- language: en
+  script: Latn
+  content: Application of connectors for broadcastand similar sound system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A43C63B5196A8D79DAE59AA38F5E096
+docidentifier:
+- content: GB/T 15212-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15212-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M71
+    text: 录制设备
+  plannumber: GB/T 15212

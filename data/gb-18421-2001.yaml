@@ -1,0 +1,59 @@
+---
+id: GB184212001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海洋生物质量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海洋生物质量
+  type: main
+- language: en
+  script: Latn
+  content: Marine biological quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine biological quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=376F7E99F347704A9F1E7A5DD1432534
+docidentifier:
+- content: GB 18421-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.01
+    text: Water quality in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18421-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z50
+    text: 大气、水、土壤环境质量标准
+  plannumber: GB 18421

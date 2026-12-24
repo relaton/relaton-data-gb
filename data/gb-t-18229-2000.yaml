@@ -1,0 +1,59 @@
+---
+id: GBT182292000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: CAD工程制图规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: CAD工程制图规则
+  type: main
+- language: en
+  script: Latn
+  content: Rule of CAD engineering drawing
+  type: title-main
+- language: en
+  script: Latn
+  content: Rule of CAD engineering drawing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F1ECC9E7F3CA3C4D075F1B1746DE62B6
+docidentifier:
+- content: GB/T 18229-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.10
+    text: Computer-aided design (CAD)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18229-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 18229

@@ -1,0 +1,59 @@
+---
+id: GBT173831998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 造船及海上结构物  挖泥船  分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 造船及海上结构物  挖泥船  分类
+  type: main
+- language: en
+  script: Latn
+  content: Shipbuilding and marine structures
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipbuilding and marine structures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8572A029179C2564DE2766E197E57BB3
+docidentifier:
+- content: GB/T 17383-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17383-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U04
+    text: 基础标准与通用方法
+  plannumber: GB/T 17383

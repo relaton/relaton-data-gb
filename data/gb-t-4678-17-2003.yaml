@@ -1,0 +1,60 @@
+---
+id: GBT4678172003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压铸模零件  第17部分:推管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压铸模零件  第17部分:推管
+  type: main
+- language: en
+  script: Latn
+  content: Die
+  type: title-main
+- language: en
+  script: Latn
+  content: Die
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=92839EC16E2596BD5A0B83503A4C5A6C
+docidentifier:
+- content: GB/T 4678.17-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.30
+    text: Moulding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 17
+      origyr: '2003'
+      content: GB/T 4678.17-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J46
+    text: 模具
+  plannumber: GB/T 4678

@@ -1,0 +1,61 @@
+---
+id: GB209432007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 单路输出式交流-直流和交流-交流外部电源能效限定值及节能评价值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 单路输出式交流-直流和交流-交流外部电源能效限定值及节能评价值
+  type: main
+- language: en
+  script: Latn
+  content: Minimum allowable values of energy efficiency and evaluating values of
+    energy conservation for single voltage external AC
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum allowable values of energy efficiency and evaluating values of
+    energy conservation for single voltage external AC
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=760F606CF34CBA08B1831A68C23B9767
+docidentifier:
+- content: GB 20943-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-05-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB 20943-2007
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 20943

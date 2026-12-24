@@ -1,0 +1,59 @@
+---
+id: GBT151571994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制板用频率低于3 MHz的连接器  第1 部分:总规范  一般要求和编制有质量评定的详细规范的导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制板用频率低于3 MHz的连接器  第1 部分:总规范  一般要求和编制有质量评定的详细规范的导则
+  type: main
+- language: en
+  script: Latn
+  content: Connectors for frequencies below 3MHz for use with printed boards
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors for frequencies below 3MHz for use with printed boards
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19C690117E73C330F3C14AE3D11FA43C
+docidentifier:
+- content: GB/T 15157-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15157-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 15157

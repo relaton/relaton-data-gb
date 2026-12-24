@@ -1,0 +1,71 @@
+---
+id: GBT191362021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药热储稳定性测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药热储稳定性测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Testing method of the accelerated storage stability at elevated temperature
+    for pesticides
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing method of the accelerated storage stability at elevated temperature
+    for pesticides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54120B3A5A5C7F661F9732DC95DADF55
+docidentifier:
+- content: GB/T 19136-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 19136-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G 23
+  plannumber: GB/T 19136

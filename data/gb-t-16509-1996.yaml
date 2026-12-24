@@ -1,0 +1,61 @@
+---
+id: GBT165091996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 辐射加工剂量测量不确定度评估导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 辐射加工剂量测量不确定度评估导则
+  type: main
+- language: en
+  script: Latn
+  content: Standard guide for estimating uncertainties in dosimetry for radiation
+    processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard guide for estimating uncertainties in dosimetry for radiation
+    processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E06680F503C7C0407A1AA85462E975B4
+docidentifier:
+- content: GB/T 16509-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16509-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F00
+    text: 标准化、质量管理
+  plannumber: GB/T 16509

@@ -1,0 +1,59 @@
+---
+id: GB128981991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家三、四等水准测量规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家三、四等水准测量规范
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for the third and fourth orderleveling
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for the third and fourth orderleveling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1259DBAAD8652EACB022FCD435237698
+docidentifier:
+- content: GB 12898-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-05-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 12898-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A76
+    text: 大地、海洋测绘
+  plannumber: GB 12898

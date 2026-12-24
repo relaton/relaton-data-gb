@@ -1,0 +1,69 @@
+---
+id: GBT463812025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集成电路封装用低放射性球形氧化硅微粉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集成电路封装用低放射性球形氧化硅微粉
+  type: main
+- language: en
+  script: Latn
+  content: Low radioactive spherical silica powder for integrated circuit packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Low radioactive spherical silica powder for integrated circuit packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90D8FC2811B64D8B904E47D1B3DE7A67
+docidentifier:
+- content: GB/T 46381-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.030'
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 46381-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L90
+    text: 电子技术专用材料
+  plannumber: GB/T 46381

@@ -1,0 +1,59 @@
+---
+id: GBT121711990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: TDM/FDM 60路复用转换设备进网要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: TDM/FDM 60路复用转换设备进网要求
+  type: main
+- language: en
+  script: Latn
+  content: Specification for TDM
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for TDM
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=328D240F718AF7C08E063E3E18EC707F
+docidentifier:
+- content: GB/T 12171-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-01-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12171-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M14
+    text: 通信网传输系统接口
+  plannumber: GB/T 12171

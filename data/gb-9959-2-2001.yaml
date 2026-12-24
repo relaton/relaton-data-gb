@@ -1,0 +1,60 @@
+---
+id: GB995922001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 分割鲜、冻猪瘦肉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 分割鲜、冻猪瘦肉
+  type: main
+- language: en
+  script: Latn
+  content: Frozen pork muscle
+  type: title-main
+- language: en
+  script: Latn
+  content: Frozen pork muscle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DA22EFA063F0EB1F36B162EAD9560EAF
+docidentifier:
+- content: GB 9959.2-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.10
+    text: Meat and meat products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2001'
+      content: GB 9959.2-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X22
+    text: 肉类加工制品
+  plannumber: GB 9959

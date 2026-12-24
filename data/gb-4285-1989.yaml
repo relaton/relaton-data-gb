@@ -1,0 +1,59 @@
+---
+id: GB42851989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药安全使用标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药安全使用标准
+  type: main
+- language: en
+  script: Latn
+  content: Standards for safety application of pesticides
+  type: title-main
+- language: en
+  script: Latn
+  content: Standards for safety application of pesticides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=40A982B2657D8F617F08B8D7E8EB4878
+docidentifier:
+- content: GB 4285-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-07-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 4285-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B17
+    text: 农药管理与使用方法
+  plannumber: GB 4285

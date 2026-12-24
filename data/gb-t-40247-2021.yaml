@@ -1,0 +1,70 @@
+---
+id: GBT402472021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 重组竹
+  type: title-main
+- language: zh
+  script: Hans
+  content: 重组竹
+  type: main
+- language: en
+  script: Latn
+  content: Bamboo scrimber
+  type: title-main
+- language: en
+  script: Latn
+  content: Bamboo scrimber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3AB1F0AB0C760752E85E1AB1808F1B7D
+docidentifier:
+- content: GB/T 40247-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.060'
+    text: Wood-based panels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40247-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B70
+    text: 人造板
+  plannumber: GB/T 40247

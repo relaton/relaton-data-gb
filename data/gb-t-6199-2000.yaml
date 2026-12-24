@@ -1,0 +1,59 @@
+---
+id: GBT61992000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 网带式单板干燥机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 网带式单板干燥机
+  type: main
+- language: en
+  script: Latn
+  content: Veneer net
+  type: title-main
+- language: en
+  script: Latn
+  content: Veneer net
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F424CF4560C1FF4C537A30C2B5CABC15
+docidentifier:
+- content: GB/T 6199-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.120.10
+    text: Woodworking machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 6199-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B97
+    text: 锯材、人造板机械与设备
+  plannumber: GB/T 6199

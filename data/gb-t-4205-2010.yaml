@@ -1,0 +1,59 @@
+---
+id: GBT42052010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人机界面标志标识的基本和安全规则  操作规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人机界面标志标识的基本和安全规则  操作规则
+  type: main
+- language: en
+  script: Latn
+  content: Basic and safety principles for man
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic and safety principles for man
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2B50101AD87AECD0BDF685CF8D7C4EF1
+docidentifier:
+- content: GB/T 4205-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.30
+    text: Control equipment for electric power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 4205-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K32
+    text: 控制电器
+  plannumber: GB/T 4205

@@ -1,0 +1,59 @@
+---
+id: GBT170241997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  集成电路  第2部分:数字集成电路  第三篇  HCMOS数字集成电路54/74HC、54/74HCT、54/74HCU系列空白详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  集成电路  第2部分:数字集成电路  第三篇  HCMOS数字集成电路54/74HC、54/74HCT、54/74HCU系列空白详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6CCE38593936A575B492356434D39B6E
+docidentifier:
+- content: GB/T 17024-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-10-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 17024-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L55
+    text: 微电路综合
+  plannumber: GB/T 17024

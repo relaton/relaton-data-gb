@@ -1,0 +1,59 @@
+---
+id: GB179052004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用燃气燃烧器具安全管理规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用燃气燃烧器具安全管理规则
+  type: main
+- language: en
+  script: Latn
+  content: Safety management regulation of gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety management regulation of gas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD45943647C9F687A13F3F035BA52ED7
+docidentifier:
+- content: GB 17905-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-08-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.99
+    text: Other installations in buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 17905-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q82
+    text: 供气器材设备
+  plannumber: GB 17905

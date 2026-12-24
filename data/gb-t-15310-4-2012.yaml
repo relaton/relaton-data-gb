@@ -1,0 +1,71 @@
+---
+id: GBT1531042012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中华人民共和国出口货物原产地证书格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中华人民共和国出口货物原产地证书格式
+  type: main
+- language: en
+  script: Latn
+  content: Form for certificate of origin of the People
+  type: title-main
+- language: en
+  script: Latn
+  content: Form for certificate of origin of the People
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=28350F824743AB35EF13B2753BA2B89E
+docidentifier:
+- content: GB/T 15310.4-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.30
+    text: Documents in administration, commerce and industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2012'
+      content: GB/T 15310.4-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A13
+    text: 文件格式
+  plannumber: GB/T 15310

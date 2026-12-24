@@ -1,0 +1,71 @@
+---
+id: GBT120942009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业机械  切割器  第4部分：压刃器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业机械  切割器  第4部分：压刃器
+  type: main
+- language: en
+  script: Latn
+  content: 'Agricultural machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Agricultural machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=463598EADBEB2CAE3AFEF4CF427805A7
+docidentifier:
+- content: GB/T 1209.4-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.50
+    text: Harvesting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2009'
+      content: GB/T 1209.4-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 1209

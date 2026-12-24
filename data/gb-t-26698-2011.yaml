@@ -1,0 +1,70 @@
+---
+id: GBT266982011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 考试用铅笔和涂卡专用笔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 考试用铅笔和涂卡专用笔
+  type: main
+- language: en
+  script: Latn
+  content: Pencils and mechanical pencils for exam
+  type: title-main
+- language: en
+  script: Latn
+  content: Pencils and mechanical pencils for exam
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=68109F165FF3ABC1CAADBA512A6459DA
+docidentifier:
+- content: GB/T 26698-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.180'
+    text: Miscellaneous domestic and commercial equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26698-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y50
+    text: 文具、绘图仪器、簿册、卡片
+  plannumber: GB/T 26698

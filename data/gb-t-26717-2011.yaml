@@ -1,0 +1,59 @@
+---
+id: GBT267172011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自来水笔及其笔尖
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自来水笔及其笔尖
+  type: main
+- language: en
+  script: Latn
+  content: Fountain pens and nibs
+  type: title-main
+- language: en
+  script: Latn
+  content: Fountain pens and nibs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F254865839A7B508FE66E1AB9887D5D8
+docidentifier:
+- content: GB/T 26717-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-06-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.180'
+    text: Miscellaneous domestic and commercial equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26717-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y50
+    text: 文具、绘图仪器、簿册、卡片
+  plannumber: GB/T 26717

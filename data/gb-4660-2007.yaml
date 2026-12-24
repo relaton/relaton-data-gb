@@ -1,0 +1,59 @@
+---
+id: GB46602007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车用灯丝灯泡前雾灯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车用灯丝灯泡前雾灯
+  type: main
+- language: en
+  script: Latn
+  content: Motor vehicle front fog lamps equipped with filament lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: Motor vehicle front fog lamps equipped with filament lamps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9E79DBD3B66AFE824EBBAB5BC1193F5A
+docidentifier:
+- content: GB 4660-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB 4660-2007
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T38
+    text: 照明与信号设备
+  plannumber: GB 4660

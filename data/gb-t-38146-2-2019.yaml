@@ -1,0 +1,71 @@
+---
+id: GBT3814622019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国汽车行驶工况 第2部分：重型商用车辆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国汽车行驶工况 第2部分：重型商用车辆
+  type: main
+- language: en
+  script: Latn
+  content: China automotive test cycle
+  type: title-main
+- language: en
+  script: Latn
+  content: China automotive test cycle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4C7F76459A8B840DAEFB2B16B33C397D
+docidentifier:
+- content: GB/T 38146.2-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2019'
+      content: GB/T 38146.2-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T40
+    text: 汽车综合
+  plannumber: GB/T 38146

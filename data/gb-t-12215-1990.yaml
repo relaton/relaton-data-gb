@@ -1,0 +1,58 @@
+---
+id: GBT122151990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 熔模铸造用铝矾土砂、粉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 熔模铸造用铝矾土砂、粉
+  type: main
+- language: en
+  script: Latn
+  content: Bauxite sand and flour for investment casting
+  type: title-main
+- language: en
+  script: Latn
+  content: Bauxite sand and flour for investment casting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2A4AA61BC1A9755EA073D63AB000E3D8
+docidentifier:
+- content: GB/T 12215-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-01-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12215-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 12215

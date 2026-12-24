@@ -1,0 +1,59 @@
+---
+id: GBT48631985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械制造工艺基本术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械制造工艺基本术语
+  type: main
+- language: en
+  script: Latn
+  content: General terminology of machine
+  type: title-main
+- language: en
+  script: Latn
+  content: General terminology of machine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F671ADC10E395DE1FDB81F69C0FBE5AD
+docidentifier:
+- content: GB/T 4863-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-01-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 4863-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J30
+    text: 加工工艺综合
+  plannumber: GB/T 4863

@@ -1,0 +1,59 @@
+---
+id: GB181332000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 马铃薯脱毒种薯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 马铃薯脱毒种薯
+  type: main
+- language: en
+  script: Latn
+  content: Certified seed potatoes
+  type: title-main
+- language: en
+  script: Latn
+  content: Certified seed potatoes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86250C149C5B7F93A60A0A2C9E7EEA3B
+docidentifier:
+- content: GB 18133-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18133-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B23
+    text: 豆类、薯类作物与产品
+  plannumber: GB 18133

@@ -1,0 +1,69 @@
+---
+id: GBT141232012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械冲击  试验机  性能特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械冲击  试验机  性能特性
+  type: main
+- language: en
+  script: Latn
+  content: 'Mechanical shock '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Mechanical shock '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EF294AC66F16B7D08A3445389B2BEBB7
+docidentifier:
+- content: GB/T 14123-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 19.060;17.160
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 14123-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N73
+    text: 机械振动、冲击设备与动平衡机
+  plannumber: GB/T 14123

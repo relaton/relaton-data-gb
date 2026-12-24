@@ -1,0 +1,60 @@
+---
+id: GBT1755322000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 识别卡  无触点集成电路卡  第2部分:耦合区域的尺寸和位置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 识别卡  无触点集成电路卡  第2部分:耦合区域的尺寸和位置
+  type: main
+- language: en
+  script: Latn
+  content: Identification cards
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification cards
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81D8893CB372A9AAAFC47D64C538AE31
+docidentifier:
+- content: GB/T 17553.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 17553.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 17553

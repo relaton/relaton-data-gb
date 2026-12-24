@@ -1,0 +1,60 @@
+---
+id: GBT1006222003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锥齿轮承载能力计算方法  第2部分:齿面接触疲劳(点蚀)强度计算
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锥齿轮承载能力计算方法  第2部分:齿面接触疲劳(点蚀)强度计算
+  type: main
+- language: en
+  script: Latn
+  content: Calculation of load capacity of bevel gear
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation of load capacity of bevel gear
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F2A476AF97FD2A04FDB57FE3B263B31B
+docidentifier:
+- content: GB/T 10062.2-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2003'
+      content: GB/T 10062.2-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/T 10062

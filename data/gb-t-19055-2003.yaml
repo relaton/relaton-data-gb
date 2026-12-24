@@ -1,0 +1,59 @@
+---
+id: GBT190552003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车发动机可靠性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车发动机可靠性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Reliability test methods for motor vehicle engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability test methods for motor vehicle engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D44DEEC37DAF01180644FDCF5CAEF46A
+docidentifier:
+- content: GB/T 19055-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.060.01
+    text: Internal combustion engines for road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19055-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T10
+    text: 汽车发动机综合
+  plannumber: GB/T 19055

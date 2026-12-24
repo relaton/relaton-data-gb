@@ -1,0 +1,60 @@
+---
+id: GBT1963312015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 最终灭菌医疗器械包装  第1部分：材料、无菌屏障系统和包装系统的要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 最终灭菌医疗器械包装  第1部分：材料、无菌屏障系统和包装系统的要求
+  type: main
+- language: en
+  script: Latn
+  content: Packaging for terminally sterilized medical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging for terminally sterilized medical devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BA1E3E6752EF69B51F226B2F795262CD
+docidentifier:
+- content: GB/T 19633.1-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.080.30
+    text: Sterilized packaging
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2015'
+      content: GB/T 19633.1-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C47
+    text: 公共医疗设备
+  plannumber: GB/T 19633

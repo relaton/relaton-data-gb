@@ -1,0 +1,59 @@
+---
+id: GBT385512020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 植物品种鉴定  MNP标记法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 植物品种鉴定  MNP标记法
+  type: main
+- language: en
+  script: Latn
+  content: Identification of plant varieties
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification of plant varieties
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3EBBD5899528E77A911ADB296B9DC6BE
+docidentifier:
+- content: GB/T 38551-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38551-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B04
+    text: 基础标准与通用方法
+  plannumber: GB/T 38551

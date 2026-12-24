@@ -1,0 +1,59 @@
+---
+id: GBT6762007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  乙酸(冰醋酸)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  乙酸(冰醋酸)
+  type: main
+- language: en
+  script: Latn
+  content: 'Chemical reagent '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Chemical reagent '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=46AD681C07064264836EEA6F945BF5A0
+docidentifier:
+- content: GB/T 676-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-10-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 676-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G63
+    text: 一般有机试剂、有机溶剂
+  plannumber: GB/T 676

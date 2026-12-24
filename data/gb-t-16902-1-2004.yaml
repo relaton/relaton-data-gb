@@ -1,0 +1,71 @@
+---
+id: GBT1690212004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图形符号表示规则  设备用图形符号  第1部分:原形符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图形符号表示规则  设备用图形符号  第1部分:原形符号
+  type: main
+- language: en
+  script: Latn
+  content: Rules for the presentation of graphical symbols
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules for the presentation of graphical symbols
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33AEFDED42391DB5D5FE8FB3B6E4722D
+docidentifier:
+- content: GB/T 16902.1-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.01
+    text: Graphical symbols in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2004'
+      content: GB/T 16902.1-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 16902

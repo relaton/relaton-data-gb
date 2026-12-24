@@ -1,0 +1,59 @@
+---
+id: GBT123281990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 综合工程地质图图例及色标
+  type: title-main
+- language: zh
+  script: Hans
+  content: 综合工程地质图图例及色标
+  type: main
+- language: en
+  script: Latn
+  content: Legend and color standard for comprehensive engineering geological map
+  type: title-main
+- language: en
+  script: Latn
+  content: Legend and color standard for comprehensive engineering geological map
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D9A4CD3D6599D8381B1337C4E61E9720
+docidentifier:
+- content: GB/T 12328-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-04-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.100'
+    text: Technical drawings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12328-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D10
+    text: 地质矿产勘察与开发综合
+  plannumber: GB/T 12328

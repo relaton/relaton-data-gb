@@ -1,0 +1,71 @@
+---
+id: GBT1974922022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 耦合电容器及电容分压器 第2部分：接于线与地之间用于电力线路载波（PLC）的直流或交流单相耦合电容器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 耦合电容器及电容分压器 第2部分：接于线与地之间用于电力线路载波（PLC）的直流或交流单相耦合电容器
+  type: main
+- language: en
+  script: Latn
+  content: Coupling capacitors and capacitor dividers
+  type: title-main
+- language: en
+  script: Latn
+  content: Coupling capacitors and capacitor dividers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=84D8B677CCD7680DA335E6BFD0506111
+docidentifier:
+- content: GB/T 19749.2-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2022'
+      content: GB/T 19749.2-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB/T 19749

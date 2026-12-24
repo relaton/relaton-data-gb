@@ -1,0 +1,70 @@
+---
+id: GBT358772018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粮油检验 动植物油脂冷冻试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粮油检验 动植物油脂冷冻试验
+  type: main
+- language: en
+  script: Latn
+  content: Inspection of grain and oils
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection of grain and oils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F4FAEB7A43919484612853FC89823A9
+docidentifier:
+- content: GB/T 35877-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 35877-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X04
+    text: 基础标准与通用方法
+  plannumber: GB/T 35877

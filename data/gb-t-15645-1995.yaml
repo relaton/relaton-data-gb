@@ -1,0 +1,59 @@
+---
+id: GBT156451995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磁带录像机与配接设备的互连
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磁带录像机与配接设备的互连
+  type: main
+- language: en
+  script: Latn
+  content: Interconnection between video tape recorders and attached instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Interconnection between video tape recorders and attached instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2A0C6083CB84C74BCD4AE805DA6AED22
+docidentifier:
+- content: GB/T 15645-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-07-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15645-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M71
+    text: 录制设备
+  plannumber: GB/T 15645

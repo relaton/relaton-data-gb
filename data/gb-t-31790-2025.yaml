@@ -1,0 +1,70 @@
+---
+id: GBT317902025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 茄科作物重要类病毒检测鉴定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 茄科作物重要类病毒检测鉴定方法
+  type: main
+- language: en
+  script: Latn
+  content: Detection and identification of main viroids for Solanaceae crops
+  type: title-main
+- language: en
+  script: Latn
+  content: Detection and identification of main viroids for Solanaceae crops
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=34E14686E566A148D12EC83A6CC9C9E8
+docidentifier:
+- content: GB/T 31790-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 31790-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B16
+    text: 植物检疫、病虫害防治
+  plannumber: GB/T 31790

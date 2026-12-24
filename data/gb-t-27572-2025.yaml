@@ -1,0 +1,69 @@
+---
+id: GBT275722025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶密封件 110℃热水供应管道的管接口密封圈 材料规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶密封件 110℃热水供应管道的管接口密封圈 材料规范
+  type: main
+- language: en
+  script: Latn
+  content: Rubber seals
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber seals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=98B3DD1ABB824FDDD6B9C3F0B2792766
+docidentifier:
+- content: GB/T 27572-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.50;91.140.60;91.140.80
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 27572-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G43
+    text: 橡胶密封件
+  plannumber: GB/T 27572

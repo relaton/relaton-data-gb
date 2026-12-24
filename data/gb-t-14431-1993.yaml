@@ -1,0 +1,61 @@
+---
+id: GBT144311993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无线电业务要求的信号/干扰保护比和最小可用场强
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无线电业务要求的信号/干扰保护比和最小可用场强
+  type: main
+- language: en
+  script: Latn
+  content: Protection ratios and minimum usable field strengths required in thd radio
+    services
+  type: title-main
+- language: en
+  script: Latn
+  content: Protection ratios and minimum usable field strengths required in thd radio
+    services
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B129B93C80FFB3B5A39831B7C0F271EE
+docidentifier:
+- content: GB/T 14431-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14431-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M04
+    text: 基础标准和通用方法
+  plannumber: GB/T 14431

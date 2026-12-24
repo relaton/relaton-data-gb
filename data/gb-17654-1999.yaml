@@ -1,0 +1,59 @@
+---
+id: GB176541999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 澳门特别行政区区旗
+  type: title-main
+- language: zh
+  script: Hans
+  content: 澳门特别行政区区旗
+  type: main
+- language: en
+  script: Latn
+  content: Regional flag of Macao Special Administrative Region
+  type: title-main
+- language: en
+  script: Latn
+  content: Regional flag of Macao Special Administrative Region
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FA24A8D82C41D0C05D6C12E8A8A8F26F
+docidentifier:
+- content: GB 17654-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-02-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 17654-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB 17654

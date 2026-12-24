@@ -1,0 +1,71 @@
+---
+id: GBT2963332019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 南极地名  第3部分：命名
+  type: title-main
+- language: zh
+  script: Hans
+  content: 南极地名  第3部分：命名
+  type: main
+- language: en
+  script: Latn
+  content: Antarctic geographical names
+  type: title-main
+- language: en
+  script: Latn
+  content: Antarctic geographical names
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E9B727823D422D8B2A6233DBD64C320E
+docidentifier:
+- content: GB/T 29633.3-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.080.01
+    text: Services in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2019'
+      content: GB/T 29633.3-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A44
+    text: 地球科学
+  plannumber: GB/T 29633

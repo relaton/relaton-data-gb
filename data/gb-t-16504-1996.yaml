@@ -1,0 +1,59 @@
+---
+id: GBT165041996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理系统  数据通信  使用测试环路的自动故障隔离规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理系统  数据通信  使用测试环路的自动故障隔离规程
+  type: main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59130B65BCCBE7492E3E37F48D1545A7
+docidentifier:
+- content: GB/T 16504-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.160'
+    text: Microprocessor systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16504-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 16504

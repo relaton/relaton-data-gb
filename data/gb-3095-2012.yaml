@@ -1,0 +1,57 @@
+---
+id: GB30952012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 环境空气质量标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 环境空气质量标准
+  type: main
+- language: en
+  script: Latn
+  content: Ambient air quality standard
+  type: title-main
+- language: en
+  script: Latn
+  content: Ambient air quality standard
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7129D4B098DDF98D22A359991DA198B5
+docidentifier:
+- content: GB 3095-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB 3095-2012
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs: []
+  plannumber: GB 3095

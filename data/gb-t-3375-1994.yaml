@@ -1,0 +1,59 @@
+---
+id: GBT33751994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焊接术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焊接术语
+  type: main
+- language: en
+  script: Latn
+  content: Welding terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Welding terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BFDE6C1E72613DD186A4F021A7E2AB41
+docidentifier:
+- content: GB/T 3375-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-06-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.160'
+    text: Welding, brazing and soldering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 3375-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 3375

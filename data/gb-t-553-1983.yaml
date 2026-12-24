@@ -1,0 +1,59 @@
+---
+id: GBT5531983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锚链涂漆和标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锚链涂漆和标志
+  type: main
+- language: en
+  script: Latn
+  content: Painting and marking of chain cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Painting and marking of chain cables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8CF13F5C2F72B060EA60512CDC519614
+docidentifier:
+- content: GB/T 553-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-10-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 553-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U21
+    text: 系泊设备
+  plannumber: GB/T 553

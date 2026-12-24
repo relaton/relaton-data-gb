@@ -1,0 +1,59 @@
+---
+id: GBT112921989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字控制机床的数控处理程序输出2000型记录辅元素 (后置处理命令)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字控制机床的数控处理程序输出2000型记录辅元素 (后置处理命令)
+  type: main
+- language: en
+  script: Latn
+  content: Numerical control of machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Numerical control of machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=32FB167B1325CDD394DFAE84FB0C250B
+docidentifier:
+- content: GB/T 11292-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11292-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L74
+    text: 程序语言
+  plannumber: GB/T 11292

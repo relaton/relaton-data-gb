@@ -1,0 +1,59 @@
+---
+id: GBT150731994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸造钛及钛合金牌号和化学成分
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸造钛及钛合金牌号和化学成分
+  type: main
+- language: en
+  script: Latn
+  content: Designation and chemical composition of cast titanium and titanium alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Designation and chemical composition of cast titanium and titanium alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=79AD340C263CC4D6CCD2BF11FBA77002
+docidentifier:
+- content: GB/T 15073-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-05-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.50
+    text: Titanium and titanium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15073-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H64
+    text: 稀有轻金属及其合金
+  plannumber: GB/T 15073

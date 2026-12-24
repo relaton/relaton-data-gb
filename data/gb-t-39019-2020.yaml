@@ -1,0 +1,70 @@
+---
+id: GBT390192020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 定制家具  组合组装标识技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 定制家具  组合组装标识技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Custom furniture
+  type: title-main
+- language: en
+  script: Latn
+  content: Custom furniture
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=325FD9CFAAD2761D400CEBC6A7693E96
+docidentifier:
+- content: GB/T 39019-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-07-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39019-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y81
+    text: 家具制品
+  plannumber: GB/T 39019

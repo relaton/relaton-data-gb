@@ -1,0 +1,67 @@
+---
+id: GBT92261988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准放射源的检验证书
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准放射源的检验证书
+  type: main
+- language: en
+  script: Latn
+  content: Certification of standardized radioactive sources
+  type: title-main
+- language: en
+  script: Latn
+  content: Certification of standardized radioactive sources
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19F01E6A281BA73CA29B27218EFD1D25
+docidentifier:
+- content: GB/T 9226-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9226-1988
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F50
+    text: 同位素与放射源综合
+  plannumber: GB/T 9226

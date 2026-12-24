@@ -1,0 +1,70 @@
+---
+id: GBT84321987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 耐光色牢度试验仪用湿度控制标样
+  type: title-main
+- language: zh
+  script: Hans
+  content: 耐光色牢度试验仪用湿度控制标样
+  type: main
+- language: en
+  script: Latn
+  content: Humidity test control for colour fastness to light
+  type: title-main
+- language: en
+  script: Latn
+  content: Humidity test control for colour fastness to light
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D852BB581E1482FB176FF70F4F05B049
+docidentifier:
+- content: GB/T 8432-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-11-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 8432-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W04
+    text: 基础标准与通用方法
+  plannumber: GB/T 8432

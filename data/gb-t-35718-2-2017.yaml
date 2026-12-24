@@ -1,0 +1,71 @@
+---
+id: GBT3571822017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力系统管理及其信息交换 长期互操作性 第2部分：监控和数据采集（SCADA）端到端品质码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力系统管理及其信息交换 长期互操作性 第2部分：监控和数据采集（SCADA）端到端品质码
+  type: main
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=950C406F1B49718F16B760902B420B4D
+docidentifier:
+- content: GB/T 35718.2-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2017'
+      content: GB/T 35718.2-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 35718

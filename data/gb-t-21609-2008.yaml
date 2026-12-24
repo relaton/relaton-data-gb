@@ -1,0 +1,67 @@
+---
+id: GBT216092008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学品急性眼刺激性/腐蚀性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学品急性眼刺激性/腐蚀性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method of acute dermal irritation
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method of acute dermal irritation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9AD1D59E3A3A93DB39344D80E83A884A
+docidentifier:
+- content: GB/T 21609-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21609-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB/T 21609

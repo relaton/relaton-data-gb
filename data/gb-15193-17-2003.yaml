@@ -1,0 +1,60 @@
+---
+id: GB15193172003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 慢性毒性和致癌试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 慢性毒性和致癌试验
+  type: main
+- language: en
+  script: Latn
+  content: Chronic toxicity and carcinogencity study
+  type: title-main
+- language: en
+  script: Latn
+  content: Chronic toxicity and carcinogencity study
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5068FBC80619053CFB5411E7567F29BB
+docidentifier:
+- content: GB 15193.17-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 17
+      origyr: '2003'
+      content: GB 15193.17-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 15193

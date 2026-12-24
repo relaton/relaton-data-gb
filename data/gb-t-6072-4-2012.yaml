@@ -1,0 +1,60 @@
+---
+id: GBT607242012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 往复式内燃机  性能  第4部分：调速
+  type: title-main
+- language: zh
+  script: Hans
+  content: 往复式内燃机  性能  第4部分：调速
+  type: main
+- language: en
+  script: Latn
+  content: 'Reciprocating internal combustion engines '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Reciprocating internal combustion engines '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C71F484BAD5D5F4170B35DACD61013A
+docidentifier:
+- content: GB/T 6072.4-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2012'
+      content: GB/T 6072.4-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J90
+    text: 活塞式内燃机与其它动力设备综合
+  plannumber: GB/T 6072

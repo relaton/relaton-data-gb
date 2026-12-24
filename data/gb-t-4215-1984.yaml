@@ -1,0 +1,72 @@
+---
+id: GBT42151984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属切削机床噪声声功率级的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属切削机床噪声声功率级的测定
+  type: main
+- language: en
+  script: Latn
+  content: Determination of sound power levels of noise emitted by metal cutting machine
+    tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of sound power levels of noise emitted by metal cutting machine
+    tools
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=620F7DA5B58132DFB0AEB2EA25194E03
+docidentifier:
+- content: GB/T 4215-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4215-1984
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J50
+    text: 机床综合
+  plannumber: GB/T 4215

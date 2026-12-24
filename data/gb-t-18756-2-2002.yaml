@@ -1,0 +1,60 @@
+---
+id: GBT1875622002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化系统  制造报文规范(MMS) 一般应用基础专规  第2部分:通用MMS要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化系统  制造报文规范(MMS) 一般应用基础专规  第2部分:通用MMS要求
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6BFB7B7E7E81B6F48F064EB8DB57EAFC
+docidentifier:
+- content: GB/T 18756.2-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2002'
+      content: GB/T 18756.2-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 18756

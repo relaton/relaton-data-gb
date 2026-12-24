@@ -1,0 +1,60 @@
+---
+id: GBT252112016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 全工艺冷轧电工钢  第1部分：晶粒无取向钢带（片）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 全工艺冷轧电工钢  第1部分：晶粒无取向钢带（片）
+  type: main
+- language: en
+  script: Latn
+  content: Cold
+  type: title-main
+- language: en
+  script: Latn
+  content: Cold
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F53D1193F5CE1D857C925E2C0BA6433F
+docidentifier:
+- content: GB/T 2521.1-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-06-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.40
+    text: Steels with special magnetic properties
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2016'
+      content: GB/T 2521.1-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H53
+    text: 电工用钢
+  plannumber: GB/T 2521

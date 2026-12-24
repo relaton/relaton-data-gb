@@ -1,0 +1,71 @@
+---
+id: GBT3549412017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 各向同性导电胶粘剂试验方法 第1部分：通用方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 各向同性导电胶粘剂试验方法 第1部分：通用方法
+  type: main
+- language: en
+  script: Latn
+  content: Test methods for isotropic electrically conductive adhesives
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for isotropic electrically conductive adhesives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43D781EC24641D9BA84C95D39C409BBC
+docidentifier:
+- content: GB/T 35494.1-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2017'
+      content: GB/T 35494.1-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G38
+    text: 胶粘剂基础标准与通用方法
+  plannumber: GB/T 35494

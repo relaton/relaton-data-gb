@@ -1,0 +1,59 @@
+---
+id: GB149742003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 苹果和山楂制品中展青霉毒素限
+  type: title-main
+- language: zh
+  script: Hans
+  content: 苹果和山楂制品中展青霉毒素限
+  type: main
+- language: en
+  script: Latn
+  content: Maximum levels of patulin in apple and hawthorn products
+  type: title-main
+- language: en
+  script: Latn
+  content: Maximum levels of patulin in apple and hawthorn products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB42A3A64E14B523AA64FC59309AE5C6
+docidentifier:
+- content: GB 14974-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-03-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.10
+    text: Fruits and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 14974-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 14974

@@ -1,0 +1,59 @@
+---
+id: GB192662003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原产地域产品  五常大米
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原产地域产品  五常大米
+  type: main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: title-main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2AAB7F8A1A8BC9FEDEE1EA238BC1EC24
+docidentifier:
+- content: GB 19266-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-08-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19266-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B22
+    text: 禾谷类作物与产品
+  plannumber: GB 19266

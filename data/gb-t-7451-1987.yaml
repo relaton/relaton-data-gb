@@ -1,0 +1,59 @@
+---
+id: GBT74511987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电光源名词
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电光源名词
+  type: main
+- language: en
+  script: Latn
+  content: Electric light source vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric light source vocabulary
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FA1636135072E44C0F1545E879BFE07F
+docidentifier:
+- content: GB/T 7451-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.140'
+    text: Lamps and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7451-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K70
+    text: 电气照明综合
+  plannumber: GB/T 7451

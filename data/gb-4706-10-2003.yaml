@@ -1,0 +1,60 @@
+---
+id: GB4706102003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  按摩器具的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  按摩器具的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2B0EC51EB94072E09053C0D5E52DEED5
+docidentifier:
+- content: GB 4706.10-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.170'
+    text: Body care equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2003'
+      content: GB 4706.10-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y64
+    text: 家用保健器具
+  plannumber: GB 4706

@@ -1,0 +1,71 @@
+---
+id: GBT2687582015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城市消防远程监控系统  第8部分：监控中心对外数据交换协议
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城市消防远程监控系统  第8部分：监控中心对外数据交换协议
+  type: main
+- language: en
+  script: Latn
+  content: Remote
+  type: title-main
+- language: en
+  script: Latn
+  content: Remote
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F2D2725519227ED272D9CB5EC055E1BE
+docidentifier:
+- content: GB/T 26875.8-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2015'
+      content: GB/T 26875.8-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C81
+    text: 火警监视、报警与消防调度系统
+  plannumber: GB/T 26875

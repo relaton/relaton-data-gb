@@ -1,0 +1,70 @@
+---
+id: GBT398622021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高热导率陶瓷导热系数的检测
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高热导率陶瓷导热系数的检测
+  type: main
+- language: en
+  script: Latn
+  content: Test method for thermal conductivity of high thermal conductivity ceramics
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for thermal conductivity of high thermal conductivity ceramics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C7EBDFC48FFC1DEF98AB0E7DA93E4731
+docidentifier:
+- content: GB/T 39862-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 39862-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q32
+    text: 特种陶瓷
+  plannumber: GB/T 39862

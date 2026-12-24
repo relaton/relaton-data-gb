@@ -1,0 +1,60 @@
+---
+id: GBT479782008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品环境条件分类  自然环境条件  火灾暴露
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品环境条件分类  自然环境条件  火灾暴露
+  type: main
+- language: en
+  script: Latn
+  content: 'Classification of environmental conditions '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Classification of environmental conditions '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3364D263490166586A5D322478B7C481
+docidentifier:
+- content: GB/T 4797.8-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2008'
+      content: GB/T 4797.8-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A21
+    text: 环境条件与通用试验方法
+  plannumber: GB/T 4797

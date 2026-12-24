@@ -1,0 +1,59 @@
+---
+id: GBT117182009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中密度纤维板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中密度纤维板
+  type: main
+- language: en
+  script: Latn
+  content: Medium density fibreboard
+  type: title-main
+- language: en
+  script: Latn
+  content: Medium density fibreboard
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B21D79E5C209B71DA7CB69A61FAA540C
+docidentifier:
+- content: GB/T 11718-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.060.20
+    text: Fibre and particle boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 11718-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B70
+    text: 人造板
+  plannumber: GB/T 11718

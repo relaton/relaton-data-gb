@@ -1,0 +1,70 @@
+---
+id: GBT214502008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原油和石油产品  密度在638kg/m3到1074 kg/m3范围内的烃压缩系数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原油和石油产品  密度在638kg/m3到1074 kg/m3范围内的烃压缩系数
+  type: main
+- language: en
+  script: Latn
+  content: 'Crude petroleum and petroleum products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Crude petroleum and petroleum products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1DF65C18D526E3EA69A867AFEF8ADE39
+docidentifier:
+- content: GB/T 21450-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-02-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21450-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 21450

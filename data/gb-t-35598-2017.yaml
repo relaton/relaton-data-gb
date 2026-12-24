@@ -1,0 +1,70 @@
+---
+id: GBT355982017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硼硅酸盐玻璃压制耐热器具
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硼硅酸盐玻璃压制耐热器具
+  type: main
+- language: en
+  script: Latn
+  content: Heat resistant glass wares by pressing
+  type: title-main
+- language: en
+  script: Latn
+  content: Heat resistant glass wares by pressing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=025FBEB532E0D6F816818FD41022A9E7
+docidentifier:
+- content: GB/T 35598-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.01
+    text: Glass in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 35598-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N64
+    text: 实验室用玻璃、陶瓷、塑料器皿
+  plannumber: GB/T 35598

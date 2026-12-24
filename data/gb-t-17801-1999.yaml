@@ -1,0 +1,59 @@
+---
+id: GBT178011999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 经公用交换电话网或综合业务数字网或电路交换公用数据网接入分组交换公用数据网的分组式数据终端设备(DTE)和数据电路终接设备(DCE)之间的接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 经公用交换电话网或综合业务数字网或电路交换公用数据网接入分组交换公用数据网的分组式数据终端设备(DTE)和数据电路终接设备(DCE)之间的接口
+  type: main
+- language: en
+  script: Latn
+  content: Interface betweendata terminal equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface betweendata terminal equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0C86032286789DB6C91AB3179F5443BF
+docidentifier:
+- content: GB/T 17801-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.01
+    text: Telecommunication systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17801-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 17801

@@ -1,0 +1,70 @@
+---
+id: GBT223072008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 密封垫片高温抗压强度试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 密封垫片高温抗压强度试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Standard test method for compressive strength of gaskets at elevated temperatures
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard test method for compressive strength of gaskets at elevated temperatures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=099130DDD7E9DEC07B3DDA4987A30F0F
+docidentifier:
+- content: GB/T 22307-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22307-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q24
+    text: 密封材料
+  plannumber: GB/T 22307

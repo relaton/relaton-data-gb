@@ -1,0 +1,59 @@
+---
+id: GB126231990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 防护鞋通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 防护鞋通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Modular technical requirements for protective footwear
+  type: title-main
+- language: en
+  script: Latn
+  content: Modular technical requirements for protective footwear
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0BA7D17F33336F4246EE7F976BDDBB5C
+docidentifier:
+- content: GB 12623-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12623-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 12623

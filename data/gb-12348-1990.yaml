@@ -1,0 +1,56 @@
+---
+id: GB123481990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业企业厂界噪声标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业企业厂界噪声标准
+  type: main
+- language: en
+  script: Latn
+  content: Standard of noise at boundary of industrial enterprises
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard of noise at boundary of industrial enterprises
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FCF22931790C22069EF7B590E930A9EA
+docidentifier:
+- content: GB 12348-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-05-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12348-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z67
+    text: 物理污染控制标准
+  plannumber: GB 12348

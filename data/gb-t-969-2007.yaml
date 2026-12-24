@@ -1,0 +1,59 @@
+---
+id: GBT9692007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 丝锥技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 丝锥技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for taps
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for taps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B7039248CA3004757D06E599479B3EA9
+docidentifier:
+- content: GB/T 969-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-07-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.50
+    text: Taps and threading dies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 969-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 969

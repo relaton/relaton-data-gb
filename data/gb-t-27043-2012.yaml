@@ -1,0 +1,59 @@
+---
+id: GBT270432012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 合格评定  能力验证的通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 合格评定  能力验证的通用要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Conformity assessment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Conformity assessment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8D2F4703227C52593F7150C47EAE99BC
+docidentifier:
+- content: GB/T 27043-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 27043-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 27043

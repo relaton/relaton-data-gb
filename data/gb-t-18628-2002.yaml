@@ -1,0 +1,59 @@
+---
+id: GBT186282002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品中乙滴涕残留量的测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品中乙滴涕残留量的测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Method for determination of perthane residues in food
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for determination of perthane residues in food
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5B020E874E0C153EE27382C44BE4DB3
+docidentifier:
+- content: GB/T 18628-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-01-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18628-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB/T 18628

@@ -1,0 +1,71 @@
+---
+id: GBT185942017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 往复式内燃机 声压法声功率级的测定 第4部分：使用标准声源简易法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 往复式内燃机 声压法声功率级的测定 第4部分：使用标准声源简易法
+  type: main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C39F6A87E8DB30DD3EC8859B6EDA50C6
+docidentifier:
+- content: GB/T 1859.4-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2017'
+      content: GB/T 1859.4-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J93
+    text: 进、排气系统
+  plannumber: GB/T 1859

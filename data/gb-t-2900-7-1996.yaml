@@ -1,0 +1,60 @@
+---
+id: GBT290071996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  电炭
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  电炭
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0DF31DC61D59755A163D294C670EF8B4
+docidentifier:
+- content: GB/T 2900.7-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1996'
+      content: GB/T 2900.7-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2900

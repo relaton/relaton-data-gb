@@ -1,0 +1,71 @@
+---
+id: GBT4829812026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件 汽车用半导体接口 第1部分：汽车传感器用电源接口通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件 汽车用半导体接口 第1部分：汽车传感器用电源接口通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9229E699715B2F08452A41E95D357467
+docidentifier:
+- content: GB/T 48298.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 48298.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L47
+    text: 其他
+  plannumber: GB/T 48298

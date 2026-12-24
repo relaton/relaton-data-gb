@@ -1,0 +1,59 @@
+---
+id: GBT63251994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 有机化工产品分析术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 有机化工产品分析术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of analysis for organic chemical products
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of analysis for organic chemical products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3B1BF9239302AE41A942A3E1D3BB3A3
+docidentifier:
+- content: GB/T 6325-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 6325-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G15
+    text: 有机化工原料综合
+  plannumber: GB/T 6325

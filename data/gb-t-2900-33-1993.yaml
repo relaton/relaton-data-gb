@@ -1,0 +1,60 @@
+---
+id: GBT2900331993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  电力电子技术
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  电力电子技术
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=41C8ECB68876E36F4D8344DA51628010
+docidentifier:
+- content: GB/T 2900.33-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 33
+      origyr: '1993'
+      content: GB/T 2900.33-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2900

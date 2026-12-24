@@ -1,0 +1,71 @@
+---
+id: GBT294845032025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶电气设备 第503部分：专辑 电压1 kV以上至不大于36 kV的交流供电系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶电气设备 第503部分：专辑 电压1 kV以上至不大于36 kV的交流供电系统
+  type: main
+- language: en
+  script: Latn
+  content: Electrical installations in ships
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations in ships
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F670178E475F8C63C86CF8A3F6EFCB73
+docidentifier:
+- content: GB/T 29484.503-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 503
+      origyr: '2025'
+      content: GB/T 29484.503-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U61
+    text: 船用发电、变电与配电设备
+  plannumber: GB/T 29484

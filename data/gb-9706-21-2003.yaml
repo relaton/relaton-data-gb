@@ -1,0 +1,60 @@
+---
+id: GB9706212003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用电气设备  第2部分:用于放射治疗与患者接触且具有电气连接辐射探测器的剂量计的安全专用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用电气设备  第2部分:用于放射治疗与患者接触且具有电气连接辐射探测器的剂量计的安全专用要求
+  type: main
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7CD0F629B7DAB2C56C3FC5520CAAE8AB
+docidentifier:
+- content: GB 9706.21-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 21
+      origyr: '2003'
+      content: GB 9706.21-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB 9706

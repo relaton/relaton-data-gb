@@ -1,0 +1,59 @@
+---
+id: GBT70272002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息分类和编码的基本原则与方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息分类和编码的基本原则与方法
+  type: main
+- language: en
+  script: Latn
+  content: Basic principles and methods for information classifying and coding
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic principles and methods for information classifying and coding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A19A2B9097E0AE7677B37513C2C2177
+docidentifier:
+- content: GB/T 7027-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-07-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 7027-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 7027

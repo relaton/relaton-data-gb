@@ -1,0 +1,59 @@
+---
+id: GBT118262002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 转子式流速仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 转子式流速仪
+  type: main
+- language: en
+  script: Latn
+  content: Rotating current meter
+  type: title-main
+- language: en
+  script: Latn
+  content: Rotating current meter
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A1BD10D8F06719AC527B5F10B36032B6
+docidentifier:
+- content: GB/T 11826-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.120'
+    text: Measurement of fluid flow
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 11826-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N93
+    text: 水文与水利仪器
+  plannumber: GB/T 11826

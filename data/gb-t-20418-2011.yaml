@@ -1,0 +1,59 @@
+---
+id: GBT204182011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土方机械  照明、信号和标志灯以及反射器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土方机械  照明、信号和标志灯以及反射器
+  type: main
+- language: en
+  script: Latn
+  content: Earth
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D7B623FFF185BF548655F988FF6D1F7
+docidentifier:
+- content: GB/T 20418-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-09-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 20418-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 20418

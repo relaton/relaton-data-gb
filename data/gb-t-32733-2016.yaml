@@ -1,0 +1,59 @@
+---
+id: GBT327332016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 香草
+  type: title-main
+- language: zh
+  script: Hans
+  content: 香草
+  type: main
+- language: en
+  script: Latn
+  content: Vanilla
+  type: title-main
+- language: en
+  script: Latn
+  content: Vanilla
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27F9AD28F98390E593CFE29EBFC27099
+docidentifier:
+- content: GB/T 32733-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-06-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32733-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X66
+    text: 调味品
+  plannumber: GB/T 32733

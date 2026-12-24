@@ -1,0 +1,59 @@
+---
+id: GBT68151986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体集成非线性电路系列和品种  锁相环的品种
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体集成非线性电路系列和品种  锁相环的品种
+  type: main
+- language: en
+  script: Latn
+  content: Families and variety of semiconductor integrated non
+  type: title-main
+- language: en
+  script: Latn
+  content: Families and variety of semiconductor integrated non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ECD9D699EF4C4888C35A3C93130BDE21
+docidentifier:
+- content: GB/T 6815-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-08-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6815-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 6815

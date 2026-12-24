@@ -1,0 +1,59 @@
+---
+id: GBT142001993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高保真声频放大器最低性能要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高保真声频放大器最低性能要求
+  type: main
+- language: en
+  script: Latn
+  content: Minimum performance requirements for highfidelity audio amplifiers
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum performance requirements for highfidelity audio amplifiers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8002B6929769AD42B085A6269E6AF181
+docidentifier:
+- content: GB/T 14200-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-02-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.10
+    text: Amplifiers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14200-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M72
+    text: 音响、电声设备
+  plannumber: GB/T 14200

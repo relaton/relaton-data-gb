@@ -1,0 +1,71 @@
+---
+id: GBT608022010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机用锯条  第2部分：技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机用锯条  第2部分：技术条件
+  type: main
+- language: en
+  script: Latn
+  content: 'Machine hacksaw blades '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Machine hacksaw blades '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EC511E49C29F7BE278DDE079F46B7BB6
+docidentifier:
+- content: GB/T 6080.2-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.40
+    text: Saws
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2010'
+      content: GB/T 6080.2-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 6080

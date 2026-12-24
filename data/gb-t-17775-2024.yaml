@@ -1,0 +1,70 @@
+---
+id: GBT177752024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 旅游景区质量等级划分
+  type: title-main
+- language: zh
+  script: Hans
+  content: 旅游景区质量等级划分
+  type: main
+- language: en
+  script: Latn
+  content: Rating of quality levels of tourist attractions
+  type: title-main
+- language: en
+  script: Latn
+  content: Rating of quality levels of tourist attractions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2FA5FF63790692575C2357E99D4E88EF
+docidentifier:
+- content: GB/T 17775-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.200'
+    text: Leisure. Tourism
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 17775-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A12
+    text: 供应与使用关系
+  plannumber: GB/T 17775

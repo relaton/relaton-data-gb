@@ -1,0 +1,59 @@
+---
+id: GBT189282002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 托盘缠绕裹包机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 托盘缠绕裹包机
+  type: main
+- language: en
+  script: Latn
+  content: Spiral wrapping machine for pallet
+  type: title-main
+- language: en
+  script: Latn
+  content: Spiral wrapping machine for pallet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F87B5431D0C4CA76467B36E156F372C4
+docidentifier:
+- content: GB/T 18928-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.200'
+    text: Packaging machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18928-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J83
+    text: 仓储设备、装卸机械
+  plannumber: GB/T 18928

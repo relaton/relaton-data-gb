@@ -1,0 +1,70 @@
+---
+id: GB48382018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药乳油包装
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药乳油包装
+  type: main
+- language: en
+  script: Latn
+  content: Packaging for emulsifiable concentrates of pesticides
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging for emulsifiable concentrates of pesticides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4E3E564A09D9D88838250DF0FD517883
+docidentifier:
+- content: GB 4838-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB 4838-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G23
+    text: 农药基础标准与通用方法
+  plannumber: GB 4838

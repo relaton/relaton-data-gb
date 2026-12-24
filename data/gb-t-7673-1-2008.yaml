@@ -1,0 +1,71 @@
+---
+id: GBT767312008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '纸包绕组线  第1部分: 一般规定'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '纸包绕组线  第1部分: 一般规定'
+  type: main
+- language: en
+  script: Latn
+  content: 'Paper covered wires '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Paper covered wires '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8D2B3483CAC4122F6E1F3A09C0C95265
+docidentifier:
+- content: GB/T 7673.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 7673.1-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K12
+    text: 带绝缘层电线
+  plannumber: GB/T 7673

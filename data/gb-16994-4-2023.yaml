@@ -1,0 +1,71 @@
+---
+id: GB1699442023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 港口作业安全要求  第4部分：普通货物集装箱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 港口作业安全要求  第4部分：普通货物集装箱
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for port operation
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for port operation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=61473F823BB6A9F954DEDFF020D85111
+docidentifier:
+- content: GB 16994.4-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2023'
+      content: GB 16994.4-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R43
+    text: 港口装卸作业
+  plannumber: GB 16994

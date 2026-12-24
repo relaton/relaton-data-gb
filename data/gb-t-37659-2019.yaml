@@ -1,0 +1,70 @@
+---
+id: GBT376592019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 叠层母线排用绝缘胶膜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 叠层母线排用绝缘胶膜
+  type: main
+- language: en
+  script: Latn
+  content: Insulating bonding sheet for laminated bus
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulating bonding sheet for laminated bus
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E496F2E946009369673FDAEFE7567345
+docidentifier:
+- content: GB/T 37659-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.035.99
+    text: Other insulating materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37659-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 37659

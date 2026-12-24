@@ -1,0 +1,59 @@
+---
+id: GBT39091983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息交换用图形字符点阵形状
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息交换用图形字符点阵形状
+  type: main
+- language: en
+  script: Latn
+  content: Matrix font of graphic characters for information interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Matrix font of graphic characters for information interchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0DCC4808AF044CD59F4F8491F2346F78
+docidentifier:
+- content: GB/T 3909-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-11-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 3909-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 3909

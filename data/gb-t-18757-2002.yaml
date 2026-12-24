@@ -1,0 +1,59 @@
+---
+id: GBT187572002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化系统  企业参考体系结构与方法论的需求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化系统  企业参考体系结构与方法论的需求
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=155621420507BD09D36822CCD38EBE62
+docidentifier:
+- content: GB/T 18757-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18757-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 18757

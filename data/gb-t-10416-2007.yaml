@@ -1,0 +1,59 @@
+---
+id: GBT104162007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业机械  环形变速V带及带轮轮槽截面
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业机械  环形变速V带及带轮轮槽截面
+  type: main
+- language: en
+  script: Latn
+  content: 'Agricultural machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Agricultural machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54076C40A3CD7976E6998E9D01C0727A
+docidentifier:
+- content: GB/T 10416-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 10416-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 10416

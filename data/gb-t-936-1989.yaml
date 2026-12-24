@@ -1,0 +1,59 @@
+---
+id: GBT9361989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 彩色电视接收机白场色温及其宽容度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 彩色电视接收机白场色温及其宽容度
+  type: main
+- language: en
+  script: Latn
+  content: Colour TV receiver
+  type: title-main
+- language: en
+  script: Latn
+  content: Colour TV receiver
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2288B44B23900F87FA45BFAB20FB8618
+docidentifier:
+- content: GB/T 936-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.20
+    text: Radio receivers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 936-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 936

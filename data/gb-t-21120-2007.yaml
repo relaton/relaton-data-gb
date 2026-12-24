@@ -1,0 +1,70 @@
+---
+id: GBT211202007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水泥混凝土和砂浆用合成纤维
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水泥混凝土和砂浆用合成纤维
+  type: main
+- language: en
+  script: Latn
+  content: 'synthetic fibers for cement '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'synthetic fibers for cement '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D30419E545291FD61B5FE8E89B80F353
+docidentifier:
+- content: GB/T 21120-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21120-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q12
+    text: 水泥混合材与外加剂
+  plannumber: GB/T 21120

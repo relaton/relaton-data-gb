@@ -1,0 +1,59 @@
+---
+id: GB117291989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水源水中百菌清卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水源水中百菌清卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for chlorothalonile in drinking water sources
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for chlorothalonile in drinking water sources
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9AFE038AD4AE656417B68937765AEDAF
+docidentifier:
+- content: GB 11729-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.10
+    text: Water of natural resources
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11729-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB 11729

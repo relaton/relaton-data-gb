@@ -1,0 +1,58 @@
+---
+id: GBT227682008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手工打结藏毯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手工打结藏毯
+  type: main
+- language: en
+  script: Latn
+  content: Hand
+  type: title-main
+- language: en
+  script: Latn
+  content: Hand
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14778E07F4BC323F17A18AE6DB8A0BFD
+docidentifier:
+- content: GB/T 22768-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22768-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W56
+    text: 毯类
+  plannumber: GB/T 22768

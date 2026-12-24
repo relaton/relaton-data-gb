@@ -1,0 +1,59 @@
+---
+id: GBT34111994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 差动电阻式孔隙压力计
+  type: title-main
+- language: zh
+  script: Hans
+  content: 差动电阻式孔隙压力计
+  type: main
+- language: en
+  script: Latn
+  content: Unbonded elastic wire resistance type pore pressure cell
+  type: title-main
+- language: en
+  script: Latn
+  content: Unbonded elastic wire resistance type pore pressure cell
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=151094C135B5585641E06CA6B025D69F
+docidentifier:
+- content: GB/T 3411-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 3411-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N93
+    text: 水文与水利仪器
+  plannumber: GB/T 3411

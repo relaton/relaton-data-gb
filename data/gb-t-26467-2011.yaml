@@ -1,0 +1,70 @@
+---
+id: GBT264672011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 承压设备带压密封技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 承压设备带压密封技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Generic specification for online leak sealing technology of pressure equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification for online leak sealing technology of pressure equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=56CEF7B1EA6AEFC2713C05DEF1A2CBE1
+docidentifier:
+- content: GB/T 26467-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26467-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB/T 26467

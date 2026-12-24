@@ -1,0 +1,57 @@
+---
+id: GBT2900371983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工名词术语  电瓷专用设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工名词术语  电瓷专用设备
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6EA4115F6777544C6A923960998AC472
+docidentifier:
+- content: GB/T 2900.37-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-10-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 37
+      origyr: '1983'
+      content: GB/T 2900.37-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2900

@@ -1,0 +1,70 @@
+---
+id: GBT350692018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焦炭 磷含量的测定 还原磷钼酸盐分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焦炭 磷含量的测定 还原磷钼酸盐分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Coke
+  type: title-main
+- language: en
+  script: Latn
+  content: Coke
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=905DD27C0B94C83294F9EFD8B78BEB06
+docidentifier:
+- content: GB/T 35069-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.10
+    text: Solid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 35069-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H32
+    text: 焦炭
+  plannumber: GB/T 35069

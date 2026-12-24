@@ -1,0 +1,70 @@
+---
+id: GBT111332015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油产品、润滑油和添加剂中水含量的测定  卡尔费休库仑滴定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油产品、润滑油和添加剂中水含量的测定  卡尔费休库仑滴定法
+  type: main
+- language: en
+  script: Latn
+  content: Standard test method for determination of water in petroleum products
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard test method for determination of water in petroleum products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F77963A04E56DD96ACECA96217DC182
+docidentifier:
+- content: GB/T 11133-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 11133-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 11133

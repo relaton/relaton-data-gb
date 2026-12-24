@@ -1,0 +1,70 @@
+---
+id: GBT327792016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 超级杂交稻制种气候风险等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 超级杂交稻制种气候风险等级
+  type: main
+- language: en
+  script: Latn
+  content: Climatic risk grade for seed production of super hybrid rice
+  type: title-main
+- language: en
+  script: Latn
+  content: Climatic risk grade for seed production of super hybrid rice
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82172643B2D1D27F9E03338832341222
+docidentifier:
+- content: GB/T 32779-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-06-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32779-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A47
+    text: 气象学
+  plannumber: GB/T 32779

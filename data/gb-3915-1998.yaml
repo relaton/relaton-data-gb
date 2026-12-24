@@ -1,0 +1,59 @@
+---
+id: GB39151998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用苯乙烯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用苯乙烯
+  type: main
+- language: en
+  script: Latn
+  content: Styrene for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Styrene for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B76E50D1B5362E22949EF56CE29677A
+docidentifier:
+- content: GB 3915-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-07-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.15
+    text: Aromatic hydrocarbons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 3915-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G16
+    text: 基本有机化工原料
+  plannumber: GB 3915

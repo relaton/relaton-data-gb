@@ -1,0 +1,73 @@
+---
+id: GBT1756412011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气项目的标准数据元素类型和相关分类模式  第1部分：定义  原则和方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气项目的标准数据元素类型和相关分类模式  第1部分：定义  原则和方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Standard data element types with associated classification scheme for
+    electric items '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Standard data element types with associated classification scheme for
+    electric items '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EE13C19347DD9720D5774F8CE77992EC
+docidentifier:
+- content: GB/T 17564.1-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2011'
+      content: GB/T 17564.1-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 17564

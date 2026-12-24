@@ -1,0 +1,59 @@
+---
+id: GBT172951998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国际贸易用计量单位代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国际贸易用计量单位代码
+  type: main
+- language: en
+  script: Latn
+  content: Codes for units of measure used in international trade
+  type: title-main
+- language: en
+  script: Latn
+  content: Codes for units of measure used in international trade
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C1C39A277ACB5431D90B74C31755A113
+docidentifier:
+- content: GB/T 17295-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17295-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 17295

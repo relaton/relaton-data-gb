@@ -1,0 +1,70 @@
+---
+id: GBT131822026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 碘化钠（铊）闪烁体和碘化钠（铊） 闪烁探测器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 碘化钠（铊）闪烁体和碘化钠（铊） 闪烁探测器
+  type: main
+- language: en
+  script: Latn
+  content: NaI
+  type: title-main
+- language: en
+  script: Latn
+  content: NaI
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=85D3FD0F06750EDF885F377D12878B76
+docidentifier:
+- content: GB/T 13182-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.01
+    text: Nuclear energy in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 13182-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F80
+    text: 核仪器与核探测器综合
+  plannumber: GB/T 13182

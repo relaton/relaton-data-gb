@@ -1,0 +1,59 @@
+---
+id: GBT189952003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电影摄影术  在16mm、35mm和65mm电影胶片上由制造厂印制的潜影标识  规范和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电影摄影术  在16mm、35mm和65mm电影胶片上由制造厂印制的潜影标识  规范和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Cinematography
+  type: title-main
+- language: en
+  script: Latn
+  content: Cinematography
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9DC7CAF9ECA36B2DB1B59804E61A834
+docidentifier:
+- content: GB/T 18995-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 18995-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G80
+    text: 感光材料基础标准与通用方法
+  plannumber: GB/T 18995

@@ -1,0 +1,60 @@
+---
+id: GBT1870062005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 远动设备和系统  第6-2部分:与ISO标准和ITU-T建议  兼容的远动协议  OSI 1至4层基本标准的使用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 远动设备和系统  第6-2部分:与ISO标准和ITU-T建议  兼容的远动协议  OSI 1至4层基本标准的使用
+  type: main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5494794DBD3BCC0EB114B4B2F4B64A34
+docidentifier:
+- content: GB/T 18700.6-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-02-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2005'
+      content: GB/T 18700.6-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 18700

@@ -1,0 +1,59 @@
+---
+id: GBT136281992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核反应堆保护系统用于非安全目的准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核反应堆保护系统用于非安全目的准则
+  type: main
+- language: en
+  script: Latn
+  content: Nuclear reactor use of the protection system for non
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear reactor use of the protection system for non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3BE7473E2F1A827C5933561127B871E5
+docidentifier:
+- content: GB/T 13628-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13628-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F65
+    text: 核电厂核岛
+  plannumber: GB/T 13628

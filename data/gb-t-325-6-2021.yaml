@@ -1,0 +1,71 @@
+---
+id: GBT32562021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装容器  钢桶  第6部分：锥形开口钢桶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装容器  钢桶  第6部分：锥形开口钢桶
+  type: main
+- language: en
+  script: Latn
+  content: Packaging container
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging container
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=539859B2ACE10C46CAEB1EDDD9E9502F
+docidentifier:
+- content: GB/T 325.6-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.140'
+    text: Barrels. Drums. Canisters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2021'
+      content: GB/T 325.6-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 325

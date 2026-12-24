@@ -1,0 +1,71 @@
+---
+id: GBT2851122012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 平面光波导集成光路器件  第2部分：基于阵列波导光栅（AWG）技术的密集波分复用（DWDM）滤波器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 平面光波导集成光路器件  第2部分：基于阵列波导光栅（AWG）技术的密集波分复用（DWDM）滤波器
+  type: main
+- language: en
+  script: Latn
+  content: 'Integrated optical path devices based on planar lightwave circuit '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Integrated optical path devices based on planar lightwave circuit '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C9ECF9F29A900D6FD8BAB234AA83691
+docidentifier:
+- content: GB/T 28511.2-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2012'
+      content: GB/T 28511.2-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 28511

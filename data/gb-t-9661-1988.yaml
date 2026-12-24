@@ -1,0 +1,59 @@
+---
+id: GBT96611988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机场周围飞机噪声测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机场周围飞机噪声测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement of aircraft noise around airport
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of aircraft noise around airport
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65D5E4F602CBD005FE1907575218C50D
+docidentifier:
+- content: GB/T 9661-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-08-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9661-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB/T 9661

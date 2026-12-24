@@ -1,0 +1,70 @@
+---
+id: GBT197032020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 体外诊断医疗器械  生物源性样品中量的测量  有证参考物质及支持文件内容的要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 体外诊断医疗器械  生物源性样品中量的测量  有证参考物质及支持文件内容的要求
+  type: main
+- language: en
+  script: Latn
+  content: In vitro diagnostic medical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: In vitro diagnostic medical devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=039B0026FDAD61685541444695BBE087
+docidentifier:
+- content: GB/T 19703-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.040'
+    text: Medical equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 19703-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 19703

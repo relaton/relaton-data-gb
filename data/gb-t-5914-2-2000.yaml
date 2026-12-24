@@ -1,0 +1,60 @@
+---
+id: GBT591422000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机车司机室前窗、侧窗及其他窗的配置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机车司机室前窗、侧窗及其他窗的配置
+  type: main
+- language: en
+  script: Latn
+  content: Position of front and side windows and other windows for driver
+  type: title-main
+- language: en
+  script: Latn
+  content: Position of front and side windows and other windows for driver
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=37F15EF5C7E4BFA41400ACE4B19417E8
+docidentifier:
+- content: GB/T 5914.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 5914.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S41
+    text: 电力机车
+  plannumber: GB/T 5914

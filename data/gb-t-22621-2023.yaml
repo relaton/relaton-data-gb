@@ -1,0 +1,70 @@
+---
+id: GBT226212023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 霜霉威
+  type: title-main
+- language: zh
+  script: Hans
+  content: 霜霉威
+  type: main
+- language: en
+  script: Latn
+  content: Propamocarb
+  type: title-main
+- language: en
+  script: Latn
+  content: Propamocarb
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=437C175FF3BCE304D0C7D6FF019F1A17
+docidentifier:
+- content: GB/T 22621-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.100.30
+    text: Fungicides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 22621-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 22621

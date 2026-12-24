@@ -1,0 +1,59 @@
+---
+id: GB185652001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 营运车辆综合性能要求和检验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 营运车辆综合性能要求和检验方法
+  type: main
+- language: en
+  script: Latn
+  content: Multiple performance requirement and detecting methods for commercial vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Multiple performance requirement and detecting methods for commercial vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=736E32FB740C22539D14AD12ABC4079F
+docidentifier:
+- content: GB 18565-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18565-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R16
+    text: 公路车辆使用、维护与修理
+  plannumber: GB 18565

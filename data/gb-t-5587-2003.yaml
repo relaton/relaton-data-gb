@@ -1,0 +1,59 @@
+---
+id: GBT55872003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 银基电触头基本形状、尺寸、符号及标注
+  type: title-main
+- language: zh
+  script: Hans
+  content: 银基电触头基本形状、尺寸、符号及标注
+  type: main
+- language: en
+  script: Latn
+  content: Basic shapes
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic shapes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=434D36D2BAA8EC1980A01170C064CB37
+docidentifier:
+- content: GB/T 5587-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.20
+    text: Electric and electromechanical components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 5587-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K14
+    text: 电工合金零件
+  plannumber: GB/T 5587

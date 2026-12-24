@@ -1,0 +1,59 @@
+---
+id: GBT174191998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 含氨基酸叶面肥料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 含氨基酸叶面肥料
+  type: main
+- language: en
+  script: Latn
+  content: Foliar fertilizer with amino acid
+  type: title-main
+- language: en
+  script: Latn
+  content: Foliar fertilizer with amino acid
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C637ABEA08CE2D3FA44C07AFCFEFC9B
+docidentifier:
+- content: GB/T 17419-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17419-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G21
+    text: 化肥、化学土壤调理剂
+  plannumber: GB/T 17419

@@ -1,0 +1,59 @@
+---
+id: GBT150522010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机  安全标志和危险图形符号  总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机  安全标志和危险图形符号  总则
+  type: main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D7F71B99662499A55A9556F28BD0D95
+docidentifier:
+- content: GB/T 15052-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 15052-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 15052

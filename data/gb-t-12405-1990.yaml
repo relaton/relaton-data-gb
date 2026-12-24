@@ -1,0 +1,59 @@
+---
+id: GBT124051990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 单位增员减员种类代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 单位增员减员种类代码
+  type: main
+- language: en
+  script: Latn
+  content: Coding for kind of increase or decrease number ofworkers in an organization
+  type: title-main
+- language: en
+  script: Latn
+  content: Coding for kind of increase or decrease number ofworkers in an organization
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=022199437E8AA7EAC41944B21A7F129B
+docidentifier:
+- content: GB/T 12405-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-07-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12405-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 12405

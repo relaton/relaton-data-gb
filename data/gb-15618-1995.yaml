@@ -1,0 +1,59 @@
+---
+id: GB156181995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土壤环境质量标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土壤环境质量标准
+  type: main
+- language: en
+  script: Latn
+  content: Environmental quality standard for soils
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental quality standard for soils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8C9795E6DC1E6DAA46772955104A67D0
+docidentifier:
+- content: GB 15618-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-07-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.080'
+    text: Soil quality. Pedology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 15618-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z50
+    text: 大气、水、土壤环境质量标准
+  plannumber: GB 15618

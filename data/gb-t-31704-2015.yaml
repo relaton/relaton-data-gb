@@ -1,0 +1,59 @@
+---
+id: GBT317042015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 装载机电子秤
+  type: title-main
+- language: zh
+  script: Hans
+  content: 装载机电子秤
+  type: main
+- language: en
+  script: Latn
+  content: Automatic loader weighing instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic loader weighing instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F4E02B19EC6FE425369894C9B04D4E0
+docidentifier:
+- content: GB/T 31704-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31704-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N13
+    text: 机械量仪表、自动秤重装置与其他检测仪表
+  plannumber: GB/T 31704

@@ -1,0 +1,59 @@
+---
+id: GBT58231986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑门窗术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑门窗术语
+  type: main
+- language: en
+  script: Latn
+  content: Doors and windows for building
+  type: title-main
+- language: en
+  script: Latn
+  content: Doors and windows for building
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6251261C57E22DE2CB49F383E1A5CF2E
+docidentifier:
+- content: GB/T 5823-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-01-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.060.50
+    text: Doors and windows
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 5823-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q70
+    text: 建筑构配件与设备综合
+  plannumber: GB/T 5823

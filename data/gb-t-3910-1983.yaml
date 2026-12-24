@@ -1,0 +1,70 @@
+---
+id: GBT39101983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 办公机器和数据处理设备  行间距和字符间距
+  type: title-main
+- language: zh
+  script: Hans
+  content: 办公机器和数据处理设备  行间距和字符间距
+  type: main
+- language: en
+  script: Latn
+  content: Office machines and data processing equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Office machines and data processing equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E0AB6E13B7A1DDA25F9FAB4153A47D19
+docidentifier:
+- content: GB/T 3910-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.160'
+    text: Microprocessor systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 3910-1983
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 3910

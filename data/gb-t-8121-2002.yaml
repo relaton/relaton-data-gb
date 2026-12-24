@@ -1,0 +1,59 @@
+---
+id: GBT81212002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热处理工艺材料术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热处理工艺材料术语
+  type: main
+- language: en
+  script: Latn
+  content: The terminology of technological materials for heattreatment
+  type: title-main
+- language: en
+  script: Latn
+  content: The terminology of technological materials for heattreatment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=51E5AB2FB954A548AEB6C593BF4DAAAE
+docidentifier:
+- content: GB/T 8121-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-04-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.200'
+    text: Heat treatment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 8121-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J36
+    text: 热处理
+  plannumber: GB/T 8121

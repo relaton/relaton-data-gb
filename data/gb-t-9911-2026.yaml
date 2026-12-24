@@ -1,0 +1,70 @@
+---
+id: GBT99112026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用柴油机辐射的空气噪声测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用柴油机辐射的空气噪声测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement of airborne noise emitted by marine diesel engine
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of airborne noise emitted by marine diesel engine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A44D15880ED06A137679FC0A4A80F6EF
+docidentifier:
+- content: GB/T 9911-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 9911-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U44
+    text: 船用内燃机
+  plannumber: GB/T 9911

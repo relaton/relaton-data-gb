@@ -1,0 +1,59 @@
+---
+id: GBT68831995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 线、棒和管拉模用硬质合金模坯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 线、棒和管拉模用硬质合金模坯
+  type: main
+- language: en
+  script: Latn
+  content: Wire
+  type: title-main
+- language: en
+  script: Latn
+  content: Wire
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C20C96A8B73A33A18645A66D28B78BD5
+docidentifier:
+- content: GB/T 6883-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 6883-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H59
+    text: 其他特种合金
+  plannumber: GB/T 6883

@@ -1,0 +1,70 @@
+---
+id: GBT242522009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蚕丝被
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蚕丝被
+  type: main
+- language: en
+  script: Latn
+  content: Silk quilts
+  type: title-main
+- language: en
+  script: Latn
+  content: Silk quilts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9285D78094FE8D0D9EC4E83AB91755D7
+docidentifier:
+- content: GB/T 24252-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-06-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '59.080'
+    text: Products of the textile industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24252-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W43
+    text: 丝和丝交织品
+  plannumber: GB/T 24252

@@ -1,0 +1,71 @@
+---
+id: GBT365342025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硼铁 铝含量的测定 EDTA滴定法、铬天青S分光光度法和电感耦合等离子体发射光谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硼铁 铝含量的测定 EDTA滴定法、铬天青S分光光度法和电感耦合等离子体发射光谱法
+  type: main
+- language: en
+  script: Latn
+  content: Ferroboron
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferroboron
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E2EC25AAEC65256C52BA139B5784FBCF
+docidentifier:
+- content: GB/T 3653.4-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2025'
+      content: GB/T 3653.4-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 3653

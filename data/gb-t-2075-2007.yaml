@@ -1,0 +1,72 @@
+---
+id: GBT20752007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 切削加工用硬切削材料的分类和用途  大组和用途小组的分类代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 切削加工用硬切削材料的分类和用途  大组和用途小组的分类代号
+  type: main
+- language: en
+  script: Latn
+  content: 'Classification and application of hard cutting materials for metal removal
+    with defined cutting edges '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Classification and application of hard cutting materials for metal removal
+    with defined cutting edges '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=46BB372CC71AFAF53FBACE895DB4E683
+docidentifier:
+- content: GB/T 2075-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-07-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.01
+    text: Cutting tools in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 2075-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 2075

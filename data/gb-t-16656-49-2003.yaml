@@ -1,0 +1,60 @@
+---
+id: GBT16656492003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '工业自动化系统与集成产品数据表达与交换  第49部分: 集成通用资源: 工艺过程结构和特性'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '工业自动化系统与集成产品数据表达与交换  第49部分: 集成通用资源: 工艺过程结构和特性'
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7EF9B50E447E28EFFBEF594972016CCC
+docidentifier:
+- content: GB/T 16656.49-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 49
+      origyr: '2003'
+      content: GB/T 16656.49-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 16656

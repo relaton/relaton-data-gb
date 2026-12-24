@@ -1,0 +1,70 @@
+---
+id: GBT212012007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 激光打印机干式双组份显影剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 激光打印机干式双组份显影剂
+  type: main
+- language: en
+  script: Latn
+  content: Dry dual
+  type: title-main
+- language: en
+  script: Latn
+  content: Dry dual
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A5C7F3E1D02F19B6901CE68522609006
+docidentifier:
+- content: GB/T 21201-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.100.20
+    text: Materials for graphic technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21201-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N40
+    text: 电影、照相、缩微、复印设备综合
+  plannumber: GB/T 21201

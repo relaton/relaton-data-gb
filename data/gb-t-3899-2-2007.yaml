@@ -1,0 +1,70 @@
+---
+id: GBT389922007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织品用染料产品  命名标准色卡
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织品用染料产品  命名标准色卡
+  type: main
+- language: en
+  script: Latn
+  content: 'Commercial dyestuffs for textile '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Commercial dyestuffs for textile '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=554868EC6C0C3EEFCC5C1C3606CF9C9A
+docidentifier:
+- content: GB/T 3899.2-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.01;87.060.10
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2007'
+      content: GB/T 3899.2-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G55
+    text: 染料基础标准与通用方法
+  plannumber: GB/T 3899

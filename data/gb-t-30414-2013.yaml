@@ -1,0 +1,70 @@
+---
+id: GBT304142013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 乐器音乐信号采集规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 乐器音乐信号采集规范
+  type: main
+- language: en
+  script: Latn
+  content: Norms of collection for music signals of  musical instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Norms of collection for music signals of  musical instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C67CE20D2DD5DF9EFABD0E93121EE0FD
+docidentifier:
+- content: GB/T 30414-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.200.20
+    text: Musical instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30414-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y58
+    text: 乐器
+  plannumber: GB/T 30414

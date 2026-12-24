@@ -1,0 +1,61 @@
+---
+id: GB200542006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属卤化物灯能效限定值及能效等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属卤化物灯能效限定值及能效等级
+  type: main
+- language: en
+  script: Latn
+  content: Minimum allowable values of energy efficiency and energy efficiency grades
+    for metal
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum allowable values of energy efficiency and energy efficiency grades
+    for metal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F23A9A17ABA422C6212C239FE25A9392
+docidentifier:
+- content: GB 20054-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB 20054-2006
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 20054

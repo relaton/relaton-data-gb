@@ -1,0 +1,59 @@
+---
+id: GBT115921989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公用数据网上起/止传输业务使用的数据终端设备(DTE)和数据电路终结设备 (DCE)间的接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公用数据网上起/止传输业务使用的数据终端设备(DTE)和数据电路终结设备 (DCE)间的接口
+  type: main
+- language: en
+  script: Latn
+  content: 'Interface between data terminal equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Interface between data terminal equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5F849D9C591F4FAEBC4622675C215A7E
+docidentifier:
+- content: GB/T 11592-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-08-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11592-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M14
+    text: 通信网传输系统接口
+  plannumber: GB/T 11592

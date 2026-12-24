@@ -1,0 +1,59 @@
+---
+id: GBT188912002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 三相电力系统相导体的钟时序数标识
+  type: title-main
+- language: zh
+  script: Hans
+  content: 三相电力系统相导体的钟时序数标识
+  type: main
+- language: en
+  script: Latn
+  content: Identification by hour numbers of thephase conductors of 3
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification by hour numbers of thephase conductors of 3
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=777118EBE7D9B948A50BEE12F56383B5
+docidentifier:
+- content: GB/T 18891-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-11-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18891-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 18891

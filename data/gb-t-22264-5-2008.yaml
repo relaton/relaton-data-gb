@@ -1,0 +1,71 @@
+---
+id: GBT2226452008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 安装式数字显示电测量仪表  第5部分：相位表和功率因数表的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 安装式数字显示电测量仪表  第5部分：相位表和功率因数表的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Mounted digital display electric measuring instruments '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Mounted digital display electric measuring instruments '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7B1977CFE2EE553550ED7E1E756078C
+docidentifier:
+- content: GB/T 22264.5-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2008'
+      content: GB/T 22264.5-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N23
+    text: 数字显示仪表
+  plannumber: GB/T 22264

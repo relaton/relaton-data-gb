@@ -1,0 +1,61 @@
+---
+id: GB125251990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路边界噪声限值及其测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路边界噪声限值及其测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Emission standards and measurement methods of railway noise on the boundary
+    alongside railway line
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standards and measurement methods of railway noise on the boundary
+    alongside railway line
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=212C2D29558DE1E23EE84D2FF55FB22D
+docidentifier:
+- content: GB 12525-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-11-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12525-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z67
+    text: 物理污染控制标准
+  plannumber: GB 12525

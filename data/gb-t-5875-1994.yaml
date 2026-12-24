@@ -1,0 +1,59 @@
+---
+id: GBT58751994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 35mm和16mm磁片的录音特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 35mm和16mm磁片的录音特性
+  type: main
+- language: en
+  script: Latn
+  content: Recorded characteristics for magnetic sound records on 35mm and 16mm motion
+  type: title-main
+- language: en
+  script: Latn
+  content: Recorded characteristics for magnetic sound records on 35mm and 16mm motion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=438CC8D5CB5EBBA3B54A86262F8DB649
+docidentifier:
+- content: GB/T 5875-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 5875-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A15
+    text: 电影与摄影技术
+  plannumber: GB/T 5875

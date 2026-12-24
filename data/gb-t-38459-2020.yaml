@@ -1,0 +1,59 @@
+---
+id: GBT384592020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玻璃空瓶验瓶机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玻璃空瓶验瓶机
+  type: main
+- language: en
+  script: Latn
+  content: Empty glass bottle inspector
+  type: title-main
+- language: en
+  script: Latn
+  content: Empty glass bottle inspector
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BEFAD592438267D9BC8F40F180C67718
+docidentifier:
+- content: GB/T 38459-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.200'
+    text: Packaging machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38459-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J83
+    text: 仓储设备、装卸机械
+  plannumber: GB/T 38459

@@ -1,0 +1,71 @@
+---
+id: GBT3526742025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 清洗消毒器 第4部分：内镜清洗消毒器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 清洗消毒器 第4部分：内镜清洗消毒器
+  type: main
+- language: en
+  script: Latn
+  content: Washer
+  type: title-main
+- language: en
+  script: Latn
+  content: Washer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F22E2561479C873FCAA18AD9F3F9C5BB
+docidentifier:
+- content: GB/T 35267.4-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.080.01
+    text: Sterilization and disinfection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2025'
+      content: GB/T 35267.4-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C47
+    text: 公共医疗设备
+  plannumber: GB/T 35267

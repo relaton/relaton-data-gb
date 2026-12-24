@@ -1,0 +1,70 @@
+---
+id: GBT326852016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用精对苯二甲酸（PTA）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用精对苯二甲酸（PTA）
+  type: main
+- language: en
+  script: Latn
+  content: 'Purified terephthalic acid '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Purified terephthalic acid '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E024D125172D4B497E1C6AB6CC86B3A6
+docidentifier:
+- content: GB/T 32685-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-06-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.40
+    text: Organic acids
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32685-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G16
+    text: 基本有机化工原料
+  plannumber: GB/T 32685

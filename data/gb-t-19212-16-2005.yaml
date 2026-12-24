@@ -1,0 +1,60 @@
+---
+id: GBT19212162005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力变压器、电源装置和类似产品的安全  第16部分：医疗场所供电用隔离变压器的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力变压器、电源装置和类似产品的安全  第16部分：医疗场所供电用隔离变压器的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Safety of power transformers '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety of power transformers '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D3118A418129093C72C0793A3E38A56D
+docidentifier:
+- content: GB/T 19212.16-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 16
+      origyr: '2005'
+      content: GB/T 19212.16-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 19212

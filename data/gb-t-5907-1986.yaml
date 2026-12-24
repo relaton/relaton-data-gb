@@ -1,0 +1,59 @@
+---
+id: GBT59071986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防基本术语  第一部分
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防基本术语  第一部分
+  type: main
+- language: en
+  script: Latn
+  content: Fundamental terminology of fire protection
+  type: title-main
+- language: en
+  script: Latn
+  content: Fundamental terminology of fire protection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=328F6005538326EDBB238ED8EED1E693
+docidentifier:
+- content: GB/T 5907-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-03-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 5907-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C80
+    text: 消防综合
+  plannumber: GB/T 5907

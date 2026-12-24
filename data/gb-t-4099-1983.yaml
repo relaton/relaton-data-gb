@@ -1,0 +1,59 @@
+---
+id: GBT40991983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航海常用名词、术语及其代 (符) 号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航海常用名词、术语及其代 (符) 号
+  type: main
+- language: en
+  script: Latn
+  content: Navigation terms and symbols in common use
+  type: title-main
+- language: en
+  script: Latn
+  content: Navigation terms and symbols in common use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0A65BD3650E3F274FFF54870D079BD02
+docidentifier:
+- content: GB/T 4099-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 4099-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R20
+    text: 水路运输综合
+  plannumber: GB/T 4099

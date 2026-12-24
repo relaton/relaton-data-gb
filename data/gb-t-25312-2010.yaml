@@ -1,0 +1,72 @@
+---
+id: GBT253122010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焊接设备电磁场对操作人员影响程度的评价准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焊接设备电磁场对操作人员影响程度的评价准则
+  type: main
+- language: en
+  script: Latn
+  content: The standardization for the evaluation of welder exposure to electromagnetic
+    field of welding equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: The standardization for the evaluation of welder exposure to electromagnetic
+    field of welding equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=38981E8B8B49F9B9814DE3F4AD7D9721
+docidentifier:
+- content: GB/T 25312-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25312-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J64
+    text: 焊接与切割设备
+  plannumber: GB/T 25312

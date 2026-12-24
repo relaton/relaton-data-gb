@@ -1,0 +1,59 @@
+---
+id: GBT166552008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全  集成制造系统  基本要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全  集成制造系统  基本要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Safety of machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety of machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=76CB575E3AA16E9BB33FA515CA02462B
+docidentifier:
+- content: GB/T 16655-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-10-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 16655-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 16655

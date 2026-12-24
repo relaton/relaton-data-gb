@@ -1,0 +1,72 @@
+---
+id: GBT335822017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械产品结构有限元力学分析通用规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械产品结构有限元力学分析通用规则
+  type: main
+- language: en
+  script: Latn
+  content: General principles of structural finite element analysis for mechanical
+    products
+  type: title-main
+- language: en
+  script: Latn
+  content: General principles of structural finite element analysis for mechanical
+    products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E75FF22AF89AEE2029FED00BC2A2835
+docidentifier:
+- content: GB/T 33582-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.100.01
+    text: Technical drawings in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33582-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 33582

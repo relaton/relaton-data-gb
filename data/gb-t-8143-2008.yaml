@@ -1,0 +1,70 @@
+---
+id: GBT81432008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紫胶产品检验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紫胶产品检验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test methods of lac products
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods of lac products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A79A3D99247C252EBB7115D8EB14FAD
+docidentifier:
+- content: GB/T 8143-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.99
+    text: Other standards related to analytical chemistry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 8143-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B72
+    text: 林产化工原料
+  plannumber: GB/T 8143

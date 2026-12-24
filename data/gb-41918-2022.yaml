@@ -1,0 +1,70 @@
+---
+id: GB419182022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 生物安全柜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 生物安全柜
+  type: main
+- language: en
+  script: Latn
+  content: Biological safety cabinets
+  type: title-main
+- language: en
+  script: Latn
+  content: Biological safety cabinets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DF3FC24B4AB221CAF03516A3E495246D
+docidentifier:
+- content: GB 41918-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.100'
+    text: Laboratory medicine
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB 41918-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C44
+    text: 医用化验设备
+  plannumber: GB 41918

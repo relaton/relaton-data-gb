@@ -1,0 +1,73 @@
+---
+id: GBT3903722020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于海上滚装船运输的道路车辆的系固点与系固设施布置  通用要求  第2部分：半挂车
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于海上滚装船运输的道路车辆的系固点与系固设施布置  通用要求  第2部分：半挂车
+  type: main
+- language: en
+  script: Latn
+  content: Lashing and securing arrangements on road vehicles for sea transportation
+    on Ro
+  type: title-main
+- language: en
+  script: Latn
+  content: Lashing and securing arrangements on road vehicles for sea transportation
+    on Ro
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27CFE2D7F457739670084B916D803498
+docidentifier:
+- content: GB/T 39037.2-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-07-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.10
+    text: Trucks and trailers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2020'
+      content: GB/T 39037.2-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T70
+    text: 挂车综合
+  plannumber: GB/T 39037

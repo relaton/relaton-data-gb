@@ -1,0 +1,71 @@
+---
+id: GBT294845062025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶电气设备 第506部分：专辑  运载特定危险货物和散装危险物质的船舶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶电气设备 第506部分：专辑  运载特定危险货物和散装危险物质的船舶
+  type: main
+- language: en
+  script: Latn
+  content: Electrical installations in ships
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations in ships
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CD3FC22F09B94A07A3FC684780D3E4D3
+docidentifier:
+- content: GB/T 29484.506-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 506
+      origyr: '2025'
+      content: GB/T 29484.506-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U61
+    text: 船用发电、变电与配电设备
+  plannumber: GB/T 29484

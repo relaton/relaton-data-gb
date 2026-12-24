@@ -1,0 +1,59 @@
+---
+id: GBT106122003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用筛板  板厚
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用筛板  板厚
+  type: main
+- language: en
+  script: Latn
+  content: Industrial plate screens
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial plate screens
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=39A927BCF87C2878CA1EC0D3596AEDEE
+docidentifier:
+- content: GB/T 10612-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.120'
+    text: Equipment for processing of minerals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 10612-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A28
+    text: 筛分、筛板与筛网
+  plannumber: GB/T 10612

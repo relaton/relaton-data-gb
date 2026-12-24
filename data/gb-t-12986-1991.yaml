@@ -1,0 +1,59 @@
+---
+id: GBT129861991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸箱制图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸箱制图
+  type: main
+- language: en
+  script: Latn
+  content: Paperboard containers drawings
+  type: title-main
+- language: en
+  script: Latn
+  content: Paperboard containers drawings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F45622A2DDC911E2C0B86F903BD5382E
+docidentifier:
+- content: GB/T 12986-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-06-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.160'
+    text: Cases. Boxes. Crates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12986-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB/T 12986

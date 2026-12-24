@@ -1,0 +1,59 @@
+---
+id: GBT171841997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船图  积载图报文
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船图  积载图报文
+  type: main
+- language: en
+  script: Latn
+  content: Bay plan
+  type: title-main
+- language: en
+  script: Latn
+  content: Bay plan
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B5F9BA5634F5D1F0FEABABC32B2A3FCC
+docidentifier:
+- content: GB/T 17184-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.240'
+    text: Applications of information technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 17184-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L73
+    text: 信息处理系统设计与文件编制
+  plannumber: GB/T 17184

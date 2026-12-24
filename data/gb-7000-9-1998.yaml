@@ -1,0 +1,60 @@
+---
+id: GB700091998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灯串安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灯串安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for lighting chains
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for lighting chains
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=80B227E5CF330DF10C216E8C29740D1F
+docidentifier:
+- content: GB 7000.9-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.01
+    text: Lamps in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '1998'
+      content: GB 7000.9-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K70
+    text: 电气照明综合
+  plannumber: GB 7000

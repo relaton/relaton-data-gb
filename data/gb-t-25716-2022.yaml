@@ -1,0 +1,70 @@
+---
+id: GBT257162022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镁合金冷室压铸机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镁合金冷室压铸机
+  type: main
+- language: en
+  script: Latn
+  content: Cold chamber die casting machines for magnesium alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Cold chamber die casting machines for magnesium alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=224C73E0982170F92F799BED717937A0
+docidentifier:
+- content: GB/T 25716-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.30
+    text: Moulding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 25716-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J61
+    text: 铸造设备
+  plannumber: GB/T 25716

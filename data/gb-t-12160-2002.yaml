@@ -1,0 +1,59 @@
+---
+id: GBT121602002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 单轴试验用引伸计的标定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 单轴试验用引伸计的标定
+  type: main
+- language: en
+  script: Latn
+  content: Calibration of extensometers used in uniaxial testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Calibration of extensometers used in uniaxial testing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=29208375322059CD1B21CA80CCE8927B
+docidentifier:
+- content: GB/T 12160-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-02-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 12160-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N74
+    text: 力与变形测试仪器
+  plannumber: GB/T 12160

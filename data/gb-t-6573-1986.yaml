@@ -1,0 +1,59 @@
+---
+id: GBT65731986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 拖拉机柴油机散热器型号编制方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 拖拉机柴油机散热器型号编制方法
+  type: main
+- language: en
+  script: Latn
+  content: Cooling water radiators for tractor diesel engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Cooling water radiators for tractor diesel engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=57A3FD1CB90C372A96B23E9609168666
+docidentifier:
+- content: GB/T 6573-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-07-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.060.30
+    text: Cooling systems. Lubricating systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6573-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J96
+    text: 冷却系统与加热装置
+  plannumber: GB/T 6573

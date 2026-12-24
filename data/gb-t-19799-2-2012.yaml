@@ -1,0 +1,59 @@
+---
+id: GBT1979922012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无损检测  超声检测  2号校准试块
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无损检测  超声检测  2号校准试块
+  type: main
+- language: en
+  script: Latn
+  content: Non
+  type: title-main
+- language: en
+  script: Latn
+  content: Non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A2413C2203F42286C8677C755D68709
+docidentifier:
+- content: GB/T 19799.2-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 19.100;25.160.40
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2012'
+      content: GB/T 19799.2-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 19799

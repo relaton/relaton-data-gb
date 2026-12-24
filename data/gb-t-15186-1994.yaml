@@ -1,0 +1,59 @@
+---
+id: GBT151861994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 分离机  型式与基本参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 分离机  型式与基本参数
+  type: main
+- language: en
+  script: Latn
+  content: Separator
+  type: title-main
+- language: en
+  script: Latn
+  content: Separator
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8CE56AEB4C9362F1F0635E8A28B57259
+docidentifier:
+- content: GB/T 15186-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.120'
+    text: Equipment for processing of minerals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15186-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J77
+    text: 分离机械
+  plannumber: GB/T 15186

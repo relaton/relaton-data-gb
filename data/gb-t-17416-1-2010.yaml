@@ -1,0 +1,71 @@
+---
+id: GBT1741612010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锆矿石化学分析方法  第1部分：锆铪合量测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锆矿石化学分析方法  第1部分：锆铪合量测定
+  type: main
+- language: en
+  script: Latn
+  content: 'Method for chemical analysis of Zirconium ores '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Method for chemical analysis of Zirconium ores '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F66A2B70B4AD2B39D51981DFCE061AF1
+docidentifier:
+- content: GB/T 17416.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.060'
+    text: Metalliferous minerals and their concentrates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 17416.1-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D43
+    text: 稀有金属矿
+  plannumber: GB/T 17416

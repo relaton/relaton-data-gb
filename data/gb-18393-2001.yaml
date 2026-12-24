@@ -1,0 +1,59 @@
+---
+id: GB183932001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 牛羊屠宰产品品质检验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 牛羊屠宰产品品质检验规程
+  type: main
+- language: en
+  script: Latn
+  content: Code for product quality inspection for cattle or sheep in slaughtering
+  type: title-main
+- language: en
+  script: Latn
+  content: Code for product quality inspection for cattle or sheep in slaughtering
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F14C9892C5E86CC8037ACEEAC20675E
+docidentifier:
+- content: GB 18393-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.10
+    text: Meat and meat products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18393-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X22
+    text: 肉类加工制品
+  plannumber: GB 18393

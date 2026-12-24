@@ -1,0 +1,71 @@
+---
+id: GBT223852009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢铁及合金  硫含量的测定  感应炉燃烧后红外吸收法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢铁及合金  硫含量的测定  感应炉燃烧后红外吸收法
+  type: main
+- language: en
+  script: Latn
+  content: 'Steel and iron '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Steel and iron '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82528EAC2D5658CB93F4EB0189A5F664
+docidentifier:
+- content: GB/T 223.85-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.080.01
+    text: Ferrous metals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 85
+      origyr: '2009'
+      content: GB/T 223.85-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 223

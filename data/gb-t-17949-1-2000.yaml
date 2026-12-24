@@ -1,0 +1,60 @@
+---
+id: GBT1794912000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 接地系统的土壤电阻率、接地阻抗和地面电位测量导则  第1部分:常规测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 接地系统的土壤电阻率、接地阻抗和地面电位测量导则  第1部分:常规测量
+  type: main
+- language: en
+  script: Latn
+  content: Guide for measuring earth resistivity
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for measuring earth resistivity
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F0662050EE3A954FE0FA89FB20DD2F73
+docidentifier:
+- content: GB/T 17949.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 17949.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K60
+    text: 电气设备与器具综合
+  plannumber: GB/T 17949

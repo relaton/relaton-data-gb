@@ -1,0 +1,60 @@
+---
+id: GBT1929212003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  大气腐蚀性  分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  大气腐蚀性  分类
+  type: main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A288BC5AF785226EF716B0BBA8CDC49
+docidentifier:
+- content: GB/T 19292.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 19292.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H25
+    text: 金属化学性能试验方法
+  plannumber: GB/T 19292

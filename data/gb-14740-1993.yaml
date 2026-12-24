@@ -1,0 +1,59 @@
+---
+id: GB147401993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内河开式划桨救生艇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内河开式划桨救生艇
+  type: main
+- language: en
+  script: Latn
+  content: Inland river open rowing lifeboats
+  type: title-main
+- language: en
+  script: Latn
+  content: Inland river open rowing lifeboats
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65E679F3192917D1E6884AB825CEC26C
+docidentifier:
+- content: GB 14740-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14740-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R22
+    text: 船舶航行安全与船舶安全标准
+  plannumber: GB 14740

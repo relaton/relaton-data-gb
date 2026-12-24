@@ -1,0 +1,59 @@
+---
+id: GB85991988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动控制压力蒸汽灭菌器技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动控制压力蒸汽灭菌器技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for automated autoclave sterilizer
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for automated autoclave sterilizer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD7D219DD44C09BED0BB4D7154E0FEA7
+docidentifier:
+- content: GB 8599-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-01-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.080'
+    text: Sterilization and disinfection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 8599-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C47
+    text: 公共医疗设备
+  plannumber: GB 8599

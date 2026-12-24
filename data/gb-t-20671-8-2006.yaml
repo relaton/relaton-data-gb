@@ -1,0 +1,70 @@
+---
+id: GBT2067182006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '非金属垫片材料分类体系及试验方法  第8部分: 非金属垫片材料柔软性试验方法'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '非金属垫片材料分类体系及试验方法  第8部分: 非金属垫片材料柔软性试验方法'
+  type: main
+- language: en
+  script: Latn
+  content: 'Classification system and test methods for nonmetallic gasket materials '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Classification system and test methods for nonmetallic gasket materials '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2ED2A22F81871A240FF28EB7FD841D3F
+docidentifier:
+- content: GB/T 20671.8-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.080;23.100.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2006'
+      content: GB/T 20671.8-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q61
+    text: 石棉材料
+  plannumber: GB/T 20671

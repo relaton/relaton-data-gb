@@ -1,0 +1,59 @@
+---
+id: GBT42322009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冷顶锻用不锈钢丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冷顶锻用不锈钢丝
+  type: main
+- language: en
+  script: Latn
+  content: Stainless steel wire for cold heading and cold forging
+  type: title-main
+- language: en
+  script: Latn
+  content: Stainless steel wire for cold heading and cold forging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F8B9ED313FE6FB0CEE4E7A8E6614E0E9
+docidentifier:
+- content: GB/T 4232-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.65
+    text: Steel wire, wire ropes and link chains
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 4232-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB/T 4232

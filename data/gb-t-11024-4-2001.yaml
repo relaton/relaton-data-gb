@@ -1,0 +1,60 @@
+---
+id: GBT1102442001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标称电压1 kV以上交流电力系统用并联电容器  第4部分:内部熔丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标称电压1 kV以上交流电力系统用并联电容器  第4部分:内部熔丝
+  type: main
+- language: en
+  script: Latn
+  content: Shunt capacitors for a
+  type: title-main
+- language: en
+  script: Latn
+  content: Shunt capacitors for a
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D95C145489273A7FB0F6F972366D68E9
+docidentifier:
+- content: GB/T 11024.4-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2001'
+      content: GB/T 11024.4-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB/T 11024

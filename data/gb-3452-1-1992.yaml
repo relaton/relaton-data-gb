@@ -1,0 +1,60 @@
+---
+id: GB345211992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压气动用O形橡胶密封圈尺寸系列及公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压气动用O形橡胶密封圈尺寸系列及公差
+  type: main
+- language: en
+  script: Latn
+  content: Fluid systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3B809C9B06DCC618A201F26016305EE7
+docidentifier:
+- content: GB 3452.1-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.80
+    text: Seals for pipe and hose assemblies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1992'
+      content: GB 3452.1-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G43
+    text: 橡胶密封件
+  plannumber: GB 3452

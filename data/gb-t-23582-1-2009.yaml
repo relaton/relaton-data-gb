@@ -1,0 +1,60 @@
+---
+id: GBT2358212009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 立式车床检验条件  精度检验  第1部分：单柱和双柱立式车床
+  type: title-main
+- language: zh
+  script: Hans
+  content: 立式车床检验条件  精度检验  第1部分：单柱和双柱立式车床
+  type: main
+- language: en
+  script: Latn
+  content: 'Test conditions for vertical turning and boring lathes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test conditions for vertical turning and boring lathes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=30C3887831A26D3E50545925E43071CE
+docidentifier:
+- content: GB/T 23582.1-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2009'
+      content: GB/T 23582.1-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J53
+    text: 车床
+  plannumber: GB/T 23582

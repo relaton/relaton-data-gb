@@ -1,0 +1,59 @@
+---
+id: GB194302004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 柠檬酸工业污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 柠檬酸工业污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: The discharge standard of pollutants for citric acid industry
+  type: title-main
+- language: en
+  script: Latn
+  content: The discharge standard of pollutants for citric acid industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=308C8A24A48E582BE74E0FA04CECF17B
+docidentifier:
+- content: GB 19430-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-01-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 19430-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 19430

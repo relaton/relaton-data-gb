@@ -1,0 +1,70 @@
+---
+id: GBT197882015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蜂窝纸板箱检测规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蜂窝纸板箱检测规程
+  type: main
+- language: en
+  script: Latn
+  content: Inspection procedure for honeycomb fibreboard boxes
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection procedure for honeycomb fibreboard boxes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB71D498050D6B2A86C4ECB49CACDB4B
+docidentifier:
+- content: GB/T 19788-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.160'
+    text: Cases. Boxes. Crates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 19788-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A83
+    text: 包装方法
+  plannumber: GB/T 19788

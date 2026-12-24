@@ -1,0 +1,71 @@
+---
+id: GB1792712011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 软体家具  床垫和沙发  抗引燃特性的评定  第1部分：阴燃的香烟
+  type: title-main
+- language: zh
+  script: Hans
+  content: 软体家具  床垫和沙发  抗引燃特性的评定  第1部分：阴燃的香烟
+  type: main
+- language: en
+  script: Latn
+  content: 'Upholstered furniture '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Upholstered furniture '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=067B15A002C58818AAA51F8F1CC45439
+docidentifier:
+- content: GB 17927.1-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2011'
+      content: GB 17927.1-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y80
+    text: 家具综合
+  plannumber: GB 17927

@@ -1,0 +1,72 @@
+---
+id: GBT398472021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固定卫星通信业务地球站进入卫星网络的验证测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固定卫星通信业务地球站进入卫星网络的验证测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Verification test methods of access satellite netword for FSS communication
+    earth station
+  type: title-main
+- language: en
+  script: Latn
+  content: Verification test methods of access satellite netword for FSS communication
+    earth station
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C3770646A7DC199B862D274E97A40561
+docidentifier:
+- content: GB/T 39847-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 39847-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M35
+    text: 卫星通信设备
+  plannumber: GB/T 39847

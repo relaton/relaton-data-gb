@@ -1,0 +1,60 @@
+---
+id: GBT1797522000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  运动图像及其伴音信号的通用编码  第2部分:视频
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  运动图像及其伴音信号的通用编码  第2部分:视频
+  type: main
+- language: en
+  script: Latn
+  content: Informationtechnology
+  type: title-main
+- language: en
+  script: Latn
+  content: Informationtechnology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C40A3F1373AAF634F9D5C19DD786EF1F
+docidentifier:
+- content: GB/T 17975.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 17975.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 17975

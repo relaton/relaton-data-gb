@@ -1,0 +1,59 @@
+---
+id: GBT319222015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 改善成形性热轧高屈服强度钢板和钢带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 改善成形性热轧高屈服强度钢板和钢带
+  type: main
+- language: en
+  script: Latn
+  content: Hot
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2DFAD825562D81BB1949CD9D67DE1986
+docidentifier:
+- content: GB/T 31922-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31922-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 31922

@@ -1,0 +1,56 @@
+---
+id: GBT143781993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  二乙烯三胺的测定  水杨醛分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  二乙烯三胺的测定  水杨醛分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=221BCC81691A9826264F9F954EAE79C6
+docidentifier:
+- content: GB/T 14378-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14378-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z23
+    text: 工业废水、污染物分析方法
+  plannumber: GB/T 14378

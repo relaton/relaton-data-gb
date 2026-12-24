@@ -1,0 +1,59 @@
+---
+id: GBT177281999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 浮油回收装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 浮油回收装置
+  type: main
+- language: en
+  script: Latn
+  content: Oil spill skimmer
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil spill skimmer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=39B335703F0A3BBD920296FF35A550D7
+docidentifier:
+- content: GB/T 17728-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17728-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U47
+    text: 舱室辅机
+  plannumber: GB/T 17728

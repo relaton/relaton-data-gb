@@ -1,0 +1,60 @@
+---
+id: GBT580012012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚动轴承  仪器用精密轴承  第1部分：公制系列轴承的外形尺寸、公差和特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚动轴承  仪器用精密轴承  第1部分：公制系列轴承的外形尺寸、公差和特性
+  type: main
+- language: en
+  script: Latn
+  content: 'Rolling bearings '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rolling bearings '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B6A73B5E5D5A90846CDB0F83568A92C
+docidentifier:
+- content: GB/T 5800.1-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2012'
+      content: GB/T 5800.1-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 5800

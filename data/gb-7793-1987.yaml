@@ -1,0 +1,61 @@
+---
+id: GB77931987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中小学校教室采光和照明卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中小学校教室采光和照明卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard of lighting and illumination in elementary and middle
+    school
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard of lighting and illumination in elementary and middle
+    school
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F3FDC905B8792415C448210A09EC93FA
+docidentifier:
+- content: GB 7793-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.160.10
+    text: Interior lighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 7793-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C56
+    text: 学校卫生
+  plannumber: GB 7793

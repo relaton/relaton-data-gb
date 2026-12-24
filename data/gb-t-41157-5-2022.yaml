@@ -1,0 +1,71 @@
+---
+id: GBT4115752022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂用紧固件 第5部分：验收检查
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂用紧固件 第5部分：验收检查
+  type: main
+- language: en
+  script: Latn
+  content: Fasteners for nuclear power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Fasteners for nuclear power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A69B8A79CB636B92855882C177DE1A35
+docidentifier:
+- content: GB/T 41157.5-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.01
+    text: Fasteners in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2022'
+      content: GB/T 41157.5-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 41157

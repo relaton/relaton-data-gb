@@ -1,0 +1,59 @@
+---
+id: GBT117921989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 测试方法的精密度  在重复性或再现性条件下所得测试结果可接受性的检查和最终测试结果的确定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 测试方法的精密度  在重复性或再现性条件下所得测试结果可接受性的检查和最终测试结果的确定
+  type: main
+- language: en
+  script: Latn
+  content: Precision of test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Precision of test methods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CA73BA0F0D1B7BF68A4911963EDC6486
+docidentifier:
+- content: GB/T 11792-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-11-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11792-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 11792

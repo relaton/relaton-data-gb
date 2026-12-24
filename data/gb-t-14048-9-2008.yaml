@@ -1,0 +1,60 @@
+---
+id: GBT1404892008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  第6-2部分：多功能电器（设备）控制与保护开关电器（设备）(CPS)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  第6-2部分：多功能电器（设备）控制与保护开关电器（设备）(CPS)
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B7B11812595E0D1969B36878436853D1
+docidentifier:
+- content: GB/T 14048.9-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2008'
+      content: GB/T 14048.9-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K32
+    text: 控制电器
+  plannumber: GB/T 14048

@@ -1,0 +1,70 @@
+---
+id: GBT110812005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 白油紫外吸光度测定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 白油紫外吸光度测定法
+  type: main
+- language: en
+  script: Latn
+  content: Standard Test Method for Ultraviolet Adsorption of White Oils
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Ultraviolet Adsorption of White Oils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B69FDF03E61C0D6327B5A58C9F5CAC3A
+docidentifier:
+- content: GB/T 11081-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.140'
+    text: Waxes, bituminous materials and other petroleum products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 11081-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E42
+    text: 石油蜡
+  plannumber: GB/T 11081

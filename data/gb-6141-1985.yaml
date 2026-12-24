@@ -1,0 +1,59 @@
+---
+id: GB61411985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 豆科主要栽培牧草种子质量分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 豆科主要栽培牧草种子质量分级
+  type: main
+- language: en
+  script: Latn
+  content: Qualities grading of main cultivated legume seeds
+  type: title-main
+- language: en
+  script: Latn
+  content: Qualities grading of main cultivated legume seeds
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3262A9E11A2946C6E6EB3A71CD5B28F9
+docidentifier:
+- content: GB 6141-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-06-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB 6141-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B21
+    text: 种籽与育种
+  plannumber: GB 6141

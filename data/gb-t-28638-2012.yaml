@@ -1,0 +1,72 @@
+---
+id: GBT286382012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城镇供热管道保温结构散热损失测试与保温效果评定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城镇供热管道保温结构散热损失测试与保温效果评定方法
+  type: main
+- language: en
+  script: Latn
+  content: Heat loss test for thermal insulation structure and evaluation  methods
+    for thermal insulation efficiency of district heating pipes
+  type: title-main
+- language: en
+  script: Latn
+  content: Heat loss test for thermal insulation structure and evaluation  methods
+    for thermal insulation efficiency of district heating pipes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01BB434BE2B543F295B1040B193A5D50
+docidentifier:
+- content: GB/T 28638-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.60
+    text: Water supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28638-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P40
+    text: 给水、排水工程综合
+  plannumber: GB/T 28638

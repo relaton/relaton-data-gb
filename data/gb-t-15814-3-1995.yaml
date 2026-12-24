@@ -1,0 +1,60 @@
+---
+id: GBT1581431995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烟花爆竹药剂  热相容性试验  差热分析或差示扫描热量热法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烟花爆竹药剂  热相容性试验  差热分析或差示扫描热量热法
+  type: main
+- language: en
+  script: Latn
+  content: Reagent of fireworks and firecrackers
+  type: title-main
+- language: en
+  script: Latn
+  content: Reagent of fireworks and firecrackers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3C3435B3B01C09655E368631F4FBDEE1
+docidentifier:
+- content: GB/T 15814.3-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1995'
+      content: GB/T 15814.3-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G89
+    text: 火工产品
+  plannumber: GB/T 15814

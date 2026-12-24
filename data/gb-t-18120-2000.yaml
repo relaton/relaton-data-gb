@@ -1,0 +1,59 @@
+---
+id: GBT181202000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 移动通信选择呼叫和数据设备测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 移动通信选择呼叫和数据设备测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measurement for selective
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement for selective
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0A86181DFE1B8BECEC1DA241DD10CE1F
+docidentifier:
+- content: GB/T 18120-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18120-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M37
+    text: 移动通信设备
+  plannumber: GB/T 18120

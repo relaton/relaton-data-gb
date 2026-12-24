@@ -1,0 +1,71 @@
+---
+id: GBT22638102008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铝箔试验方法  第10部分：涂层表面密度的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铝箔试验方法  第10部分：涂层表面密度的测定
+  type: main
+- language: en
+  script: Latn
+  content: 'Test methods for aluminium and aluminium alloy foils '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test methods for aluminium and aluminium alloy foils '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=360AFE2339855A20C4E7DB653EB6FBBF
+docidentifier:
+- content: GB/T 22638.10-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.01
+    text: Testing of metals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2008'
+      content: GB/T 22638.10-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H20
+    text: 金属理化性能试验方法综合
+  plannumber: GB/T 22638

@@ -1,0 +1,59 @@
+---
+id: GB15882001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玻璃体温计
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玻璃体温计
+  type: main
+- language: en
+  script: Latn
+  content: Clinical thermometer
+  type: title-main
+- language: en
+  script: Latn
+  content: Clinical thermometer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=158712E04DA244802C4E16A8FBEBEEBD
+docidentifier:
+- content: GB 1588-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.040'
+    text: Medical equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 1588-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C38
+    text: 普通诊察器械
+  plannumber: GB 1588

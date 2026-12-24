@@ -1,0 +1,59 @@
+---
+id: GBT9581989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 区域地质图图例
+  type: title-main
+- language: zh
+  script: Hans
+  content: 区域地质图图例
+  type: main
+- language: en
+  script: Latn
+  content: Geological symbols used for regional geological maps
+  type: title-main
+- language: en
+  script: Latn
+  content: Geological symbols used for regional geological maps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4DA158DA0D8624B64F01FB8BC31931A8
+docidentifier:
+- content: GB/T 958-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-02-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 958-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D04
+    text: 基础标准与通用方法
+  plannumber: GB/T 958

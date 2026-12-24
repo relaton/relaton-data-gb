@@ -1,0 +1,59 @@
+---
+id: GBT2961994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚动轴承  双列角接触球轴承  外形尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚动轴承  双列角接触球轴承  外形尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Rolling bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C4ACCECF151B8C2C4CCD8D60B0CA4FEB
+docidentifier:
+- content: GB/T 296-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 296-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 296

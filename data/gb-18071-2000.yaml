@@ -1,0 +1,59 @@
+---
+id: GB180712000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 氯碱厂(电解法制碱)卫生防护距离标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 氯碱厂(电解法制碱)卫生防护距离标准
+  type: main
+- language: en
+  script: Latn
+  content: Health protection zone standard forchlor alkali plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Health protection zone standard forchlor alkali plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EF05EDD5467DA149895C51E10C5D0965
+docidentifier:
+- content: GB 18071-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18071-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB 18071

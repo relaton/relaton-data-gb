@@ -1,0 +1,59 @@
+---
+id: GBT122751990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石英晶体振荡器型号命名方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石英晶体振荡器型号命名方法
+  type: main
+- language: en
+  script: Latn
+  content: The rule of type designation for quartz crystal oscillators
+  type: title-main
+- language: en
+  script: Latn
+  content: The rule of type designation for quartz crystal oscillators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DF21A61C7F289DC0314F3A9D6C67E849
+docidentifier:
+- content: GB/T 12275-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-03-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12275-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L21
+    text: 石英晶体、压电元件
+  plannumber: GB/T 12275

@@ -1,0 +1,69 @@
+---
+id: GBT416022022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饮食加工设备 组合型设备 旋转热风烤炉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饮食加工设备 组合型设备 旋转热风烤炉
+  type: main
+- language: en
+  script: Latn
+  content: Food processing equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Food processing equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D358BC79792F38B2DE3F8893B1353EE6
+docidentifier:
+- content: GB/T 41602-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.260;97.040.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41602-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X99
+    text: 其他食品加工机械
+  plannumber: GB/T 41602

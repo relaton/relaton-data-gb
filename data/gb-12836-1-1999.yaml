@@ -1,0 +1,60 @@
+---
+id: GB1283611999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无内胎气门嘴  第一部分:卡扣式气门嘴
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无内胎气门嘴  第一部分:卡扣式气门嘴
+  type: main
+- language: en
+  script: Latn
+  content: Tubeless valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Tubeless valves
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71283781536E0704B03B02FD3B8A0E96
+docidentifier:
+- content: GB 12836.1-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1999'
+      content: GB 12836.1-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB 12836

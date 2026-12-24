@@ -1,0 +1,59 @@
+---
+id: GBT179381999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业车辆  电动车辆牵引用铅酸蓄电池  优先选用的电压
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业车辆  电动车辆牵引用铅酸蓄电池  优先选用的电压
+  type: main
+- language: en
+  script: Latn
+  content: Industrial trucks
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial trucks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5EB134D52E54F69486D01A895B557CF3
+docidentifier:
+- content: GB/T 17938-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17938-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J83
+    text: 仓储设备、装卸机械
+  plannumber: GB/T 17938

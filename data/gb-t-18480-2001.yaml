@@ -1,0 +1,59 @@
+---
+id: GBT184802001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海底光缆规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海底光缆规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for submarine optical fiber cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for submarine optical fiber cables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=89B7741F519C7F7DC00FF5573492A6DC
+docidentifier:
+- content: GB/T 18480-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18480-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 18480

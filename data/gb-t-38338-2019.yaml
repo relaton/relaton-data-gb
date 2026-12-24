@@ -1,0 +1,70 @@
+---
+id: GBT383382019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 炭素材料断裂韧性测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 炭素材料断裂韧性测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for fracture toughness of carbon materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for fracture toughness of carbon materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FC8F7CDF4A5C1DFDA45D3A1DE733BB7B
+docidentifier:
+- content: GB/T 38338-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.050'
+    text: Superconductivity and conducting materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38338-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q51
+    text: 石墨材料
+  plannumber: GB/T 38338

@@ -1,0 +1,59 @@
+---
+id: GBT8281988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 开槽盘头定位螺钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 开槽盘头定位螺钉
+  type: main
+- language: en
+  script: Latn
+  content: Slotted pan head set screws with dog point
+  type: title-main
+- language: en
+  script: Latn
+  content: Slotted pan head set screws with dog point
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65CDC94928AE9BAB014B5C871963055F
+docidentifier:
+- content: GB/T 828-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 828-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 828

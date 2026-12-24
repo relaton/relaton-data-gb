@@ -1,0 +1,59 @@
+---
+id: GB48531994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品级白油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品级白油
+  type: main
+- language: en
+  script: Latn
+  content: Food grade white oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Food grade white oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0921C641D0DBBA623E9CD5515DF550B6
+docidentifier:
+- content: GB 4853-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-08-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.200'
+    text: Edible oils and fats. Oilseeds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 4853-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E42
+    text: 石油蜡
+  plannumber: GB 4853

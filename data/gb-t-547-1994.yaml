@@ -1,0 +1,59 @@
+---
+id: GBT5471994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锚卸扣
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锚卸扣
+  type: main
+- language: en
+  script: Latn
+  content: Anchor shackle
+  type: title-main
+- language: en
+  script: Latn
+  content: Anchor shackle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=266264FBF377DD7C83087EE60296DEB6
+docidentifier:
+- content: GB/T 547-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-08-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 547-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U21
+    text: 系泊设备
+  plannumber: GB/T 547

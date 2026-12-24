@@ -1,0 +1,70 @@
+---
+id: GBT216792023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 法庭科学 DNA数据库建设规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 法庭科学 DNA数据库建设规范
+  type: main
+- language: en
+  script: Latn
+  content: Forensic sciences
+  type: title-main
+- language: en
+  script: Latn
+  content: Forensic sciences
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54CF4E6578174E440B343118427D0B28
+docidentifier:
+- content: GB/T 21679-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.140'
+    text: Forensic science
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 21679-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A92
+    text: 犯罪鉴定技术
+  plannumber: GB/T 21679

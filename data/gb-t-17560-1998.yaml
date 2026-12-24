@@ -1,0 +1,59 @@
+---
+id: GBT175601998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据的统计处理和解释  中位数的估计
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据的统计处理和解释  中位数的估计
+  type: main
+- language: en
+  script: Latn
+  content: Interpretation of statistical data
+  type: title-main
+- language: en
+  script: Latn
+  content: Interpretation of statistical data
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=98ECFD754BB5AC83C2C1A4EC86B33C63
+docidentifier:
+- content: GB/T 17560-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17560-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 17560

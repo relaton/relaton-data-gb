@@ -1,0 +1,69 @@
+---
+id: GBT24012006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 阳离子染料  染腈纶时纤维饱和值、染料饱和值及饱和因数的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 阳离子染料  染腈纶时纤维饱和值、染料饱和值及饱和因数的测定
+  type: main
+- language: en
+  script: Latn
+  content: 'Cationic dyes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cationic dyes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=462656B168A832EFB152CFD7DE0B4C14
+docidentifier:
+- content: GB/T 2401-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87.060.10;71.100.01
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 2401-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G55
+    text: 染料基础标准与通用方法
+  plannumber: GB/T 2401

@@ -1,0 +1,71 @@
+---
+id: GB1921292007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力变压器、电源装置和类似产品的安全  第9部分：电铃和电钟变压器的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力变压器、电源装置和类似产品的安全  第9部分：电铃和电钟变压器的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of power transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of power transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=294D2E7C97735A64BC36D29004A14796
+docidentifier:
+- content: GB 19212.9-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2007'
+      content: GB 19212.9-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB 19212

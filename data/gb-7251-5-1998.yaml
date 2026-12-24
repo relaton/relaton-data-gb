@@ -1,0 +1,59 @@
+---
+id: GB725151998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备  第五部分:对户外公共场所的成套设备  动力配电网用电缆分线箱(CDCs)的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备  第五部分:对户外公共场所的成套设备  动力配电网用电缆分线箱(CDCs)的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0917D257ACAC3BA80E50F7FBC717F503
+docidentifier:
+- content: GB 7251.5-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1998'
+      content: GB 7251.5-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB 7251

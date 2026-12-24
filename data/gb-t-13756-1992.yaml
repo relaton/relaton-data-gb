@@ -1,0 +1,59 @@
+---
+id: GBT137561992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 三足式离心机型式和基本参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 三足式离心机型式和基本参数
+  type: main
+- language: en
+  script: Latn
+  content: Three
+  type: title-main
+- language: en
+  script: Latn
+  content: Three
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=218D54C8B5248AD0F9D86AAC339B8A90
+docidentifier:
+- content: GB/T 13756-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.120'
+    text: Equipment for the chemical industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13756-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J77
+    text: 分离机械
+  plannumber: GB/T 13756

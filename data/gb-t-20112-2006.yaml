@@ -1,0 +1,59 @@
+---
+id: GBT201122006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气绝缘结构的评定与鉴别
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气绝缘结构的评定与鉴别
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation and qualification of electrical insulation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation and qualification of electrical insulation systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9D53441E97C2CEEAFE201B8F191A94B1
+docidentifier:
+- content: GB/T 20112-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-02-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20112-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 20112

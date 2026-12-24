@@ -1,0 +1,58 @@
+---
+id: GBT81452003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 脂松香
+  type: title-main
+- language: zh
+  script: Hans
+  content: 脂松香
+  type: main
+- language: en
+  script: Latn
+  content: Gum rosin
+  type: title-main
+- language: en
+  script: Latn
+  content: Gum rosin
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C83700B288DAB69098F147CCCD4756E4
+docidentifier:
+- content: GB/T 8145-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65-050
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 8145-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B72
+    text: 林产化工原料
+  plannumber: GB/T 8145

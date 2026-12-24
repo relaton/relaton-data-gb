@@ -1,0 +1,60 @@
+---
+id: GBT287822011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压传动连接  带米制螺纹和O形圈密封的油口和螺柱端  第2部分：重型螺柱端（S系列）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压传动连接  带米制螺纹和O形圈密封的油口和螺柱端  第2部分：重型螺柱端（S系列）
+  type: main
+- language: en
+  script: Latn
+  content: 'Connections for hydraulic fluid power '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connections for hydraulic fluid power '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C29789F33117F89FC1F17FE3C78A10F2
+docidentifier:
+- content: GB/T 2878.2-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2011'
+      content: GB/T 2878.2-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 2878

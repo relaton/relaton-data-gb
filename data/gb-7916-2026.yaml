@@ -1,0 +1,70 @@
+---
+id: GB79162026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化妆品 安全通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化妆品 安全通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Cosmetics
+  type: title-main
+- language: en
+  script: Latn
+  content: Cosmetics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FC110F762C7601FBFC5DBCCD9F5C6C85
+docidentifier:
+- content: GB 7916-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.70
+    text: Cosmetics. Toiletries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB 7916-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y42
+    text: 化妆品
+  plannumber: GB 7916

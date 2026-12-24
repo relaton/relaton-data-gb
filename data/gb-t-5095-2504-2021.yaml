@@ -1,0 +1,71 @@
+---
+id: GBT509525042021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用机电元件 基本试验规程及测量方法 第25-4部分：试验25d：传输时延
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用机电元件 基本试验规程及测量方法 第25-4部分：试验25d：传输时延
+  type: main
+- language: en
+  script: Latn
+  content: Electromechanical components for electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromechanical components for electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=73BE53D356C8119774E5D6F7209C6FC3
+docidentifier:
+- content: GB/T 5095.2504-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2504
+      origyr: '2021'
+      content: GB/T 5095.2504-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 5095

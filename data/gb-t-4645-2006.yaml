@@ -1,0 +1,70 @@
+---
+id: GBT46452006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 室内影院和鉴定放映室的银幕亮度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 室内影院和鉴定放映室的银幕亮度
+  type: main
+- language: en
+  script: Latn
+  content: 'Cinematography '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cinematography '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A0B63CF35ED2D05EBA2A24FE5E6C395
+docidentifier:
+- content: GB/T 4645-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.060.10
+    text: Motion picture equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 4645-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N42
+    text: 放映设备及其配件
+  plannumber: GB/T 4645

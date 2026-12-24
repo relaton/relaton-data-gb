@@ -1,0 +1,59 @@
+---
+id: GBT94861988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 柴油机稳态排气烟度及测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 柴油机稳态排气烟度及测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Diesel engine
+  type: title-main
+- language: en
+  script: Latn
+  content: Diesel engine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F351E96C27D4CB1F51D2DB3C5B6BF94
+docidentifier:
+- content: GB/T 9486-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9486-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J90
+    text: 活塞式内燃机与其它动力设备综合
+  plannumber: GB/T 9486

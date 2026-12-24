@@ -1,0 +1,72 @@
+---
+id: GBT479992026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 输配水管网水锤防护综合调控系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 输配水管网水锤防护综合调控系统
+  type: main
+- language: en
+  script: Latn
+  content: Integrated water hammer protection and control system for water transmission
+    and distribution pipeline networks
+  type: title-main
+- language: en
+  script: Latn
+  content: Integrated water hammer protection and control system for water transmission
+    and distribution pipeline networks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B71D235C2C62C63B70594D719CEF6428
+docidentifier:
+- content: GB/T 47999-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.60
+    text: Water supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47999-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P40
+    text: 给水、排水工程综合
+  plannumber: GB/T 47999

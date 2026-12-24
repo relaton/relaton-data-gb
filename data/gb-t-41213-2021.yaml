@@ -1,0 +1,70 @@
+---
+id: GBT412132021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集成电路用全自动装片机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集成电路用全自动装片机
+  type: main
+- language: en
+  script: Latn
+  content: Integrated circuit full automatic die bonder
+  type: title-main
+- language: en
+  script: Latn
+  content: Integrated circuit full automatic die bonder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=69A7778BA9FA96970BF4F8B77B67C097
+docidentifier:
+- content: GB/T 41213-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.220'
+    text: Electromechanical components for electronic and telecommunications equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 41213-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L95
+    text: 电子工业生产设备综合
+  plannumber: GB/T 41213

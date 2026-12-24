@@ -1,0 +1,71 @@
+---
+id: GBT473212024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压力容器分析设计 第1部分：通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压力容器分析设计 第1部分：通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Pressure vessels design by analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Pressure vessels design by analysis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E61C3252DE0D0EC88247E9ED79AA055E
+docidentifier:
+- content: GB/T 4732.1-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-07-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2024'
+      content: GB/T 4732.1-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB/T 4732

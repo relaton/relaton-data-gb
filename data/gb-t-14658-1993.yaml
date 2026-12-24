@@ -1,0 +1,59 @@
+---
+id: GBT146581993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用枪械术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用枪械术语
+  type: main
+- language: en
+  script: Latn
+  content: Civil firearm terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Civil firearm terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=70FCA18DEC38E72233AD8A6FD9F094B4
+docidentifier:
+- content: GB/T 14658-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-10-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.220'
+    text: Sports equipment and facilities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14658-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y56
+    text: 体育用品
+  plannumber: GB/T 14658

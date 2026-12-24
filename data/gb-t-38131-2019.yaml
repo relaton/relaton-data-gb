@@ -1,0 +1,70 @@
+---
+id: GBT381312019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 服装用人体测量基准点的获取方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 服装用人体测量基准点的获取方法
+  type: main
+- language: en
+  script: Latn
+  content: Acquisition method of datum points for clothing anthropometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Acquisition method of datum points for clothing anthropometry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EA9CD9593DF9ABCC7799A94BFDDC8A25
+docidentifier:
+- content: GB/T 38131-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38131-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y75
+    text: 服装、鞋、帽综合
+  plannumber: GB/T 38131

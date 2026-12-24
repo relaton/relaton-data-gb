@@ -1,0 +1,70 @@
+---
+id: GBT367012018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 埋地钢质管道管体缺陷修复指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 埋地钢质管道管体缺陷修复指南
+  type: main
+- language: en
+  script: Latn
+  content: Guideline for defect repair of buried steel pipelines
+  type: title-main
+- language: en
+  script: Latn
+  content: Guideline for defect repair of buried steel pipelines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0675D89BC2A155AFB7C3B11852782F5C
+docidentifier:
+- content: GB/T 36701-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-09-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36701-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E98
+    text: 油、气集输设备
+  plannumber: GB/T 36701

@@ -1,0 +1,59 @@
+---
+id: GB8111998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 摩托车乘员头盔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 摩托车乘员头盔
+  type: main
+- language: en
+  script: Latn
+  content: Helmets for motorcycle users
+  type: title-main
+- language: en
+  script: Latn
+  content: Helmets for motorcycle users
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=083A727520CC53C69BBD09FDD0CCEADD
+docidentifier:
+- content: GB 811-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 811-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 811

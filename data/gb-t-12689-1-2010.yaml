@@ -1,0 +1,70 @@
+---
+id: GBT1268912010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锌及锌合金化学分析方法 第1部分：铝量的测定   铬天青S-聚乙二醇辛基苯基醚-溴化十六烷基吡啶分光光度法、CAS分光光度法和EDTA滴定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锌及锌合金化学分析方法 第1部分：铝量的测定   铬天青S-聚乙二醇辛基苯基醚-溴化十六烷基吡啶分光光度法、CAS分光光度法和EDTA滴定法
+  type: main
+- language: en
+  script: Latn
+  content: 'Methods for chemical analysis of zinc and zinc alloys '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Methods for chemical analysis of zinc and zinc alloys '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F623622301967C024DFF6765B2F3169
+docidentifier:
+- content: GB/T 12689.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.60;77.040.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 12689.1-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H13
+    text: 重金属及其合金分析方法
+  plannumber: GB/T 12689

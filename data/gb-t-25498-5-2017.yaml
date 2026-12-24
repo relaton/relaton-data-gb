@@ -1,0 +1,71 @@
+---
+id: GBT2549852017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电声学 人头模拟器和耳模拟器 第5部分：测量助听器和以插入方式与人耳耦合的耳机用2cm3声耦合器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电声学 人头模拟器和耳模拟器 第5部分：测量助听器和以插入方式与人耳耦合的耳机用2cm3声耦合器
+  type: main
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19EC47B3C6B347B6B7FF9C0EA83D1D93
+docidentifier:
+- content: GB/T 25498.5-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2017'
+      content: GB/T 25498.5-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/T 25498

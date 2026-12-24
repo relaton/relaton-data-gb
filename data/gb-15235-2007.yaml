@@ -1,0 +1,70 @@
+---
+id: GB152352007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车及挂车倒车灯配光性能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车及挂车倒车灯配光性能
+  type: main
+- language: en
+  script: Latn
+  content: Photometric characteristics of reversing lamps for power
+  type: title-main
+- language: en
+  script: Latn
+  content: Photometric characteristics of reversing lamps for power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A35CA7AF722ADF2C3F20A5552100E984
+docidentifier:
+- content: GB 15235-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB 15235-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T38
+    text: 照明与信号设备
+  plannumber: GB 15235

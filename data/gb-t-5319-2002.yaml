@@ -1,0 +1,59 @@
+---
+id: GBT53192002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烧结金属材料(不包括硬质合金)  横向断裂强度的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烧结金属材料(不包括硬质合金)  横向断裂强度的测定
+  type: main
+- language: en
+  script: Latn
+  content: Sintered metal materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Sintered metal materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3B1A44EB1880C62871740B72F5A539D
+docidentifier:
+- content: GB/T 5319-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 5319-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H71
+    text: 金属与合金粉末
+  plannumber: GB/T 5319

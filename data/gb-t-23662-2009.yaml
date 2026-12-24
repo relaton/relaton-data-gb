@@ -1,0 +1,59 @@
+---
+id: GBT236622009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 混凝土道路伸缩缝用橡胶密封件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 混凝土道路伸缩缝用橡胶密封件
+  type: main
+- language: en
+  script: Latn
+  content: Rubber seals for use between concrete motorway paving sections
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber seals for use between concrete motorway paving sections
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4D8E02A57302735445B3511DB1EF6E0F
+docidentifier:
+- content: GB/T 23662-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.50
+    text: Seals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23662-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G43
+    text: 橡胶密封件
+  plannumber: GB/T 23662

@@ -1,0 +1,58 @@
+---
+id: GBT110231989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压开关设备六氟化硫气体密封试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压开关设备六氟化硫气体密封试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test guide of SF6 gas tightness for high
+  type: title-main
+- language: en
+  script: Latn
+  content: Test guide of SF6 gas tightness for high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2201EF77BF50E4191FF8A7912D29D549
+docidentifier:
+- content: GB/T 11023-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11023-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB/T 11023

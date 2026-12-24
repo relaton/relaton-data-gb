@@ -1,0 +1,59 @@
+---
+id: GBT56612004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轴向吸入离心泵  机械密封和软填料用空腔尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轴向吸入离心泵  机械密封和软填料用空腔尺寸
+  type: main
+- language: en
+  script: Latn
+  content: End
+  type: title-main
+- language: en
+  script: Latn
+  content: End
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7129339A884491F472E7EC8A44AEA73F
+docidentifier:
+- content: GB/T 5661-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.080'
+    text: Pumps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 5661-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J71
+    text: 泵
+  plannumber: GB/T 5661

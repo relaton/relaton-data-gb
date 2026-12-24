@@ -1,0 +1,70 @@
+---
+id: GBT1442024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原木检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原木检验
+  type: main
+- language: en
+  script: Latn
+  content: Log inspection
+  type: title-main
+- language: en
+  script: Latn
+  content: Log inspection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CF15B2A80472B3449FE3A4CC5C69CB50
+docidentifier:
+- content: GB/T 144-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 144-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B60
+    text: 林业基础标准与通用方法
+  plannumber: GB/T 144

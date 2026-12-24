@@ -1,0 +1,59 @@
+---
+id: GB157031995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 隔爆型电机基本技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 隔爆型电机基本技术要求
+  type: main
+- language: en
+  script: Latn
+  content: General specification for flameproof electricalmachines
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for flameproof electricalmachines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=389C1144F5E6CE2528E47804B6DBA43B
+docidentifier:
+- content: GB 15703-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-09-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.30
+    text: Motors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 15703-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K25
+    text: 防爆电机
+  plannumber: GB 15703

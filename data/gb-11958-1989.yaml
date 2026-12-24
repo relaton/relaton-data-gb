@@ -1,0 +1,59 @@
+---
+id: GB119581989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  肉桂油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  肉桂油
+  type: main
+- language: en
+  script: Latn
+  content: Food additive
+  type: title-main
+- language: en
+  script: Latn
+  content: Food additive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9860A3346B11E7BD8BD718ADD8F60176
+docidentifier:
+- content: GB 11958-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11958-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X41
+    text: 天然食品添加剂
+  plannumber: GB 11958

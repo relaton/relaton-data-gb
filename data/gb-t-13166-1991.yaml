@@ -1,0 +1,59 @@
+---
+id: GBT131661991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子测量仪器设计余量与模拟误用试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子测量仪器设计余量与模拟误用试验
+  type: main
+- language: en
+  script: Latn
+  content: Design margin and abuse tests for electronic measuring instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Design margin and abuse tests for electronic measuring instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E4898A2A6343DA65EEAEA6B778236D4C
+docidentifier:
+- content: GB/T 13166-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13166-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L85
+    text: 电子测量与仪器综合
+  plannumber: GB/T 13166

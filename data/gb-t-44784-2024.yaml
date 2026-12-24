@@ -1,0 +1,70 @@
+---
+id: GBT447842024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子营业执照格式规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子营业执照格式规范
+  type: main
+- language: en
+  script: Latn
+  content: Format specification for electronic business license
+  type: title-main
+- language: en
+  script: Latn
+  content: Format specification for electronic business license
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58C204DC97A07385AFD8F6A4252D0607
+docidentifier:
+- content: GB/T 44784-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44784-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L76
+    text: 文本准备与交换
+  plannumber: GB/T 44784

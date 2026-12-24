@@ -1,0 +1,59 @@
+---
+id: GBT73891987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用起货绞车
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用起货绞车
+  type: main
+- language: en
+  script: Latn
+  content: Shipbuilding
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipbuilding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D5DDACEADAFB1232B200F6B2B9DE4516
+docidentifier:
+- content: GB/T 7389-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.40
+    text: Lifting and cargo handling equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7389-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U22
+    text: 甲板机械
+  plannumber: GB/T 7389

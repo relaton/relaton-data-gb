@@ -1,0 +1,71 @@
+---
+id: GBT4562912025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术 数据中心设备和基础设施 第1部分：通用概念
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术 数据中心设备和基础设施 第1部分：通用概念
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1691252E994C7B8E203D000467375EBE
+docidentifier:
+- content: GB/T 45629.1-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2025'
+      content: GB/T 45629.1-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L60
+    text: 计算机综合
+  plannumber: GB/T 45629

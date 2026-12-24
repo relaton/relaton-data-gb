@@ -1,0 +1,70 @@
+---
+id: GB245452019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车辆车速限制系统技术要求及试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车辆车速限制系统技术要求及试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Requirements and test methods of speed limitation system for motor vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements and test methods of speed limitation system for motor vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8440C5B4664D7772945CE73AE12C2177
+docidentifier:
+- content: GB 24545-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.30
+    text: Indicating and control devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB 24545-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T26
+    text: 车身（驾驶室）及附件
+  plannumber: GB 24545

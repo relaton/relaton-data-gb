@@ -1,0 +1,58 @@
+---
+id: GBT257822010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 1-萘酚
+  type: title-main
+- language: zh
+  script: Hans
+  content: 1-萘酚
+  type: main
+- language: en
+  script: Latn
+  content: '1'
+  type: title-main
+- language: en
+  script: Latn
+  content: '1'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=31217F35311AC68323833A178504C0AC
+docidentifier:
+- content: GB/T 25782-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87.060.10;71.100.01
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25782-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G56
+    text: 染料中间体
+  plannumber: GB/T 25782

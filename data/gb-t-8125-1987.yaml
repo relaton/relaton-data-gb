@@ -1,0 +1,59 @@
+---
+id: GBT81251987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 梯形螺纹量规  型式和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 梯形螺纹量规  型式和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Type and size of gauges for metric trapezoidal screw  threads
+  type: title-main
+- language: en
+  script: Latn
+  content: Type and size of gauges for metric trapezoidal screw  threads
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=133205293862C1C760BE121058DFFCBA
+docidentifier:
+- content: GB/T 8125-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 8125-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J42
+    text: 量具与量仪
+  plannumber: GB/T 8125

@@ -1,0 +1,72 @@
+---
+id: GBT387232020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木家具中挥发性有机化合物释放速率检测  逐时浓度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木家具中挥发性有机化合物释放速率检测  逐时浓度法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of emission rate of volatile organic compounds from wooden
+    furniture
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of emission rate of volatile organic compounds from wooden
+    furniture
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=57AF6CF9DC7BD209E2321EF1FA520BC9
+docidentifier:
+- content: GB/T 38723-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38723-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y80
+    text: 家具综合
+  plannumber: GB/T 38723

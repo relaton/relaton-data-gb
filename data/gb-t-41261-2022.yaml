@@ -1,0 +1,70 @@
+---
+id: GBT412612022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 过程工业报警系统管理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 过程工业报警系统管理
+  type: main
+- language: en
+  script: Latn
+  content: Management of alarms systems for the process industries
+  type: title-main
+- language: en
+  script: Latn
+  content: Management of alarms systems for the process industries
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4D10B2178BA5D885DF490BC136E943D2
+docidentifier:
+- content: GB/T 41261-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41261-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N19
+    text: 其他自动化装置
+  plannumber: GB/T 41261

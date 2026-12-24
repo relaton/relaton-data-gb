@@ -1,0 +1,70 @@
+---
+id: GBT32901982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息交换用磁带盘的尺寸和性能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息交换用磁带盘的尺寸和性能
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions and characteristics of magnetic tape reel for information interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions and characteristics of magnetic tape reel for information interchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B2C330A93E5FF2AB2D53B5A4EBE3A4F0
+docidentifier:
+- content: GB/T 3290-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.220.20
+    text: Magnetic storage devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3290-1982
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 3290

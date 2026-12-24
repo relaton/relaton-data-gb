@@ -1,0 +1,59 @@
+---
+id: GBT116332000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用机舱集控台通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用机舱集控台通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Marine engine room central control console general specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine engine room central control console general specification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FF8BAF89BE412E9EFDEBDCF8ADEAE404
+docidentifier:
+- content: GB/T 11633-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 11633-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U62
+    text: 船用电控装置及测量设备
+  plannumber: GB/T 11633

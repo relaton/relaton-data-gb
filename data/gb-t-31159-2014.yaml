@@ -1,0 +1,70 @@
+---
+id: GBT311592014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大气气溶胶观测术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大气气溶胶观测术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of atmospheric aerosol observation
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of atmospheric aerosol observation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2B939398836E78BDFE668712EA549AC9
+docidentifier:
+- content: GB/T 31159-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31159-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A47
+    text: 气象学
+  plannumber: GB/T 31159

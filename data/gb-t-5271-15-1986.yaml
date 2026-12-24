@@ -1,0 +1,60 @@
+---
+id: GBT5271151986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据处理词汇  15部分  程序设计语言
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据处理词汇  15部分  程序设计语言
+  type: main
+- language: en
+  script: Latn
+  content: Data processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Data processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A5B3F78A6368BFF80BF44473B75596C5
+docidentifier:
+- content: GB/T 5271.15-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 15
+      origyr: '1986'
+      content: GB/T 5271.15-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L70
+    text: 信息处理技术综合
+  plannumber: GB/T 5271

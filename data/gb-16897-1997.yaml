@@ -1,0 +1,59 @@
+---
+id: GB168971997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 制动软管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 制动软管
+  type: main
+- language: en
+  script: Latn
+  content: Brake hose
+  type: title-main
+- language: en
+  script: Latn
+  content: Brake hose
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9BDDD45AEDB8C45CBC0225D5349132E4
+docidentifier:
+- content: GB 16897-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 16897-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T24
+    text: 制动系统
+  plannumber: GB 16897

@@ -1,0 +1,60 @@
+---
+id: GBT328762016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气信息结构、文件编制和图形符号术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气信息结构、文件编制和图形符号术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology in the area of information structures
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology in the area of information structures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0807C4339808A663EF270E541972EE86
+docidentifier:
+- content: GB/T 32876-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.30
+    text: Graphical symbols for use on mechanical engineering and construction drawings,
+      diagrams, plans, maps and in relevant technical product documentation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32876-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 32876

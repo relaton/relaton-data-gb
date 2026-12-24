@@ -1,0 +1,60 @@
+---
+id: GBT2000112001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准编写规则  第1部分:术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准编写规则  第1部分:术语
+  type: main
+- language: en
+  script: Latn
+  content: Rules for drafting standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules for drafting standards
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=05E79953B606A871DF3EDBED8136E4A0
+docidentifier:
+- content: GB/T 20001.1-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2001'
+      content: GB/T 20001.1-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 20001

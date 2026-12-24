@@ -1,0 +1,59 @@
+---
+id: GB1562003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准电压
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准电压
+  type: main
+- language: en
+  script: Latn
+  content: Standard voltages
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard voltages
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=84EC23757595AA9C523EA9213E6A7297
+docidentifier:
+- content: GB 156-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 156-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB 156

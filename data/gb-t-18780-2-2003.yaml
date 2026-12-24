@@ -1,0 +1,60 @@
+---
+id: GBT1878022003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '产品几何量技术规范(GPS)  几何要素  第2部分: 圆柱面和圆锥面的提取中心线、平行平面的提取中心面、提取要素的局部尺寸'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '产品几何量技术规范(GPS)  几何要素  第2部分: 圆柱面和圆锥面的提取中心线、平行平面的提取中心面、提取要素的局部尺寸'
+  type: main
+- language: en
+  script: Latn
+  content: Geometrical Product Specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical Product Specifications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EDAFEEBC9F4F7EDF91BE2AA6B4A82ADD
+docidentifier:
+- content: GB/T 18780.2-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.01
+    text: Linear and angular measurements in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2003'
+      content: GB/T 18780.2-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 18780

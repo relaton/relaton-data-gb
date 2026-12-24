@@ -1,0 +1,59 @@
+---
+id: GB103441989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饮料酒标签标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饮料酒标签标准
+  type: main
+- language: en
+  script: Latn
+  content: Standard for the labelling of alcoholic beverage
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for the labelling of alcoholic beverage
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7FFE6F754185BF532D2C1AB10DF7B022
+docidentifier:
+- content: GB 10344-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-02-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.160.10
+    text: Alcoholic beverages
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 10344-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X60
+    text: 食品发酵、酿造综合
+  plannumber: GB 10344

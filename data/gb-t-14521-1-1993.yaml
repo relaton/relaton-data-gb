@@ -1,0 +1,60 @@
+---
+id: GBT1452111993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 运输机械术语  运输机械类型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 运输机械术语  运输机械类型
+  type: main
+- language: en
+  script: Latn
+  content: Terms of conveying machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms of conveying machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01DEA4C9759AF973C25EE402658D765F
+docidentifier:
+- content: GB/T 14521.1-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.040.10
+    text: Conveyors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1993'
+      content: GB/T 14521.1-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J81
+    text: 输送机械
+  plannumber: GB/T 14521

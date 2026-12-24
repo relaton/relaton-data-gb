@@ -1,0 +1,73 @@
+---
+id: GBT4743812026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 危险化学品作业场所火灾报警与避难逃生特殊要求 第1部分：火灾自动报警系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 危险化学品作业场所火灾报警与避难逃生特殊要求 第1部分：火灾自动报警系统
+  type: main
+- language: en
+  script: Latn
+  content: Special requirements for fire alarm and evacuation in hazardous chemicals
+    workplace
+  type: title-main
+- language: en
+  script: Latn
+  content: Special requirements for fire alarm and evacuation in hazardous chemicals
+    workplace
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5FBCB6DDB411784297322D28D6CB4123
+docidentifier:
+- content: GB/T 47438.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 47438.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C81
+    text: 火警监视、报警与消防调度系统
+  plannumber: GB/T 47438

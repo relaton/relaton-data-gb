@@ -1,0 +1,61 @@
+---
+id: GBT161731996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑材料燃烧或热解发烟量的测定方法(双室法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑材料燃烧或热解发烟量的测定方法(双室法)
+  type: main
+- language: en
+  script: Latn
+  content: Test method for smoke generation from burning or pyrolysis of building
+    materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for smoke generation from burning or pyrolysis of building
+    materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8105E769736010E994B2FEF2E31C2554
+docidentifier:
+- content: GB/T 16173-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-03-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.100'
+    text: Construction materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16173-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C80
+    text: 消防综合
+  plannumber: GB/T 16173

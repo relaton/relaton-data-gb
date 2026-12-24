@@ -1,0 +1,61 @@
+---
+id: GBT256652010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 整体硬切削材料直柄圆弧立铣刀  尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 整体硬切削材料直柄圆弧立铣刀  尺寸
+  type: main
+- language: en
+  script: Latn
+  content: 'Solid end mills with corner radii and cylindrical shanks made of hard
+    cutting materials '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Solid end mills with corner radii and cylindrical shanks made of hard
+    cutting materials '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=462D16CA8AB4DC8336779EC91A988927
+docidentifier:
+- content: GB/T 25665-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25665-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 25665

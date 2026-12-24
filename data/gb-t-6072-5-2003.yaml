@@ -1,0 +1,60 @@
+---
+id: GBT607252003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '往复式内燃机  性能  第5部分: 扭转振动'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '往复式内燃机  性能  第5部分: 扭转振动'
+  type: main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C02CE7840B077FEC85B5747DF94B2DE3
+docidentifier:
+- content: GB/T 6072.5-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2003'
+      content: GB/T 6072.5-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J91
+    text: 内燃机与附属装置
+  plannumber: GB/T 6072

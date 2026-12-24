@@ -1,0 +1,60 @@
+---
+id: GBT14536122010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电自动控制器  能量调节器的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电自动控制器  能量调节器的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Automatic electrical controls for household and similar use '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Automatic electrical controls for household and similar use '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BCA54EF8CBE60813438536FEAFC96CF2
+docidentifier:
+- content: GB/T 14536.12-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2010'
+      content: GB/T 14536.12-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K32
+    text: 控制电器
+  plannumber: GB/T 14536

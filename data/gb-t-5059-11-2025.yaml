@@ -1,0 +1,70 @@
+---
+id: GBT5059112025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钼铁 钼、硅、铜和铁含量的测定 波长色散X-射线荧光光谱法（熔铸玻璃片法）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钼铁 钼、硅、铜和铁含量的测定 波长色散X-射线荧光光谱法（熔铸玻璃片法）
+  type: main
+- language: en
+  script: Latn
+  content: Ferromolybdenum
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferromolybdenum
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4B23D4CA1D35F6D126EBC1237A57AF76
+docidentifier:
+- content: GB/T 5059.11-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '2025'
+      content: GB/T 5059.11-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H 11
+  plannumber: GB/T 5059

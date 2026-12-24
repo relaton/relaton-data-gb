@@ -1,0 +1,60 @@
+---
+id: GB1555821995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 燃气用埋地聚乙烯管件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 燃气用埋地聚乙烯管件
+  type: main
+- language: en
+  script: Latn
+  content: 'Buried polyethylene '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Buried polyethylene '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CA84C738A1FD106593DD5014FAC2F1B5
+docidentifier:
+- content: GB 15558.2-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-05-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.40
+    text: Gas supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1995'
+      content: GB 15558.2-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q82
+    text: 供气器材设备
+  plannumber: GB 15558

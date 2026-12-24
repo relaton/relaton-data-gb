@@ -1,0 +1,70 @@
+---
+id: GBT369482018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海洋平台定位系泊纤维绳 高模量聚乙烯（HMPE）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海洋平台定位系泊纤维绳 高模量聚乙烯（HMPE）
+  type: main
+- language: en
+  script: Latn
+  content: Fibre ropes for offshore stantionkeeping
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre ropes for offshore stantionkeeping
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0BF4EE51A3D389582378DBD78BD30800
+docidentifier:
+- content: GB/T 36948-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.50
+    text: Ropes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36948-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W58
+    text: 线 、带、绳
+  plannumber: GB/T 36948

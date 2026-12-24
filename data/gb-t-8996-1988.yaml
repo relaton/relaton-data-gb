@@ -1,0 +1,59 @@
+---
+id: GBT89961988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电子仪器用样品盘尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电子仪器用样品盘尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of sample planchets used in nuclearelectronic instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of sample planchets used in nuclearelectronic instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=85B3BB247306CB87740A8EFE612B04C6
+docidentifier:
+- content: GB/T 8996-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-04-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.10
+    text: Reactor engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 8996-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F80
+    text: 核仪器与核探测器综合
+  plannumber: GB/T 8996

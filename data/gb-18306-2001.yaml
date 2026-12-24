@@ -1,0 +1,59 @@
+---
+id: GB183062001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国地震动参数区划图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国地震动参数区划图
+  type: main
+- language: en
+  script: Latn
+  content: Seismic ground motion parameter zonation map of China
+  type: title-main
+- language: en
+  script: Latn
+  content: Seismic ground motion parameter zonation map of China
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DFEF1113DCDCAE88068051D3F16A55BC
+docidentifier:
+- content: GB 18306-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-02-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.120.25
+    text: Seismic and vibration protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18306-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: P15
+    text: 工程抗震
+  plannumber: GB 18306

@@ -1,0 +1,59 @@
+---
+id: GBT9991988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 直流电力牵引额定电压
+  type: title-main
+- language: zh
+  script: Hans
+  content: 直流电力牵引额定电压
+  type: main
+- language: en
+  script: Latn
+  content: Voltage ratings of D
+  type: title-main
+- language: en
+  script: Latn
+  content: Voltage ratings of D
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B0554F5E4F5C21544F0930921630EB56
+docidentifier:
+- content: GB/T 999-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 999-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K63
+    text: 牵引电气设备
+  plannumber: GB/T 999

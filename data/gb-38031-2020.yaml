@@ -1,0 +1,70 @@
+---
+id: GB380312020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车用动力蓄电池安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车用动力蓄电池安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Electric vehicles traction battery safety requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric vehicles traction battery safety requirements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F15853431BDDCCEDD525298F719A9254
+docidentifier:
+- content: GB 38031-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.080'
+    text: Commercial vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB 38031-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T47
+    text: 新能源汽车及其他类型汽车
+  plannumber: GB 38031

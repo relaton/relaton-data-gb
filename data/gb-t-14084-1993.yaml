@@ -1,0 +1,60 @@
+---
+id: GBT140841993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 办公事务处理用中西文电子打字机通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 办公事务处理用中西文电子打字机通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification of Chinese and English electronic typewriter for
+    office management
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification of Chinese and English electronic typewriter for
+    office management
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14D268BAC8DAD53B0B58B43E1D7AE9E3
+docidentifier:
+- content: GB/T 14084-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.260.10
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14084-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 14084

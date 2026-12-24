@@ -1,0 +1,59 @@
+---
+id: GBT178531999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 不锈钢药芯焊丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 不锈钢药芯焊丝
+  type: main
+- language: en
+  script: Latn
+  content: Stainless steel flux cored wires
+  type: title-main
+- language: en
+  script: Latn
+  content: Stainless steel flux cored wires
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE35A1B643E573343482F0D0ED3035B8
+docidentifier:
+- content: GB/T 17853-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17853-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 17853

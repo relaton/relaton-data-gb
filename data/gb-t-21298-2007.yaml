@@ -1,0 +1,59 @@
+---
+id: GBT212982007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 实验室玻璃仪器  试管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 实验室玻璃仪器  试管
+  type: main
+- language: en
+  script: Latn
+  content: 'Laboratory glassware '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Laboratory glassware '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0E2BD01E5109498B332806D2074A3C50
+docidentifier:
+- content: GB/T 21298-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.20
+    text: Laboratory ware and related apparatus
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21298-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N64
+    text: 实验室用玻璃、陶瓷、塑料器皿
+  plannumber: GB/T 21298

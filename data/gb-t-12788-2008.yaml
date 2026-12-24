@@ -1,0 +1,59 @@
+---
+id: GBT127882008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂安全级电力系统准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂安全级电力系统准则
+  type: main
+- language: en
+  script: Latn
+  content: Criteria for class 1E power systems for nuclear power generating stations
+  type: title-main
+- language: en
+  script: Latn
+  content: Criteria for class 1E power systems for nuclear power generating stations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DF619FEB55619A9901BB9F58271FEB14
+docidentifier:
+- content: GB/T 12788-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 12788-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F83
+    text: 反应堆、核电厂安全配电设备
+  plannumber: GB/T 12788

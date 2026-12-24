@@ -1,0 +1,56 @@
+---
+id: GB120221989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业六氟化硫
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业六氟化硫
+  type: main
+- language: en
+  script: Latn
+  content: Sulphur hexafluoride for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Sulphur hexafluoride for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BF61B91A0250BE7931FC8CA678E8C045
+docidentifier:
+- content: GB 12022-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.060'
+    text: Inorganic chemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 12022-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  plannumber: GB 12022

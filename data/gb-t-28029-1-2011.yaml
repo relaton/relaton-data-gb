@@ -1,0 +1,60 @@
+---
+id: GBT2802912011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 牵引电气设备  列车总线  第1部分：列车通信网络
+  type: title-main
+- language: zh
+  script: Hans
+  content: 牵引电气设备  列车总线  第1部分：列车通信网络
+  type: main
+- language: en
+  script: Latn
+  content: 'Electric railway equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electric railway equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=451B2EDED45AFD9263BD77073D24BFCA
+docidentifier:
+- content: GB/T 28029.1-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-10-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2011'
+      content: GB/T 28029.1-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S35
+    text: 牵引电气设备
+  plannumber: GB/T 28029

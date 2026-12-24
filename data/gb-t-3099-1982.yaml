@@ -1,0 +1,59 @@
+---
+id: GBT30991982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 螺栓、螺钉、螺母及附件名词术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 螺栓、螺钉、螺母及附件名词术语
+  type: main
+- language: en
+  script: Latn
+  content: Bolts
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AEA9B964F26E6A87913C3BD66564A137
+docidentifier:
+- content: GB/T 3099-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.060'
+    text: Fasteners
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3099-1982
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 3099

@@ -1,0 +1,58 @@
+---
+id: GB177011999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 设备用断路器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 设备用断路器
+  type: main
+- language: en
+  script: Latn
+  content: Circuit
+  type: title-main
+- language: en
+  script: Latn
+  content: Circuit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=708A16B6AED4CFAFE71888747D480092
+docidentifier:
+- content: GB 17701-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 17701-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB 17701

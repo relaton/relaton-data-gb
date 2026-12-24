@@ -1,0 +1,59 @@
+---
+id: GB140511993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地形图用色
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地形图用色
+  type: main
+- language: en
+  script: Latn
+  content: Standard colours for topographic maps
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard colours for topographic maps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9F42EC10C958982627F5CCD22C635B04
+docidentifier:
+- content: GB 14051-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14051-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A79
+    text: 地图制印
+  plannumber: GB 14051

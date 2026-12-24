@@ -1,0 +1,70 @@
+---
+id: GBT256332010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电火花加工机床  电磁兼容性试验规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电火花加工机床  电磁兼容性试验规范
+  type: main
+- language: en
+  script: Latn
+  content: Electro
+  type: title-main
+- language: en
+  script: Latn
+  content: Electro
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43F245F60F7EA8C227120070B2EF3D08
+docidentifier:
+- content: GB/T 25633-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.99
+    text: Other machine tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25633-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J59
+    text: 特种加工机床
+  plannumber: GB/T 25633

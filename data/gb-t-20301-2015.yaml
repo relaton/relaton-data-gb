@@ -1,0 +1,70 @@
+---
+id: GBT203012015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磁控管用无氧铜管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磁控管用无氧铜管
+  type: main
+- language: en
+  script: Latn
+  content: Oxyger
+  type: title-main
+- language: en
+  script: Latn
+  content: Oxyger
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4BED6EC23D7F9E83B48063D0F95D3BAE
+docidentifier:
+- content: GB/T 20301-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 20301-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 20301

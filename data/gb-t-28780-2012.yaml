@@ -1,0 +1,56 @@
+---
+id: GBT287802012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全 机器的整体照明
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全 机器的整体照明
+  type: main
+- language: en
+  script: Latn
+  content: 'Safety of machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety of machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=30C81B50F121C843565DCBC1BF423B78
+docidentifier:
+- content: GB/T 28780-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28780-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 28780

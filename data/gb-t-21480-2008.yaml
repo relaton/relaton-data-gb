@@ -1,0 +1,59 @@
+---
+id: GBT214802008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  油舱及水舱放泄装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  油舱及水舱放泄装置
+  type: main
+- language: en
+  script: Latn
+  content: 'Ships and marine technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ships and marine technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=583D14AB0C9C245EEF080C59DD8689EB
+docidentifier:
+- content: GB/T 21480-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.30
+    text: Piping systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21480-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U26
+    text: 舱面属具
+  plannumber: GB/T 21480

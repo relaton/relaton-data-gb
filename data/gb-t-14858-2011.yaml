@@ -1,0 +1,70 @@
+---
+id: GBT148582011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 黑白监视器通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 黑白监视器通用规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for black
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for black
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C8E93CD4A5A1A3A16AB469C14534C757
+docidentifier:
+- content: GB/T 14858-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.99
+    text: Other audio, video and audiovisual equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 14858-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M76
+    text: 工业与教育电视
+  plannumber: GB/T 14858

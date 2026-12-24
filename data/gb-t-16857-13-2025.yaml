@@ -1,0 +1,70 @@
+---
+id: GBT16857132025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 产品几何技术规范(GPS) 坐标测量系统(CMS)的验收检测和复检检测 第13部分：光学三维坐标测量系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 产品几何技术规范(GPS) 坐标测量系统(CMS)的验收检测和复检检测 第13部分：光学三维坐标测量系统
+  type: main
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E453F3B09743AF35E862B9EADAC48B08
+docidentifier:
+- content: GB/T 16857.13-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-05-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.30;17.040.40
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '2025'
+      content: GB/T 16857.13-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J42
+    text: 量具与量仪
+  plannumber: GB/T 16857

@@ -1,0 +1,60 @@
+---
+id: GB1297131991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力牵引用接触线  第三部分:钢、铝复合接触线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力牵引用接触线  第三部分:钢、铝复合接触线
+  type: main
+- language: en
+  script: Latn
+  content: Trolley and contact wires for electric traction
+  type: title-main
+- language: en
+  script: Latn
+  content: Trolley and contact wires for electric traction
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E98FF6528A5F7D19391366A8077C59A
+docidentifier:
+- content: GB 12971.3-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-06-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1991'
+      content: GB 12971.3-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB 12971

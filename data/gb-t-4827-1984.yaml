@@ -1,0 +1,59 @@
+---
+id: GBT48271984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 50比特/秒数据传输要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 50比特/秒数据传输要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements of data transmission at 50 bit
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements of data transmission at 50 bit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ADDAD928553E4B42A1539427DBE04D76
+docidentifier:
+- content: GB/T 4827-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4827-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M16
+    text: 信息传输指标
+  plannumber: GB/T 4827

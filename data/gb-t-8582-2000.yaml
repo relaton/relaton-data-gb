@@ -1,0 +1,61 @@
+---
+id: GBT85822000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工、电子设备机械结构术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工、电子设备机械结构术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for mechanical structures of electrotechnical and electronic
+    equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for mechanical structures of electrotechnical and electronic
+    equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=22D08B53FD39EAA013B0F0D575DB7E01
+docidentifier:
+- content: GB/T 8582-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 8582-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L94
+    text: 电子设备机械结构件
+  plannumber: GB/T 8582

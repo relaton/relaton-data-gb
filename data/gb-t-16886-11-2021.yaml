@@ -1,0 +1,71 @@
+---
+id: GBT16886112021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗器械生物学评价 第11部分：全身毒性试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗器械生物学评价 第11部分：全身毒性试验
+  type: main
+- language: en
+  script: Latn
+  content: Biological evaluation of medical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Biological evaluation of medical devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A1C19953FED103B01CB673B227C05F0
+docidentifier:
+- content: GB/T 16886.11-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-11-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.100.20
+    text: Biological evaluation of medical devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '2021'
+      content: GB/T 16886.11-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 16886

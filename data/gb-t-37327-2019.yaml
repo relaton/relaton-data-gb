@@ -1,0 +1,70 @@
+---
+id: GBT373272019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 常压储罐完整性管理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 常压储罐完整性管理
+  type: main
+- language: en
+  script: Latn
+  content: Integrity management of atmospheric storage tanks
+  type: title-main
+- language: en
+  script: Latn
+  content: Integrity management of atmospheric storage tanks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F55D6661B79515729EE51FB913670BD3
+docidentifier:
+- content: GB/T 37327-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.10
+    text: Stationary containers and tanks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37327-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G93
+    text: 化工设备
+  plannumber: GB/T 37327

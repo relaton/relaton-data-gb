@@ -1,0 +1,71 @@
+---
+id: GBT1127022021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 超硬磨料制品  金刚石圆锯片  第2部分：烧结锯片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 超硬磨料制品  金刚石圆锯片  第2部分：烧结锯片
+  type: main
+- language: en
+  script: Latn
+  content: Superabrasive products
+  type: title-main
+- language: en
+  script: Latn
+  content: Superabrasive products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63464AA6683F89313EED1628C3881E41
+docidentifier:
+- content: GB/T 11270.2-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2021'
+      content: GB/T 11270.2-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J43
+    text: 磨料与磨具
+  plannumber: GB/T 11270

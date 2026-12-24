@@ -1,0 +1,61 @@
+---
+id: GB173811998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国海区视觉航标表面色规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国海区视觉航标表面色规定
+  type: main
+- language: en
+  script: Latn
+  content: The regulation for surface colours of the visual aids to navigation in
+    China
+  type: title-main
+- language: en
+  script: Latn
+  content: The regulation for surface colours of the visual aids to navigation in
+    China
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0DD4B34359FFE5A9E8A5A91632DC66F5
+docidentifier:
+- content: GB 17381-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '93.140'
+    text: Construction of waterways, ports and dykes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 17381-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R60
+    text: 航道与航标综合
+  plannumber: GB 17381

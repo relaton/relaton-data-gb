@@ -1,0 +1,59 @@
+---
+id: GBT103021988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中华人民共和国铁路车站站名代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中华人民共和国铁路车站站名代码
+  type: main
+- language: en
+  script: Latn
+  content: Code for railway stations of the People
+  type: title-main
+- language: en
+  script: Latn
+  content: Code for railway stations of the People
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C90A51F761824D1A7903AA45C938693
+docidentifier:
+- content: GB/T 10302-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10302-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A87
+    text: 运输、贮存
+  plannumber: GB/T 10302

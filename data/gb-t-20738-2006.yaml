@@ -1,0 +1,70 @@
+---
+id: GBT207382006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 屋顶式空气调节机组
+  type: title-main
+- language: zh
+  script: Hans
+  content: 屋顶式空气调节机组
+  type: main
+- language: en
+  script: Latn
+  content: Rooftop air conditioning unit
+  type: title-main
+- language: en
+  script: Latn
+  content: Rooftop air conditioning unit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D68E994DEAE839D734F9DD38E5D6956
+docidentifier:
+- content: GB/T 20738-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.200'
+    text: Refrigerating technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20738-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB/T 20738

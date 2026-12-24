@@ -1,0 +1,70 @@
+---
+id: GBT335382017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海岛及滨海型城市旅游设施基本要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海岛及滨海型城市旅游设施基本要求
+  type: main
+- language: en
+  script: Latn
+  content: Basic requirements of tourism facilities in island city and coastal city
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic requirements of tourism facilities in island city and coastal city
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B415439A14C673E3BDCB9DA85D719BC
+docidentifier:
+- content: GB/T 33538-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.200'
+    text: Leisure. Tourism
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33538-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P50
+    text: 城乡规划
+  plannumber: GB/T 33538

@@ -1,0 +1,58 @@
+---
+id: GBT187662009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 奈伏泰斯系统技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 奈伏泰斯系统技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements of NAVTEX system
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements of NAVTEX system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FF0B2177BE83589EC61A25228F864D52
+docidentifier:
+- content: GB/T 18766-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30;47.020.70
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 18766-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U66
+    text: 船舶通信设备
+  plannumber: GB/T 18766

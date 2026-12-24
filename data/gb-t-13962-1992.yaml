@@ -1,0 +1,59 @@
+---
+id: GBT139621992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光学仪器术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光学仪器术语
+  type: main
+- language: en
+  script: Latn
+  content: Optical instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Optical instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3CECCFE875A055874907BFF63DA3DA22
+docidentifier:
+- content: GB/T 13962-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.180.30
+    text: Optical measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13962-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N04
+    text: 基础标准与通用方法
+  plannumber: GB/T 13962

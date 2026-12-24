@@ -1,0 +1,71 @@
+---
+id: GBT6730442017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁矿石 锌含量的测定 1-(2-吡啶偶氮)-2-萘酚分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁矿石 锌含量的测定 1-(2-吡啶偶氮)-2-萘酚分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Iron ores
+  type: title-main
+- language: en
+  script: Latn
+  content: Iron ores
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE73C823CC9F3A3B0469A8D2A29364A1
+docidentifier:
+- content: GB/T 6730.44-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.060.10
+    text: Iron ores
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 44
+      origyr: '2017'
+      content: GB/T 6730.44-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D31
+    text: 铁矿
+  plannumber: GB/T 6730

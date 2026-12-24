@@ -1,0 +1,70 @@
+---
+id: GBT3887422020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械  控制系统安全相关部件  第2部分：概念阶段
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械  控制系统安全相关部件  第2部分：概念阶段
+  type: main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: title-main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=42C29F3131AD87E5BF30E22AD972E0B4
+docidentifier:
+- content: GB/T 38874.2-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.01;35.240.99
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2020'
+      content: GB/T 38874.2-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 38874

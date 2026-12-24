@@ -1,0 +1,70 @@
+---
+id: GBT368072018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 杨树（细菌性）枯萎病菌检疫鉴定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 杨树（细菌性）枯萎病菌检疫鉴定方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Detection and identification of Enterobacter cancerogenus '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Detection and identification of Enterobacter cancerogenus '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7289E8B3D11090FDBBD46371D97EAFC7
+docidentifier:
+- content: GB/T 36807-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-09-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36807-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B16
+    text: 植物检疫、病虫害防治
+  plannumber: GB/T 36807

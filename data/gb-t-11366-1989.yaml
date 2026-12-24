@@ -1,0 +1,59 @@
+---
+id: GBT113661989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 行星传动基本术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 行星传动基本术语
+  type: main
+- language: en
+  script: Latn
+  content: Basic terminology of planetary drives
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic terminology of planetary drives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CC00B5B0F880CD551A4E06302CE6263B
+docidentifier:
+- content: GB/T 11366-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11366-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/T 11366

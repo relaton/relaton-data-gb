@@ -1,0 +1,59 @@
+---
+id: GBT187632002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 射钉器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 射钉器
+  type: main
+- language: en
+  script: Latn
+  content: Powder actuated tool
+  type: title-main
+- language: en
+  script: Latn
+  content: Powder actuated tool
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C9FCE71BF0E15EAE03E63842430325A
+docidentifier:
+- content: GB/T 18763-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-06-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.10
+    text: Pneumatic tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18763-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J48
+    text: 气动工具
+  plannumber: GB/T 18763

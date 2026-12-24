@@ -1,0 +1,71 @@
+---
+id: GBT179801192004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药  田间药效试验准则(二)  第119部分:杀菌剂防治草莓白粉病
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药  田间药效试验准则(二)  第119部分:杀菌剂防治草莓白粉病
+  type: main
+- language: en
+  script: Latn
+  content: Pesticide
+  type: title-main
+- language: en
+  script: Latn
+  content: Pesticide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=60E70F5AA1E1763D6702B194D50865B2
+docidentifier:
+- content: GB/T 17980.119-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-03-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 119
+      origyr: '2004'
+      content: GB/T 17980.119-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B17
+    text: 农药管理与使用方法
+  plannumber: GB/T 17980

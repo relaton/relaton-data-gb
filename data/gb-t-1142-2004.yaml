@@ -1,0 +1,59 @@
+---
+id: GBT11422004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 套式扩孔钻
+  type: title-main
+- language: zh
+  script: Hans
+  content: 套式扩孔钻
+  type: main
+- language: en
+  script: Latn
+  content: Shell drills
+  type: title-main
+- language: en
+  script: Latn
+  content: Shell drills
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9E087ECF7C2C1F4AFEC627FE31FF4A01
+docidentifier:
+- content: GB/T 1142-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.30
+    text: Drills, countersinks, reamers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 1142-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 1142

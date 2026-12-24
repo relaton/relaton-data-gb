@@ -1,0 +1,71 @@
+---
+id: GBT1645362008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水土保持综合治理  技术规范  崩岗治理技术
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水土保持综合治理  技术规范  崩岗治理技术
+  type: main
+- language: en
+  script: Latn
+  content: 'Technical specification for comprehensive control of soil and water conservation '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Technical specification for comprehensive control of soil and water conservation '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3BDAF3984C3F50E71E7EBDE68257244
+docidentifier:
+- content: GB/T 16453.6-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.080'
+    text: Soil quality. Pedology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2008'
+      content: GB/T 16453.6-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B11
+    text: 土壤、水土保持
+  plannumber: GB/T 16453

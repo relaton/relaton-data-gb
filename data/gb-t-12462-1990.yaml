@@ -1,0 +1,59 @@
+---
+id: GBT124621990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 世界海洋名称代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 世界海洋名称代码
+  type: main
+- language: en
+  script: Latn
+  content: World ocean
+  type: title-main
+- language: en
+  script: Latn
+  content: World ocean
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6BF61AB8995D050F77E8531734E70EEE
+docidentifier:
+- content: GB/T 12462-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-08-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12462-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 12462

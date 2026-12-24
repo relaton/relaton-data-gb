@@ -1,0 +1,59 @@
+---
+id: GBT39562008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电缆的导体
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电缆的导体
+  type: main
+- language: en
+  script: Latn
+  content: Conductors of insulated cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Conductors of insulated cables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=149B3068D059EFD9BCFB8A8AF57E5B1C
+docidentifier:
+- content: GB/T 3956-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 3956-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 3956

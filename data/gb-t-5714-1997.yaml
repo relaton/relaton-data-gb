@@ -1,0 +1,59 @@
+---
+id: GBT57141997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织品  色牢度试验  耐海水色牢度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织品  色牢度试验  耐海水色牢度
+  type: main
+- language: en
+  script: Latn
+  content: Textiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CFBFBC8BC6F87E3FB584B927E5EC8115
+docidentifier:
+- content: GB/T 5714-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 5714-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W04
+    text: 基础标准与通用方法
+  plannumber: GB/T 5714

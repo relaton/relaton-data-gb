@@ -1,0 +1,59 @@
+---
+id: GBT155661995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图形标志  使用原则与要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图形标志  使用原则与要求
+  type: main
+- language: en
+  script: Latn
+  content: Graphical signs
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical signs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5C5041ABBEDB85A4A7F57B9C44F27B95
+docidentifier:
+- content: GB/T 15566-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.01
+    text: Graphical symbols in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15566-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 15566

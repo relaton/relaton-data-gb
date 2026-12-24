@@ -1,0 +1,70 @@
+---
+id: GBT372172018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动扶梯和自动人行道主要部件报废技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动扶梯和自动人行道主要部件报废技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specification for discard of the main parts of escalators and moving walks
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for discard of the main parts of escalators and moving walks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=40CE00B861E6E0D00FC63B4A635A4FED
+docidentifier:
+- content: GB/T 37217-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 37217-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB/T 37217

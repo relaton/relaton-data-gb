@@ -1,0 +1,70 @@
+---
+id: GBT79481987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料轴承极限PV试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料轴承极限PV试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for PV limit of plastics bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for PV limit of plastics bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E22EDBA6C4CB6A3068467539DF1AA132
+docidentifier:
+- content: GB/T 7948-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7948-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 7948

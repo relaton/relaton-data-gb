@@ -1,0 +1,61 @@
+---
+id: GBT45751984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 长途通信网频分制系统频率比较导频系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 长途通信网频分制系统频率比较导频系列
+  type: main
+- language: en
+  script: Latn
+  content: Frequency comparison pilot seriesfor the FDM systems in the toll communication
+    network
+  type: title-main
+- language: en
+  script: Latn
+  content: Frequency comparison pilot seriesfor the FDM systems in the toll communication
+    network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8EE12F14AA5D9834BACD876509DDB9A9
+docidentifier:
+- content: GB/T 4575-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4575-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M15
+    text: 通信网性能指标及测试
+  plannumber: GB/T 4575

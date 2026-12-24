@@ -1,0 +1,72 @@
+---
+id: GBT405992021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 继电保护及安全自动装置在线监视与分析技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 继电保护及安全自动装置在线监视与分析技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for relay protection and security automatic equipment
+    online monitoring and analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for relay protection and security automatic equipment
+    online monitoring and analysis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8FC4D0493F797D161B500AD4DE613DA4
+docidentifier:
+- content: GB/T 40599-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40599-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 40599

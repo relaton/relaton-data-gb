@@ -1,0 +1,60 @@
+---
+id: GB16916211997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途的不带过电流保护的剩余电流动作断路器(RCCB)  第2.1部分:一般规则对动作功能与线路电压无关的RCCB的适用性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途的不带过电流保护的剩余电流动作断路器(RCCB)  第2.1部分:一般规则对动作功能与线路电压无关的RCCB的适用性
+  type: main
+- language: en
+  script: Latn
+  content: Residual current operated circuit
+  type: title-main
+- language: en
+  script: Latn
+  content: Residual current operated circuit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C7E01E384DC23677FEE6ADB1F6C26294
+docidentifier:
+- content: GB 16916.21-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 21
+      origyr: '1997'
+      content: GB 16916.21-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB 16916

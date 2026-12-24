@@ -1,0 +1,59 @@
+---
+id: GBT175321998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 术语工作  计算机应用  词汇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 术语工作  计算机应用  词汇
+  type: main
+- language: en
+  script: Latn
+  content: Terminology work
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology work
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BAE86DE25FDE37EC1906A13AE1427EB5
+docidentifier:
+- content: GB/T 17532-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.01
+    text: Generalities. Terminology. Standardization. Documentation (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17532-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 17532

@@ -1,0 +1,59 @@
+---
+id: GBT169211997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属覆盖层  厚度测量  X射线光谱方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属覆盖层  厚度测量  X射线光谱方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement of metallic coating thickness
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of metallic coating thickness
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B1EDA52A85AB59442D51B71480D122E3
+docidentifier:
+- content: GB/T 16921-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-07-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.40
+    text: Metallic coatings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16921-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A29
+    text: 材料防护
+  plannumber: GB/T 16921

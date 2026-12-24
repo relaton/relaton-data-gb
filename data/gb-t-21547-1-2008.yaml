@@ -1,0 +1,60 @@
+---
+id: GBT2154712008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 'VME总线对仪器的扩展  第1部分: TCP/IP仪器协议规范'
+  type: title-main
+- language: zh
+  script: Hans
+  content: 'VME总线对仪器的扩展  第1部分: TCP/IP仪器协议规范'
+  type: main
+- language: en
+  script: Latn
+  content: 'VME bus Extensions for instrumentation '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'VME bus Extensions for instrumentation '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C794C321B066E6D1D7F2C33DC2CDF29C
+docidentifier:
+- content: GB/T 21547.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 21547.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N20
+    text: 电工仪器、仪表综合
+  plannumber: GB/T 21547

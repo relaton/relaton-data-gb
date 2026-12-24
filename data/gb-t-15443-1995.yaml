@@ -1,0 +1,59 @@
+---
+id: GBT154431995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压水堆压力容器选材原则与基本要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压水堆压力容器选材原则与基本要求
+  type: main
+- language: en
+  script: Latn
+  content: Pressurized water reactor pressure vessel
+  type: title-main
+- language: en
+  script: Latn
+  content: Pressurized water reactor pressure vessel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=67DF1EEE8EC802E9363683899B4998AC
+docidentifier:
+- content: GB/T 15443-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15443-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F69
+    text: 核反应堆与核电厂核岛设备
+  plannumber: GB/T 15443

@@ -1,0 +1,71 @@
+---
+id: GBT1445622018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 绿茶 第2部分：大叶种绿茶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 绿茶 第2部分：大叶种绿茶
+  type: main
+- language: en
+  script: Latn
+  content: Green tea
+  type: title-main
+- language: en
+  script: Latn
+  content: Green tea
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F50AD559B49DEF6B79BFB50BEEF6CD4
+docidentifier:
+- content: GB/T 14456.2-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.140.10
+    text: Tea
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2018'
+      content: GB/T 14456.2-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X55
+    text: 茶叶制品
+  plannumber: GB/T 14456

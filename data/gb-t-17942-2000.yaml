@@ -1,0 +1,59 @@
+---
+id: GBT179422000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家三角测量规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家三角测量规范
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for national triangulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for national triangulation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B732E218B835DEB0EB772054B2D82BCA
+docidentifier:
+- content: GB/T 17942-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 17942-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A76
+    text: 大地、海洋测绘
+  plannumber: GB/T 17942

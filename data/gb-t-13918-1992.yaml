@@ -1,0 +1,59 @@
+---
+id: GBT139181992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 办公机器用非连续格式纸尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 办公机器用非连续格式纸尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Sizes of format paper used by office machine in non
+  type: title-main
+- language: en
+  script: Latn
+  content: Sizes of format paper used by office machine in non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FF49FEAE83DFE6799AA021C211F1881A
+docidentifier:
+- content: GB/T 13918-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.080'
+    text: Paper products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13918-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 13918

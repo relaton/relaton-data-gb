@@ -1,0 +1,60 @@
+---
+id: GBT9649291998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地质矿产术语分类代码  地球化学勘查
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地质矿产术语分类代码  地球化学勘查
+  type: main
+- language: en
+  script: Latn
+  content: The terminology classification codes of geology and mineral resources
+  type: title-main
+- language: en
+  script: Latn
+  content: The terminology classification codes of geology and mineral resources
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=96C63D4D45FA5CCC92357E5F32510B8E
+docidentifier:
+- content: GB/T 9649.29-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 29
+      origyr: '1998'
+      content: GB/T 9649.29-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 9649

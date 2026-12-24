@@ -1,0 +1,70 @@
+---
+id: GBT200302005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: HFC网络设备管理系统规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: HFC网络设备管理系统规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification of Equipment Management System for HFC Network
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of Equipment Management System for HFC Network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0C98CAEF087D5A030DCE7A0970F51898
+docidentifier:
+- content: GB/T 20030-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 20030-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M60
+    text: 广播、电视网综合
+  plannumber: GB/T 20030

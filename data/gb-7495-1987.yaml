@@ -1,0 +1,72 @@
+---
+id: GB74951987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 架空电力线路与调幅广播收音台的防护间距
+  type: title-main
+- language: zh
+  script: Hans
+  content: 架空电力线路与调幅广播收音台的防护间距
+  type: main
+- language: en
+  script: Latn
+  content: The protecting distance betweenoverhead power line and receiving station
+    of AM broadcasting
+  type: title-main
+- language: en
+  script: Latn
+  content: The protecting distance betweenoverhead power line and receiving station
+    of AM broadcasting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4EAD0F3FE135241D422B10A5283C3CA4
+docidentifier:
+- content: GB 7495-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 7495-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB 7495

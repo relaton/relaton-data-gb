@@ -1,0 +1,60 @@
+---
+id: GBT792021987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑卷扬机术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑卷扬机术语
+  type: main
+- language: en
+  script: Latn
+  content: Construction winches
+  type: title-main
+- language: en
+  script: Latn
+  content: Construction winches
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=17ADD3D018EF131377DCFC3065CC510F
+docidentifier:
+- content: GB/T 7920.2-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-06-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1987'
+      content: GB/T 7920.2-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 7920

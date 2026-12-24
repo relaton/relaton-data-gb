@@ -1,0 +1,70 @@
+---
+id: GBT305922014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 透光围护结构太阳得热系数检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 透光围护结构太阳得热系数检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for solar heat gain coefficient of transparent envelope
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for solar heat gain coefficient of transparent envelope
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6C4AE19D1F7D9522993F9D3F4C3B250E
+docidentifier:
+- content: GB/T 30592-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30592-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P31
+    text: 建筑物理
+  plannumber: GB/T 30592

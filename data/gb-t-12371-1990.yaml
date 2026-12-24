@@ -1,0 +1,59 @@
+---
+id: GBT123711990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锥齿轮  图样上应注明的尺寸数据
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锥齿轮  图样上应注明的尺寸数据
+  type: main
+- language: en
+  script: Latn
+  content: Bevel gears
+  type: title-main
+- language: en
+  script: Latn
+  content: Bevel gears
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A2F58A91C2864F7115F7ACAA4EA51EDA
+docidentifier:
+- content: GB/T 12371-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-06-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12371-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/T 12371

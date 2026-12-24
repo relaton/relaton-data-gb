@@ -1,0 +1,59 @@
+---
+id: GBT6742003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  粉状氧化铜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  粉状氧化铜
+  type: main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DA2F2B755C402BC3F16D020AB8114F2B
+docidentifier:
+- content: GB/T 674-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 674-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G62
+    text: 一般无机试剂
+  plannumber: GB/T 674

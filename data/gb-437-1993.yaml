@@ -1,0 +1,59 @@
+---
+id: GB4371993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硫酸铜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硫酸铜
+  type: main
+- language: en
+  script: Latn
+  content: Copper sulfate
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper sulfate
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B16539EADB48D0F3CB469DB4123D0BB0
+docidentifier:
+- content: GB 437-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 437-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB 437

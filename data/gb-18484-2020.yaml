@@ -1,0 +1,59 @@
+---
+id: GB184842020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 危险废物焚烧污染控制标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 危险废物焚烧污染控制标准
+  type: main
+- language: en
+  script: Latn
+  content: Standard for pollution control on hazardous waste incineration
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for pollution control on hazardous waste incineration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CCF2DECFB52B87E9C5439D613E44BDF7
+docidentifier:
+- content: GB 18484-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.01
+    text: Wastes in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB 18484-2020
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z70
+    text: 有毒害固体废弃物控制标准
+  plannumber: GB 18484

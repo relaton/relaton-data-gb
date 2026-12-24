@@ -1,0 +1,70 @@
+---
+id: GBT169312022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 残疾人冬季运动项目运动员分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 残疾人冬季运动项目运动员分级
+  type: main
+- language: en
+  script: Latn
+  content: Classification of winter para sports athletes
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of winter para sports athletes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FE6E5A394A8620069A5C8BEA7FA9EC08
+docidentifier:
+- content: GB/T 16931-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-01-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.180'
+    text: Aids for disabled or handicapped persons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 16931-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C45
+    text: 体外循环、人工脏器、假体装置
+  plannumber: GB/T 16931

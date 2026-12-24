@@ -1,0 +1,60 @@
+---
+id: GB1141711989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬性角膜接触镜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬性角膜接触镜
+  type: main
+- language: en
+  script: Latn
+  content: Hard corneal contact lenses
+  type: title-main
+- language: en
+  script: Latn
+  content: Hard corneal contact lenses
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=25223F22D78BDD4221E6DEDFCC10B55A
+docidentifier:
+- content: GB 11417.1-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-06-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.30
+    text: Glass products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1989'
+      content: GB 11417.1-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y22
+    text: 日用玻璃制品
+  plannumber: GB 11417

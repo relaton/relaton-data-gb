@@ -1,0 +1,60 @@
+---
+id: GBT2004712006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光伏(PV)组件安全鉴定  第1部分：结构要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光伏(PV)组件安全鉴定  第1部分：结构要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Photovoltaic '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Photovoltaic '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED620236767CA2B0F00C3A8D93FB0875
+docidentifier:
+- content: GB/T 20047.1-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2006'
+      content: GB/T 20047.1-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K83
+    text: 物理电源
+  plannumber: GB/T 20047

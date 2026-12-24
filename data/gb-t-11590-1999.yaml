@@ -1,0 +1,61 @@
+---
+id: GBT115901999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公用数据网与ISDN网的国际数据传输业务和任选用户设施
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公用数据网与ISDN网的国际数据传输业务和任选用户设施
+  type: main
+- language: en
+  script: Latn
+  content: International data transmission services and optional user facilities in
+    public data networks and ISDNs
+  type: title-main
+- language: en
+  script: Latn
+  content: International data transmission services and optional user facilities in
+    public data networks and ISDNs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C2489B6245ED4625DD89EE311594B65
+docidentifier:
+- content: GB/T 11590-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 11590-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 11590

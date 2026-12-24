@@ -1,0 +1,60 @@
+---
+id: GB1762521999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容  限值  对额定电流不大于16A的设备在低压供电系统中产生的电压波动和闪烁的限制
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容  限值  对额定电流不大于16A的设备在低压供电系统中产生的电压波动和闪烁的限制
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=05DB5468F1E4F03510FE95AB6686A093
+docidentifier:
+- content: GB 17625.2-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1999'
+      content: GB 17625.2-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB 17625

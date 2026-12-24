@@ -1,0 +1,59 @@
+---
+id: GBT133361991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水文仪器系列型谱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水文仪器系列型谱
+  type: main
+- language: en
+  script: Latn
+  content: The series model of hydrometric instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: The series model of hydrometric instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58EDC4DA56B94758105C63816703AFDF
+docidentifier:
+- content: GB/T 13336-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13336-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N93
+    text: 水文与水利仪器
+  plannumber: GB/T 13336

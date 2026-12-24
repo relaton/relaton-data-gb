@@ -1,0 +1,59 @@
+---
+id: GB105311989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水处理剂  硫酸亚铁
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水处理剂  硫酸亚铁
+  type: main
+- language: en
+  script: Latn
+  content: Water treatment chemicals
+  type: title-main
+- language: en
+  script: Latn
+  content: Water treatment chemicals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95E12DA785D51D3940CD672D7C9243BB
+docidentifier:
+- content: GB 10531-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 10531-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G77
+    text: 水处理剂
+  plannumber: GB 10531

@@ -1,0 +1,60 @@
+---
+id: GBT726012008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '不间断电源设备  第1-1部分: 操作人员触及区使用的UPS的一般规定和安全要求'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '不间断电源设备  第1-1部分: 操作人员触及区使用的UPS的一般规定和安全要求'
+  type: main
+- language: en
+  script: Latn
+  content: Uninterruptible power systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Uninterruptible power systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=547F83E210074E250A3BE7E8A75ACEAB
+docidentifier:
+- content: GB/T 7260.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 7260.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K85
+    text: 电源设备
+  plannumber: GB/T 7260

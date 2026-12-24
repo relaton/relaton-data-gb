@@ -1,0 +1,59 @@
+---
+id: GBT129392015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业车辆轮辋规格系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业车辆轮辋规格系列
+  type: main
+- language: en
+  script: Latn
+  content: Rims for industrial vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Rims for industrial vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12DD7AECFCA3EC5EB4225013027A78BC
+docidentifier:
+- content: GB/T 12939-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.99
+    text: Other tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 12939-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB/T 12939

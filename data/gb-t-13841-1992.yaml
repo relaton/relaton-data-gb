@@ -1,0 +1,56 @@
+---
+id: GBT138411992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子陶瓷件表面粗糙度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子陶瓷件表面粗糙度
+  type: main
+- language: en
+  script: Latn
+  content: Surface roughness for electronic ceramic parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface roughness for electronic ceramic parts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E9DD294232084740FFC35A2B4302F03
+docidentifier:
+- content: GB/T 13841-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13841-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L92
+    text: 电子设备用绝缘零件
+  plannumber: GB/T 13841

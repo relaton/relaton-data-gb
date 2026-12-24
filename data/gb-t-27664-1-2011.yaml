@@ -1,0 +1,60 @@
+---
+id: GBT2766412011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无损检测  超声检测设备的性能与检验  第1部分：仪器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无损检测  超声检测设备的性能与检验  第1部分：仪器
+  type: main
+- language: en
+  script: Latn
+  content: Non
+  type: title-main
+- language: en
+  script: Latn
+  content: Non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01A59F6861946F18211A0AFB2C09E315
+docidentifier:
+- content: GB/T 27664.1-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2011'
+      content: GB/T 27664.1-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N77
+    text: 超声波与声放射探伤仪器
+  plannumber: GB/T 27664

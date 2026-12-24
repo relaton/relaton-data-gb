@@ -1,0 +1,62 @@
+---
+id: GBT479871987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品应用环境条件  携带和非固定使用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品应用环境条件  携带和非固定使用
+  type: main
+- language: en
+  script: Latn
+  content: Environmental conditions existing in the application of electric and electronic
+    products
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental conditions existing in the application of electric and electronic
+    products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=221F7D2212A3016FDB5BBE0DEEB2AA9A
+docidentifier:
+- content: GB/T 4798.7-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-08-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1987'
+      content: GB/T 4798.7-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A21
+    text: 环境条件与通用试验方法
+  plannumber: GB/T 4798

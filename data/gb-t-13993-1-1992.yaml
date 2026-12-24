@@ -1,0 +1,60 @@
+---
+id: GBT1399311992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通信光缆系列  总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通信光缆系列  总则
+  type: main
+- language: en
+  script: Latn
+  content: The series of optical fibre cables for telecommunication
+  type: title-main
+- language: en
+  script: Latn
+  content: The series of optical fibre cables for telecommunication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=42ECE68B5341DA8917A6E0194055AA48
+docidentifier:
+- content: GB/T 13993.1-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1992'
+      content: GB/T 13993.1-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 13993

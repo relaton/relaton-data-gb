@@ -1,0 +1,59 @@
+---
+id: GB82441987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 救生艇筏饮用水
+  type: title-main
+- language: zh
+  script: Hans
+  content: 救生艇筏饮用水
+  type: main
+- language: en
+  script: Latn
+  content: Drinking water for survival craft
+  type: title-main
+- language: en
+  script: Latn
+  content: Drinking water for survival craft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01F7D4CFFABE08973AF4B064490BDD4F
+docidentifier:
+- content: GB 8244-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-10-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.20
+    text: Drinking water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 8244-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R20
+    text: 水路运输综合
+  plannumber: GB 8244

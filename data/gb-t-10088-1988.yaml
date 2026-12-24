@@ -1,0 +1,59 @@
+---
+id: GBT100881988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 圆柱蜗杆模数和直径
+  type: title-main
+- language: zh
+  script: Hans
+  content: 圆柱蜗杆模数和直径
+  type: main
+- language: en
+  script: Latn
+  content: Module and diameter of cylindrical worm
+  type: title-main
+- language: en
+  script: Latn
+  content: Module and diameter of cylindrical worm
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C8D97F755CEDCDF3BB386A7FF5B06FA3
+docidentifier:
+- content: GB/T 10088-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10088-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/T 10088

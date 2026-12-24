@@ -1,0 +1,59 @@
+---
+id: GB158521995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  安全技术  用块密码算法作密码校验函数的数据完整性机制
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  安全技术  用块密码算法作密码校验函数的数据完整性机制
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CEA3D975462752C68ECC51D642127926
+docidentifier:
+- content: GB 15852-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 15852-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L80
+    text: 数据加密
+  plannumber: GB 15852

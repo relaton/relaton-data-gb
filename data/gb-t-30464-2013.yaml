@@ -1,0 +1,59 @@
+---
+id: GBT304642013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械  道路行驶用照明、光信号和标志装置的安装规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械  道路行驶用照明、光信号和标志装置的安装规定
+  type: main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: title-main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=204FD481E470BF3DB555163E36BAB68F
+docidentifier:
+- content: GB/T 30464-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.99
+    text: Other agricultural machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30464-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 30464

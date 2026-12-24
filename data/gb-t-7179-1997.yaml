@@ -1,0 +1,59 @@
+---
+id: GBT71791997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路货运术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路货运术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for railway freight traffic
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for railway freight traffic
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C1B2F380F99A0F3BE1556BD3FBD7B02C
+docidentifier:
+- content: GB/T 7179-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.30
+    text: Transport by rail
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 7179-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S90
+    text: 铁路运输综合
+  plannumber: GB/T 7179

@@ -1,0 +1,70 @@
+---
+id: GBT35381102020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械 串行控制和通信数据网络 第10部分：任务控制器和管理信息系统的数据交换
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械 串行控制和通信数据网络 第10部分：任务控制器和管理信息系统的数据交换
+  type: main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: title-main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF3CFC14A30EE33E5CE0BCC7C2B7BF82
+docidentifier:
+- content: GB/T 35381.10-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.01;35.240.99
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2020'
+      content: GB/T 35381.10-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 35381

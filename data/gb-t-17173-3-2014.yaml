@@ -1,0 +1,60 @@
+---
+id: GBT1717332014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  分布式事务处理  第3 部分：协议规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  分布式事务处理  第3 部分：协议规范
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0213B30C48EE1D01459D445B5BD6F4D3
+docidentifier:
+- content: GB/T 17173.3-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-07-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2014'
+      content: GB/T 17173.3-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 17173

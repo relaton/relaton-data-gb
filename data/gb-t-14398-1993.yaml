@@ -1,0 +1,59 @@
+---
+id: GBT143981993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据通信  使用V.24和X.24互换电路的DTE到DTE物理连接的接法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据通信  使用V.24和X.24互换电路的DTE到DTE物理连接的接法
+  type: main
+- language: en
+  script: Latn
+  content: Data communication
+  type: title-main
+- language: en
+  script: Latn
+  content: Data communication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D76290BBE8D666C5139998AD60E4BE89
+docidentifier:
+- content: GB/T 14398-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-05-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14398-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 14398

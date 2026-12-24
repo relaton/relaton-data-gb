@@ -1,0 +1,57 @@
+---
+id: GBT78611993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压气动图形符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压气动图形符号
+  type: main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B769F76F3A2CAF6CB83EBB171866AEFB
+docidentifier:
+- content: GB/T 786.1-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1993'
+      content: GB/T 786.1-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 786

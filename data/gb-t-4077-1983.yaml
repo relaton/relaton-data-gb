@@ -1,0 +1,59 @@
+---
+id: GBT40771983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 闪烁体尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 闪烁体尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of scintillators
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of scintillators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1AACC8DD83D46349A04829F70032D6AC
+docidentifier:
+- content: GB/T 4077-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-12-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.120'
+    text: Nuclear energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 4077-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F81
+    text: 通用核仪器
+  plannumber: GB/T 4077

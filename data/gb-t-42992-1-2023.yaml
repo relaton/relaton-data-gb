@@ -1,0 +1,71 @@
+---
+id: GBT4299212023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学品  评价废水中排放化学物质的生物降解性的模拟试验  通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学品  评价废水中排放化学物质的生物降解性的模拟试验  通则
+  type: main
+- language: en
+  script: Latn
+  content: Chemicals
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemicals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=787A9D288262779DA1BFDE629ED7FB83
+docidentifier:
+- content: GB/T 42992.1-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.300'
+    text: Protection against dangerous goods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2023'
+      content: GB/T 42992.1-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB/T 42992

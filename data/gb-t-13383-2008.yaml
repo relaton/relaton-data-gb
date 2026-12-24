@@ -1,0 +1,70 @@
+---
+id: GBT133832008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食用花生饼、粕
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食用花生饼、粕
+  type: main
+- language: en
+  script: Latn
+  content: Edible peanut cake and meal
+  type: title-main
+- language: en
+  script: Latn
+  content: Edible peanut cake and meal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=869B3038DD9928AB86D93364D6BF71D9
+docidentifier:
+- content: GB/T 13383-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 13383-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B23
+    text: 豆类、薯类作物与产品
+  plannumber: GB/T 13383

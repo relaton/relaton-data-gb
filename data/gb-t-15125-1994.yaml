@@ -1,0 +1,59 @@
+---
+id: GBT151251994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  数据通信  25插针DTE/DCE 接口连接器及接触件号分配
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  数据通信  25插针DTE/DCE 接口连接器及接触件号分配
+  type: main
+- language: en
+  script: Latn
+  content: Informationtechnology
+  type: title-main
+- language: en
+  script: Latn
+  content: Informationtechnology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B36E278DD5073ADFAF690FA137312DE6
+docidentifier:
+- content: GB/T 15125-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15125-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 15125

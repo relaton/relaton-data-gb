@@ -1,0 +1,70 @@
+---
+id: GBT441902024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 政务服务便民热线集成规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 政务服务便民热线集成规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for government service hotline integration
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for government service hotline integration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F698A61944A8A7361D49C8404C4D7BB
+docidentifier:
+- content: GB/T 44190-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.080'
+    text: Services
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44190-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A12
+    text: 供应与使用关系
+  plannumber: GB/T 44190

@@ -1,0 +1,59 @@
+---
+id: GBT73082008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑动轴承  有法兰或无法兰薄壁轴瓦  公差、结构要素和检验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑动轴承  有法兰或无法兰薄壁轴瓦  公差、结构要素和检验方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Plain bearings '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plain bearings '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE89ED1EEA4CC9ED53BE8FEB164B0898
+docidentifier:
+- content: GB/T 7308-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 7308-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 7308

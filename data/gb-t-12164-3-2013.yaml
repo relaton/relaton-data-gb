@@ -1,0 +1,71 @@
+---
+id: GBT1216432013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: β参考辐射  第3部分：场所和个人剂量仪的校准及其能量响应和角响应的确定
+  type: title-main
+- language: zh
+  script: Hans
+  content: β参考辐射  第3部分：场所和个人剂量仪的校准及其能量响应和角响应的确定
+  type: main
+- language: en
+  script: Latn
+  content: 'Reference beta radiations '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Reference beta radiations '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D0113FF1E49C43CD11A6BC62F6A0F1DB
+docidentifier:
+- content: GB/T 12164.3-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2013'
+      content: GB/T 12164.3-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F74
+    text: 幅射防护监测与评价
+  plannumber: GB/T 12164

@@ -1,0 +1,59 @@
+---
+id: GBT178651999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焦深与最佳聚焦的测量规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焦深与最佳聚焦的测量规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for measuring depth of focus and best focus
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for measuring depth of focus and best focus
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E4FC9D613358911285547630C09A74F9
+docidentifier:
+- content: GB/T 17865-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17865-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 17865

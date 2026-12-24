@@ -1,0 +1,60 @@
+---
+id: GBT2047552020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤中有害元素含量分级  第5部分：氟
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤中有害元素含量分级  第5部分：氟
+  type: main
+- language: en
+  script: Latn
+  content: Classification for content of harmful elements in coal
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification for content of harmful elements in coal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=62FDED4127D7461CC08C6C41655EB5A0
+docidentifier:
+- content: GB/T 20475.5-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2020'
+      content: GB/T 20475.5-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D20
+    text: 固体燃料矿综合
+  plannumber: GB/T 20475

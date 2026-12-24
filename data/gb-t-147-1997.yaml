@@ -1,0 +1,59 @@
+---
+id: GBT1471997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印刷、书写和绘图用原纸尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印刷、书写和绘图用原纸尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Writing paper and certain classes printed matter
+  type: title-main
+- language: en
+  script: Latn
+  content: Writing paper and certain classes printed matter
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=649327BCA9B7971E1B3FCBFE836855E0
+docidentifier:
+- content: GB/T 147-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 147-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y30
+    text: 造纸综合
+  plannumber: GB/T 147

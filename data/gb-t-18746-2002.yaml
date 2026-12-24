@@ -1,0 +1,59 @@
+---
+id: GBT187462002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 拉链术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 拉链术语
+  type: main
+- language: en
+  script: Latn
+  content: Zipper
+  type: title-main
+- language: en
+  script: Latn
+  content: Zipper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A959A4091A0FF6A5840E8B7232D86B1F
+docidentifier:
+- content: GB/T 18746-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.040'
+    text: Headgear. Clothing accessories. Fastening of clothing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18746-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y73
+    text: 日用五金制品
+  plannumber: GB/T 18746

@@ -1,0 +1,59 @@
+---
+id: GBT9041994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路桥梁跨度系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路桥梁跨度系列
+  type: main
+- language: en
+  script: Latn
+  content: Railway bridge span series
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway bridge span series
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A371399D284457DDBE6A3CCEED33FD0A
+docidentifier:
+- content: GB/T 904-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '93.040'
+    text: Bridge construction
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 904-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S13
+    text: 桥涵与隧道构件
+  plannumber: GB/T 904

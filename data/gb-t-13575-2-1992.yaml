@@ -1,0 +1,60 @@
+---
+id: GBT1357521992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带传动  窄Ｖ带传动
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带传动  窄Ｖ带传动
+  type: main
+- language: en
+  script: Latn
+  content: Belt drives
+  type: title-main
+- language: en
+  script: Latn
+  content: Belt drives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=03ED7D8AB06F243EC212DB42143CEABA
+docidentifier:
+- content: GB/T 13575.2-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1992'
+      content: GB/T 13575.2-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 13575

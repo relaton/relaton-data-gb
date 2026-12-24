@@ -1,0 +1,70 @@
+---
+id: GBT278402011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 重型商用车辆燃料消耗量测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 重型商用车辆燃料消耗量测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Fuel consumption test methods for heavy
+  type: title-main
+- language: en
+  script: Latn
+  content: Fuel consumption test methods for heavy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F0A1E6290C7FF14245D5EB1D4A6940DB
+docidentifier:
+- content: GB/T 27840-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 27840-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T40
+    text: 汽车综合
+  plannumber: GB/T 27840

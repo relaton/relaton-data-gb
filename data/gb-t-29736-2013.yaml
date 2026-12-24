@@ -1,0 +1,70 @@
+---
+id: GBT297362013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空调设备用加湿器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空调设备用加湿器
+  type: main
+- language: en
+  script: Latn
+  content: Humidifiers for air conditioning equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Humidifiers for air conditioning equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0E77436046F95124848884AB59024C34
+docidentifier:
+- content: GB/T 29736-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29736-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q76
+    text: 建筑暖通、空调器材设备
+  plannumber: GB/T 29736

@@ -1,0 +1,59 @@
+---
+id: GBT36392009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冷拔或冷轧精密无缝钢管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冷拔或冷轧精密无缝钢管
+  type: main
+- language: en
+  script: Latn
+  content: Seamless cold
+  type: title-main
+- language: en
+  script: Latn
+  content: Seamless cold
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3235FB6FD1601BB9F07BDC48875B8047
+docidentifier:
+- content: GB/T 3639-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.75
+    text: Steel pipes and tubes for specific use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 3639-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H48
+    text: 钢管、铸铁管
+  plannumber: GB/T 3639

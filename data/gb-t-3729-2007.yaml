@@ -1,0 +1,59 @@
+---
+id: GBT37292007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用乙酸正丁酯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用乙酸正丁酯
+  type: main
+- language: en
+  script: Latn
+  content: "n"
+  type: title-main
+- language: en
+  script: Latn
+  content: "n"
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81C5048F927E7FF0B54D1167C215FDB6
+docidentifier:
+- content: GB/T 3729-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-08-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.70
+    text: Esters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 3729-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G17
+    text: 一般有机化工原料
+  plannumber: GB/T 3729

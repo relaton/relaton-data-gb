@@ -1,0 +1,70 @@
+---
+id: GBT278802011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热棒
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热棒
+  type: main
+- language: en
+  script: Latn
+  content: Thermoprobe
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermoprobe
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F4A930FB5B9BAB5799E0D35934D29770
+docidentifier:
+- content: GB/T 27880-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '93.010'
+    text: Civil engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 27880-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P22
+    text: 地基、基础工程
+  plannumber: GB/T 27880

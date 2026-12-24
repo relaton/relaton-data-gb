@@ -1,0 +1,59 @@
+---
+id: GB58631993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内河助航标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内河助航标志
+  type: main
+- language: en
+  script: Latn
+  content: Aids to navigation on inland waterways
+  type: title-main
+- language: en
+  script: Latn
+  content: Aids to navigation on inland waterways
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D1B7F029C22A566BF81843E68A64081E
+docidentifier:
+- content: GB 5863-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 5863-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R62
+    text: 航标产品
+  plannumber: GB 5863

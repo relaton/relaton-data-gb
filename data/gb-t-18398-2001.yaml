@@ -1,0 +1,59 @@
+---
+id: GBT183982001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 服装热阻测试方法  暖体假人法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 服装热阻测试方法  暖体假人法
+  type: main
+- language: en
+  script: Latn
+  content: Testing method for clothing thermal resistance
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing method for clothing thermal resistance
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F6C078D53F49F178707304E759AAF568
+docidentifier:
+- content: GB/T 18398-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-08-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18398-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB/T 18398

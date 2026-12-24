@@ -1,0 +1,71 @@
+---
+id: GBT14598262015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 量度继电器和保护装置  第26部分：电磁兼容要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 量度继电器和保护装置  第26部分：电磁兼容要求
+  type: main
+- language: en
+  script: Latn
+  content: Measuring relays and protection equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Measuring relays and protection equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9D16D95F7812ECFA7578289E21E2B016
+docidentifier:
+- content: GB/T 14598.26-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 26
+      origyr: '2015'
+      content: GB/T 14598.26-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K45
+    text: 继电保护及自动装置
+  plannumber: GB/T 14598

@@ -1,0 +1,70 @@
+---
+id: GBT354762017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 罗汉果质量等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 罗汉果质量等级
+  type: main
+- language: en
+  script: Latn
+  content: Quality grades on luohanguo
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality grades on luohanguo
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=00D16ECF4E9EB0B7B469503D8F459D18
+docidentifier:
+- content: GB/T 35476-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.120.01
+    text: Pharmaceutics in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 35476-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B38
+    text: 药用植物与产品
+  plannumber: GB/T 35476

@@ -1,0 +1,72 @@
+---
+id: GB400702021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 儿童青少年学习用品近视防控卫生要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 儿童青少年学习用品近视防控卫生要求
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic requirements of study  products for myopia prevention and control
+    in children and adolescents
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic requirements of study  products for myopia prevention and control
+    in children and adolescents
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F367939DB5EBBCE6FEF657173DB7618
+docidentifier:
+- content: GB 40070-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-02-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB 40070-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C56
+    text: 学校卫生
+  plannumber: GB 40070

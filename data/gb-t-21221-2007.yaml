@@ -1,0 +1,59 @@
+---
+id: GBT212212007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 绝缘液体 以合成芳烃为基的未使用过的绝缘液体
+  type: title-main
+- language: zh
+  script: Hans
+  content: 绝缘液体 以合成芳烃为基的未使用过的绝缘液体
+  type: main
+- language: en
+  script: Latn
+  content: 'Insulating liquids '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Insulating liquids '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8D05E5E722550D51BFFE307D3269A154
+docidentifier:
+- content: GB/T 21221-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-12-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.035.99
+    text: Other insulating materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21221-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 21221

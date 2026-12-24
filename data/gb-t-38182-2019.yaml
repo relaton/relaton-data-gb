@@ -1,0 +1,70 @@
+---
+id: GBT381822019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压缩空气 能效 评估
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压缩空气 能效 评估
+  type: main
+- language: en
+  script: Latn
+  content: Compressed air
+  type: title-main
+- language: en
+  script: Latn
+  content: Compressed air
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C5FC4F987135A07D27ED8B7B7F6FD623
+docidentifier:
+- content: GB/T 38182-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38182-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J72
+    text: 压缩机、风机
+  plannumber: GB/T 38182

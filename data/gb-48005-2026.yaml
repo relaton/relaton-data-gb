@@ -1,0 +1,70 @@
+---
+id: GB480052026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道车辆用玻璃安全技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道车辆用玻璃安全技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety technical specification of glazing materials for rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety technical specification of glazing materials for rolling stock
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B1CEFE60F3961ECED44A43E9769260A
+docidentifier:
+- content: GB 48005-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.30
+    text: Glass products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB 48005-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q34
+    text: 工业技术玻璃
+  plannumber: GB 48005

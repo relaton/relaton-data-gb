@@ -1,0 +1,68 @@
+---
+id: GBT2164912008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粒度分析  图像分析法  第1部分：静态图像分析法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粒度分析  图像分析法  第1部分：静态图像分析法
+  type: main
+- language: en
+  script: Latn
+  content: 'Particle size analysis '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Particle size analysis '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5F122D94F2039C8909A2C47D6A90E45
+docidentifier:
+- content: GB/T 21649.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 21649.1-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A28
+    text: 筛分、筛板与筛网
+  plannumber: GB/T 21649

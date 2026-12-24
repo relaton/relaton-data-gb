@@ -1,0 +1,70 @@
+---
+id: GBT350492018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 真空技术 四极质谱检漏方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 真空技术 四极质谱检漏方法
+  type: main
+- language: en
+  script: Latn
+  content: Vacuum technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Vacuum technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D6CBE54F1C38A985D5B9D4186B3470D7
+docidentifier:
+- content: GB/T 35049-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.160'
+    text: Vacuum technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 35049-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J78
+    text: 真空技术与设备
+  plannumber: GB/T 35049

@@ -1,0 +1,59 @@
+---
+id: GBT189112002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地面用薄膜光伏组件  设计鉴定和定型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地面用薄膜光伏组件  设计鉴定和定型
+  type: main
+- language: en
+  script: Latn
+  content: Thin
+  type: title-main
+- language: en
+  script: Latn
+  content: Thin
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E2973008EDA5198D3C3287170CC4387
+docidentifier:
+- content: GB/T 18911-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18911-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K83
+    text: 物理电源
+  plannumber: GB/T 18911

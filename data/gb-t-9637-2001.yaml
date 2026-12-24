@@ -1,0 +1,59 @@
+---
+id: GBT96372001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  磁性材料与元件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  磁性材料与元件
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7DF8575A96D0D58EDA5A75C28BBDF5AD
+docidentifier:
+- content: GB/T 9637-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 9637-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 9637

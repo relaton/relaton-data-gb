@@ -1,0 +1,59 @@
+---
+id: GBT139251992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸造高锰钢金相
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸造高锰钢金相
+  type: main
+- language: en
+  script: Latn
+  content: Metallographs for high manganese cast steel
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallographs for high manganese cast steel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B9B4DBDF98D31C8EE5F98534C61001B
+docidentifier:
+- content: GB/T 13925-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13925-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 13925

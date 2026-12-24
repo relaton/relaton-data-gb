@@ -1,0 +1,71 @@
+---
+id: GBT2263882016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铝箔试验方法  第8部分：立方面织构含量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铝箔试验方法  第8部分：立方面织构含量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Test methods for aluminum and aluminum alloy foils
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for aluminum and aluminum alloy foils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F9D4F65B3064A21955A27F5B4E1CAD3B
+docidentifier:
+- content: GB/T 22638.8-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.01
+    text: Testing of metals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2016'
+      content: GB/T 22638.8-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H20
+    text: 金属理化性能试验方法综合
+  plannumber: GB/T 22638

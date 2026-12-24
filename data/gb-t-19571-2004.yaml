@@ -1,0 +1,70 @@
+---
+id: GBT195712004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海洋自然保护区管理技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海洋自然保护区管理技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for the management of marine protected areas
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for the management of marine protected areas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6D46D3A0B9A84090CB007E2D89CF01BC
+docidentifier:
+- content: GB/T 19571-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-07-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 19571-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z06
+    text: 自然资源环境保护
+  plannumber: GB/T 19571

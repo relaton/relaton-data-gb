@@ -1,0 +1,59 @@
+---
+id: GBT130611991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车悬架用空气弹簧  橡胶气囊
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车悬架用空气弹簧  橡胶气囊
+  type: main
+- language: en
+  script: Latn
+  content: Air spring for automotive suspension
+  type: title-main
+- language: en
+  script: Latn
+  content: Air spring for automotive suspension
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=29085775D13C4392C6C5CC141CFA3339
+docidentifier:
+- content: GB/T 13061-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-07-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13061-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T22
+    text: 承载系统
+  plannumber: GB/T 13061

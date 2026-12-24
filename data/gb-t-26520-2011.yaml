@@ -1,0 +1,59 @@
+---
+id: GBT265202011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业氯化钙
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业氯化钙
+  type: main
+- language: en
+  script: Latn
+  content: Calcium chloride for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Calcium chloride for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=544FC0DD369685DE4C5E07CF40D3897E
+docidentifier:
+- content: GB/T 26520-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26520-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB/T 26520

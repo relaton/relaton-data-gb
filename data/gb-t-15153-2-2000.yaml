@@ -1,0 +1,60 @@
+---
+id: GBT1515322000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 远动设备及系统  第2部分:工作条件  第2篇:环境条件(气候、机械和其他非电影响因素)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 远动设备及系统  第2部分:工作条件  第2篇:环境条件(气候、机械和其他非电影响因素)
+  type: main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9571D2B2AD3CAF266DCDDBEE33588E65
+docidentifier:
+- content: GB/T 15153.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.100'
+    text: Power stations in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 15153.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 15153

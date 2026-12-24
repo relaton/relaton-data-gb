@@ -1,0 +1,59 @@
+---
+id: GBT82892016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 浓缩天然胶乳  氨保存离心或膏化胶乳  规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 浓缩天然胶乳  氨保存离心或膏化胶乳  规格
+  type: main
+- language: en
+  script: Latn
+  content: Natural rubber latex concentrate
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural rubber latex concentrate
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D8DED3C4C77474CF7052C6E6BBF18B08
+docidentifier:
+- content: GB/T 8289-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 8289-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B72
+    text: 林产化工原料
+  plannumber: GB/T 8289

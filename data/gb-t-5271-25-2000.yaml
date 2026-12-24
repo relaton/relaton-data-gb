@@ -1,0 +1,60 @@
+---
+id: GBT5271252000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  词汇  第25部分:局域网
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  词汇  第25部分:局域网
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4506CE2F82D4E887EAD7CA87ACF775CC
+docidentifier:
+- content: GB/T 5271.25-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 25
+      origyr: '2000'
+      content: GB/T 5271.25-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L70
+    text: 信息处理技术综合
+  plannumber: GB/T 5271

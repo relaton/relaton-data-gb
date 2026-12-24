@@ -1,0 +1,60 @@
+---
+id: GBT2597432010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤矿用液压支架  第3部分：液压控制系统及阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤矿用液压支架  第3部分：液压控制系统及阀
+  type: main
+- language: en
+  script: Latn
+  content: 'Powered support for coal mine '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Powered support for coal mine '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A8267C92840B6CA06B79A2C1844C2A5B
+docidentifier:
+- content: GB/T 25974.3-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.100'
+    text: Mining equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2010'
+      content: GB/T 25974.3-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D97
+    text: 矿山支护设备
+  plannumber: GB/T 25974

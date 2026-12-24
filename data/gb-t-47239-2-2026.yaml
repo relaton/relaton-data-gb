@@ -1,0 +1,71 @@
+---
+id: GBT4723922026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件 柔性可拉伸半导体器件 第2部分：柔性器件的电子迁移率、亚阈值摆幅和阈值电压评价方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件 柔性可拉伸半导体器件 第2部分：柔性器件的电子迁移率、亚阈值摆幅和阈值电压评价方法
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=512CFE53C196137D4396AC623A069564
+docidentifier:
+- content: GB/T 47239.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/T 47239.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L40
+    text: 半导体分立器件综合
+  plannumber: GB/T 47239

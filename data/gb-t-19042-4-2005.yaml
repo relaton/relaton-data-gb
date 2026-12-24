@@ -1,0 +1,71 @@
+---
+id: GBT1904242005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用成像部门的评价及例行试验  第3-4部分:牙科X射线设备成像性能验收试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用成像部门的评价及例行试验  第3-4部分:牙科X射线设备成像性能验收试验
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1733DAF98D1004FDCB972403C4254E51
+docidentifier:
+- content: GB/T 19042.4-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2005'
+      content: GB/T 19042.4-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C43
+    text: 医用射线设备
+  plannumber: GB/T 19042

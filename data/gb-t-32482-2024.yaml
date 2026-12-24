@@ -1,0 +1,69 @@
+---
+id: GBT324822024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机动车用白光LED封装的颜色分选
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机动车用白光LED封装的颜色分选
+  type: main
+- language: en
+  script: Latn
+  content: Colour binning of white LED packages for automotive vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Colour binning of white LED packages for automotive vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B61FD2F252D264DD6EA18871F6866F4
+docidentifier:
+- content: GB/T 32482-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 32482-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K 70
+  plannumber: GB/T 32482

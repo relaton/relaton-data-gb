@@ -1,0 +1,72 @@
+---
+id: GBT234832009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑物围护结构传热系数及采暖供热量检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑物围护结构传热系数及采暖供热量检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Test standard for overall heat transfer coefficient of building envelope
+    and heat supply for space heating
+  type: title-main
+- language: en
+  script: Latn
+  content: Test standard for overall heat transfer coefficient of building envelope
+    and heat supply for space heating
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=80EDCFC97B83145F9904427CF794B9E7
+docidentifier:
+- content: GB/T 23483-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.060.01
+    text: Elements of buildings in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23483-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q70
+    text: 建筑构配件与设备综合
+  plannumber: GB/T 23483

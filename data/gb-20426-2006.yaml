@@ -1,0 +1,59 @@
+---
+id: GB204262006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤炭工业污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤炭工业污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Discharge Standard for Coal Industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Discharge Standard for Coal Industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=40CA67836C5A1694096990A174F29377
+docidentifier:
+- content: GB 20426-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.20
+    text: Liquid wastes. Sludge
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB 20426-2006
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 20426

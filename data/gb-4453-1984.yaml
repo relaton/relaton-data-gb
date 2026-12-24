@@ -1,0 +1,59 @@
+---
+id: GB44531984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消火栓连接器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消火栓连接器
+  type: main
+- language: en
+  script: Latn
+  content: Hydrant connector
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydrant connector
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C0941FE576C4388A1A0F7680C188BCA7
+docidentifier:
+- content: GB 4453-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-06-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 4453-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 4453

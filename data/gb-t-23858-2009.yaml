@@ -1,0 +1,59 @@
+---
+id: GBT238582009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 检查井盖
+  type: title-main
+- language: zh
+  script: Hans
+  content: 检查井盖
+  type: main
+- language: en
+  script: Latn
+  content: Manhole cover
+  type: title-main
+- language: en
+  script: Latn
+  content: Manhole cover
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D48065F6A5EF17275EE1C7193FF745C
+docidentifier:
+- content: GB/T 23858-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.80
+    text: Drainage systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23858-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P42
+    text: 建筑给水、排水工程
+  plannumber: GB/T 23858

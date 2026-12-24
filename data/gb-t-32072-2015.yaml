@@ -1,0 +1,59 @@
+---
+id: GBT320722015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带传动  抗静电同步带的导电性  要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带传动  抗静电同步带的导电性  要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Belt drives
+  type: title-main
+- language: en
+  script: Latn
+  content: Belt drives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0AD628A8F12D43812FB58DBFE3140229
+docidentifier:
+- content: GB/T 32072-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32072-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 32072

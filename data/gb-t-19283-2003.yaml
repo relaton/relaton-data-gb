@@ -1,0 +1,59 @@
+---
+id: GBT192832003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 三峡枢纽过坝集装箱船主尺度系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 三峡枢纽过坝集装箱船主尺度系列
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions series of container ship passing the lock of three gorges dam
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions series of container ship passing the lock of three gorges dam
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C1567DFA88E593365FDAAA090FD648D5
+docidentifier:
+- content: GB/T 19283-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.10
+    text: Hulls and their structure elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19283-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U10
+    text: 船舶总体综合
+  plannumber: GB/T 19283

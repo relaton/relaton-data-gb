@@ -1,0 +1,70 @@
+---
+id: GBT264752011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 桥式抓斗卸船机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 桥式抓斗卸船机
+  type: main
+- language: en
+  script: Latn
+  content: Bridge type grab ship unloader
+  type: title-main
+- language: en
+  script: Latn
+  content: Bridge type grab ship unloader
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C40ECBC888469C8AC4C0F76BBA740CC
+docidentifier:
+- content: GB/T 26475-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.99
+    text: Other lifting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26475-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 26475

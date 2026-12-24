@@ -1,0 +1,59 @@
+---
+id: GBT158751995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 漏泄电缆无线通信系统总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 漏泄电缆无线通信系统总规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for leaky cable radiocommunication system
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for leaky cable radiocommunication system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=02D3D2E1F4264C6755A62B3251F6D0B7
+docidentifier:
+- content: GB/T 15875-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15875-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M13
+    text: 通信网结构
+  plannumber: GB/T 15875

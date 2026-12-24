@@ -1,0 +1,58 @@
+---
+id: GBT324882016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 球墨铸铁管和管件  水泥砂浆内衬密封涂层
+  type: title-main
+- language: zh
+  script: Hans
+  content: 球墨铸铁管和管件  水泥砂浆内衬密封涂层
+  type: main
+- language: en
+  script: Latn
+  content: Ductile iron pipes and fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Ductile iron pipes and fittings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=460653AAA3C13CA7A44E5A974E585DA2
+docidentifier:
+- content: GB/T 32488-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.10;77.140.70
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32488-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H48
+    text: 钢管、铸铁管
+  plannumber: GB/T 32488

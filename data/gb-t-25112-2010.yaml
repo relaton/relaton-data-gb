@@ -1,0 +1,59 @@
+---
+id: GBT251122010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焊接、切割及类似工艺用压力表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焊接、切割及类似工艺用压力表
+  type: main
+- language: en
+  script: Latn
+  content: Pressure gauge used in welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Pressure gauge used in welding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2353FE43BB7FF47496117E0532CD22AB
+docidentifier:
+- content: GB/T 25112-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25112-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N11
+    text: 温度与压力仪表
+  plannumber: GB/T 25112

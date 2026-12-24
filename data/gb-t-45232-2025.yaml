@@ -1,0 +1,70 @@
+---
+id: GBT452322025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑排水排污用聚丙烯（PP）管道系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑排水排污用聚丙烯（PP）管道系统
+  type: main
+- language: en
+  script: Latn
+  content: 'Polypropylene '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Polypropylene '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BEB25E417F8931DA4DCA72E7DCF533CB
+docidentifier:
+- content: GB/T 45232-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-01-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45232-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 45232

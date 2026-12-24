@@ -1,0 +1,70 @@
+---
+id: GBT225862018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子学特性测量 超导体在微波频率下的表面电阻
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子学特性测量 超导体在微波频率下的表面电阻
+  type: main
+- language: en
+  script: Latn
+  content: Electronic characteristic measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic characteristic measurements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=700F3921FF68C08A9B16B9678EB748AC
+docidentifier:
+- content: GB/T 22586-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.99
+    text: Other methods of testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 22586-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H21
+    text: 金属物理性能试验方法
+  plannumber: GB/T 22586

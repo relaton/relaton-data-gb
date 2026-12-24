@@ -1,0 +1,72 @@
+---
+id: GBT422912022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压水堆核电厂控制区门窗辐射防护设计准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压水堆核电厂控制区门窗辐射防护设计准则
+  type: main
+- language: en
+  script: Latn
+  content: Radiation protection design criterion for doors and windows in controlled
+    area of pressurized water reactor nuclear power plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiation protection design criterion for doors and windows in controlled
+    area of pressurized water reactor nuclear power plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=78ED552D924EB41FBF2C1B3570E77DAF
+docidentifier:
+- content: GB/T 42291-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 42291-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F72
+    text: 核设施的幅射安全
+  plannumber: GB/T 42291

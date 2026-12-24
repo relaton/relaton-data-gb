@@ -1,0 +1,70 @@
+---
+id: GBT255162010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  管道消声器和风道末端单元的实验室测量方法  插入损失、气流噪声和全压损失
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  管道消声器和风道末端单元的实验室测量方法  插入损失、气流噪声和全压损失
+  type: main
+- language: en
+  script: Latn
+  content: 'Acoustics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Acoustics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C5D0E1ED919CF639F5268A932F1CE4B
+docidentifier:
+- content: GB/T 25516-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25516-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB/T 25516

@@ -1,0 +1,59 @@
+---
+id: GB175141998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水处理剂  聚丙烯酰胺
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水处理剂  聚丙烯酰胺
+  type: main
+- language: en
+  script: Latn
+  content: Water treatment chemicals
+  type: title-main
+- language: en
+  script: Latn
+  content: Water treatment chemicals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=882EB302E7A4A6B41CDE5832E01BBDB7
+docidentifier:
+- content: GB 17514-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.80
+    text: Chemicals for purification of water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 17514-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G77
+    text: 水处理剂
+  plannumber: GB 17514

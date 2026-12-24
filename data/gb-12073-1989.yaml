@@ -1,0 +1,59 @@
+---
+id: GB120731989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 乳品设备安全卫生
+  type: title-main
+- language: zh
+  script: Hans
+  content: 乳品设备安全卫生
+  type: main
+- language: en
+  script: Latn
+  content: Security and sanitary standard for dairy equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Security and sanitary standard for dairy equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B29297CA13C121AD16B5250031E68229
+docidentifier:
+- content: GB 12073-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.260'
+    text: Plants and equipment for the food industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 12073-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y99
+    text: 其他轻工机械
+  plannumber: GB 12073

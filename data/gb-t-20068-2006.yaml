@@ -1,0 +1,70 @@
+---
+id: GBT200682006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船载自动识别系统(AIS)技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船载自动识别系统(AIS)技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements of shipborne automatic identification system
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements of shipborne automatic identification system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=435E0CC156514B752F474B36E05EF24E
+docidentifier:
+- content: GB/T 20068-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.01
+    text: Radiocommunications in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20068-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M30
+    text: 通信设备综合
+  plannumber: GB/T 20068

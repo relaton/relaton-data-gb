@@ -1,0 +1,59 @@
+---
+id: GBT179542000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业锅炉经济运行
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业锅炉经济运行
+  type: main
+- language: en
+  script: Latn
+  content: Economical operation of industrial boilers
+  type: title-main
+- language: en
+  script: Latn
+  content: Economical operation of industrial boilers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E826A9564FF5156C4573C8B4234A44BA
+docidentifier:
+- content: GB/T 17954-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 17954-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB/T 17954

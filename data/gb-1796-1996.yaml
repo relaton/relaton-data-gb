@@ -1,0 +1,59 @@
+---
+id: GB17961996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轮胎气门嘴
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轮胎气门嘴
+  type: main
+- language: en
+  script: Latn
+  content: Tyre valve
+  type: title-main
+- language: en
+  script: Latn
+  content: Tyre valve
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7CA2CC4D625BEAACBD9145F0404476BB
+docidentifier:
+- content: GB 1796-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.160'
+    text: Tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 1796-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB 1796

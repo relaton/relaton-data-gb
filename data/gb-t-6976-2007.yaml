@@ -1,0 +1,70 @@
+---
+id: GBT69762007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 羊毛毛丛自然长度试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 羊毛毛丛自然长度试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for measure length of the wool staple natural formation
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for measure length of the wool staple natural formation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=30694AC7EBDF498A6F11D6B1A82FFDF1
+docidentifier:
+- content: GB/T 6976-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-12-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.060.10
+    text: Natural fibres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 6976-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B40
+    text: 畜牧综合
+  plannumber: GB/T 6976

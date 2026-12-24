@@ -1,0 +1,62 @@
+---
+id: GBT3234822015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业和商业用电阻式伴热系统  第2部分：系统设计安装和维护应用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业和商业用电阻式伴热系统  第2部分：系统设计安装和维护应用指南
+  type: main
+- language: en
+  script: Latn
+  content: Electrical resistance trace heating systems for industrial and commercial
+    applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical resistance trace heating systems for industrial and commercial
+    applications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5A556685AA6D7BE121B555192016D961
+docidentifier:
+- content: GB/T 32348.2-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.180.10
+    text: Electric furnaces
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2015'
+      content: GB/T 32348.2-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K61
+    text: 工业电热设备
+  plannumber: GB/T 32348

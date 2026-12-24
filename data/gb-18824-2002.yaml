@@ -1,0 +1,59 @@
+---
+id: GB188242002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原产地域产品  盘锦大米
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原产地域产品  盘锦大米
+  type: main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indications
+  type: title-main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A7456071BCA3CDC11F9659324C0113C5
+docidentifier:
+- content: GB 18824-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.01
+    text: Organic chemicals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB 18824-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B20
+    text: 粮食、饲料作物综合
+  plannumber: GB 18824

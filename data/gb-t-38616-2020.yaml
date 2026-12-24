@@ -1,0 +1,70 @@
+---
+id: GBT386162020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纳米定位与扫描平台术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纳米定位与扫描平台术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for nano positioning and scaning stage
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for nano positioning and scaning stage
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=85C6718BF200BADCF5C970422677E934
+docidentifier:
+- content: GB/T 38616-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.39
+    text: Precision mechanics. Jewellery (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38616-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 38616

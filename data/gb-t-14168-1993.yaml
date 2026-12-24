@@ -1,0 +1,59 @@
+---
+id: GBT141681993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车  制动液类别图形标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车  制动液类别图形标志
+  type: main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D650A8829634B8AEB54554BD4E8DC200
+docidentifier:
+- content: GB/T 14168-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14168-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T04
+    text: 基础标准与通用方法
+  plannumber: GB/T 14168

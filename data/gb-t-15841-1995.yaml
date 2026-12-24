@@ -1,0 +1,61 @@
+---
+id: GBT158411995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字微波通信设备进网技术要求  2～8 GHz数字微波收发信机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字微波通信设备进网技术要求  2～8 GHz数字微波收发信机
+  type: main
+- language: en
+  script: Latn
+  content: Networking specification for digital microwave communication equipments
+    2
+  type: title-main
+- language: en
+  script: Latn
+  content: Networking specification for digital microwave communication equipments
+    2
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DB22269B2095A3BCCC955DC96D4C3699
+docidentifier:
+- content: GB/T 15841-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15841-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M34
+    text: 微波通信设备
+  plannumber: GB/T 15841

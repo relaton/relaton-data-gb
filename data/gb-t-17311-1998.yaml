@@ -1,0 +1,59 @@
+---
+id: GBT173111998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准音量表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准音量表
+  type: main
+- language: en
+  script: Latn
+  content: Standard volume indicators
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard volume indicators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F409E3C6CEE569CE3F96193B68A5846
+docidentifier:
+- content: GB/T 17311-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.140'
+    text: Special measuring equipment for use in telecommunications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17311-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L86
+    text: 通用电子测量仪器设备及系统
+  plannumber: GB/T 17311

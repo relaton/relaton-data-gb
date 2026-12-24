@@ -1,0 +1,70 @@
+---
+id: GB129502025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地震勘探爆炸安全规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地震勘探爆炸安全规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for blasting safety in seismic exploration
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for blasting safety in seismic exploration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B44C8DA7E9CD46C834E911FA52DF7E0D
+docidentifier:
+- content: GB 12950-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB 12950-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C66
+    text: 安全控制技术
+  plannumber: GB 12950

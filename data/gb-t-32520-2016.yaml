@@ -1,0 +1,59 @@
+---
+id: GBT325202016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流1 kV以上架空输电和配电线路用带外串联间隙金属氧化物避雷器（EGLA）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流1 kV以上架空输电和配电线路用带外串联间隙金属氧化物避雷器（EGLA）
+  type: main
+- language: en
+  script: Latn
+  content: Metal
+  type: title-main
+- language: en
+  script: Latn
+  content: Metal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=914D2015451D4793F70BBD05762C233B
+docidentifier:
+- content: GB/T 32520-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.99
+    text: Other standards related to insulation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32520-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K49
+    text: 避雷器
+  plannumber: GB/T 32520

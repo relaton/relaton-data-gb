@@ -1,0 +1,69 @@
+---
+id: GBT5169312022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品着火危险试验 第31部分：火焰表面蔓延 总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品着火危险试验 第31部分：火焰表面蔓延 总则
+  type: main
+- language: en
+  script: Latn
+  content: Fire hazard testing for electric and electronic
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire hazard testing for electric and electronic
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1BDA70387FFA92AF446F200C15237DC1
+docidentifier:
+- content: GB/T 5169.31-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.40;29.020
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 31
+      origyr: '2022'
+      content: GB/T 5169.31-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K 04
+  plannumber: GB/T 5169

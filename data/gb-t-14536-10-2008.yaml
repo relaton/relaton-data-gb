@@ -1,0 +1,60 @@
+---
+id: GBT14536102008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电自动控制器  温度敏感控制器的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电自动控制器  温度敏感控制器的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Automatic electrical controls for household and similar use '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Automatic electrical controls for household and similar use '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CBB47C994F917C1759178585C7A42A9C
+docidentifier:
+- content: GB/T 14536.10-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.130'
+    text: Switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2008'
+      content: GB/T 14536.10-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 14536

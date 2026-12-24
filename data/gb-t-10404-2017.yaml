@@ -1,0 +1,70 @@
+---
+id: GBT104042017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 多极和双通道旋转变压器通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 多极和双通道旋转变压器通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification for multipolar and two
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for multipolar and two
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B5B645472B7CC55CD48F8685B2583E58
+docidentifier:
+- content: GB/T 10404-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.30
+    text: Motors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 10404-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K24
+    text: 微型电机
+  plannumber: GB/T 10404

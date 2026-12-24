@@ -1,0 +1,59 @@
+---
+id: GBT169481997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 技术产品文件  词汇  投影法术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 技术产品文件  词汇  投影法术语
+  type: main
+- language: en
+  script: Latn
+  content: Technical product documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical product documentation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=39F5B6C055B5669E90B1CBC032E57F23
+docidentifier:
+- content: GB/T 16948-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-08-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.21
+    text: Mechanical systems and components for general use (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16948-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 16948

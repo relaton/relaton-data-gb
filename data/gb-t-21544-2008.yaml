@@ -1,0 +1,70 @@
+---
+id: GBT215442008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 移动通信手持机用锂离子电源充电器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 移动通信手持机用锂离子电源充电器
+  type: main
+- language: en
+  script: Latn
+  content: The charger for lithium
+  type: title-main
+- language: en
+  script: Latn
+  content: The charger for lithium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8E1988D91CB2CE6196AD483D0410845
+docidentifier:
+- content: GB/T 21544-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.99
+    text: Other cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21544-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M41
+    text: 通信用电源设备
+  plannumber: GB/T 21544

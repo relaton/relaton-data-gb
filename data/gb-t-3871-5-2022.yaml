@@ -1,0 +1,71 @@
+---
+id: GBT387152022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业拖拉机  试验规程  第5部分：转向圆和通过圆直径
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业拖拉机  试验规程  第5部分：转向圆和通过圆直径
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural tractors
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural tractors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=029286DD09FC4D197AC9ACD82148C8F3
+docidentifier:
+- content: GB/T 3871.5-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2022'
+      content: GB/T 3871.5-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T61
+    text: 拖拉机
+  plannumber: GB/T 3871

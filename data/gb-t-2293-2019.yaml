@@ -1,0 +1,70 @@
+---
+id: GBT22932019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焦化沥青类产品喹啉不溶物试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焦化沥青类产品喹啉不溶物试验方法
+  type: main
+- language: en
+  script: Latn
+  content: The method of quinoline
+  type: title-main
+- language: en
+  script: Latn
+  content: The method of quinoline
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E886EF91EB3B23258C5667AB8681F6AB
+docidentifier:
+- content: GB/T 2293-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.080'
+    text: Organic chemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 2293-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G18
+    text: 煤焦油加工产品
+  plannumber: GB/T 2293

@@ -1,0 +1,59 @@
+---
+id: GBT323372015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气动  二位三通电磁阀安装面
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气动  二位三通电磁阀安装面
+  type: main
+- language: en
+  script: Latn
+  content: Pneumatic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Pneumatic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1ADEBA1AE301AD001C3CFA65CEECD2CA
+docidentifier:
+- content: GB/T 32337-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.50
+    text: Control components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32337-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 32337

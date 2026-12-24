@@ -1,0 +1,59 @@
+---
+id: GB54171999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 全脂无糖炼乳和全脂加糖炼乳
+  type: title-main
+- language: zh
+  script: Hans
+  content: 全脂无糖炼乳和全脂加糖炼乳
+  type: main
+- language: en
+  script: Latn
+  content: Evaporated milk and sweetened condensed milk
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaporated milk and sweetened condensed milk
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B0FFB643F101244D2AA4BD8C40D5325
+docidentifier:
+- content: GB 5417-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 5417-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X16
+    text: 乳与乳制品
+  plannumber: GB 5417

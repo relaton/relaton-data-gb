@@ -1,0 +1,60 @@
+---
+id: GBT938721995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理系统  开放系统互连  基本参考模型  第2部分:安全体系结构
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理系统  开放系统互连  基本参考模型  第2部分:安全体系结构
+  type: main
+- language: en
+  script: Latn
+  content: Information processing system
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=88C9FF5A4336E6302885A732D1F9B0F1
+docidentifier:
+- content: GB/T 9387.2-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-06-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1995'
+      content: GB/T 9387.2-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 9387

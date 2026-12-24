@@ -1,0 +1,59 @@
+---
+id: GBT181272000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 物流单元的编码与符号标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 物流单元的编码与符号标记
+  type: main
+- language: en
+  script: Latn
+  content: Numbering and symbol marking of logistic units
+  type: title-main
+- language: en
+  script: Latn
+  content: Numbering and symbol marking of logistic units
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B1F07D77E1D884CE3703C24705B36146
+docidentifier:
+- content: GB/T 18127-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18127-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 18127

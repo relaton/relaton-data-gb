@@ -1,0 +1,60 @@
+---
+id: GBT1840012010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 加工中心检验条件  第1部分：卧式和带附加主轴头机床几何精度检验(水平Z轴)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 加工中心检验条件  第1部分：卧式和带附加主轴头机床几何精度检验(水平Z轴)
+  type: main
+- language: en
+  script: Latn
+  content: 'Test conditions for machining centres '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test conditions for machining centres '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AAB11C65CF101FD1E328F13C1BD204A4
+docidentifier:
+- content: GB/T 18400.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.10
+    text: Machining centres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 18400.1-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J50
+    text: 机床综合
+  plannumber: GB/T 18400

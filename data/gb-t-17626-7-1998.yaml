@@ -1,0 +1,60 @@
+---
+id: GBT1762671998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容  试验和测量技术  供电系统及所连设备谐波、谐间波的测量和测量仪器导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容  试验和测量技术  供电系统及所连设备谐波、谐间波的测量和测量仪器导则
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C4FD286245A50224F412C62062C6DCCE
+docidentifier:
+- content: GB/T 17626.7-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1998'
+      content: GB/T 17626.7-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 17626

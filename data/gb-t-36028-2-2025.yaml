@@ -1,0 +1,71 @@
+---
+id: GBT3602822025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 靠港船舶岸电系统技术条件 第2部分：低压供电
+  type: title-main
+- language: zh
+  script: Hans
+  content: 靠港船舶岸电系统技术条件 第2部分：低压供电
+  type: main
+- language: en
+  script: Latn
+  content: Shore
+  type: title-main
+- language: en
+  script: Latn
+  content: Shore
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B175DED218D4AD099B8F41DF117DDE31
+docidentifier:
+- content: GB/T 36028.2-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2025'
+      content: GB/T 36028.2-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R45
+    text: 港口专用设施
+  plannumber: GB/T 36028

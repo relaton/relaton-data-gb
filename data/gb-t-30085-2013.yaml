@@ -1,0 +1,70 @@
+---
+id: GBT300852013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业系统、装置和设备及工业产品  电缆和电线的标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业系统、装置和设备及工业产品  电缆和电线的标记
+  type: main
+- language: en
+  script: Latn
+  content: Industrial systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9D2034BD971523D988A8D2346428D5DC
+docidentifier:
+- content: GB/T 30085-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30085-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 30085

@@ -1,0 +1,58 @@
+---
+id: GBT267732011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 智能运输系统  车道偏离报警系统  性能要求与检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 智能运输系统  车道偏离报警系统  性能要求与检测方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=49432F2E5DD15BDA86EFC6E68519DCB9
+docidentifier:
+- content: GB/T 26773-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60;03.220.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26773-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R87
+    text: 交通控制系统
+  plannumber: GB/T 26773

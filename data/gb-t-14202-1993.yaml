@@ -1,0 +1,59 @@
+---
+id: GBT142021993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁矿石(烧结矿、球团矿) 容积密度测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁矿石(烧结矿、球团矿) 容积密度测定方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Iron ores '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Iron ores '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27B8E02E3DED22B9250CBD565C2E4184
+docidentifier:
+- content: GB/T 14202-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-02-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.060'
+    text: Metalliferous minerals and their concentrates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14202-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H21
+    text: 金属物理性能试验方法
+  plannumber: GB/T 14202

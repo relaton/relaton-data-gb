@@ -1,0 +1,71 @@
+---
+id: GBT2097212007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气工业  油气开采中用于含硫化氢环境的材料  第1部分：选择抗裂纹材料的一般原则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气工业  油气开采中用于含硫化氢环境的材料  第1部分：选择抗裂纹材料的一般原则
+  type: main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=30C0A0DD4A317E306A498AADB844FD84
+docidentifier:
+- content: GB/T 20972.1-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.01
+    text: Equipment for petroleum and natural gas industries in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2007'
+      content: GB/T 20972.1-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E10
+    text: 石油勘探、开发与集输工程综合
+  plannumber: GB/T 20972

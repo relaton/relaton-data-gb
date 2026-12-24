@@ -1,0 +1,56 @@
+---
+id: GB27161988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食用植物油卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食用植物油卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard of edible vegetable oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard of edible vegetable oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F82033C417086ABBEB52D63EFC340026
+docidentifier:
+- content: GB 2716-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-09-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 2716-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 2716

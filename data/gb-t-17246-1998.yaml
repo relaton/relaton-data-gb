@@ -1,0 +1,61 @@
+---
+id: GBT172461998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力系统通信业务导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力系统通信业务导则
+  type: main
+- language: en
+  script: Latn
+  content: General considerations for telecommunication services for electric power
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: General considerations for telecommunication services for electric power
+    systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8BAAA0E22F9C92164A72D53E00363FCB
+docidentifier:
+- content: GB/T 17246-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.060'
+    text: Radiocommunications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17246-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M30
+    text: 通信设备综合
+  plannumber: GB/T 17246

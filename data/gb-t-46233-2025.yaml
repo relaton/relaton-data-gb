@@ -1,0 +1,70 @@
+---
+id: GBT462332025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纤维增强水泥制品 抽样与检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纤维增强水泥制品 抽样与检验
+  type: main
+- language: en
+  script: Latn
+  content: Products in fibre
+  type: title-main
+- language: en
+  script: Latn
+  content: Products in fibre
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A4BEE8D80EF17F01D8A26198AC8D2EDC
+docidentifier:
+- content: GB/T 46233-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.40
+    text: Products in fibre-reinforced cement
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 46233-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q14
+    text: 混凝土制品
+  plannumber: GB/T 46233

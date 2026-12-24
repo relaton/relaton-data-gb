@@ -1,0 +1,59 @@
+---
+id: GBT104542000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集装袋
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集装袋
+  type: main
+- language: en
+  script: Latn
+  content: Flexible freight container
+  type: title-main
+- language: en
+  script: Latn
+  content: Flexible freight container
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=627B82EB87C13FA14CBB3314E2A52062
+docidentifier:
+- content: GB/T 10454-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.080'
+    text: Sacks. Bags
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 10454-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 10454

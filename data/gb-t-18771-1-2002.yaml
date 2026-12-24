@@ -1,0 +1,60 @@
+---
+id: GBT1877112002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烟草术语  第1部分:烟草栽培、调制与分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烟草术语  第1部分:烟草栽培、调制与分级
+  type: main
+- language: en
+  script: Latn
+  content: Tobacco vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Tobacco vocabulary
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F0377A6E8768F215FFE8FFDEE51940D
+docidentifier:
+- content: GB/T 18771.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.160'
+    text: Tobacco, tobacco products and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 18771.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X85
+    text: 制烟综合
+  plannumber: GB/T 18771

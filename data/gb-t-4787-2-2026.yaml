@@ -1,0 +1,71 @@
+---
+id: GBT478722026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压交流断路器用电容器 第2部分：TRV电容器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压交流断路器用电容器 第2部分：TRV电容器
+  type: main
+- language: en
+  script: Latn
+  content: Capacitors for high
+  type: title-main
+- language: en
+  script: Latn
+  content: Capacitors for high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EDAE59879ECA6D99BAB6CB8E0EF4DBA9
+docidentifier:
+- content: GB/T 4787.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/T 4787.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB/T 4787

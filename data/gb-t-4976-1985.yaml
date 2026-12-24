@@ -1,0 +1,70 @@
+---
+id: GBT49761985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压缩机分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压缩机分类
+  type: main
+- language: en
+  script: Latn
+  content: Compressors
+  type: title-main
+- language: en
+  script: Latn
+  content: Compressors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ABC91E98FC0D500DF5A65C35DF2BF1A6
+docidentifier:
+- content: GB/T 4976-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 4976-1985
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J72
+    text: 压缩机、风机
+  plannumber: GB/T 4976

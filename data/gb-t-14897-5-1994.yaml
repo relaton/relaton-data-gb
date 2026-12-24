@@ -1,0 +1,60 @@
+---
+id: GBT1489751994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木工刀具术语  方凿钻
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木工刀具术语  方凿钻
+  type: main
+- language: en
+  script: Latn
+  content: Tools for woodworking
+  type: title-main
+- language: en
+  script: Latn
+  content: Tools for woodworking
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4414B8EB6EF4794195F9E46750ACE8B5
+docidentifier:
+- content: GB/T 14897.5-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.120.10
+    text: Woodworking machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1994'
+      content: GB/T 14897.5-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J65
+    text: 木工机床及机用工具
+  plannumber: GB/T 14897

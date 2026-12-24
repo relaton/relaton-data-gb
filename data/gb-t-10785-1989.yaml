@@ -1,0 +1,59 @@
+---
+id: GBT107851989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 开顶金属圆罐规格系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 开顶金属圆罐规格系列
+  type: main
+- language: en
+  script: Latn
+  content: A series of specifications for light gauge metalcontainers
+  type: title-main
+- language: en
+  script: Latn
+  content: A series of specifications for light gauge metalcontainers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7914F04ABAD8DD9A7371B0DBA5AC5B24
+docidentifier:
+- content: GB/T 10785-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.120'
+    text: Cans. Tins. Tubes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 10785-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X70
+    text: 罐头综合
+  plannumber: GB/T 10785

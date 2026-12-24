@@ -1,0 +1,72 @@
+---
+id: GBT232582020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢质管道内腐蚀控制规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢质管道内腐蚀控制规范
+  type: main
+- language: en
+  script: Latn
+  content: Standard practice controlling internal corrosion in steel pipelines and
+    piping systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard practice controlling internal corrosion in steel pipelines and
+    piping systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2BC601B555C9061E224A501DE662DA7D
+docidentifier:
+- content: GB/T 23258-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 23258-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E98
+    text: 油、气集输设备
+  plannumber: GB/T 23258

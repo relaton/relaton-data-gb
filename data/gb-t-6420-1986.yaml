@@ -1,0 +1,59 @@
+---
+id: GBT64201986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 货运挂车系列型谱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 货运挂车系列型谱
+  type: main
+- language: en
+  script: Latn
+  content: Freight trailer series pedigree
+  type: title-main
+- language: en
+  script: Latn
+  content: Freight trailer series pedigree
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1ECDDC8927AD006C20471FBF91AE2E17
+docidentifier:
+- content: GB/T 6420-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6420-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T70
+    text: 挂车综合
+  plannumber: GB/T 6420

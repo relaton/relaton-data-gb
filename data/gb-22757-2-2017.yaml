@@ -1,0 +1,71 @@
+---
+id: GB2275722017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轻型汽车能源消耗量标识 第2部分：可外接充电式混合动力电动汽车和纯电动汽车
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轻型汽车能源消耗量标识 第2部分：可外接充电式混合动力电动汽车和纯电动汽车
+  type: main
+- language: en
+  script: Latn
+  content: Energy consumption label for light
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy consumption label for light
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FE50E9A9CD474E98FAD203236E267126
+docidentifier:
+- content: GB 22757.2-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2017'
+      content: GB 22757.2-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T08
+    text: 标志、包装、运输、贮存
+  plannumber: GB 22757

@@ -1,0 +1,70 @@
+---
+id: GBT366722018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动摩托车和电动轻便摩托车用锂离子电池
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动摩托车和电动轻便摩托车用锂离子电池
+  type: main
+- language: en
+  script: Latn
+  content: Lithium
+  type: title-main
+- language: en
+  script: Latn
+  content: Lithium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=34F37C814D7DA9FFDD5599AC1DFCDBCF
+docidentifier:
+- content: GB/T 36672-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-09-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36672-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T85
+    text: 电子、电气设备
+  plannumber: GB/T 36672

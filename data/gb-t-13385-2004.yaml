@@ -1,0 +1,59 @@
+---
+id: GBT133852004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装图样要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装图样要求
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for packaging drawing
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for packaging drawing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CF6BB8A18E9A7B8FA7E0DBA52C5E4646
+docidentifier:
+- content: GB/T 13385-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-03-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 13385-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB/T 13385

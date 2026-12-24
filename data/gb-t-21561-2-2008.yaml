@@ -1,0 +1,60 @@
+---
+id: GBT2156122008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通  机车车辆  受电弓特性和试验  第2部分：地铁与轻轨车辆受电弓
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通  机车车辆  受电弓特性和试验  第2部分：地铁与轻轨车辆受电弓
+  type: main
+- language: en
+  script: Latn
+  content: 'Railway applications '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Railway applications '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=711A9A228B7FB0D07815E2D859EBAD60
+docidentifier:
+- content: GB/T 21561.2-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2008'
+      content: GB/T 21561.2-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S35
+    text: 牵引电气设备
+  plannumber: GB/T 21561

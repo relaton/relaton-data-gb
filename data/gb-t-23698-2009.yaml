@@ -1,0 +1,70 @@
+---
+id: GBT236982009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 三维扫描人体测量方法的一般要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 三维扫描人体测量方法的一般要求
+  type: main
+- language: en
+  script: Latn
+  content: General requirements for 3
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements for 3
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=08DF0B2AB8A79057D54354B17AEEDCEA
+docidentifier:
+- content: GB/T 23698-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23698-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 23698

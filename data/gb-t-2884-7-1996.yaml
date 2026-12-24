@@ -1,0 +1,60 @@
+---
+id: GBT288471996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 长江水系分节驳船型尺度系列  长江中下游干支直达和水运网300吨级分节驳船型尺度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 长江水系分节驳船型尺度系列  长江中下游干支直达和水运网300吨级分节驳船型尺度
+  type: main
+- language: en
+  script: Latn
+  content: Dimension series of integrated barges for the changjiang waterways
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimension series of integrated barges for the changjiang waterways
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14B4D0D0C70D1FCED840EA96978955CE
+docidentifier:
+- content: GB/T 2884.7-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.060'
+    text: Inland navigation vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1996'
+      content: GB/T 2884.7-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U14
+    text: 内河交通运输船总体
+  plannumber: GB/T 2884

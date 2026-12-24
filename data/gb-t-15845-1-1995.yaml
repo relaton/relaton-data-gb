@@ -1,0 +1,60 @@
+---
+id: GBT1584511995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 视听用户终端技术要求  视听用户终端业务中64～1920kbit/s信道的帧结构
+  type: title-main
+- language: zh
+  script: Hans
+  content: 视听用户终端技术要求  视听用户终端业务中64～1920kbit/s信道的帧结构
+  type: main
+- language: en
+  script: Latn
+  content: Performance requirements of audiovisual terminals
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance requirements of audiovisual terminals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2AFCFDCE43BE87B229C47B3E8B10E75A
+docidentifier:
+- content: GB/T 15845.1-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1995'
+      content: GB/T 15845.1-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M37
+    text: 移动通信设备
+  plannumber: GB/T 15845

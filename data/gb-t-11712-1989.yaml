@@ -1,0 +1,59 @@
+---
+id: GBT117121989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于X、γ线外照射放射防护的剂量转换因子
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于X、γ线外照射放射防护的剂量转换因子
+  type: main
+- language: en
+  script: Latn
+  content: Dose conversion factors for use in protection against X
+  type: title-main
+- language: en
+  script: Latn
+  content: Dose conversion factors for use in protection against X
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F0AFF2159C9BE825362AA67ADD33BEDF
+docidentifier:
+- content: GB/T 11712-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-09-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11712-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C57
+    text: 放射卫生防护
+  plannumber: GB/T 11712

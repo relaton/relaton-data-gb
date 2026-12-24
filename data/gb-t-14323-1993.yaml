@@ -1,0 +1,59 @@
+---
+id: GBT143231993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: X、γ辐射个人报警仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: X、γ辐射个人报警仪
+  type: main
+- language: en
+  script: Latn
+  content: Personal warning devices for X and gamma radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: Personal warning devices for X and gamma radiation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=526E8AACB808EAF86B24DEEF2B8675AF
+docidentifier:
+- content: GB/T 14323-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-04-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14323-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F84
+    text: 幅射防护仪器
+  plannumber: GB/T 14323

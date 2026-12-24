@@ -1,0 +1,60 @@
+---
+id: GB4706161986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  电池驱动的电动剃须刀、电推剪及其充电和电池组的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  电池驱动的电动剃须刀、电推剪及其充电和电池组的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1621DA66E01D610A3435C349505337C4
+docidentifier:
+- content: GB 4706.16-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-04-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 16
+      origyr: '1986'
+      content: GB 4706.16-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 4706

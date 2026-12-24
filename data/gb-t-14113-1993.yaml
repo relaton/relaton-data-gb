@@ -1,0 +1,59 @@
+---
+id: GBT141131993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体集成电路封装术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体集成电路封装术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of packages for semiconductor inte
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of packages for semiconductor inte
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0C3163B708D5E66535306380156B1C9D
+docidentifier:
+- content: GB/T 14113-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14113-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L55
+    text: 微电路综合
+  plannumber: GB/T 14113

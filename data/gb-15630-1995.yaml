@@ -1,0 +1,59 @@
+---
+id: GB156301995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防安全标志设置要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防安全标志设置要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements for the placement of fire safety signs
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for the placement of fire safety signs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF25163EE865E559BEDE95458EA55796
+docidentifier:
+- content: GB 15630-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-07-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 15630-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C80
+    text: 消防综合
+  plannumber: GB 15630

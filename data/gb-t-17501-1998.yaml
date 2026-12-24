@@ -1,0 +1,59 @@
+---
+id: GBT175011998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海洋工程地形测量规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海洋工程地形测量规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for marine engineering topographicsurveying
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for marine engineering topographicsurveying
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD50409E4407E6A351F251A3F1453E01
+docidentifier:
+- content: GB/T 17501-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17501-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A45
+    text: 海洋学
+  plannumber: GB/T 17501

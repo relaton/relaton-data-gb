@@ -1,0 +1,59 @@
+---
+id: GBT6062003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  水分测定通用方法  卡尔·费休法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  水分测定通用方法  卡尔·费休法
+  type: main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=828B2CEAA92B0B16FDA70563359F1FFE
+docidentifier:
+- content: GB/T 606-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 606-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G60
+    text: 化学试剂综合
+  plannumber: GB/T 606

@@ -1,0 +1,59 @@
+---
+id: GB122551990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 药品包装用铝箔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 药品包装用铝箔
+  type: main
+- language: en
+  script: Latn
+  content: Aluminium foils packaging for medicine
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminium foils packaging for medicine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DBF31A49622BA141F2484F30A7BBE208
+docidentifier:
+- content: GB 12255-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-01-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.040'
+    text: Packaging materials and accessories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12255-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C08
+    text: 标志、包装、运输、贮存
+  plannumber: GB 12255

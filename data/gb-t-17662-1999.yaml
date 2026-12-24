@@ -1,0 +1,59 @@
+---
+id: GBT176621999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原木缺陷术语符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原木缺陷术语符号
+  type: main
+- language: en
+  script: Latn
+  content: Symbol of logs defect terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Symbol of logs defect terms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A415D06B92A3D64270FB476451C5EA0A
+docidentifier:
+- content: GB/T 17662-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-01-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17662-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B68
+    text: 原条与原木
+  plannumber: GB/T 17662

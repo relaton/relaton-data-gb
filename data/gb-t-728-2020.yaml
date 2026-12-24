@@ -1,0 +1,59 @@
+---
+id: GBT7282020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锡锭
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锡锭
+  type: main
+- language: en
+  script: Latn
+  content: Tin ingot
+  type: title-main
+- language: en
+  script: Latn
+  content: Tin ingot
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5A92FFFF3074BD3BDFC910BB8CE646BE
+docidentifier:
+- content: GB/T 728-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 728-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 728

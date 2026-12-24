@@ -1,0 +1,70 @@
+---
+id: GBT300442013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤炭直接液化  液化重质产物组分分析  溶剂萃取法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤炭直接液化  液化重质产物组分分析  溶剂萃取法
+  type: main
+- language: en
+  script: Latn
+  content: Coal direct liquefaction
+  type: title-main
+- language: en
+  script: Latn
+  content: Coal direct liquefaction
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FA66B055671EB6E7713D9AA45A6A18B2
+docidentifier:
+- content: GB/T 30044-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30044-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D21
+    text: 煤炭分析方法
+  plannumber: GB/T 30044

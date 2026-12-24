@@ -1,0 +1,59 @@
+---
+id: GB146481993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用航空器飞行事故等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用航空器飞行事故等级
+  type: main
+- language: en
+  script: Latn
+  content: Classification standard for flying accidents ofaircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification standard for flying accidents ofaircraft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5725D9D2A95284C00C927E203234DED4
+docidentifier:
+- content: GB 14648-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-10-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14648-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: V09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 14648

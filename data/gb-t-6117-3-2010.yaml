@@ -1,0 +1,60 @@
+---
+id: GBT611732010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 立铣刀  第3部分：7:24锥柄立铣刀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 立铣刀  第3部分：7:24锥柄立铣刀
+  type: main
+- language: en
+  script: Latn
+  content: 'End mills '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'End mills '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4FCC77613F7F655F3960A497C60049B6
+docidentifier:
+- content: GB/T 6117.3-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2010'
+      content: GB/T 6117.3-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 6117

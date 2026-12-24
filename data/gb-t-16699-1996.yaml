@@ -1,0 +1,59 @@
+---
+id: GBT166991996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 放射免疫分析试剂盒的基本要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 放射免疫分析试剂盒的基本要求
+  type: main
+- language: en
+  script: Latn
+  content: Principal requirements for radioimmunoassay kits
+  type: title-main
+- language: en
+  script: Latn
+  content: Principal requirements for radioimmunoassay kits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CA37384E97A60D9E70B58B26505DC145
+docidentifier:
+- content: GB/T 16699-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.20
+    text: Laboratory ware and related apparatus
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16699-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F54
+    text: 医用同位素
+  plannumber: GB/T 16699

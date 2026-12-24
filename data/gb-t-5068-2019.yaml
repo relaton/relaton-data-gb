@@ -1,0 +1,70 @@
+---
+id: GBT50682019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路机车、车辆车轴用钢
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路机车、车辆车轴用钢
+  type: main
+- language: en
+  script: Latn
+  content: Axles steel for railway locomotive and wagons
+  type: title-main
+- language: en
+  script: Latn
+  content: Axles steel for railway locomotive and wagons
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A08CEC21D8126753211747F62109939
+docidentifier:
+- content: GB/T 5068-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 5068-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H43
+    text: 钢锭、钢坯
+  plannumber: GB/T 5068

@@ -1,0 +1,59 @@
+---
+id: GB114031989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织品色牢度试验  聚酰胺标准贴衬织物规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织品色牢度试验  聚酰胺标准贴衬织物规格
+  type: main
+- language: en
+  script: Latn
+  content: Textiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C3BEBB29E57483324B54FDA516650F0F
+docidentifier:
+- content: GB 11403-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-05-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.40
+    text: Coated fabrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11403-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: W04
+    text: 基础标准与通用方法
+  plannumber: GB 11403

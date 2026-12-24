@@ -1,0 +1,70 @@
+---
+id: GBT150812026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玻璃工厂工业卫生技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玻璃工厂工业卫生技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications of occupational health for glass industries
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications of occupational health for glass industries
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD5C792532F5B1EAA8C15F3D10782215
+docidentifier:
+- content: GB/T 15081-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 15081-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C72
+    text: 生产环境安全卫生设施
+  plannumber: GB/T 15081

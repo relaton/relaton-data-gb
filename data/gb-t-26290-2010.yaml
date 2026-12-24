@@ -1,0 +1,70 @@
+---
+id: GBT262902010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 红色黄铜无缝管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 红色黄铜无缝管
+  type: main
+- language: en
+  script: Latn
+  content: Seamless red brass pipe
+  type: title-main
+- language: en
+  script: Latn
+  content: Seamless red brass pipe
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A29EFC8AB6EF56CF9D5861A79846C767
+docidentifier:
+- content: GB/T 26290-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26290-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 26290

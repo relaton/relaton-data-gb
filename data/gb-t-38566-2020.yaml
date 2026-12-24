@@ -1,0 +1,59 @@
+---
+id: GBT385662020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 军民通用资源 信息代码的安全转换与防伪技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 军民通用资源 信息代码的安全转换与防伪技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Civil
+  type: title-main
+- language: en
+  script: Latn
+  content: Civil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B7CBFB45198838FE3F7056CB69EB0E40
+docidentifier:
+- content: GB/T 38566-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38566-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A90
+    text: 社会公共安全综合
+  plannumber: GB/T 38566

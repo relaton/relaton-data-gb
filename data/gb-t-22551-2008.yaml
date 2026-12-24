@@ -1,0 +1,59 @@
+---
+id: GBT225512008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 旅居车辆  旅居挂车  居住要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 旅居车辆  旅居挂车  居住要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Leisure accommodation vehicles '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Leisure accommodation vehicles '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D178A455213EBDC56958B69F1702DB3A
+docidentifier:
+- content: GB/T 22551-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-11-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.100'
+    text: Passenger cars. Caravans and light trailers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22551-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T47
+    text: 新能源汽车及其他类型汽车
+  plannumber: GB/T 22551

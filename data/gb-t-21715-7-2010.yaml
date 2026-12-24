@@ -1,0 +1,57 @@
+---
+id: GBT2171572010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 健康信息学  患者健康卡数据  第7部分：用药数据
+  type: title-main
+- language: zh
+  script: Hans
+  content: 健康信息学  患者健康卡数据  第7部分：用药数据
+  type: main
+- language: en
+  script: Latn
+  content: 'Health informatics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Health informatics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E5ACC1FF0A4ACAAD1D0561AE5ACCD4F
+docidentifier:
+- content: GB/T 21715.7-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2010'
+      content: GB/T 21715.7-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 21715

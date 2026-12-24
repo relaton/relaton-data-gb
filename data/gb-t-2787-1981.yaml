@@ -1,0 +1,72 @@
+---
+id: GBT27871981
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理交换用七位编码字符集键盘的字母数字区布局
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理交换用七位编码字符集键盘的字母数字区布局
+  type: main
+- language: en
+  script: Latn
+  content: Keyboard for international information processing interchange using the
+    7
+  type: title-main
+- language: en
+  script: Latn
+  content: Keyboard for international information processing interchange using the
+    7
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=29B6EF45D31CF448E35F47DB577EF735
+docidentifier:
+- content: GB/T 2787-1981
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1981'
+      content: GB/T 2787-1981
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 2787

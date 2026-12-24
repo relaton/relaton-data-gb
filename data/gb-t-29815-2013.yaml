@@ -1,0 +1,72 @@
+---
+id: GBT298152013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基于HART协议的电磁流量计通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基于HART协议的电磁流量计通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: The electromagnetic flowmeter based on HART protocol general technical
+    specification
+  type: title-main
+- language: en
+  script: Latn
+  content: The electromagnetic flowmeter based on HART protocol general technical
+    specification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC56522B7ECA3AD917978CB183ABEF50
+docidentifier:
+- content: GB/T 29815-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-11-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29815-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N12
+    text: 流量与物位仪表
+  plannumber: GB/T 29815

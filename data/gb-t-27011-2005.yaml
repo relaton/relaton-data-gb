@@ -1,0 +1,59 @@
+---
+id: GBT270112005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 合格评定--认可机构通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 合格评定--认可机构通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Conformity assessment
+  type: title-main
+- language: en
+  script: Latn
+  content: Conformity assessment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=88500EFBDB3F6CD19F87A3C18EE7405D
+docidentifier:
+- content: GB/T 27011-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 27011-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 27011

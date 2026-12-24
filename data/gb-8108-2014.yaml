@@ -1,0 +1,70 @@
+---
+id: GB81082014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车用电子警报器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车用电子警报器
+  type: main
+- language: en
+  script: Latn
+  content: Vehicle electronic sirens
+  type: title-main
+- language: en
+  script: Latn
+  content: Vehicle electronic sirens
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A600E9A65023AFC9E06A2BC4BE5E308
+docidentifier:
+- content: GB 8108-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB 8108-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB 8108

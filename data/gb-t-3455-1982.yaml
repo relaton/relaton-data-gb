@@ -1,0 +1,59 @@
+---
+id: GBT34551982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 非平衡双流接口电路的电特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 非平衡双流接口电路的电特性
+  type: main
+- language: en
+  script: Latn
+  content: Electrical characteristics for unbalanced double
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical characteristics for unbalanced double
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A248A52BDE54359188FBA63BF86C2EE6
+docidentifier:
+- content: GB/T 3455-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3455-1982
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 3455

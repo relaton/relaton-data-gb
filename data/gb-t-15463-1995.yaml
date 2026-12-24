@@ -1,0 +1,59 @@
+---
+id: GBT154631995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 静电安全术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 静电安全术语
+  type: main
+- language: en
+  script: Latn
+  content: Electrostatic safety terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrostatic safety terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=325B6A834A8E80F048CF03C3FE2905C5
+docidentifier:
+- content: GB/T 15463-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.200'
+    text: Accident and disaster control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15463-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C65
+    text: 劳动安全技术综合
+  plannumber: GB/T 15463

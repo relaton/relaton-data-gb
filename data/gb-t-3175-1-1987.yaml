@@ -1,0 +1,60 @@
+---
+id: GBT317511987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 反射式彩条测试图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 反射式彩条测试图
+  type: main
+- language: en
+  script: Latn
+  content: Reflection colour bar test card
+  type: title-main
+- language: en
+  script: Latn
+  content: Reflection colour bar test card
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A6B290E7D48AF1B3C04A0E3EC83492ED
+docidentifier:
+- content: GB/T 3175.1-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.140'
+    text: Special measuring equipment for use in telecommunications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1987'
+      content: GB/T 3175.1-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M61
+    text: 广播、电视系统
+  plannumber: GB/T 3175

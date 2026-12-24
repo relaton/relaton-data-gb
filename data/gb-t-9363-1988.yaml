@@ -1,0 +1,59 @@
+---
+id: GBT93631988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理  信息交换用9磁道12.7mm(0.5in)磁带成组编码方式246 cpmm (6250 cpi) 的格式及记录
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理  信息交换用9磁道12.7mm(0.5in)磁带成组编码方式246 cpmm (6250 cpi) 的格式及记录
+  type: main
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=28C03443E5B46A5A0CA7B5812ECA0271
+docidentifier:
+- content: GB/T 9363-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9363-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 9363

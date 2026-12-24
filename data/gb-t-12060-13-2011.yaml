@@ -1,0 +1,60 @@
+---
+id: GBT12060132011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声系统设备  第13部分：扬声器听音试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声系统设备  第13部分：扬声器听音试验
+  type: main
+- language: en
+  script: Latn
+  content: Sound system equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Sound system equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ECD19297198E8DB57F7AF9CEDB53B420
+docidentifier:
+- content: GB/T 12060.13-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-10-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.99
+    text: Other audio, video and audiovisual equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '2011'
+      content: GB/T 12060.13-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M72
+    text: 音响、电声设备
+  plannumber: GB/T 12060

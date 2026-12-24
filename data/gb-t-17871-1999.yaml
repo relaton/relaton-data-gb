@@ -1,0 +1,59 @@
+---
+id: GBT178711999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 氮氧饱和或空气饱和-空气巡回潜水减压程序
+  type: title-main
+- language: zh
+  script: Hans
+  content: 氮氧饱和或空气饱和-空气巡回潜水减压程序
+  type: main
+- language: en
+  script: Latn
+  content: Decompression procedures for nitrox or air saturation
+  type: title-main
+- language: en
+  script: Latn
+  content: Decompression procedures for nitrox or air saturation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0327AA2583AFF187A027282E71371BBE
+docidentifier:
+- content: GB/T 17871-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17871-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R53
+    text: 潜水与潜水生理条件
+  plannumber: GB/T 17871

@@ -1,0 +1,70 @@
+---
+id: GBT302912013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车载导航电子地图物理存储格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车载导航电子地图物理存储格式
+  type: main
+- language: en
+  script: Latn
+  content: Physical storage format for navigation electronic map in vehicle system
+  type: title-main
+- language: en
+  script: Latn
+  content: Physical storage format for navigation electronic map in vehicle system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2781D432E26DCBC2373D35EB69AF0601
+docidentifier:
+- content: GB/T 30291-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30291-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M50
+    text: 雷达、导航、遥控、遥测、天线综合
+  plannumber: GB/T 30291

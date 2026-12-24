@@ -1,0 +1,59 @@
+---
+id: GBT81012002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压溢流阀  安装面
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压溢流阀  安装面
+  type: main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=037AD954AFE6D49F49D46042CA47FCAD
+docidentifier:
+- content: GB/T 8101-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-05-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.100'
+    text: Fluid power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 8101-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 8101

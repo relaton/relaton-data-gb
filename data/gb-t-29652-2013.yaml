@@ -1,0 +1,70 @@
+---
+id: GBT296522013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 直接还原铁  碳和硫含量的测定  高频燃烧红外吸收法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 直接还原铁  碳和硫含量的测定  高频燃烧红外吸收法
+  type: main
+- language: en
+  script: Latn
+  content: 'Direct reduced iron '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Direct reduced iron '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=66EC849FB6655DDE50F91A4F7822E5E3
+docidentifier:
+- content: GB/T 29652-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.060.10
+    text: Iron ores
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29652-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D31
+    text: 铁矿
+  plannumber: GB/T 29652

@@ -1,0 +1,70 @@
+---
+id: GBT113552025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: V带和多楔带传动 额定功率的计算
+  type: title-main
+- language: zh
+  script: Hans
+  content: V带和多楔带传动 额定功率的计算
+  type: main
+- language: en
+  script: Latn
+  content: V
+  type: title-main
+- language: en
+  script: Latn
+  content: V
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=640A0DCCCA9F33C3EEDC66910D345DD1
+docidentifier:
+- content: GB/T 11355-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 11355-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 11355

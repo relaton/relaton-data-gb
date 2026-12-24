@@ -1,0 +1,59 @@
+---
+id: GBT81002006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压传动  减压阀、顺序阀、卸荷阀、节流阀和单向阀  安装面
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压传动  减压阀、顺序阀、卸荷阀、节流阀和单向阀  安装面
+  type: main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DDCD3D3734699030ED6FA5826EEFE56D
+docidentifier:
+- content: GB/T 8100-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-08-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.50
+    text: Control components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 8100-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 8100

@@ -1,0 +1,70 @@
+---
+id: GBT377942019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 碳纤维 结节拉伸强度的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 碳纤维 结节拉伸强度的测定
+  type: main
+- language: en
+  script: Latn
+  content: Carbon fibre
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbon fibre
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9560E7BA2B05A2F1F901BAE3BAA887A1
+docidentifier:
+- content: GB/T 37794-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.100.20
+    text: Carbon materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37794-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q36
+    text: 玻璃纤维
+  plannumber: GB/T 37794

@@ -1,0 +1,59 @@
+---
+id: GBT171221997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 草坪和园艺乘座式拖拉机  动力输出套管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 草坪和园艺乘座式拖拉机  动力输出套管
+  type: main
+- language: en
+  script: Latn
+  content: Lawn and garden ride
+  type: title-main
+- language: en
+  script: Latn
+  content: Lawn and garden ride
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=84DE88334A12C9093BCCAB119C9E0456
+docidentifier:
+- content: GB/T 17122-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 17122-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T67
+    text: 动力输出轴、牵引装置及附件
+  plannumber: GB/T 17122

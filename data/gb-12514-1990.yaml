@@ -1,0 +1,59 @@
+---
+id: GB125141990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防接口性能要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防接口性能要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Performance requirements and test methods for fire coupling
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance requirements and test methods for fire coupling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A5448C98BF4160E91B6217FC4E12ED8
+docidentifier:
+- content: GB 12514-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-11-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12514-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 12514

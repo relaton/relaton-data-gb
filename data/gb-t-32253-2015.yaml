@@ -1,0 +1,70 @@
+---
+id: GBT322532015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 直齿锥齿轮精密热锻件  结构设计规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 直齿锥齿轮精密热锻件  结构设计规范
+  type: main
+- language: en
+  script: Latn
+  content: Precision hot forging of straight bevel gear
+  type: title-main
+- language: en
+  script: Latn
+  content: Precision hot forging of straight bevel gear
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=21C129DB35534529671A2D0471DCEC67
+docidentifier:
+- content: GB/T 32253-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.85
+    text: Iron and steel forgings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32253-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J32
+    text: 锻压
+  plannumber: GB/T 32253

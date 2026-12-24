@@ -1,0 +1,60 @@
+---
+id: GBT412712007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固结磨具  尺寸  第1部分：外圆磨砂轮（工件装夹在顶尖间）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固结磨具  尺寸  第1部分：外圆磨砂轮（工件装夹在顶尖间）
+  type: main
+- language: en
+  script: Latn
+  content: 'Bonded abrasive products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Bonded abrasive products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=960E862DE515CD5B09FE1704173C487F
+docidentifier:
+- content: GB/T 4127.1-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2007'
+      content: GB/T 4127.1-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J43
+    text: 磨料与磨具
+  plannumber: GB/T 4127

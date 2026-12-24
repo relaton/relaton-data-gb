@@ -1,0 +1,60 @@
+---
+id: GBT1798012000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药  田间药效试验准则(一)  杀虫剂防治水稻鳞翅目钻蛀性害虫
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药  田间药效试验准则(一)  杀虫剂防治水稻鳞翅目钻蛀性害虫
+  type: main
+- language: en
+  script: Latn
+  content: Pesticide
+  type: title-main
+- language: en
+  script: Latn
+  content: Pesticide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D1A0FC0C2AB75E38E1B756473D035392
+docidentifier:
+- content: GB/T 17980.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-02-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 17980.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B17
+    text: 农药管理与使用方法
+  plannumber: GB/T 17980

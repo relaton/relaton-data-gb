@@ -1,0 +1,59 @@
+---
+id: GBT70241997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电梯、自动扶梯、自动人行道术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电梯、自动扶梯、自动人行道术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of lifts
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of lifts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BDE9E2D09EC25DB2BA33D7FFCE6EBA4D
+docidentifier:
+- content: GB/T 7024-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-10-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 7024-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB/T 7024

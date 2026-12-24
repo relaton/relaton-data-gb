@@ -1,0 +1,70 @@
+---
+id: GBT446222024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 商用车辆变速器法兰 A型、S型和T型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 商用车辆变速器法兰 A型、S型和T型
+  type: main
+- language: en
+  script: Latn
+  content: Transmission flanges for commercial vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Transmission flanges for commercial vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=029B42293B5DE013C48E8BEC6FA63A22
+docidentifier:
+- content: GB/T 44622-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44622-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T21
+    text: 传动系统
+  plannumber: GB/T 44622

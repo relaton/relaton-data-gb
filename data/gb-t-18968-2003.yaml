@@ -1,0 +1,59 @@
+---
+id: GBT189682003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 墙体材料术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 墙体材料术语
+  type: main
+- language: en
+  script: Latn
+  content: Terms of wall materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms of wall materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A874604F3E326738CC345832021B1EE
+docidentifier:
+- content: GB/T 18968-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-02-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.15
+    text: Mineral materials and products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 18968-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q15
+    text: 墙体材料
+  plannumber: GB/T 18968

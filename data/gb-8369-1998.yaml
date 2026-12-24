@@ -1,0 +1,59 @@
+---
+id: GB83691998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 一次性使用输血器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 一次性使用输血器
+  type: main
+- language: en
+  script: Latn
+  content: Transfusion sets for single use
+  type: title-main
+- language: en
+  script: Latn
+  content: Transfusion sets for single use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A0F3F353FFE20DA5BF4D1FD5B68271B8
+docidentifier:
+- content: GB 8369-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 8369-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C31
+    text: 一般与显微外科器械
+  plannumber: GB 8369

@@ -1,0 +1,60 @@
+---
+id: GBT1958232008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基于Modbus协议的工业自动化网络规范 第3部分：Modbus协议在TCP/IP上的实现指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基于Modbus协议的工业自动化网络规范 第3部分：Modbus协议在TCP/IP上的实现指南
+  type: main
+- language: en
+  script: Latn
+  content: 'Modbus industrial automation network specification '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Modbus industrial automation network specification '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=454DCBF46281F476834BB1EE0F88ED1F
+docidentifier:
+- content: GB/T 19582.3-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-02-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2008'
+      content: GB/T 19582.3-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 19582

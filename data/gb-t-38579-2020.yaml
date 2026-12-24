@@ -1,0 +1,70 @@
+---
+id: GBT385792020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 生物产品中光合细菌测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 生物产品中光合细菌测定
+  type: main
+- language: en
+  script: Latn
+  content: Determination of photosynthetic bacteria in biologic products
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of photosynthetic bacteria in biologic products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E85D915E32F4C5707B0EA9F00DAD947
+docidentifier:
+- content: GB/T 38579-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.080'
+    text: Biology. Botany. Zoology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38579-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A21
+    text: 环境条件与通用试验方法
+  plannumber: GB/T 38579

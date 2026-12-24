@@ -1,0 +1,59 @@
+---
+id: GB123371998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢制球形储罐
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢制球形储罐
+  type: main
+- language: en
+  script: Latn
+  content: Steel spherical tanks
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel spherical tanks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FA6C5FFAEC4121401BD75C4395C81FE3
+docidentifier:
+- content: GB 12337-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.10
+    text: Stationary containers and tanks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 12337-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB 12337

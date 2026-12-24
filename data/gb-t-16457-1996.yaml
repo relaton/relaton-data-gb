@@ -1,0 +1,59 @@
+---
+id: GBT164571996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 超硬磨料制品  切割石材和建筑物用锯片  钢基体尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 超硬磨料制品  切割石材和建筑物用锯片  钢基体尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Abrasive products
+  type: title-main
+- language: en
+  script: Latn
+  content: Abrasive products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3CCC94096B5EC18BAC3F50FD4AC5B26F
+docidentifier:
+- content: GB/T 16457-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-07-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.40
+    text: Saws
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16457-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J43
+    text: 磨料与磨具
+  plannumber: GB/T 16457

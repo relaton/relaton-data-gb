@@ -1,0 +1,70 @@
+---
+id: GBT427902023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 丙烯酸共聚聚氯乙烯树脂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 丙烯酸共聚聚氯乙烯树脂
+  type: main
+- language: en
+  script: Latn
+  content: 'Acrylic ester '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Acrylic ester '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=387ED1A5FFDDD11E8EE0F1870D357790
+docidentifier:
+- content: GB/T 42790-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 42790-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G32
+    text: 合成树脂、塑料
+  plannumber: GB/T 42790

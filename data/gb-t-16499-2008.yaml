@@ -1,0 +1,72 @@
+---
+id: GBT164992008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 安全出版物的编写及基础安全出版物和多专业共用安全出版物的应用导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 安全出版物的编写及基础安全出版物和多专业共用安全出版物的应用导则
+  type: main
+- language: en
+  script: Latn
+  content: The Preparation of safety publication and the use of basic safety publications
+    and group safety publications
+  type: title-main
+- language: en
+  script: Latn
+  content: The Preparation of safety publication and the use of basic safety publications
+    and group safety publications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7FA92CA1B018566FF49979DD82F86E28
+docidentifier:
+- content: GB/T 16499-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 16499-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K00
+    text: 标准化、质量管理
+  plannumber: GB/T 16499

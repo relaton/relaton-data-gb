@@ -1,0 +1,60 @@
+---
+id: GB1039512001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械  安全技术要求  第1部分:总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农林拖拉机和机械  安全技术要求  第1部分:总则
+  type: main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: title-main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=75CFAFA75B25AFE78A8E94D8A5D091A8
+docidentifier:
+- content: GB 10395.1-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2001'
+      content: GB 10395.1-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB 10395

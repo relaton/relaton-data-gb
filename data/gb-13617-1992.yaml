@@ -1,0 +1,61 @@
+---
+id: GB136171992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 短波无线电收信台(站)电磁环境要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 短波无线电收信台(站)电磁环境要求
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic environment requirements for shortwave radio receiving
+    stations
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic environment requirements for shortwave radio receiving
+    stations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0E3F2A6A94A0D71DA04D11737A8EE697
+docidentifier:
+- content: GB 13617-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13617-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M04
+    text: 基础标准和通用方法
+  plannumber: GB 13617

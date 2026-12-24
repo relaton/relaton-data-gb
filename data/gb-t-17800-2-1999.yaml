@@ -1,0 +1,60 @@
+---
+id: GBT1780021999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 8 mm磁带螺旋扫描盒式录像系统(8 mm录像)  第2部分:PCM多迹音频系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 8 mm磁带螺旋扫描盒式录像系统(8 mm录像)  第2部分:PCM多迹音频系统
+  type: main
+- language: en
+  script: Latn
+  content: Helical
+  type: title-main
+- language: en
+  script: Latn
+  content: Helical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=98A8FD9923938624B4DD1A659C901BF3
+docidentifier:
+- content: GB/T 17800.2-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1999'
+      content: GB/T 17800.2-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M71
+    text: 录制设备
+  plannumber: GB/T 17800

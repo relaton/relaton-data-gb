@@ -1,0 +1,59 @@
+---
+id: GB162971996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大气污染物综合排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大气污染物综合排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Integrated emission standard of air pollutants
+  type: title-main
+- language: en
+  script: Latn
+  content: Integrated emission standard of air pollutants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72B7BB9338A1B19773000E6E318AEB44
+docidentifier:
+- content: GB 16297-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-04-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16297-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 16297

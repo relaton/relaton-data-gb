@@ -1,0 +1,59 @@
+---
+id: GBT147451993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装  缓冲材料  蠕变特性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装  缓冲材料  蠕变特性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2228310D9F6C053825307B922D22E7EE
+docidentifier:
+- content: GB/T 14745-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.040'
+    text: Packaging materials and accessories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14745-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A83
+    text: 包装方法
+  plannumber: GB/T 14745

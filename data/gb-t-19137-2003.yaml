@@ -1,0 +1,59 @@
+---
+id: GBT191372003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药低温稳定性测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药低温稳定性测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Testing method for the storage stability at lowtemperature of pesticides
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing method for the storage stability at lowtemperature of pesticides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C24CF149006EE9AFFFD4857170143B4
+docidentifier:
+- content: GB/T 19137-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.100.01
+    text: Pesticides and other agrochemicals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19137-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G23
+    text: 农药基础标准与通用方法
+  plannumber: GB/T 19137

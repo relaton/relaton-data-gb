@@ -1,0 +1,71 @@
+---
+id: GBT3459092022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆 功能安全 第9部分：以汽车安全完整性等级为导向和以安全为导向的分析
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆 功能安全 第9部分：以汽车安全完整性等级为导向和以安全为导向的分析
+  type: main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4BF8D748CC21907628CBE077441958FE
+docidentifier:
+- content: GB/T 34590.9-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.040'
+    text: Road vehicle systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2022'
+      content: GB/T 34590.9-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T35
+    text: 车用电子、电气设备与仪表综合
+  plannumber: GB/T 34590

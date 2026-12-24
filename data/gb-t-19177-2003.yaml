@@ -1,0 +1,59 @@
+---
+id: GBT191772003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 桑树种子和苗木检验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 桑树种子和苗木检验规程
+  type: main
+- language: en
+  script: Latn
+  content: Test code for seed and sapling of mulberry
+  type: title-main
+- language: en
+  script: Latn
+  content: Test code for seed and sapling of mulberry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5A13D88AF581A42942B163EB9FDC85DB
+docidentifier:
+- content: GB/T 19177-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19177-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B61
+    text: 种子、苗木、苗圃
+  plannumber: GB/T 19177

@@ -1,0 +1,58 @@
+---
+id: GBT80631994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸造有色金属及其合金牌号表示方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸造有色金属及其合金牌号表示方法
+  type: main
+- language: en
+  script: Latn
+  content: Designation of cast nonferrous metalsand their alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Designation of cast nonferrous metalsand their alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A3E9A5BCAE6F7AB1BFBED64CBB5CE569
+docidentifier:
+- content: GB/T 8063-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.90
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 8063-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 8063

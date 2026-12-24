@@ -1,0 +1,70 @@
+---
+id: GBT391122020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消费品生命周期安全风险控制通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消费品生命周期安全风险控制通则
+  type: main
+- language: en
+  script: Latn
+  content: General principles for safety risk control of consumer product life cycle
+  type: title-main
+- language: en
+  script: Latn
+  content: General principles for safety risk control of consumer product life cycle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E8C29155DD33C83A017BD5D19DA39B9C
+docidentifier:
+- content: GB/T 39112-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-10-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39112-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A20
+    text: 综合技术
+  plannumber: GB/T 39112

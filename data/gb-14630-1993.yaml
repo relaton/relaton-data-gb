@@ -1,0 +1,59 @@
+---
+id: GB146301993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 猎枪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 猎枪
+  type: main
+- language: en
+  script: Latn
+  content: Shotgun
+  type: title-main
+- language: en
+  script: Latn
+  content: Shotgun
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1169FE3976A4DA0E8079EF607915920C
+docidentifier:
+- content: GB 14630-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.220'
+    text: Sports equipment and facilities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14630-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y56
+    text: 体育用品
+  plannumber: GB 14630

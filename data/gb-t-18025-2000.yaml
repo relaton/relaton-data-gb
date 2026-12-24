@@ -1,0 +1,59 @@
+---
+id: GBT180252000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业灌溉设备  电动或电控灌溉机械的电气设备和布线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业灌溉设备  电动或电控灌溉机械的电气设备和布线
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural irrigation
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural irrigation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=23EC4B156E72DD41F029F9BFABC0E834
+docidentifier:
+- content: GB/T 18025-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.35
+    text: Irrigation and drainage equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18025-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 18025

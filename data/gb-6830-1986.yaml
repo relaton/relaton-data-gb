@@ -1,0 +1,70 @@
+---
+id: GB68301986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电信线路遭受强电线路危险影响的容许值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电信线路遭受强电线路危险影响的容许值
+  type: main
+- language: en
+  script: Latn
+  content: The tolerable limits of danger ontelecommunication lines from power lines
+  type: title-main
+- language: en
+  script: Latn
+  content: The tolerable limits of danger ontelecommunication lines from power lines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6DD9DC5862BBBF9A19A5546E6451B331
+docidentifier:
+- content: GB 6830-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 6830-1986
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M04
+    text: 基础标准和通用方法
+  plannumber: GB 6830

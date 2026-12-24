@@ -1,0 +1,70 @@
+---
+id: GBT243452025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 筒子染色纱线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 筒子染色纱线
+  type: main
+- language: en
+  script: Latn
+  content: Corn dyed yarns
+  type: title-main
+- language: en
+  script: Latn
+  content: Corn dyed yarns
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7315A9BC8FDABC8F1528F0BD2B5EAD9D
+docidentifier:
+- content: GB/T 24345-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.20
+    text: Yarns
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 24345-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W12
+    text: 棉纱、线
+  plannumber: GB/T 24345

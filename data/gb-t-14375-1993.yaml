@@ -1,0 +1,56 @@
+---
+id: GBT143751993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  一甲基肼的测定  对二甲氨基苯甲醛分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  一甲基肼的测定  对二甲氨基苯甲醛分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=899EFDB2FEB9040AC578278F42ABC7BA
+docidentifier:
+- content: GB/T 14375-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14375-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z23
+    text: 工业废水、污染物分析方法
+  plannumber: GB/T 14375

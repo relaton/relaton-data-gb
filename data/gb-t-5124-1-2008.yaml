@@ -1,0 +1,71 @@
+---
+id: GBT512412008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金化学分析方法  总碳量的测定  重量法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金化学分析方法  总碳量的测定  重量法
+  type: main
+- language: en
+  script: Latn
+  content: 'Methods for chemical analysis of hardmetals '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Methods for chemical analysis of hardmetals '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=274D0498694012D4D715C854C52147AC
+docidentifier:
+- content: GB/T 5124.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.99
+    text: Other non-ferrous metals and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 5124.1-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H71
+    text: 金属与合金粉末
+  plannumber: GB/T 5124

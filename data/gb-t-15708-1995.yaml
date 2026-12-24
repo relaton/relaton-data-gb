@@ -1,0 +1,61 @@
+---
+id: GBT157081995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流电气化铁道电力机车运行产生的无线电辐射干扰的测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流电气化铁道电力机车运行产生的无线电辐射干扰的测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement method of radiated radio interference caused by moving electric
+    locomotive on AC electrified railways
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement method of radiated radio interference caused by moving electric
+    locomotive on AC electrified railways
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F276CB7D08CD16867BFABC068F309C02
+docidentifier:
+- content: GB/T 15708-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-09-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15708-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S80
+    text: 牵引供电综合
+  plannumber: GB/T 15708

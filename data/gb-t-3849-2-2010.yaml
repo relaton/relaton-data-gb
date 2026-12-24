@@ -1,0 +1,71 @@
+---
+id: GBT384922010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金   洛氏硬度试验（A标尺） 第2部分：标准试块的制备和校准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金   洛氏硬度试验（A标尺） 第2部分：标准试块的制备和校准
+  type: main
+- language: en
+  script: Latn
+  content: 'Hardmetals '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Hardmetals '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4405A381122E0CA4B8F4009EAECBDB09
+docidentifier:
+- content: GB/T 3849.2-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2010'
+      content: GB/T 3849.2-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H16
+    text: 粉末冶金分析方法
+  plannumber: GB/T 3849

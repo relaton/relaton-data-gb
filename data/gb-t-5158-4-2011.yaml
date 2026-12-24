@@ -1,0 +1,71 @@
+---
+id: GBT515842011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属粉末  还原法测定氧含量  第4部分：还原-提取法测定总氧量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属粉末  还原法测定氧含量  第4部分：还原-提取法测定总氧量
+  type: main
+- language: en
+  script: Latn
+  content: 'Metallic powders '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Metallic powders '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B6C1544F3A748A6941F4474964FE19D0
+docidentifier:
+- content: GB/T 5158.4-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2011'
+      content: GB/T 5158.4-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H16
+    text: 粉末冶金分析方法
+  plannumber: GB/T 5158

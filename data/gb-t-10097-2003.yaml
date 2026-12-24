@@ -1,0 +1,59 @@
+---
+id: GBT100972003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  精纺、粗纺梳毛机  锡林宽度和针布宽度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  精纺、粗纺梳毛机  锡林宽度和针布宽度
+  type: main
+- language: en
+  script: Latn
+  content: Textile machineryand accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machineryand accessories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDE859D54F8400CB0D707DB8902DCC66
+docidentifier:
+- content: GB/T 10097-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.10
+    text: Spinning, twisting and texturing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 10097-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W93
+    text: 纺部机械与器具
+  plannumber: GB/T 10097

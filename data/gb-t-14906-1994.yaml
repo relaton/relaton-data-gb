@@ -1,0 +1,59 @@
+---
+id: GBT149061994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内燃机油粘度分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内燃机油粘度分类
+  type: main
+- language: en
+  script: Latn
+  content: Viscosity classification of internal combustion engine oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Viscosity classification of internal combustion engine oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=53B0E528D569B339E6FAC99CD1534ED3
+docidentifier:
+- content: GB/T 14906-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 14906-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 14906

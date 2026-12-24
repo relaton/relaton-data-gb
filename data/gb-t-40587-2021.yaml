@@ -1,0 +1,72 @@
+---
+id: GBT405872021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力系统安全稳定控制系统技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力系统安全稳定控制系统技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for power system security and stability control
+    system
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for power system security and stability control
+    system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A92FE746A9A14D2B7A87069822443CAE
+docidentifier:
+- content: GB/T 40587-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40587-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 40587

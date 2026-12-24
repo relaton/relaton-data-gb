@@ -1,0 +1,60 @@
+---
+id: GBT1548931995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滤光玻璃测试方法  截止波长温度系数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滤光玻璃测试方法  截止波长温度系数
+  type: main
+- language: en
+  script: Latn
+  content: Colour filter glass test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Colour filter glass test methods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=437CC53B48086AFC615E366CDA04D22B
+docidentifier:
+- content: GB/T 15489.3-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1995'
+      content: GB/T 15489.3-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N05
+    text: 仪器、仪表用材料和元件
+  plannumber: GB/T 15489

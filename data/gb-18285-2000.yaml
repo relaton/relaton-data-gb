@@ -1,0 +1,59 @@
+---
+id: GB182852000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 在用汽车排气污染物限值及测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 在用汽车排气污染物限值及测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for exhausts of pollutants from in
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for exhausts of pollutants from in
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=22FC5711824C755F841575845FC25C69
+docidentifier:
+- content: GB 18285-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18285-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z64
+    text: 流动污染源排放标准
+  plannumber: GB 18285

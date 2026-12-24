@@ -1,0 +1,59 @@
+---
+id: GBT102491988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电焊机型号编制方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电焊机型号编制方法
+  type: main
+- language: en
+  script: Latn
+  content: The organization of model for electric welding machines
+  type: title-main
+- language: en
+  script: Latn
+  content: The organization of model for electric welding machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8560078682B181A1C9389EA60379A4EA
+docidentifier:
+- content: GB/T 10249-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10249-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J64
+    text: 焊接与切割设备
+  plannumber: GB/T 10249

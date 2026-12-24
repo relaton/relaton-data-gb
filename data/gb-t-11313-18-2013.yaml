@@ -1,0 +1,60 @@
+---
+id: GBT11313182013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 射频连接器  第18部分：SSMA系列射频同轴连接器分规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 射频连接器  第18部分：SSMA系列射频同轴连接器分规范
+  type: main
+- language: en
+  script: Latn
+  content: Radio
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=484788B58A52FDB5053C49B07F68E5A9
+docidentifier:
+- content: GB/T 11313.18-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 18
+      origyr: '2013'
+      content: GB/T 11313.18-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 11313

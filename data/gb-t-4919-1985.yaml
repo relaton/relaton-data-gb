@@ -1,0 +1,59 @@
+---
+id: GBT49191985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业废水  总硝基化合物的测定  气相色谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业废水  总硝基化合物的测定  气相色谱法
+  type: main
+- language: en
+  script: Latn
+  content: Waste water from manufacturing process
+  type: title-main
+- language: en
+  script: Latn
+  content: Waste water from manufacturing process
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D6C908C1617B11B75FF9D4FB33873ADD
+docidentifier:
+- content: GB/T 4919-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-01-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 4919-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z23
+    text: 工业废水、污染物分析方法
+  plannumber: GB/T 4919

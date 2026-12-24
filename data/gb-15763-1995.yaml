@@ -1,0 +1,59 @@
+---
+id: GB157631995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 防火玻璃
+  type: title-main
+- language: zh
+  script: Hans
+  content: 防火玻璃
+  type: main
+- language: en
+  script: Latn
+  content: Fire
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8B370A8EA907D8EF5C6AF5A1F098E8E0
+docidentifier:
+- content: GB 15763-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-11-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.040'
+    text: Glass
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 15763-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q33
+    text: 建筑玻璃
+  plannumber: GB 15763

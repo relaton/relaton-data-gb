@@ -1,0 +1,56 @@
+---
+id: GB136901992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 常用危险化学品的分类及标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 常用危险化学品的分类及标志
+  type: main
+- language: en
+  script: Latn
+  content: Classification and labels of dangerous chemical substances commonly used
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification and labels of dangerous chemical substances commonly used
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82006B4AA847EC760601BF7233F35916
+docidentifier:
+- content: GB 13690-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-09-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13690-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C65
+    text: 劳动安全技术综合
+  plannumber: GB 13690

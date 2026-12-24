@@ -1,0 +1,59 @@
+---
+id: GB129812003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机动车辆制动液
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机动车辆制动液
+  type: main
+- language: en
+  script: Latn
+  content: Motor vehicle brake fluids
+  type: title-main
+- language: en
+  script: Latn
+  content: Motor vehicle brake fluids
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=599D43937C6D8E87EEFA6D5395610768
+docidentifier:
+- content: GB 12981-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.120'
+    text: Hydraulic fluids
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 12981-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E39
+    text: 液压油液
+  plannumber: GB 12981

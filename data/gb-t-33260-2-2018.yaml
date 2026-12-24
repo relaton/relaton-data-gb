@@ -1,0 +1,71 @@
+---
+id: GBT3326022018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 检出能力 第2部分：线性校准情形检出限的确定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 检出能力 第2部分：线性校准情形检出限的确定方法
+  type: main
+- language: en
+  script: Latn
+  content: Capability of detection
+  type: title-main
+- language: en
+  script: Latn
+  content: Capability of detection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C77D4C4664B5B2C3B08B9B2FB1C4FA16
+docidentifier:
+- content: GB/T 33260.2-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2018'
+      content: GB/T 33260.2-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 33260

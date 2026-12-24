@@ -1,0 +1,70 @@
+---
+id: GBT202962012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集成电路记忆法与符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集成电路记忆法与符号
+  type: main
+- language: en
+  script: Latn
+  content: Mnemonics and symbols for integrated ciruuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Mnemonics and symbols for integrated ciruuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9BF5CFBEAEE4AF3BA67E997AC779CA21
+docidentifier:
+- content: GB/T 20296-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 20296-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L55
+    text: 微电路综合
+  plannumber: GB/T 20296

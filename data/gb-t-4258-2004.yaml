@@ -1,0 +1,59 @@
+---
+id: GBT42582004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 60°、90°、120°直柄锥面锪钻
+  type: title-main
+- language: zh
+  script: Hans
+  content: 60°、90°、120°直柄锥面锪钻
+  type: main
+- language: en
+  script: Latn
+  content: Parallel shanks countersinks for angles60
+  type: title-main
+- language: en
+  script: Latn
+  content: Parallel shanks countersinks for angles60
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=20ECD77E1428D253C51A95F5D5E1089B
+docidentifier:
+- content: GB/T 4258-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.30
+    text: Drills, countersinks, reamers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 4258-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 4258

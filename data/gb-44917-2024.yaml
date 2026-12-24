@@ -1,0 +1,70 @@
+---
+id: GB449172024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食用植物油散装运输卫生要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食用植物油散装运输卫生要求
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic requirements for the bulk transportation of edible vegetable oils
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic requirements for the bulk transportation of edible vegetable oils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8DE7CE3271CA6188A32906726E4FE589
+docidentifier:
+- content: GB 44917-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.200.10
+    text: Animal and vegetable fats and oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB 44917-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X08
+    text: 标志、包装、运输、贮存
+  plannumber: GB 44917

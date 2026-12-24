@@ -1,0 +1,70 @@
+---
+id: GB295502013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用建筑燃气安全技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用建筑燃气安全技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General safety technique conditions for gas in civil building
+  type: title-main
+- language: en
+  script: Latn
+  content: General safety technique conditions for gas in civil building
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1E350A0E3654C3202E55AD14488EF026
+docidentifier:
+- content: GB 29550-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.140'
+    text: Installations in buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB 29550-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: P45
+    text: 供热、供气、空调及制冷工程综合
+  plannumber: GB 29550

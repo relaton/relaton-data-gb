@@ -1,0 +1,59 @@
+---
+id: GBT183132001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  信息技术设备和通信设备空气噪声的测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  信息技术设备和通信设备空气噪声的测量
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CF320F00BF02CA7EA9B2954F7F67C4C7
+docidentifier:
+- content: GB/T 18313-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-03-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18313-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB/T 18313

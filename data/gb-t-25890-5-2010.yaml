@@ -1,0 +1,60 @@
+---
+id: GBT2589052010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通  地面装置  直流开关设备  第5部分：直流避雷器和低压限制器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通  地面装置  直流开关设备  第5部分：直流避雷器和低压限制器
+  type: main
+- language: en
+  script: Latn
+  content: 'Railway applications '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Railway applications '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43A24607679FF90620EC1979BC86F09A
+docidentifier:
+- content: GB/T 25890.5-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2010'
+      content: GB/T 25890.5-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S35
+    text: 牵引电气设备
+  plannumber: GB/T 25890

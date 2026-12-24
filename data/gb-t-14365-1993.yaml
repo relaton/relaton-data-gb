@@ -1,0 +1,59 @@
+---
+id: GBT143651993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  机动车辆定置噪声测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  机动车辆定置噪声测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=000FB80AC5666F56F277F940C9784153
+docidentifier:
+- content: GB/T 14365-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14365-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/T 14365

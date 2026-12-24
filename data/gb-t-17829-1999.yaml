@@ -1,0 +1,59 @@
+---
+id: GBT178291999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 聚乙氧基化脂肪醇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 聚乙氧基化脂肪醇
+  type: main
+- language: en
+  script: Latn
+  content: Polyethoxylated fatty alcohols
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyethoxylated fatty alcohols
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C7667E89B8915E9B54B3986035A451C3
+docidentifier:
+- content: GB/T 17829-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.40
+    text: Surface active agents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17829-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB/T 17829

@@ -1,0 +1,62 @@
+---
+id: GBT1989712005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动抄表系统低层通信协议  第1部分：直接本地数据交换
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动抄表系统低层通信协议  第1部分：直接本地数据交换
+  type: main
+- language: en
+  script: Latn
+  content: Automatic Meter Reading System Lower Layer Communication Protocol Part
+    1
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic Meter Reading System Lower Layer Communication Protocol Part
+    1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1AA22DA0390B5468473E4FA62485BA80
+docidentifier:
+- content: GB/T 19897.1-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2005'
+      content: GB/T 19897.1-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 19897

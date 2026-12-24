@@ -1,0 +1,70 @@
+---
+id: GBT28872011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 计算机场地通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 计算机场地通用规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for computer field
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for computer field
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7DC85FD143801F924ADAE3492C3FB9DC
+docidentifier:
+- content: GB/T 2887-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.040.20
+    text: Buildings for commerce and industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 2887-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P34
+    text: 工业建筑工程
+  plannumber: GB/T 2887

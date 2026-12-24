@@ -1,0 +1,69 @@
+---
+id: GBT480722026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电能存储系统用钠离子电池和电池组 安全技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电能存储系统用钠离子电池和电池组 安全技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Sodium ion cells and batteries used in electrical energy storage systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Sodium ion cells and batteries used in electrical energy storage systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FF6D1D1FC3C9941B62290BADC0B1D1C9
+docidentifier:
+- content: GB/T 48072-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.99
+    text: Other cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 48072-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K 82
+  plannumber: GB/T 48072

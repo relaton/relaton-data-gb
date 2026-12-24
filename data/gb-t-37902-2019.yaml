@@ -1,0 +1,70 @@
+---
+id: GBT379022019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数控高速压力机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数控高速压力机
+  type: main
+- language: en
+  script: Latn
+  content: NC high speed press
+  type: title-main
+- language: en
+  script: Latn
+  content: NC high speed press
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D567004E2D48FEE108DF4DAF27E5CAD
+docidentifier:
+- content: GB/T 37902-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.10
+    text: Forging equipment. Presses. Shears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37902-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J62
+    text: 锻压机械
+  plannumber: GB/T 37902

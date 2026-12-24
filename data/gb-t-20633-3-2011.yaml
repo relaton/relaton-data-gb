@@ -1,0 +1,60 @@
+---
+id: GBT2063332011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 承载印制电路板用涂料(敷形涂料)  第3部分：一般用(1级)、高可靠性用(2级)和航空航天用(3级)涂料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 承载印制电路板用涂料(敷形涂料)  第3部分：一般用(1级)、高可靠性用(2级)和航空航天用(3级)涂料
+  type: main
+- language: en
+  script: Latn
+  content: 'Coatings for loaded printed wire boards '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Coatings for loaded printed wire boards '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=872739E4369C22373984EAC835E2B0A3
+docidentifier:
+- content: GB/T 20633.3-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.035.99
+    text: Other insulating materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2011'
+      content: GB/T 20633.3-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 20633

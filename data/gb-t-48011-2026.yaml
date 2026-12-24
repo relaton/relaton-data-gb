@@ -1,0 +1,70 @@
+---
+id: GBT480112026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 具有组织密度差的可吸收生物材料 体内降解率测定 X射线显微CT法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 具有组织密度差的可吸收生物材料 体内降解率测定 X射线显微CT法
+  type: main
+- language: en
+  script: Latn
+  content: Absorbable
+  type: title-main
+- language: en
+  script: Latn
+  content: Absorbable
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=94C5C01EF5FAB5926A73C84A8DAAC123
+docidentifier:
+- content: GB/T 48011-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.100.20
+    text: Biological evaluation of medical devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 48011-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 48011

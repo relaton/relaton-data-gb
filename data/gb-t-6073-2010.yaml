@@ -1,0 +1,70 @@
+---
+id: GBT60732010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: LT 型高弹性摩擦离合器
+  type: title-main
+- language: zh
+  script: Hans
+  content: LT 型高弹性摩擦离合器
+  type: main
+- language: en
+  script: Latn
+  content: Type LT highly flexible friction clutch
+  type: title-main
+- language: en
+  script: Latn
+  content: Type LT highly flexible friction clutch
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A376C0D0FBE5FB46D0AED9012F52716C
+docidentifier:
+- content: GB/T 6073-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 6073-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U48
+    text: 轴系设备
+  plannumber: GB/T 6073

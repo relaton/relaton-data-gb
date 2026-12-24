@@ -1,0 +1,70 @@
+---
+id: GBT94502005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢件渗碳淬火硬化层深度的测定和校核
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢件渗碳淬火硬化层深度的测定和校核
+  type: main
+- language: en
+  script: Latn
+  content: Steels
+  type: title-main
+- language: en
+  script: Latn
+  content: Steels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C45566E1E52C528AD95BC9A3A4A6291B
+docidentifier:
+- content: GB/T 9450-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.200'
+    text: Heat treatment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 9450-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J36
+    text: 热处理
+  plannumber: GB/T 9450

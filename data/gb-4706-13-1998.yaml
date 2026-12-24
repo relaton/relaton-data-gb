@@ -1,0 +1,62 @@
+---
+id: GB4706131998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  电冰箱、食品冷冻箱和制冰机的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  电冰箱、食品冷冻箱和制冰机的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances particular requirements
+    for refrigerators
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances particular requirements
+    for refrigerators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A9D710EA76772B8697F9C9F48CAB56CB
+docidentifier:
+- content: GB 4706.13-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-03-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '1998'
+      content: GB 4706.13-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 4706

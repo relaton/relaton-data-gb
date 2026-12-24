@@ -1,0 +1,71 @@
+---
+id: GBT16895192017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压电气装置 第7-702部分：特殊装置或场所的要求 游泳池和喷泉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压电气装置 第7-702部分：特殊装置或场所的要求 游泳池和喷泉
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BCDB503E0B07C3330FF39E1DCEDDDC6D
+docidentifier:
+- content: GB/T 16895.19-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 19
+      origyr: '2017'
+      content: GB/T 16895.19-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q77
+    text: 建筑电器与防火器材设备
+  plannumber: GB/T 16895

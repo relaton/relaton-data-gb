@@ -1,0 +1,72 @@
+---
+id: GBT296322013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用汽车产品三包主要零件种类范围与三包凭证
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用汽车产品三包主要零件种类范围与三包凭证
+  type: main
+- language: en
+  script: Latn
+  content: The range of main parts and the guarantees certificate in repair replacement
+    and return warranty of automobile
+  type: title-main
+- language: en
+  script: Latn
+  content: The range of main parts and the guarantees certificate in repair replacement
+    and return warranty of automobile
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5304A67D4AA44517B118169D66305051
+docidentifier:
+- content: GB/T 29632-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.080.30
+    text: Services for consumers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29632-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A12
+    text: 供应与使用关系
+  plannumber: GB/T 29632

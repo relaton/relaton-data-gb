@@ -1,0 +1,60 @@
+---
+id: GBT1380711992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 腰状杆螺柱连接副  型式分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 腰状杆螺柱连接副  型式分类
+  type: main
+- language: en
+  script: Latn
+  content: Connections with waisted stud
+  type: title-main
+- language: en
+  script: Latn
+  content: Connections with waisted stud
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1E907518912A9D60AC47DDA83E7D37A9
+docidentifier:
+- content: GB/T 13807.1-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.20
+    text: Couplings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1992'
+      content: GB/T 13807.1-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 13807

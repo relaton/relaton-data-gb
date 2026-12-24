@@ -1,0 +1,70 @@
+---
+id: GBT289512021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国森林认证 森林经营
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国森林认证 森林经营
+  type: main
+- language: en
+  script: Latn
+  content: Forest certification in China
+  type: title-main
+- language: en
+  script: Latn
+  content: Forest certification in China
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=776B4069FF4A9230287D679B66EC947C
+docidentifier:
+- content: GB/T 28951-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.40
+    text: Landscaping and silviculture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 28951-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B64
+    text: 森林经营技术
+  plannumber: GB/T 28951

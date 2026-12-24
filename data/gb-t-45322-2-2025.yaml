@@ -1,0 +1,71 @@
+---
+id: GBT4532222025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 颗粒 粒度切割器切割性能测试 第2部分：分流法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 颗粒 粒度切割器切割性能测试 第2部分：分流法
+  type: main
+- language: en
+  script: Latn
+  content: Particle
+  type: title-main
+- language: en
+  script: Latn
+  content: Particle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=99735EF4B301BD17FA238218528EC52B
+docidentifier:
+- content: GB/T 45322.2-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2025'
+      content: GB/T 45322.2-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A28
+    text: 筛分、筛板与筛网
+  plannumber: GB/T 45322

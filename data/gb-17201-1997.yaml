@@ -1,0 +1,59 @@
+---
+id: GB172011997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 组合互感器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 组合互感器
+  type: main
+- language: en
+  script: Latn
+  content: Combined transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Combined transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4643AC5B07000CD50E81CB77708577DA
+docidentifier:
+- content: GB 17201-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 17201-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB 17201

@@ -1,0 +1,59 @@
+---
+id: GB96691996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图书馆、博物馆、美术馆、展览馆卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图书馆、博物馆、美术馆、展览馆卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for library
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for library
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2B610436C1A9F2697400BE95CEDD19D1
+docidentifier:
+- content: GB 9669-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-01-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.020'
+    text: Environmental protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 9669-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C60
+    text: 职业病诊断标准
+  plannumber: GB 9669

@@ -1,0 +1,59 @@
+---
+id: GBT178551999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 花键承载能力计算方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 花键承载能力计算方法
+  type: main
+- language: en
+  script: Latn
+  content: Calculation of load capacity of spline
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation of load capacity of spline
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=808F19BD1ACE69F4E2D855046EC6850E
+docidentifier:
+- content: GB/T 17855-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.30
+    text: Keys and keyways, splines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17855-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 17855

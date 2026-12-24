@@ -1,0 +1,59 @@
+---
+id: GBT140261992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体集成电路微型计算机电路系列和品种  80C86系列的品种
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体集成电路微型计算机电路系列和品种  80C86系列的品种
+  type: main
+- language: en
+  script: Latn
+  content: Series and products of microcomputers for semiconductor integrated circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Series and products of microcomputers for semiconductor integrated circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE8DC4FD090B6F370CB2FF581391DE3B
+docidentifier:
+- content: GB/T 14026-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 14026-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 14026

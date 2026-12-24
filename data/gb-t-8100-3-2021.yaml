@@ -1,0 +1,71 @@
+---
+id: GBT810032021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压阀安装面  第3部分：减压阀、顺序阀、卸荷阀、节流阀和单向阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压阀安装面  第3部分：减压阀、顺序阀、卸荷阀、节流阀和单向阀
+  type: main
+- language: en
+  script: Latn
+  content: Mounting surfaces of hydraulic valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Mounting surfaces of hydraulic valves
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=98B42A061869AAC9767031ECE805FCC6
+docidentifier:
+- content: GB/T 8100.3-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.50
+    text: Control components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2021'
+      content: GB/T 8100.3-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 8100

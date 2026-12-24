@@ -1,0 +1,59 @@
+---
+id: GBT179961999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 生猪屠宰产品品质检验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 生猪屠宰产品品质检验规程
+  type: main
+- language: en
+  script: Latn
+  content: Code for product quality inspection for pig in slaughtering
+  type: title-main
+- language: en
+  script: Latn
+  content: Code for product quality inspection for pig in slaughtering
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7406803C1FBA076029B737C19AA696E0
+docidentifier:
+- content: GB/T 17996-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.10
+    text: Meat and meat products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17996-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X22
+    text: 肉类加工制品
+  plannumber: GB/T 17996

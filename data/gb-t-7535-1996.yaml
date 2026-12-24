@@ -1,0 +1,59 @@
+---
+id: GBT75351996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硫化橡胶分类  分类系统说明
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硫化橡胶分类  分类系统说明
+  type: main
+- language: en
+  script: Latn
+  content: Rubber
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=53C3CCF9359FA16BEE3835815683B385
+docidentifier:
+- content: GB/T 7535-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-10-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.040'
+    text: Raw materials for rubber and plastics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 7535-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G40
+    text: 橡胶制品综合
+  plannumber: GB/T 7535

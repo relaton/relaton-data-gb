@@ -1,0 +1,59 @@
+---
+id: GB190412003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光气及光气化产品生产安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光气及光气化产品生产安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety regulations for the production of phosgene and phosgenation products
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety regulations for the production of phosgene and phosgenation products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9FD15B807C273FE56A9E8913655BC68D
+docidentifier:
+- content: GB 19041-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.020'
+    text: Production in the chemical industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19041-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 19041

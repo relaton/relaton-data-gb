@@ -1,0 +1,70 @@
+---
+id: GBT211812007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 再生铅及铅合金锭
+  type: title-main
+- language: zh
+  script: Hans
+  content: 再生铅及铅合金锭
+  type: main
+- language: en
+  script: Latn
+  content: Secondarily lead and lead alloy ingots
+  type: title-main
+- language: en
+  script: Latn
+  content: Secondarily lead and lead alloy ingots
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8D31407A51F516189E77CE00EF36C5DC
+docidentifier:
+- content: GB/T 21181-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.60
+    text: Lead, zinc and tin products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21181-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H69
+    text: 再生有色金属及其合金
+  plannumber: GB/T 21181

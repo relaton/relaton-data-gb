@@ -1,0 +1,72 @@
+---
+id: GBT399412021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木家具生产过程质量安全状态监测与评价方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木家具生产过程质量安全状态监测与评价方法
+  type: main
+- language: en
+  script: Latn
+  content: Monitor and evaluation methods for quality safety in wooden furniture production
+    process
+  type: title-main
+- language: en
+  script: Latn
+  content: Monitor and evaluation methods for quality safety in wooden furniture production
+    process
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1CC2D25E4D011452666D288C0EA979B6
+docidentifier:
+- content: GB/T 39941-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 39941-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y80
+    text: 家具综合
+  plannumber: GB/T 39941

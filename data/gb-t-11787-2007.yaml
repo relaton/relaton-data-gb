@@ -1,0 +1,59 @@
+---
+id: GBT117872007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 聚酯复丝绳索
+  type: title-main
+- language: zh
+  script: Hans
+  content: 聚酯复丝绳索
+  type: main
+- language: en
+  script: Latn
+  content: Polyester multiflament ropes
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyester multiflament ropes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BEAABE2174C92DD7F46412E181C8A81C
+docidentifier:
+- content: GB/T 11787-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-09-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.50
+    text: Ropes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 11787-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W58
+    text: 线 、带、绳
+  plannumber: GB/T 11787

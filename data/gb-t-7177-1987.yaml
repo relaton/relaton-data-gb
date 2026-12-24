@@ -1,0 +1,59 @@
+---
+id: GBT71771987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 双端面磨床参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 双端面磨床参数
+  type: main
+- language: en
+  script: Latn
+  content: Double disc surface grinding machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Double disc surface grinding machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=70FF8CD28C8F14BCB959AF4606418563
+docidentifier:
+- content: GB/T 7177-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.50
+    text: Grinding and polishing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7177-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J55
+    text: 磨床
+  plannumber: GB/T 7177

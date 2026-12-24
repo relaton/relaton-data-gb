@@ -1,0 +1,59 @@
+---
+id: GBT223602008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 真空泵 安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 真空泵 安全要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Vacuum pumps '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Vacuum pumps '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C31978E9AF42B1CF5ECEA21C678EF05
+docidentifier:
+- content: GB/T 22360-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.160'
+    text: Vacuum technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22360-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J78
+    text: 真空技术与设备
+  plannumber: GB/T 22360

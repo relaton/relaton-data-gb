@@ -1,0 +1,70 @@
+---
+id: GBT201362006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内燃机电站通用试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内燃机电站通用试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Electric power plant with inernal combustion engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric power plant with inernal combustion engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9FC6CC6E1A1E0C16E2E43E9CFB211AA6
+docidentifier:
+- content: GB/T 20136-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-03-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.01
+    text: Galvanic cells and batteries in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20136-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K80
+    text: 电源综合
+  plannumber: GB/T 20136

@@ -1,0 +1,70 @@
+---
+id: GBT289952012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人造板饰面专用纸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人造板饰面专用纸
+  type: main
+- language: en
+  script: Latn
+  content: Special paper for wood
+  type: title-main
+- language: en
+  script: Latn
+  content: Special paper for wood
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=514FFEDCC89DA0CB154D3876938CA5EC
+docidentifier:
+- content: GB/T 28995-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.080'
+    text: Semi-manufactures of timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28995-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B70
+    text: 人造板
+  plannumber: GB/T 28995

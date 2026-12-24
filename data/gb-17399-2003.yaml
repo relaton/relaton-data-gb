@@ -1,0 +1,70 @@
+---
+id: GB173992003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 胶基糖果卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 胶基糖果卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for chewing gum
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for chewing gum
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27FF6D997650E5167301143B71056A94
+docidentifier:
+- content: GB 17399-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.180'
+    text: Sugar. Sugar products. Starch
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 17399-2003
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 17399

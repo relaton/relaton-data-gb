@@ -1,0 +1,60 @@
+---
+id: GB310731991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用红星火箭信号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用红星火箭信号
+  type: main
+- language: en
+  script: Latn
+  content: Red star rocket signal for ships
+  type: title-main
+- language: en
+  script: Latn
+  content: Red star rocket signal for ships
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8D6FF2D8CF69F93B8D2BC19DCFFD4EE4
+docidentifier:
+- content: GB 3107.3-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1991'
+      content: GB 3107.3-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U27
+    text: 救生设备
+  plannumber: GB 3107

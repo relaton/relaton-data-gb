@@ -1,0 +1,56 @@
+---
+id: GBT117911989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 正态分布变差系数置信上限
+  type: title-main
+- language: zh
+  script: Hans
+  content: 正态分布变差系数置信上限
+  type: main
+- language: en
+  script: Latn
+  content: Upper confidence limits of coefficient of variation for normal distribution
+  type: title-main
+- language: en
+  script: Latn
+  content: Upper confidence limits of coefficient of variation for normal distribution
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=722D2A4120C71600802DF1B6E63AB386
+docidentifier:
+- content: GB/T 11791-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-11-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11791-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 11791

@@ -1,0 +1,59 @@
+---
+id: GBT132671991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  物质对淡水鱼(斑马鱼)急性毒性测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  物质对淡水鱼(斑马鱼)急性毒性测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=91239BB9E5B03A19E09DA0E4D1E24C25
+docidentifier:
+- content: GB/T 13267-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13267-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z19
+    text: 动、植物体内有毒害物质分析方法
+  plannumber: GB/T 13267

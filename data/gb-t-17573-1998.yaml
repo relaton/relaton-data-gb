@@ -1,0 +1,59 @@
+---
+id: GBT175731998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件和集成电路  第1部分:总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件和集成电路  第1部分:总则
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=69CADDD9304A803D61E4FE7200054C05
+docidentifier:
+- content: GB/T 17573-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17573-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L40
+    text: 半导体分立器件综合
+  plannumber: GB/T 17573

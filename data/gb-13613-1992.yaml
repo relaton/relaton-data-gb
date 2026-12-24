@@ -1,0 +1,61 @@
+---
+id: GB136131992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 对海中远程无线电导航台站电磁环境要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 对海中远程无线电导航台站电磁环境要求
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic environment requirements for sea long and middle range
+    radionavigation stations and monitors
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic environment requirements for sea long and middle range
+    radionavigation stations and monitors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=34284B92C8DF9C1D43A087293B61B0D9
+docidentifier:
+- content: GB 13613-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13613-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M50
+    text: 雷达、导航、遥控、遥测、天线综合
+  plannumber: GB 13613

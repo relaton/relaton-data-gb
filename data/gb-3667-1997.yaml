@@ -1,0 +1,58 @@
+---
+id: GB36671997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流电动机电容器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流电动机电容器
+  type: main
+- language: en
+  script: Latn
+  content: A
+  type: title-main
+- language: en
+  script: Latn
+  content: A
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B5BD1F9562A9AA389341B9FACF6075EB
+docidentifier:
+- content: GB 3667-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 3667-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB 3667

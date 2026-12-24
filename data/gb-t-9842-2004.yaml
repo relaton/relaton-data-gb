@@ -1,0 +1,59 @@
+---
+id: GBT98422004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 尿素合成塔技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 尿素合成塔技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specification for urea reactor
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for urea reactor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0575A6B8E05C1607DC866860A98930FE
+docidentifier:
+- content: GB/T 9842-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.120.30
+    text: Heat exchangers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 9842-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G93
+    text: 化工设备
+  plannumber: GB/T 9842

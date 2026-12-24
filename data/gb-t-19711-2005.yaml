@@ -1,0 +1,59 @@
+---
+id: GBT197112005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 导航地理数据模型与交换格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 导航地理数据模型与交换格式
+  type: main
+- language: en
+  script: Latn
+  content: Data model and data exchange format for navigable spatial database
+  type: title-main
+- language: en
+  script: Latn
+  content: Data model and data exchange format for navigable spatial database
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E9745114C5956EA1AAAA8CD8E4B97B94
+docidentifier:
+- content: GB/T 19711-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19711-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A76
+    text: 大地、海洋测绘
+  plannumber: GB/T 19711

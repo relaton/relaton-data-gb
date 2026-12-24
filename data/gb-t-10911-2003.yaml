@@ -1,0 +1,59 @@
+---
+id: GBT109112003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业轮式拖拉机和后悬挂农具的匹配
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业轮式拖拉机和后悬挂农具的匹配
+  type: main
+- language: en
+  script: Latn
+  content: Matching of agricultural wheeled tractors and rear mounted implements
+  type: title-main
+- language: en
+  script: Latn
+  content: Matching of agricultural wheeled tractors and rear mounted implements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59EB7C70C55EDAF500621312341E7856
+docidentifier:
+- content: GB/T 10911-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 10911-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T62
+    text: 液压悬挂系统
+  plannumber: GB/T 10911

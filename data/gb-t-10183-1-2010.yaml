@@ -1,0 +1,60 @@
+---
+id: GBT1018312010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机  车轮及大车和小车轨道公差  第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机  车轮及大车和小车轨道公差  第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC7BBA8A0402DAE73731AD58D5C97661
+docidentifier:
+- content: GB/T 10183.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 10183.1-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 10183

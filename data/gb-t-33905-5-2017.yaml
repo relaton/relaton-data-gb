@@ -1,0 +1,71 @@
+---
+id: GBT3390552017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 智能传感器 第5部分：检查和例行试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 智能传感器 第5部分：检查和例行试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Intelligent sensor
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent sensor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1FA98A9FEC65C379AAC1237A3071F200
+docidentifier:
+- content: GB/T 33905.5-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2017'
+      content: GB/T 33905.5-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N05
+    text: 仪器、仪表用材料和元件
+  plannumber: GB/T 33905

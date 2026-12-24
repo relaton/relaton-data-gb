@@ -1,0 +1,59 @@
+---
+id: GBT208302015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基于PROFIBUS DP和PROFINET IO的功能安全通信行规-PROFIsafe
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基于PROFIBUS DP和PROFINET IO的功能安全通信行规-PROFIsafe
+  type: main
+- language: en
+  script: Latn
+  content: PROFIsafe
+  type: title-main
+- language: en
+  script: Latn
+  content: PROFIsafe
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DABDA33E88E05FF77F61F6A7C7EE6197
+docidentifier:
+- content: GB/T 20830-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 20830-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 20830

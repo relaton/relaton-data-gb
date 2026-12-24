@@ -1,0 +1,60 @@
+---
+id: GBT1773732001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 射频电缆  第3部分:局域网用同轴电缆分规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 射频电缆  第3部分:局域网用同轴电缆分规范
+  type: main
+- language: en
+  script: Latn
+  content: Radio frequency cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio frequency cables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC21FD74351D49C86D9F53F0D76DECCF
+docidentifier:
+- content: GB/T 17737.3-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2001'
+      content: GB/T 17737.3-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L26
+    text: 波导同轴元件及附件
+  plannumber: GB/T 17737

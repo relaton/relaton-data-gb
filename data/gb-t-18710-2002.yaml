@@ -1,0 +1,59 @@
+---
+id: GBT187102002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 风电场风能资源评估方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 风电场风能资源评估方法
+  type: main
+- language: en
+  script: Latn
+  content: Methodology of wind energy resource assessment for wind farm
+  type: title-main
+- language: en
+  script: Latn
+  content: Methodology of wind energy resource assessment for wind farm
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=23D34D8F5FBB41F9D88B5B46F3F95E90
+docidentifier:
+- content: GB/T 18710-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-04-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18710-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F11
+    text: 风能
+  plannumber: GB/T 18710

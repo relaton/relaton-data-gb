@@ -1,0 +1,59 @@
+---
+id: GBT159011995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  二水合氯化铜(氯化铜)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  二水合氯化铜(氯化铜)
+  type: main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6D62C8AFD27DC00916610D153A59F94E
+docidentifier:
+- content: GB/T 15901-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15901-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G62
+    text: 一般无机试剂
+  plannumber: GB/T 15901

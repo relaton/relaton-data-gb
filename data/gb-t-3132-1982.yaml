@@ -1,0 +1,59 @@
+---
+id: GBT31321982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 保险铅丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 保险铅丝
+  type: main
+- language: en
+  script: Latn
+  content: Safety fuses
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety fuses
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D4A5E73AFE8E30AD9B06852CA4CD204A
+docidentifier:
+- content: GB/T 3132-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3132-1982
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 3132

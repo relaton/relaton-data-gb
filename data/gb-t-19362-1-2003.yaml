@@ -1,0 +1,60 @@
+---
+id: GBT1936212003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 龙门铣床检验条件  精度检验  第1部分:固定式龙门铣床
+  type: title-main
+- language: zh
+  script: Hans
+  content: 龙门铣床检验条件  精度检验  第1部分:固定式龙门铣床
+  type: main
+- language: en
+  script: Latn
+  content: Machine tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Machine tools
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=985CFF6EAAA59A67D977E23B5743C3D4
+docidentifier:
+- content: GB/T 19362.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.20
+    text: Boring and milling machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 19362.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J54
+    text: 钻、镗、铣床
+  plannumber: GB/T 19362

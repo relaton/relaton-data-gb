@@ -1,0 +1,59 @@
+---
+id: GBT99432008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高速工具钢
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高速工具钢
+  type: main
+- language: en
+  script: Latn
+  content: High
+  type: title-main
+- language: en
+  script: Latn
+  content: High
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33BE998B6924F339AD2023BE95A08DE4
+docidentifier:
+- content: GB/T 9943-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.35
+    text: Tool steels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 9943-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H40
+    text: 钢铁产品综合
+  plannumber: GB/T 9943

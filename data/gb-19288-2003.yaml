@@ -1,0 +1,59 @@
+---
+id: GB192882003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 打火机生产安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 打火机生产安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety regulations for lighter production
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety regulations for lighter production
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=639A8F0EEA2B27BCA7439EE4F7171325
+docidentifier:
+- content: GB 19288-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19288-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C67
+    text: 工厂防火防爆安全技术
+  plannumber: GB 19288

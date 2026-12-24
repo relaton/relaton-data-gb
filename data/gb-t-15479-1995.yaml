@@ -1,0 +1,61 @@
+---
+id: GBT154791995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化仪表绝缘电阻、绝缘强度技术要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化仪表绝缘电阻、绝缘强度技术要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements and test methods of insulation resistance and insulating
+    strength for use in industrial process measurement and control instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements and test methods of insulation resistance and insulating
+    strength for use in industrial process measurement and control instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8FF5E66F8BD151DA9E90BED506294FA8
+docidentifier:
+- content: GB/T 15479-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15479-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 15479

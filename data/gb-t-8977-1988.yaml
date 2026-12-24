@@ -1,0 +1,59 @@
+---
+id: GBT89771988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 调频、电视广播接收机用300Ω/75Ω 平衡-不平衡阻抗变换器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 调频、电视广播接收机用300Ω/75Ω 平衡-不平衡阻抗变换器
+  type: main
+- language: en
+  script: Latn
+  content: '300'
+  type: title-main
+- language: en
+  script: Latn
+  content: '300'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82E31C45095E9B8A3343DDC5C7AF4EDC
+docidentifier:
+- content: GB/T 8977-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-04-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.20
+    text: Radio receivers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 8977-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 8977

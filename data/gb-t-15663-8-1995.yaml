@@ -1,0 +1,59 @@
+---
+id: GBT1566381995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤矿科技术语  煤矿安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤矿科技术语  煤矿安全
+  type: main
+- language: en
+  script: Latn
+  content: Terms relating to coal mining
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms relating to coal mining
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EEC592F9EC0E08D331ED1BCFC2A2BA07
+docidentifier:
+- content: GB/T 15663.8-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-08-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73-010
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '1995'
+      content: GB/T 15663.8-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D04
+    text: 基础标准与通用方法
+  plannumber: GB/T 15663

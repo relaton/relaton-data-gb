@@ -1,0 +1,59 @@
+---
+id: GBT72161987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灰铸铁金相
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灰铸铁金相
+  type: main
+- language: en
+  script: Latn
+  content: Gray cast iron metallography
+  type: title-main
+- language: en
+  script: Latn
+  content: Gray cast iron metallography
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=74FEF0C6CFA7E9DC3F182F00E0D57DBD
+docidentifier:
+- content: GB/T 7216-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-01-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7216-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 7216

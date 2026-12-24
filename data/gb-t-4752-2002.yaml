@@ -1,0 +1,59 @@
+---
+id: GBT47522002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 户用沼气池施工操作规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 户用沼气池施工操作规程
+  type: main
+- language: en
+  script: Latn
+  content: Operation rules for construction of household anerobie digesters
+  type: title-main
+- language: en
+  script: Latn
+  content: Operation rules for construction of household anerobie digesters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=40AC3A66D4D87D6144BB1B365991427D
+docidentifier:
+- content: GB/T 4752-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 4752-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F19
+    text: 新能源及其他
+  plannumber: GB/T 4752

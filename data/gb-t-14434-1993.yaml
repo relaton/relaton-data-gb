@@ -1,0 +1,56 @@
+---
+id: GBT144341993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 12 GHz频段卫星广播业务(BSS)及其馈线链路的规划参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 12 GHz频段卫星广播业务(BSS)及其馈线链路的规划参数
+  type: main
+- language: en
+  script: Latn
+  content: Planning parameters for broadcasting
+  type: title-main
+- language: en
+  script: Latn
+  content: Planning parameters for broadcasting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=05B03441796E24B0041A2E5CF533A4AA
+docidentifier:
+- content: GB/T 14434-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14434-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 14434

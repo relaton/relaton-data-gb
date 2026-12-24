@@ -1,0 +1,59 @@
+---
+id: GB44521996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 室外消火栓通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 室外消火栓通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General technical specification for hydrant
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical specification for hydrant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F19B77F6BD8CD6A2DBF736E18FBDD8B1
+docidentifier:
+- content: GB 4452-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 4452-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 4452

@@ -1,0 +1,60 @@
+---
+id: GBT832132000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药合理使用准则(三)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药合理使用准则(三)
+  type: main
+- language: en
+  script: Latn
+  content: Guideline for safety application of pesticides
+  type: title-main
+- language: en
+  script: Latn
+  content: Guideline for safety application of pesticides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=757C98708EC01C22B4A38F6F300A3C3C
+docidentifier:
+- content: GB/T 8321.3-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2000'
+      content: GB/T 8321.3-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B17
+    text: 农药管理与使用方法
+  plannumber: GB/T 8321

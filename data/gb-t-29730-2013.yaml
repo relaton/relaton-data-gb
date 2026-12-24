@@ -1,0 +1,70 @@
+---
+id: GBT297302013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冷热水用分集水器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冷热水用分集水器
+  type: main
+- language: en
+  script: Latn
+  content: Distribution manifold of cold
+  type: title-main
+- language: en
+  script: Latn
+  content: Distribution manifold of cold
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EBAB21EB32489E9A00A8194F5256B94D
+docidentifier:
+- content: GB/T 29730-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.140'
+    text: Installations in buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29730-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q76
+    text: 建筑暖通、空调器材设备
+  plannumber: GB/T 29730

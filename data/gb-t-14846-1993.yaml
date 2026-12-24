@@ -1,0 +1,59 @@
+---
+id: GBT148461993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铝及铝合金挤压型材尺寸偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铝及铝合金挤压型材尺寸偏差
+  type: main
+- language: en
+  script: Latn
+  content: Wrought aluminium and aluminium alloy extruded profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Wrought aluminium and aluminium alloy extruded profiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C2B05AAAC64CE7DB5A584F98575A4032
+docidentifier:
+- content: GB/T 14846-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14846-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H61
+    text: 轻金属及其合金
+  plannumber: GB/T 14846

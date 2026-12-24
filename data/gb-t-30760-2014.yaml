@@ -1,0 +1,70 @@
+---
+id: GBT307602014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水泥窑协同处置固体废物技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水泥窑协同处置固体废物技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for coprocessing of solid waste in cement kiln
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for coprocessing of solid waste in cement kiln
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DB995A77528612BCF5FFCCD6CB4B2CD2
+docidentifier:
+- content: GB/T 30760-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30760-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q11
+    text: 水泥
+  plannumber: GB/T 30760

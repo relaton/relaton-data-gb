@@ -1,0 +1,71 @@
+---
+id: GB1040862009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微波和被动红外复合入侵探测器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微波和被动红外复合入侵探测器
+  type: main
+- language: en
+  script: Latn
+  content: Combined passive infrared and microwave detector
+  type: title-main
+- language: en
+  script: Latn
+  content: Combined passive infrared and microwave detector
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9E10B7271279CF7C1C94C8571295FA30
+docidentifier:
+- content: GB 10408.6-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2009'
+      content: GB 10408.6-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB 10408

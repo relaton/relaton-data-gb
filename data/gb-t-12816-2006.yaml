@@ -1,0 +1,61 @@
+---
+id: GBT128162006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁道客车内部噪声限值及测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁道客车内部噪声限值及测量方法
+  type: main
+- language: en
+  script: Latn
+  content: The limiting value and measurement method for the interior noise in the
+    railway passenger coach
+  type: title-main
+- language: en
+  script: Latn
+  content: The limiting value and measurement method for the interior noise in the
+    railway passenger coach
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=78FBB001B81062D0E3D43F5199ABA4A4
+docidentifier:
+- content: GB/T 12816-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 12816-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S50
+    text: 铁路车辆综合
+  plannumber: GB/T 12816

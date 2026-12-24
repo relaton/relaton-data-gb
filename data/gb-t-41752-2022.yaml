@@ -1,0 +1,70 @@
+---
+id: GBT417522022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气体分析 分析偏倚的研究与处理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气体分析 分析偏倚的研究与处理
+  type: main
+- language: en
+  script: Latn
+  content: Gas analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas analysis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=23132B6873609BADF49C9B6EBD06711E
+docidentifier:
+- content: GB/T 41752-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.20
+    text: Gases for industrial application
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41752-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G86
+    text: 工业气体与化学气体
+  plannumber: GB/T 41752

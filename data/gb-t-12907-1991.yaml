@@ -1,0 +1,59 @@
+---
+id: GBT129071991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 库德巴条码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 库德巴条码
+  type: main
+- language: en
+  script: Latn
+  content: Codabar bar code
+  type: title-main
+- language: en
+  script: Latn
+  content: Codabar bar code
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CEBFE5A30B550BE9A7AFDB950FD05208
+docidentifier:
+- content: GB/T 12907-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-05-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12907-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 12907

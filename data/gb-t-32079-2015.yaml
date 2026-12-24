@@ -1,0 +1,70 @@
+---
+id: GBT320792015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自升式海洋平台齿条式桩腿锁紧装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自升式海洋平台齿条式桩腿锁紧装置
+  type: main
+- language: en
+  script: Latn
+  content: Leg fixation system for jack
+  type: title-main
+- language: en
+  script: Latn
+  content: Leg fixation system for jack
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=160D76EF5818D067629B5D07768FBCB2
+docidentifier:
+- content: GB/T 32079-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.99
+    text: Other standards related to shipbuilding and marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32079-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U35
+    text: 海洋平台专用装备
+  plannumber: GB/T 32079

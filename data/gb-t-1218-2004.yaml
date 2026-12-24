@@ -1,0 +1,59 @@
+---
+id: GBT12182004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 深度千分尺
+  type: title-main
+- language: zh
+  script: Hans
+  content: 深度千分尺
+  type: main
+- language: en
+  script: Latn
+  content: Depth micrometer
+  type: title-main
+- language: en
+  script: Latn
+  content: Depth micrometer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1293590EBDBF8F6CCD57CF789AAA3CB3
+docidentifier:
+- content: GB/T 1218-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 1218-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J42
+    text: 量具与量仪
+  plannumber: GB/T 1218

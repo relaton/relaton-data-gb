@@ -1,0 +1,59 @@
+---
+id: GB192112003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 辐射型集装箱检查系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 辐射型集装箱检查系统
+  type: main
+- language: en
+  script: Latn
+  content: Cargo
+  type: title-main
+- language: en
+  script: Latn
+  content: Cargo
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F5D6E1345D83473C1155B8B79AB1832
+docidentifier:
+- content: GB 19211-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19211-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F86
+    text: 放射性同位素应用仪器
+  plannumber: GB 19211

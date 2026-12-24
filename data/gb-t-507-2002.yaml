@@ -1,0 +1,59 @@
+---
+id: GBT5072002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 绝缘油  击穿电压测定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 绝缘油  击穿电压测定法
+  type: main
+- language: en
+  script: Latn
+  content: Insulating liquids
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulating liquids
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27EEB6B705DCAB66C2097110C680439D
+docidentifier:
+- content: GB/T 507-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-10-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.040.10
+    text: Insulating oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 507-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E38
+    text: 绝缘油
+  plannumber: GB/T 507

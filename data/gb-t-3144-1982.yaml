@@ -1,0 +1,70 @@
+---
+id: GBT31441982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 甲苯中烃类杂质的气相色谱测定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 甲苯中烃类杂质的气相色谱测定法
+  type: main
+- language: en
+  script: Latn
+  content: Toluene
+  type: title-main
+- language: en
+  script: Latn
+  content: Toluene
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D5E329EAB270DB35CBDEBF8510827236
+docidentifier:
+- content: GB/T 3144-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.15
+    text: Aromatic hydrocarbons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3144-1982
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G16
+    text: 基本有机化工原料
+  plannumber: GB/T 3144

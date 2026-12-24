@@ -1,0 +1,70 @@
+---
+id: GBT248942025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 动植物油脂 甘三酯分子2-位脂肪酸组分的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 动植物油脂 甘三酯分子2-位脂肪酸组分的测定
+  type: main
+- language: en
+  script: Latn
+  content: Animal and vegetable fats and oils
+  type: title-main
+- language: en
+  script: Latn
+  content: Animal and vegetable fats and oils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DDC80CBA4B02E6A1F3B0951562469C54
+docidentifier:
+- content: GB/T 24894-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.200.10
+    text: Animal and vegetable fats and oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 24894-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X14
+    text: 油脂加工与制品
+  plannumber: GB/T 24894

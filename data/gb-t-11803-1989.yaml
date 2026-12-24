@@ -1,0 +1,59 @@
+---
+id: GBT118031989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用交流低压配电板  结构及基本外形尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用交流低压配电板  结构及基本外形尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Marine A
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine A
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5B4DE94B444E8C7446B55691CB55AAA5
+docidentifier:
+- content: GB/T 11803-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-11-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11803-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U61
+    text: 船用发电、变电与配电设备
+  plannumber: GB/T 11803

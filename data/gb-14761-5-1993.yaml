@@ -1,0 +1,62 @@
+---
+id: GB1476151993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽油车怠速污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽油车怠速污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard for pollutants at idle speed from vehicle with petrol
+    engine
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard for pollutants at idle speed from vehicle with petrol
+    engine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C8FD093327B53CE355FD7475CB91F5EE
+docidentifier:
+- content: GB 14761.5-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-11-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1993'
+      content: GB 14761.5-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 14761

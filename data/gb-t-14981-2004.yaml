@@ -1,0 +1,59 @@
+---
+id: GBT149812004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热轧盘条尺寸、外形、重量及允许偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热轧盘条尺寸、外形、重量及允许偏差
+  type: main
+- language: en
+  script: Latn
+  content: Dimenisions
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimenisions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6CF5E773D067CBB952146E1918EBAB57
+docidentifier:
+- content: GB/T 14981-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.65
+    text: Steel wire, wire ropes and link chains
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 14981-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 14981

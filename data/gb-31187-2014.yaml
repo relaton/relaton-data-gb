@@ -1,0 +1,70 @@
+---
+id: GB311872014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 体育用品  电气部分的通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 体育用品  电气部分的通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Sporting goods
+  type: title-main
+- language: en
+  script: Latn
+  content: Sporting goods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9856833221ED2486CDC781BB78A9B42D
+docidentifier:
+- content: GB 31187-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.220.99
+    text: Other sports equipment and facilities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB 31187-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y56
+    text: 体育用品
+  plannumber: GB 31187

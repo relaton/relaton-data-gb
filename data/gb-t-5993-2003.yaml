@@ -1,0 +1,59 @@
+---
+id: GBT59932003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用固定电容器  第4部分:分规范  固体和非固体电解质铝电容器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用固定电容器  第4部分:分规范  固体和非固体电解质铝电容器
+  type: main
+- language: en
+  script: Latn
+  content: Fixed capacitors for use in electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed capacitors for use in electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9D6BDD440999E6F26214472786965449
+docidentifier:
+- content: GB/T 5993-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.50
+    text: Aluminium electrolytic capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 5993-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L11
+    text: 电容器
+  plannumber: GB/T 5993

@@ -1,0 +1,60 @@
+---
+id: GB591412000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机车司机室瞭望条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机车司机室瞭望条件
+  type: main
+- language: en
+  script: Latn
+  content: Visibility conditions for driver
+  type: title-main
+- language: en
+  script: Latn
+  content: Visibility conditions for driver
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F05A08B05622BBF2B2357DC97CE6BF4A
+docidentifier:
+- content: GB 5914.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB 5914.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: S41
+    text: 电力机车
+  plannumber: GB 5914

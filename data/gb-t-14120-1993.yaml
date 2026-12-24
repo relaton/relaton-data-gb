@@ -1,0 +1,59 @@
+---
+id: GBT141201993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 单孔轴套安装、轴控电子元件的安装尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 单孔轴套安装、轴控电子元件的安装尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions for the mounting of single
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions for the mounting of single
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B731C52FDED3066B97A422122621749
+docidentifier:
+- content: GB/T 14120-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14120-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L22
+    text: 开关
+  plannumber: GB/T 14120

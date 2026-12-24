@@ -1,0 +1,71 @@
+---
+id: GBT1274722017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标称电压1 000 V及以下交流电力系统用自愈式并联电容器 第2部分：老化试验、自愈性试验和破坏试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标称电压1 000 V及以下交流电力系统用自愈式并联电容器 第2部分：老化试验、自愈性试验和破坏试验
+  type: main
+- language: en
+  script: Latn
+  content: Shunt power capacitors of the self
+  type: title-main
+- language: en
+  script: Latn
+  content: Shunt power capacitors of the self
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C187FB3841DF8E7442F2F6C529FE574
+docidentifier:
+- content: GB/T 12747.2-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2017'
+      content: GB/T 12747.2-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB/T 12747

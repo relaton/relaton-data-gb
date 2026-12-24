@@ -1,0 +1,71 @@
+---
+id: GBT1947122004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料管道系统  硬聚氯乙烯(PVC-U)管材弹性密封圈式承口接头  负压密封试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料管道系统  硬聚氯乙烯(PVC-U)管材弹性密封圈式承口接头  负压密封试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Plastics piping systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics piping systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8298353A43577D026F6245494D3910D0
+docidentifier:
+- content: GB/T 19471.2-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2004'
+      content: GB/T 19471.2-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 19471

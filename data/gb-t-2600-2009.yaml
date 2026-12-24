@@ -1,0 +1,59 @@
+---
+id: GBT26002009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焦化二甲酚
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焦化二甲酚
+  type: main
+- language: en
+  script: Latn
+  content: Coking xylenol
+  type: title-main
+- language: en
+  script: Latn
+  content: Coking xylenol
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19A1C27C1D9FA62B19DD2BB7CB19121D
+docidentifier:
+- content: GB/T 2600-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-07-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.15
+    text: Aromatic hydrocarbons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 2600-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G18
+    text: 煤焦油加工产品
+  plannumber: GB/T 2600

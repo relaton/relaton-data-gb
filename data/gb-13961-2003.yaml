@@ -1,0 +1,59 @@
+---
+id: GB139612003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灯具用电源导轨系统安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灯具用电源导轨系统安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for electrical supply track systems for luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for electrical supply track systems for luminaires
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B747393A044FFB12F0517D958C3C6F6B
+docidentifier:
+- content: GB 13961-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.20
+    text: Connecting devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 13961-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K72
+    text: 一般灯具
+  plannumber: GB 13961

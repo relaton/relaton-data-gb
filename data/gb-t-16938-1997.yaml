@@ -1,0 +1,59 @@
+---
+id: GBT169381997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件  螺栓、螺钉、螺柱和螺母通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件  螺栓、螺钉、螺柱和螺母通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AFF474B64891925206EFF3F5E7C8BA60
+docidentifier:
+- content: GB/T 16938-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-08-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.01
+    text: Fasteners in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16938-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 16938

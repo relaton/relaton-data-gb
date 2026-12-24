@@ -1,0 +1,70 @@
+---
+id: GBT311612014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 太阳质子事件强度分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 太阳质子事件强度分级
+  type: main
+- language: en
+  script: Latn
+  content: Classification for the solar proton event intensity
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification for the solar proton event intensity
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AC7E452493BC26E1062C592044EF3C94
+docidentifier:
+- content: GB/T 31161-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31161-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A47
+    text: 气象学
+  plannumber: GB/T 31161

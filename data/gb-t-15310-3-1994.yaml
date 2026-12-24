@@ -1,0 +1,60 @@
+---
+id: GBT1531031994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 外贸出口单证格式  装运声明
+  type: title-main
+- language: zh
+  script: Hans
+  content: 外贸出口单证格式  装运声明
+  type: main
+- language: en
+  script: Latn
+  content: Form of document for export trade
+  type: title-main
+- language: en
+  script: Latn
+  content: Form of document for export trade
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14D1F9B8564617D613DBA3CBAD1B119E
+docidentifier:
+- content: GB/T 15310.3-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1994'
+      content: GB/T 15310.3-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A13
+    text: 文件格式
+  plannumber: GB/T 15310

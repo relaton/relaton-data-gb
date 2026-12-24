@@ -1,0 +1,59 @@
+---
+id: GBT188832002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 室内空气质量标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 室内空气质量标准
+  type: main
+- language: en
+  script: Latn
+  content: Indoor air quality standard
+  type: title-main
+- language: en
+  script: Latn
+  content: Indoor air quality standard
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59392CE8FD4422912D711459014EA4A7
+docidentifier:
+- content: GB/T 18883-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-11-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.01
+    text: Air quality in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18883-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z50
+    text: 大气、水、土壤环境质量标准
+  plannumber: GB/T 18883

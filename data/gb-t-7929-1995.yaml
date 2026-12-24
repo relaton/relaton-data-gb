@@ -1,0 +1,59 @@
+---
+id: GBT79291995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 1∶500，1∶1000， 1∶2000地形图图式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 1∶500，1∶1000， 1∶2000地形图图式
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for cartographic symbols 1
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for cartographic symbols 1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=174E9D1770BA9D71664B082F6B4B1600
+docidentifier:
+- content: GB/T 7929-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 7929-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A79
+    text: 地图制印
+  plannumber: GB/T 7929

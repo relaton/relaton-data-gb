@@ -1,0 +1,59 @@
+---
+id: GBT12891994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  草酸钠
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  草酸钠
+  type: main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B46F81120A9639C1567335BB9B94C49D
+docidentifier:
+- content: GB/T 1289-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-03-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 1289-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G63
+    text: 一般有机试剂、有机溶剂
+  plannumber: GB/T 1289

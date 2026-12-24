@@ -1,0 +1,59 @@
+---
+id: GB69361986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 东北马鹿种鹿
+  type: title-main
+- language: zh
+  script: Hans
+  content: 东北马鹿种鹿
+  type: main
+- language: en
+  script: Latn
+  content: 'Breeding stock of Manchurian Wapiti '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Breeding stock of Manchurian Wapiti '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B87A61E2A73D0A5C81795923E68CBDC
+docidentifier:
+- content: GB 6936-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-10-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 6936-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B43
+    text: 家畜、家禽
+  plannumber: GB 6936

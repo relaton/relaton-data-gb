@@ -1,0 +1,70 @@
+---
+id: GBT256662010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金直柄麻花钻
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金直柄麻花钻
+  type: main
+- language: en
+  script: Latn
+  content: Parallel shank twist drills with carbide tips
+  type: title-main
+- language: en
+  script: Latn
+  content: Parallel shank twist drills with carbide tips
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8E97202B55928BD8A8102883346F5E7
+docidentifier:
+- content: GB/T 25666-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.30
+    text: Drills, countersinks, reamers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25666-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 25666

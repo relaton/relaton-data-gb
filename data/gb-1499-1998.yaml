@@ -1,0 +1,59 @@
+---
+id: GB14991998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢筋混凝土用热轧带肋钢筋
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢筋混凝土用热轧带肋钢筋
+  type: main
+- language: en
+  script: Latn
+  content: Hot rolled ribbed steel bars for the reinforcement of concrete
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot rolled ribbed steel bars for the reinforcement of concrete
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DEDA1B0DBEDAD934E42185CA4AF6A31D
+docidentifier:
+- content: GB 1499-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.70
+    text: Steel profiles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 1499-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB 1499

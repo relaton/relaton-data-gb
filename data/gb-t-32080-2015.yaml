@@ -1,0 +1,57 @@
+---
+id: GBT320802015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无损检测  有限应用无损检测的人员资格鉴定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无损检测  有限应用无损检测的人员资格鉴定
+  type: main
+- language: en
+  script: Latn
+  content: Non
+  type: title-main
+- language: en
+  script: Latn
+  content: Non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3E4C6242D5B7E39796162176EAF9485
+docidentifier:
+- content: GB/T 32080-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.100.30; 19.100
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32080-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J 04
+  plannumber: GB/T 32080

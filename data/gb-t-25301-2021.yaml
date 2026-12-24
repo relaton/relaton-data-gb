@@ -1,0 +1,70 @@
+---
+id: GBT253012021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电阻焊设备 变压器 适用于所有变压器的通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电阻焊设备 变压器 适用于所有变压器的通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Resistance welding equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Resistance welding equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6DC32F4CEC78FD5C29320C0A1AB570AE
+docidentifier:
+- content: GB/T 25301-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 25301-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J64
+    text: 焊接与切割设备
+  plannumber: GB/T 25301

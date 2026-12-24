@@ -1,0 +1,59 @@
+---
+id: GB79572003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 矿灯安全性能通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 矿灯安全性能通用要求
+  type: main
+- language: en
+  script: Latn
+  content: General requirements for safety of cap lamp
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements for safety of cap lamp
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ACB1CA9A2E7DF515CD7C56AE81F630B4
+docidentifier:
+- content: GB 7957-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 7957-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K35
+    text: 防爆电器
+  plannumber: GB 7957

@@ -1,0 +1,59 @@
+---
+id: GBT31052002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 普通螺栓和螺钉  头下圆角半径
+  type: title-main
+- language: zh
+  script: Hans
+  content: 普通螺栓和螺钉  头下圆角半径
+  type: main
+- language: en
+  script: Latn
+  content: General purpose bolts and screws
+  type: title-main
+- language: en
+  script: Latn
+  content: General purpose bolts and screws
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=049075AB7013117BB9CDA2C06A756C30
+docidentifier:
+- content: GB/T 3105-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 3105-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 3105

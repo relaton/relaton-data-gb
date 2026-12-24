@@ -1,0 +1,59 @@
+---
+id: GBT177012008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 设备用断路器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 设备用断路器
+  type: main
+- language: en
+  script: Latn
+  content: Circuit
+  type: title-main
+- language: en
+  script: Latn
+  content: Circuit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12B0AA5538FE4FD118165C3DD0E9068B
+docidentifier:
+- content: GB/T 17701-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.01
+    text: Electrical accessories in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 17701-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 17701

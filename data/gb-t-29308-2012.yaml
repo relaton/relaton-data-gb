@@ -1,0 +1,72 @@
+---
+id: GBT293082012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂安全重要仪表和控制系统老化管理要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂安全重要仪表和控制系统老化管理要求
+  type: main
+- language: en
+  script: Latn
+  content: Management requirement of ageing of instrumentation and control systems
+    important to safety for nuclear power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Management requirement of ageing of instrumentation and control systems
+    important to safety for nuclear power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3F1F38AB00E4E0674F1440E31EB2307
+docidentifier:
+- content: GB/T 29308-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 29308-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F69
+    text: 核反应堆与核电厂核岛设备
+  plannumber: GB/T 29308

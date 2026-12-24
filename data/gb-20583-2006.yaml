@@ -1,0 +1,56 @@
+---
+id: GB205832006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学品分类、警示标签和警示性说明安全规范 自反应物质
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学品分类、警示标签和警示性说明安全规范 自反应物质
+  type: main
+- language: en
+  script: Latn
+  content: Safety rules for classification
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety rules for classification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FBB7224AA0EB6568826E4474964D3DFC
+docidentifier:
+- content: GB 20583-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-10-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB 20583-2006
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB 20583

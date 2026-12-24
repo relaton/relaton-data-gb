@@ -1,0 +1,59 @@
+---
+id: GBT66852007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  氯化羟胺 (盐酸羟胺)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  氯化羟胺 (盐酸羟胺)
+  type: main
+- language: en
+  script: Latn
+  content: 'Chemical reagent '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Chemical reagent '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F129BAE51927254088500277D2D6C5D
+docidentifier:
+- content: GB/T 6685-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-10-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 6685-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G63
+    text: 一般有机试剂、有机溶剂
+  plannumber: GB/T 6685

@@ -1,0 +1,59 @@
+---
+id: GB173421998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 眼科仪器  验光镜片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 眼科仪器  验光镜片
+  type: main
+- language: en
+  script: Latn
+  content: Ophthalmic instrument
+  type: title-main
+- language: en
+  script: Latn
+  content: Ophthalmic instrument
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6150B9650B3D9CD61050CDC0D0F2B420
+docidentifier:
+- content: GB 17342-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 17342-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C40
+    text: 医用光学仪器设备与内窥镜
+  plannumber: GB 17342

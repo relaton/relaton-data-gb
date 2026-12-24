@@ -1,0 +1,60 @@
+---
+id: GBT1891012002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液晶和固态显示器件  第1部分:总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液晶和固态显示器件  第1部分:总规范
+  type: main
+- language: en
+  script: Latn
+  content: Liquid crystal and solid
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquid crystal and solid
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D9C42646A155B9CC3C63C65467737904
+docidentifier:
+- content: GB/T 18910.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.120'
+    text: Electronic display devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 18910.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L40
+    text: 半导体分立器件综合
+  plannumber: GB/T 18910

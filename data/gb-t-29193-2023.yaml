@@ -1,0 +1,70 @@
+---
+id: GBT291932023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国际贸易术语解释通则缩写代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国际贸易术语解释通则缩写代码
+  type: main
+- language: en
+  script: Latn
+  content: Abbreviation code for Incoterms
+  type: title-main
+- language: en
+  script: Latn
+  content: Abbreviation code for Incoterms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C7C0895F6D87B384DF2A54D0F8B53BB4
+docidentifier:
+- content: GB/T 29193-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.01
+    text: Generalities. Terminology. Standardization. Documentation (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 29193-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 29193

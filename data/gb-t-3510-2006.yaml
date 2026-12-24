@@ -1,0 +1,70 @@
+---
+id: GBT35102006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 未硫化胶 塑性的测定 快速塑性计法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 未硫化胶 塑性的测定 快速塑性计法
+  type: main
+- language: en
+  script: Latn
+  content: Rubber
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=28B2CF87640CD214A3ED6FEBECF79F0D
+docidentifier:
+- content: GB/T 3510-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 3510-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G40
+    text: 橡胶制品综合
+  plannumber: GB/T 3510

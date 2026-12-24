@@ -1,0 +1,59 @@
+---
+id: GBT385192020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机车车辆火灾报警系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机车车辆火灾报警系统
+  type: main
+- language: en
+  script: Latn
+  content: Fire alarm system for rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire alarm system for rolling stock
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9AF93AB84451BC773BDBC04D6CA34ADF
+docidentifier:
+- content: GB/T 38519-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38519-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S34
+    text: 通用零部件
+  plannumber: GB/T 38519

@@ -1,0 +1,59 @@
+---
+id: GBT150561994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸造表面粗糙度  评定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸造表面粗糙度  评定方法
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation method on cast surface roughness
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation method on cast surface roughness
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C3B95CFB1617F2262BDF0BE552952285
+docidentifier:
+- content: GB/T 15056-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-05-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15056-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 15056

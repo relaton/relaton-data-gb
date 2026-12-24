@@ -1,0 +1,59 @@
+---
+id: GBT32152007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油、重化学和天然气工业用离心泵
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油、重化学和天然气工业用离心泵
+  type: main
+- language: en
+  script: Latn
+  content: centrifugal pumps for petroleum petrochemical and natural gas industries
+  type: title-main
+- language: en
+  script: Latn
+  content: centrifugal pumps for petroleum petrochemical and natural gas industries
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F764583A523F84240AA7BD5786C8A13C
+docidentifier:
+- content: GB/T 3215-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.080'
+    text: Pumps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 3215-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J71
+    text: 泵
+  plannumber: GB/T 3215

@@ -1,0 +1,59 @@
+---
+id: GBT101011988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 浮筒卸扣
+  type: title-main
+- language: zh
+  script: Hans
+  content: 浮筒卸扣
+  type: main
+- language: en
+  script: Latn
+  content: Buoy shackle
+  type: title-main
+- language: en
+  script: Latn
+  content: Buoy shackle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CB7714A5E8B9B6581130BD77847BED16
+docidentifier:
+- content: GB/T 10101-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10101-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U21
+    text: 系泊设备
+  plannumber: GB/T 10101

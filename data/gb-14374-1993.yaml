@@ -1,0 +1,59 @@
+---
+id: GB143741993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航天推进剂水污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航天推进剂水污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Discharge standard of water pollutants for space propellant
+  type: title-main
+- language: en
+  script: Latn
+  content: Discharge standard of water pollutants for space propellant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B5736E617D7B5B2534C0CF1BA304AF61
+docidentifier:
+- content: GB 14374-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14374-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z62
+    text: 机电工业污染物排放标准
+  plannumber: GB 14374

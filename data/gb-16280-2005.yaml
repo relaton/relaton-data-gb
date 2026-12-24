@@ -1,0 +1,59 @@
+---
+id: GB162802005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 线型感温火灾探测器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 线型感温火灾探测器
+  type: main
+- language: en
+  script: Latn
+  content: Line type heat fire detectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Line type heat fire detectors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=55F9EA3188C530B57C4C236350B81EFB
+docidentifier:
+- content: GB 16280-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 16280-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C81
+    text: 火警监视、报警与消防调度系统
+  plannumber: GB 16280

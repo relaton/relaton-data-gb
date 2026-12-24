@@ -1,0 +1,58 @@
+---
+id: GBT177881999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 三类传真终端的安全能力
+  type: title-main
+- language: zh
+  script: Hans
+  content: 三类传真终端的安全能力
+  type: main
+- language: en
+  script: Latn
+  content: Security capabilities for use with group 3 facsimile terminals
+  type: title-main
+- language: en
+  script: Latn
+  content: Security capabilities for use with group 3 facsimile terminals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=300D7D5789F2B8F8ADAE7190FEECCB03
+docidentifier:
+- content: GB/T 17788-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-07-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.70
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17788-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M39
+    text: 传真电报设备
+  plannumber: GB/T 17788

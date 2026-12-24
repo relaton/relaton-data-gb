@@ -1,0 +1,59 @@
+---
+id: GBT385212020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气体分析  纯度分析和纯度数据的处理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气体分析  纯度分析和纯度数据的处理
+  type: main
+- language: en
+  script: Latn
+  content: Gas analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas analysis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B668BDDCEF097F76E02D626E5B1EA153
+docidentifier:
+- content: GB/T 38521-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.20
+    text: Gases for industrial application
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38521-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G86
+    text: 工业气体与化学气体
+  plannumber: GB/T 38521

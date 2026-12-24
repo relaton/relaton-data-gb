@@ -1,0 +1,59 @@
+---
+id: GB9351989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高温作业允许持续接触热时间限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高温作业允许持续接触热时间限值
+  type: main
+- language: en
+  script: Latn
+  content: Limit value of allowable continuous heat exposure time in hot environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Limit value of allowable continuous heat exposure time in hot environment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07AB17EF54FFD2D12573E551928D3099
+docidentifier:
+- content: GB 935-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 935-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB 935

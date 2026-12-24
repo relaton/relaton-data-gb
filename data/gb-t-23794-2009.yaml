@@ -1,0 +1,59 @@
+---
+id: GBT237942009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 企业信用评价指标体系分类及代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 企业信用评价指标体系分类及代码
+  type: main
+- language: en
+  script: Latn
+  content: Classifying and coding of enterprise credit evaluation index system
+  type: title-main
+- language: en
+  script: Latn
+  content: Classifying and coding of enterprise credit evaluation index system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B0A6B4DC28A739BE34C9D1C4BD6719C1
+docidentifier:
+- content: GB/T 23794-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.080.99
+    text: Other services
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23794-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 23794

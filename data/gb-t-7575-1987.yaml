@@ -1,0 +1,59 @@
+---
+id: GBT75751987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据通信  高级数据链路控制规程  规程要素汇编
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据通信  高级数据链路控制规程  规程要素汇编
+  type: main
+- language: en
+  script: Latn
+  content: Data communication
+  type: title-main
+- language: en
+  script: Latn
+  content: Data communication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DA8F006BB73711F667C20C9C0267BCF1
+docidentifier:
+- content: GB/T 7575-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7575-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 7575

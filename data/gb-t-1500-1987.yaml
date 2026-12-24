@@ -1,0 +1,59 @@
+---
+id: GBT15001987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 程序设计语言ALGOL 60
+  type: title-main
+- language: zh
+  script: Hans
+  content: 程序设计语言ALGOL 60
+  type: main
+- language: en
+  script: Latn
+  content: Programming languages ALGOL 60
+  type: title-main
+- language: en
+  script: Latn
+  content: Programming languages ALGOL 60
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=98FCA729C5484604B32D23B486210A21
+docidentifier:
+- content: GB/T 1500-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.060'
+    text: Languages used in information technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 1500-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L74
+    text: 程序语言
+  plannumber: GB/T 1500

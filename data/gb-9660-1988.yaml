@@ -1,0 +1,59 @@
+---
+id: GB96601988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机场周围飞机噪声环境标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机场周围飞机噪声环境标准
+  type: main
+- language: en
+  script: Latn
+  content: Standard of aircraft noise for environment around airport
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard of aircraft noise for environment around airport
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=381A56A7B06FF7F0D9773C1D09B49A31
+docidentifier:
+- content: GB 9660-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-08-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 9660-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB 9660

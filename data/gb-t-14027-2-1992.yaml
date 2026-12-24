@@ -1,0 +1,62 @@
+---
+id: GBT1402721992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体集成电路通信电路系列和品种  脉码调制编译码器系列品种
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体集成电路通信电路系列和品种  脉码调制编译码器系列品种
+  type: main
+- language: en
+  script: Latn
+  content: Series and products of communication circuits for semiconductor integrated
+    circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Series and products of communication circuits for semiconductor integrated
+    circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6CA91374A6A68FF476A5B4BECF56A917
+docidentifier:
+- content: GB/T 14027.2-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1992'
+      content: GB/T 14027.2-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 14027

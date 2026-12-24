@@ -1,0 +1,59 @@
+---
+id: GBT175131998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 雄黄矿  雌黄矿
+  type: title-main
+- language: zh
+  script: Hans
+  content: 雄黄矿  雌黄矿
+  type: main
+- language: en
+  script: Latn
+  content: Realgar and orpiment
+  type: title-main
+- language: en
+  script: Latn
+  content: Realgar and orpiment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C74F615175123123200967279286F864
+docidentifier:
+- content: GB/T 17513-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.080'
+    text: Non-metalliferous minerals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17513-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D51
+    text: 化工原料矿
+  plannumber: GB/T 17513

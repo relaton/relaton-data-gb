@@ -1,0 +1,70 @@
+---
+id: GBT115922011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公用数据网上起/止传输业务使用的数据终端设备（DTE）和数据电路终接设备（DCE）间的接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公用数据网上起/止传输业务使用的数据终端设备（DTE）和数据电路终接设备（DCE）间的接口
+  type: main
+- language: en
+  script: Latn
+  content: 'Interface between data terminal equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Interface between data terminal equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=456573E09818DBDEAF94F5E5373CC865
+docidentifier:
+- content: GB/T 11592-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 11592-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L42
+    text: 半导体三极管
+  plannumber: GB/T 11592

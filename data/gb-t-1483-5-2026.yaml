@@ -1,0 +1,71 @@
+---
+id: GBT148352026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灯头、灯座检验量规 第5部分：卡口式灯头、灯座的量规
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灯头、灯座检验量规 第5部分：卡口式灯头、灯座的量规
+  type: main
+- language: en
+  script: Latn
+  content: Gauges for lamp caps and lampholders
+  type: title-main
+- language: en
+  script: Latn
+  content: Gauges for lamp caps and lampholders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B1667BE1B59891772FBD007DC68D9B74
+docidentifier:
+- content: GB/T 1483.5-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.10
+    text: Lamp caps and holders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2026'
+      content: GB/T 1483.5-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K74
+    text: 灯具附件
+  plannumber: GB/T 1483

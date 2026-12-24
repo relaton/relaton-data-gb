@@ -1,0 +1,60 @@
+---
+id: GBT2900552002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  带电作业
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  带电作业
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BB9C5B694ACE50ADB92A2F070E93B34A
+docidentifier:
+- content: GB/T 2900.55-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 55
+      origyr: '2002'
+      content: GB/T 2900.55-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F20
+    text: 电力综合
+  plannumber: GB/T 2900

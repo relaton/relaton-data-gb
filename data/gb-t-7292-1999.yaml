@@ -1,0 +1,59 @@
+---
+id: GBT72921999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饲料添加剂  维生素A乙酸酯微粒
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饲料添加剂  维生素A乙酸酯微粒
+  type: main
+- language: en
+  script: Latn
+  content: Feed additive
+  type: title-main
+- language: en
+  script: Latn
+  content: Feed additive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A96CE6AEC3A695292915542A198B1155
+docidentifier:
+- content: GB/T 7292-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 7292-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B46
+    text: 畜禽饲料与添加剂
+  plannumber: GB/T 7292

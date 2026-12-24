@@ -1,0 +1,70 @@
+---
+id: GBT366662018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶水下清洗指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶水下清洗指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for underwater ship cleaning
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for underwater ship cleaning
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C99E902D3AE35EB71EE1A41D69E4070
+docidentifier:
+- content: GB/T 36666-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-09-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.99
+    text: Other standards related to shipbuilding and marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36666-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U04
+    text: 基础标准与通用方法
+  plannumber: GB/T 36666

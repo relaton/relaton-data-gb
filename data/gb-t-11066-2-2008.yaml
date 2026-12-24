@@ -1,0 +1,71 @@
+---
+id: GBT1106622008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金化学分析方法  银量的测定  火焰原子吸收光谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金化学分析方法  银量的测定  火焰原子吸收光谱法
+  type: main
+- language: en
+  script: Latn
+  content: 'Methods for chemical analysis of gold '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Methods for chemical analysis of gold '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7BA69245349C31EA7B6C289A4A839C19
+docidentifier:
+- content: GB/T 11066.2-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.99
+    text: Other products of non-ferrous metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2008'
+      content: GB/T 11066.2-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H68
+    text: 贵金属及其合金
+  plannumber: GB/T 11066

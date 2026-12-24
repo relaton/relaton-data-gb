@@ -1,0 +1,59 @@
+---
+id: GBT93901988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 导航术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 导航术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for navigation
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for navigation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=91014D85A56BB7D93D410A0C41117727
+docidentifier:
+- content: GB/T 9390-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9390-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M50
+    text: 雷达、导航、遥控、遥测、天线综合
+  plannumber: GB/T 9390

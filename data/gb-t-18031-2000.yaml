@@ -1,0 +1,59 @@
+---
+id: GBT180312000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  数字键盘汉字输入通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  数字键盘汉字输入通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=235746879CEEAEACE29A316F4E6D724D
+docidentifier:
+- content: GB/T 18031-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-03-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18031-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L73
+    text: 信息处理系统设计与文件编制
+  plannumber: GB/T 18031

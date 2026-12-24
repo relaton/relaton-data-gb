@@ -1,0 +1,70 @@
+---
+id: GBT326352016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 网络游戏软件开发流程规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 网络游戏软件开发流程规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification of online game software development process
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of online game software development process
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=839AE35671199EFC37ADE564B9F64D77
+docidentifier:
+- content: GB/T 32635-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32635-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L66
+    text: 受计算机控制的电子器具
+  plannumber: GB/T 32635

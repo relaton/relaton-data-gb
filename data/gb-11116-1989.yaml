@@ -1,0 +1,59 @@
+---
+id: GB111161989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高密度聚乙烯树脂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高密度聚乙烯树脂
+  type: main
+- language: en
+  script: Latn
+  content: High density polyethylene resin
+  type: title-main
+- language: en
+  script: Latn
+  content: High density polyethylene resin
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BAD97D649690540504FB6C6CA0B03EC7
+docidentifier:
+- content: GB 11116-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.080'
+    text: Plastics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11116-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G32
+    text: 合成树脂、塑料
+  plannumber: GB 11116

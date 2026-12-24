@@ -1,0 +1,59 @@
+---
+id: GBT99531999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 浸水保温服
+  type: title-main
+- language: zh
+  script: Hans
+  content: 浸水保温服
+  type: main
+- language: en
+  script: Latn
+  content: Immersion suits
+  type: title-main
+- language: en
+  script: Latn
+  content: Immersion suits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E7EE5DA48825AF8B130DFEEE243932B3
+docidentifier:
+- content: GB/T 9953-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 9953-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB/T 9953

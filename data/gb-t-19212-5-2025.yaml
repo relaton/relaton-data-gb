@@ -1,0 +1,71 @@
+---
+id: GBT1921252025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 变压器、电抗器、电源装置及其组合的安全   第5部分：一般用途隔离变压器和内装隔离变压器的电源装置的特殊要求和试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 变压器、电抗器、电源装置及其组合的安全   第5部分：一般用途隔离变压器和内装隔离变压器的电源装置的特殊要求和试验
+  type: main
+- language: en
+  script: Latn
+  content: Safety of transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9739E0C43A35510240D395CCDF1F539
+docidentifier:
+- content: GB/T 19212.5-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2025'
+      content: GB/T 19212.5-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 19212

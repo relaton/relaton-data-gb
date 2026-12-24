@@ -1,0 +1,59 @@
+---
+id: GBT146821993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑密封材料术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑密封材料术语
+  type: main
+- language: en
+  script: Latn
+  content: Building sealing material vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Building sealing material vocabulary
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D16982F8FD391E5EA95BCE098A3193A
+docidentifier:
+- content: GB/T 14682-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-09-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.50
+    text: Binders. Sealing materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14682-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q24
+    text: 密封材料
+  plannumber: GB/T 14682

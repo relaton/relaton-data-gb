@@ -1,0 +1,70 @@
+---
+id: GBT205122006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: GPS接收机导航定位数据输出格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: GPS接收机导航定位数据输出格式
+  type: main
+- language: en
+  script: Latn
+  content: Position data output format for GPS receiver
+  type: title-main
+- language: en
+  script: Latn
+  content: Position data output format for GPS receiver
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A498409A5BF2F0BA217B503A35F18C03
+docidentifier:
+- content: GB/T 20512-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20512-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M53
+    text: 雷达、导航设备与系统
+  plannumber: GB/T 20512

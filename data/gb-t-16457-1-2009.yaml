@@ -1,0 +1,71 @@
+---
+id: GBT1645712009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 超硬材料锯片基体尺寸  第1部分：用于建筑物和土木工程材料的机械切割
+  type: title-main
+- language: zh
+  script: Hans
+  content: 超硬材料锯片基体尺寸  第1部分：用于建筑物和土木工程材料的机械切割
+  type: main
+- language: en
+  script: Latn
+  content: Blanks for superabrasive cutting
+  type: title-main
+- language: en
+  script: Latn
+  content: Blanks for superabrasive cutting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E5A51E6BAB94B3D84393E693AD761A68
+docidentifier:
+- content: GB/T 16457.1-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2009'
+      content: GB/T 16457.1-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J43
+    text: 磨料与磨具
+  plannumber: GB/T 16457

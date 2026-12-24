@@ -1,0 +1,59 @@
+---
+id: GBT159571995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大气环境腐蚀性分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大气环境腐蚀性分类
+  type: main
+- language: en
+  script: Latn
+  content: Corrosivity classification of atmospheric environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosivity classification of atmospheric environment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E54377E7AF822BC71C0E2E635F368654
+docidentifier:
+- content: GB/T 15957-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15957-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G50
+    text: 涂料基础标准与通用方法
+  plannumber: GB/T 15957

@@ -1,0 +1,60 @@
+---
+id: GBT226152003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '个人基本信息分类与代码  第5部分: 港澳台侨属代码'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '个人基本信息分类与代码  第5部分: 港澳台侨属代码'
+  type: main
+- language: en
+  script: Latn
+  content: Classification and codes of basic personal information
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification and codes of basic personal information
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C02E08A9EE4A272B4F4756CFAC5969FD
+docidentifier:
+- content: GB/T 2261.5-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2003'
+      content: GB/T 2261.5-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 2261

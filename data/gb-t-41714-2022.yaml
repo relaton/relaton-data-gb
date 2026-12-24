@@ -1,0 +1,70 @@
+---
+id: GBT417142022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业社会化服务 生鲜农产品电子商务交易服务规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业社会化服务 生鲜农产品电子商务交易服务规范
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural service
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural service
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8CA1EE55421B38FD0A0B39B9E11CD108
+docidentifier:
+- content: GB/T 41714-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41714-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B07
+    text: 电子计算机应用
+  plannumber: GB/T 41714

@@ -1,0 +1,59 @@
+---
+id: GB75882003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电梯制造与安装安全规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电梯制造与安装安全规范
+  type: main
+- language: en
+  script: Latn
+  content: Safety rules for the construction and installation of electric lifts
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety rules for the construction and installation of electric lifts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=84E6ADF45824FCBE268D47EBFF04B7AF
+docidentifier:
+- content: GB 7588-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 7588-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB 7588

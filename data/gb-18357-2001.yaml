@@ -1,0 +1,59 @@
+---
+id: GB183572001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 宣威火腿
+  type: title-main
+- language: zh
+  script: Hans
+  content: 宣威火腿
+  type: main
+- language: en
+  script: Latn
+  content: XuanWei ham
+  type: title-main
+- language: en
+  script: Latn
+  content: XuanWei ham
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1144B3CAB3925B7D3CB0739149E482DF
+docidentifier:
+- content: GB 18357-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-04-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.10
+    text: Meat and meat products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18357-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X22
+    text: 肉类加工制品
+  plannumber: GB 18357

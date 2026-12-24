@@ -1,0 +1,71 @@
+---
+id: GBT2565812010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数控仿形定梁龙门镗铣床  第1部分：精度检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数控仿形定梁龙门镗铣床  第1部分：精度检验
+  type: main
+- language: en
+  script: Latn
+  content: Copying type CNC plano
+  type: title-main
+- language: en
+  script: Latn
+  content: Copying type CNC plano
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E1B8245317B74EEC4FDC04EC4499CD8D
+docidentifier:
+- content: GB/T 25658.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.20
+    text: Boring and milling machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 25658.1-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J54
+    text: 钻、镗、铣床
+  plannumber: GB/T 25658

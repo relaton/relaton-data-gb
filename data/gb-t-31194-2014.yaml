@@ -1,0 +1,70 @@
+---
+id: GBT311942014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高纯工业品硫化锌
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高纯工业品硫化锌
+  type: main
+- language: en
+  script: Latn
+  content: High purity zinc sulfide for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: High purity zinc sulfide for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AABA8EC0A013A312143AC96BC39303E8
+docidentifier:
+- content: GB/T 31194-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31194-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB/T 31194

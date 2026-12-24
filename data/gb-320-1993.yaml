@@ -1,0 +1,59 @@
+---
+id: GB3201993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用合成盐酸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用合成盐酸
+  type: main
+- language: en
+  script: Latn
+  content: Synthetic hydrochloric acid for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Synthetic hydrochloric acid for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=628E04FE70F2B00C542F7B625405721A
+docidentifier:
+- content: GB 320-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.30
+    text: Acids
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 320-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G11
+    text: 无机酸、碱
+  plannumber: GB 320

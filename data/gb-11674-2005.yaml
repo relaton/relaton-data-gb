@@ -1,0 +1,59 @@
+---
+id: GB116742005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 乳清粉卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 乳清粉卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard of whey powder
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard of whey powder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D6636495D7F05336F79ED6FDED3E1DEB
+docidentifier:
+- content: GB 11674-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.100'
+    text: Milk and milk products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 11674-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 11674

@@ -1,0 +1,71 @@
+---
+id: GBT434322020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用电器、电动工具和类似器具的电磁兼容要求 第2部分：抗扰度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用电器、电动工具和类似器具的电磁兼容要求 第2部分：抗扰度
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility requirements for household appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility requirements for household appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F41EFA75A5ED75C0CB5EB0B132436A31
+docidentifier:
+- content: GB/T 4343.2-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2020'
+      content: GB/T 4343.2-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K64
+    text: 电动工具
+  plannumber: GB/T 4343

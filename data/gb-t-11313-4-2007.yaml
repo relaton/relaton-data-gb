@@ -1,0 +1,60 @@
+---
+id: GBT1131342007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 射频连接器  第4部分：外导体内径为16mm(0.63in)、特性阻抗为50Ω、螺纹连接的射频同轴连接器(7-16型)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 射频连接器  第4部分：外导体内径为16mm(0.63in)、特性阻抗为50Ω、螺纹连接的射频同轴连接器(7-16型)
+  type: main
+- language: en
+  script: Latn
+  content: Radio
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7A3F14B9F695FA7739F5D218E7737BE4
+docidentifier:
+- content: GB/T 11313.4-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2007'
+      content: GB/T 11313.4-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 11313

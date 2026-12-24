@@ -1,0 +1,70 @@
+---
+id: GBT354532017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冻土路基用硬质聚氨酯泡沫板（DLPU）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冻土路基用硬质聚氨酯泡沫板（DLPU）
+  type: main
+- language: en
+  script: Latn
+  content: 'Rigid polyurethane foam board for frozen soil subgrade '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rigid polyurethane foam board for frozen soil subgrade '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B233C1308CB48CC67801BECFDFEDEB17
+docidentifier:
+- content: GB/T 35453-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.100'
+    text: Cellular materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 35453-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G32
+    text: 合成树脂、塑料
+  plannumber: GB/T 35453

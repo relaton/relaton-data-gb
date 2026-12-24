@@ -1,0 +1,70 @@
+---
+id: GBT266162011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 裘皮  獭兔皮
+  type: title-main
+- language: zh
+  script: Hans
+  content: 裘皮  獭兔皮
+  type: main
+- language: en
+  script: Latn
+  content: 'Furs '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Furs '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0AC4659A65CFFD8DC7C0810C8C351C91
+docidentifier:
+- content: GB/T 26616-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.140.30
+    text: Leather and furs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26616-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y46
+    text: 毛皮、皮革
+  plannumber: GB/T 26616

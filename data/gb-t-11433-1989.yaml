@@ -1,0 +1,59 @@
+---
+id: GBT114331989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磁性氧化物制成的管、针、柱磁芯的尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磁性氧化物制成的管、针、柱磁芯的尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of tubes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D5CCFC0C0BA30E5D24802D4104E7ED92
+docidentifier:
+- content: GB/T 11433-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11433-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L19
+    text: 磁性元器件
+  plannumber: GB/T 11433

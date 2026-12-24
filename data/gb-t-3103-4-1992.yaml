@@ -1,0 +1,60 @@
+---
+id: GBT310341992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件公差  耐热用螺纹连接副
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件公差  耐热用螺纹连接副
+  type: main
+- language: en
+  script: Latn
+  content: Tolerances for fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Tolerances for fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BADDE2FF434A22EF4ADB6F5F42210AA8
+docidentifier:
+- content: GB/T 3103.4-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.060'
+    text: Fasteners
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1992'
+      content: GB/T 3103.4-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 3103

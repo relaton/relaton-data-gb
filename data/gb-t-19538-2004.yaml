@@ -1,0 +1,59 @@
+---
+id: GBT195382004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 危害分析与关键控制点(HACCP)体系及其应用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 危害分析与关键控制点(HACCP)体系及其应用指南
+  type: main
+- language: en
+  script: Latn
+  content: Hazard analysis and critical control point
+  type: title-main
+- language: en
+  script: Latn
+  content: Hazard analysis and critical control point
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0597C47E6BAFCFB4E8335A78D0BE80D2
+docidentifier:
+- content: GB/T 19538-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 19538-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X00
+    text: 标准化、质量管理
+  plannumber: GB/T 19538

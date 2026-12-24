@@ -1,0 +1,71 @@
+---
+id: GBT4355012023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 一般用途活动铅笔和铅芯 分类、尺寸、质量和试验方法 第1部分：活动铅笔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 一般用途活动铅笔和铅芯 分类、尺寸、质量和试验方法 第1部分：活动铅笔
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical pencils and leads for general use
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical pencils and leads for general use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CDB45586E118E86DE45C8C4750BDEB27
+docidentifier:
+- content: GB/T 43550.1-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.180'
+    text: Miscellaneous domestic and commercial equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2023'
+      content: GB/T 43550.1-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y50
+    text: 文具、绘图仪器、簿册、卡片
+  plannumber: GB/T 43550

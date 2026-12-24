@@ -1,0 +1,59 @@
+---
+id: GB187742002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 双端荧光灯  安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 双端荧光灯  安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Double
+  type: title-main
+- language: en
+  script: Latn
+  content: Double
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7CE4FC3E750DE40AD5C4927596B21712
+docidentifier:
+- content: GB 18774-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.30
+    text: Fluorescent lamps. Discharge lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB 18774-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K71
+    text: 电光源产品
+  plannumber: GB 18774

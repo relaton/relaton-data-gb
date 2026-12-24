@@ -1,0 +1,59 @@
+---
+id: GBT192492003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 反渗透水处理设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 反渗透水处理设备
+  type: main
+- language: en
+  script: Latn
+  content: Reverse osmosis water treatment equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Reverse osmosis water treatment equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED87F870B06E3C1D90EFE1CDA60C4F48
+docidentifier:
+- content: GB/T 19249-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.140'
+    text: Installations in buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19249-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P41
+    text: 室外给水、排水工程
+  plannumber: GB/T 19249

@@ -1,0 +1,70 @@
+---
+id: GBT136942008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: α、β和γ平面标准源通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: α、β和γ平面标准源通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: 'General Specifications for '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'General Specifications for '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=00A5D0099093C20550C5C18A5E999A90
+docidentifier:
+- content: GB/T 13694-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.99
+    text: Other standards related to nuclear energy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 13694-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F51
+    text: 放射源
+  plannumber: GB/T 13694

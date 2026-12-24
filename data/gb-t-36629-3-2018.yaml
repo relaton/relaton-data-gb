@@ -1,0 +1,71 @@
+---
+id: GBT3662932018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息安全技术 公民网络电子身份标识安全技术要求 第3部分：验证服务消息及其处理规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息安全技术 公民网络电子身份标识安全技术要求 第3部分：验证服务消息及其处理规则
+  type: main
+- language: en
+  script: Latn
+  content: Information security technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=34D54F6AC1CE1368A6B13CE053216851
+docidentifier:
+- content: GB/T 36629.3-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2018'
+      content: GB/T 36629.3-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L80
+    text: 数据加密
+  plannumber: GB/T 36629

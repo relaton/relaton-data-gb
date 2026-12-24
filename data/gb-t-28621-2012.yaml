@@ -1,0 +1,61 @@
+---
+id: GBT286212012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 安装于现有建筑物中的新电梯制造与安装安全规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 安装于现有建筑物中的新电梯制造与安装安全规范
+  type: main
+- language: en
+  script: Latn
+  content: Safety rules for the construction and installation of new lifts in existing
+    building
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety rules for the construction and installation of new lifts in existing
+    building
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=461D3F99B72127A63568CDC20C821C26
+docidentifier:
+- content: GB/T 28621-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28621-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB/T 28621

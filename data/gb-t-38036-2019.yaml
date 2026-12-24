@@ -1,0 +1,70 @@
+---
+id: GBT380362019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航天产品结构应力分析要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航天产品结构应力分析要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements for structural stress analysis of space products
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for structural stress analysis of space products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0335710EBFC34C991C5C13211ECFC051
+docidentifier:
+- content: GB/T 38036-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38036-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V70
+    text: 航天器综合
+  plannumber: GB/T 38036

@@ -1,0 +1,71 @@
+---
+id: GBT4789362008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品卫生微生物学检验  大肠埃希氏菌O157:H7/NM检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品卫生微生物学检验  大肠埃希氏菌O157:H7/NM检验
+  type: main
+- language: en
+  script: Latn
+  content: 'Microbiological examination of food hygiene '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Microbiological examination of food hygiene '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=735389BDFBCED0BB8914503932A07DB6
+docidentifier:
+- content: GB/T 4789.36-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 36
+      origyr: '2008'
+      content: GB/T 4789.36-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB/T 4789

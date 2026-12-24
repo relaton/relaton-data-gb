@@ -1,0 +1,70 @@
+---
+id: GBT155522015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 丝织物试验方法和检验规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 丝织物试验方法和检验规则
+  type: main
+- language: en
+  script: Latn
+  content: Testing methods and inspection regulations for silk fabrics
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing methods and inspection regulations for silk fabrics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4648E680BBA6F85BFA1166A681DFBC9A
+docidentifier:
+- content: GB/T 15552-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 15552-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W40
+    text: 丝、绸综合
+  plannumber: GB/T 15552

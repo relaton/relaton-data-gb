@@ -1,0 +1,70 @@
+---
+id: GBT285462012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大中型水电机组包装、运输和保管规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大中型水电机组包装、运输和保管规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for package
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for package
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=065727042A1DB439FBD52BC1BC40E587
+docidentifier:
+- content: GB/T 28546-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28546-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K55
+    text: 水轮机及其辅助设备
+  plannumber: GB/T 28546

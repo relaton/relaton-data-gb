@@ -1,0 +1,71 @@
+---
+id: GBT4270682026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子元器件 半导体器件长期贮存 第8部分：无源电子器件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子元器件 半导体器件长期贮存 第8部分：无源电子器件
+  type: main
+- language: en
+  script: Latn
+  content: Electronic components
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=29B69F385B8AB3A003CAC50F6C453B81
+docidentifier:
+- content: GB/T 42706.8-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2026'
+      content: GB/T 42706.8-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L40
+    text: 半导体分立器件综合
+  plannumber: GB/T 42706

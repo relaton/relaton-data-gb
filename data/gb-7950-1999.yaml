@@ -1,0 +1,59 @@
+---
+id: GB79501999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 臂架型起重机  起重力矩限制器  通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 臂架型起重机  起重力矩限制器  通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Jib type cranes
+  type: title-main
+- language: en
+  script: Latn
+  content: Jib type cranes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9CA0CD68DBA0343F5F9EDA595E588D9F
+docidentifier:
+- content: GB 7950-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-06-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.30
+    text: Accessories for lifting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 7950-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB 7950

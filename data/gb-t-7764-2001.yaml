@@ -1,0 +1,59 @@
+---
+id: GBT77642001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶鉴定  红外光谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶鉴定  红外光谱法
+  type: main
+- language: en
+  script: Latn
+  content: 'Rubber '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rubber '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=75A56B06F4C8FC0A94FF08E3D8257466
+docidentifier:
+- content: GB/T 7764-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 7764-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G40
+    text: 橡胶制品综合
+  plannumber: GB/T 7764

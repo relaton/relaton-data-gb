@@ -1,0 +1,70 @@
+---
+id: GBT322832015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 窑炉上部用耐火材料抗气体腐蚀性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 窑炉上部用耐火材料抗气体腐蚀性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for vapor attack on refractories for furnace superstructures
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for vapor attack on refractories for furnace superstructures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=910E2882FD94203CE322A9FAD816C54F
+docidentifier:
+- content: GB/T 32283-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.080'
+    text: Refractories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32283-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q40
+    text: 耐火材料综合
+  plannumber: GB/T 32283

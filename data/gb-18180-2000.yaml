@@ -1,0 +1,59 @@
+---
+id: GB181802000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液化气体船舶安全作业要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液化气体船舶安全作业要求
+  type: main
+- language: en
+  script: Latn
+  content: The requirements for the safe operation of liquefied gas tanker
+  type: title-main
+- language: en
+  script: Latn
+  content: The requirements for the safe operation of liquefied gas tanker
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=25C49E6767CF462E807E4B53EE4976C8
+docidentifier:
+- content: GB 18180-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18180-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 18180

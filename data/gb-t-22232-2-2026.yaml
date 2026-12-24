@@ -1,0 +1,71 @@
+---
+id: GBT2223222026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学物质的热稳定性测定 第2部分：绝热量热法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学物质的热稳定性测定 第2部分：绝热量热法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for the thermal stability of chemicals
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for the thermal stability of chemicals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E801B727471DB79EE52A90B5185B8ECE
+docidentifier:
+- content: GB/T 22232.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.300'
+    text: Protection against dangerous goods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/T 22232.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB/T 22232

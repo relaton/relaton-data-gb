@@ -1,0 +1,70 @@
+---
+id: GBT184882024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车用驱动电机系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车用驱动电机系统
+  type: main
+- language: en
+  script: Latn
+  content: Drive motor system for electric vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Drive motor system for electric vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=357BEAB88E0A32A0375FE08E07DA5648
+docidentifier:
+- content: GB/T 18488-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 18488-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T47
+    text: 新能源汽车及其他类型汽车
+  plannumber: GB/T 18488

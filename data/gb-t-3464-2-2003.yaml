@@ -1,0 +1,60 @@
+---
+id: GBT346422003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 细长柄机用丝锥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 细长柄机用丝锥
+  type: main
+- language: en
+  script: Latn
+  content: Long reduced shank taps
+  type: title-main
+- language: en
+  script: Latn
+  content: Long reduced shank taps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1D3710911FE94D5733B18A2410A6517A
+docidentifier:
+- content: GB/T 3464.2-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.50
+    text: Taps and threading dies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2003'
+      content: GB/T 3464.2-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 3464

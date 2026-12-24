@@ -1,0 +1,60 @@
+---
+id: GBT977112000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通信用单模光纤系列  第1部分:非色散位移单模光纤特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通信用单模光纤系列  第1部分:非色散位移单模光纤特性
+  type: main
+- language: en
+  script: Latn
+  content: The series of single
+  type: title-main
+- language: en
+  script: Latn
+  content: The series of single
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C40F8394213B4E840CFEE83301154D7C
+docidentifier:
+- content: GB/T 9771.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 9771.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 9771

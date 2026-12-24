@@ -1,0 +1,58 @@
+---
+id: GBT148082016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压交流接触器、基于接触器的控制器及电动机起动器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压交流接触器、基于接触器的控制器及电动机起动器
+  type: main
+- language: en
+  script: Latn
+  content: High
+  type: title-main
+- language: en
+  script: Latn
+  content: High
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=609D186AB7CD669D8258279A7D33BFC1
+docidentifier:
+- content: GB/T 14808-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 14808-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB/T 14808

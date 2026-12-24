@@ -1,0 +1,59 @@
+---
+id: GB145541993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 恶臭污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 恶臭污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standards for odor pollutants
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standards for odor pollutants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5C2EF5416B5B091F486A31676ED7419D
+docidentifier:
+- content: GB 14554-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14554-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z67
+    text: 物理污染控制标准
+  plannumber: GB 14554

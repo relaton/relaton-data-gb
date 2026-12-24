@@ -1,0 +1,59 @@
+---
+id: GBT177552010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用额定电压为6 kV（Um=7.2 kV）至30 kV（Um=36 kV）的单芯及三芯挤包实心绝缘电力电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用额定电压为6 kV（Um=7.2 kV）至30 kV（Um=36 kV）的单芯及三芯挤包实心绝缘电力电缆
+  type: main
+- language: en
+  script: Latn
+  content: Single
+  type: title-main
+- language: en
+  script: Latn
+  content: Single
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7CECA0BF0AB04287B8EAEFFF2A9AAAF5
+docidentifier:
+- content: GB/T 17755-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 17755-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U60
+    text: 船舶电气、观通、导航设备综合
+  plannumber: GB/T 17755

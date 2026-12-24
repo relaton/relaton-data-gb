@@ -1,0 +1,56 @@
+---
+id: GBT94102008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 移动通信天线通用技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 移动通信天线通用技术规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for antennas used in the mobile communications
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for antennas used in the mobile communications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C159D42FA17403FE1276328633140CCA
+docidentifier:
+- content: GB/T 9410-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 9410-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M50
+    text: 雷达、导航、遥控、遥测、天线综合
+  plannumber: GB/T 9410

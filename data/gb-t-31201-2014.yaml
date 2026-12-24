@@ -1,0 +1,69 @@
+---
+id: GBT312012014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 复合肥（缓控释）生产成套设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 复合肥（缓控释）生产成套设备
+  type: main
+- language: en
+  script: Latn
+  content: 'Complex fertilizer '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Complex fertilizer '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=549C5752F76CFC383393D89D19954275
+docidentifier:
+- content: GB/T 31201-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.20;23.020.30;71.120.10
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31201-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G93
+    text: 化工设备
+  plannumber: GB/T 31201

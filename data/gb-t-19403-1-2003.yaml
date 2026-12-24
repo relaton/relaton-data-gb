@@ -1,0 +1,60 @@
+---
+id: GBT1940312003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  集成电路  第11部分:第1篇:半导体集成电路  内部目检 (不包括混合电路)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  集成电路  第11部分:第1篇:半导体集成电路  内部目检 (不包括混合电路)
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8580D17A5A7A2910B3940B4E9E16D3B7
+docidentifier:
+- content: GB/T 19403.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 19403.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 19403

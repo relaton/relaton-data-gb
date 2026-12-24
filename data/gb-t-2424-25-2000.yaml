@@ -1,0 +1,60 @@
+---
+id: GBT2424252000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品环境试验  第3部分:试验导则  地震试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品环境试验  第3部分:试验导则  地震试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Environmental testing for electric and electronic products
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental testing for electric and electronic products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=885FFC9A60A9002E67A1733A905DB9D8
+docidentifier:
+- content: GB/T 2424.25-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 25
+      origyr: '2000'
+      content: GB/T 2424.25-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2424

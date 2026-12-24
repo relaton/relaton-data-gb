@@ -1,0 +1,70 @@
+---
+id: GBT235982009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水资源公报编制规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水资源公报编制规程
+  type: main
+- language: en
+  script: Latn
+  content: Code of practice for water resources bulletin
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for water resources bulletin
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=13D6942C70B4661CD83B2B3F1C87772B
+docidentifier:
+- content: GB/T 23598-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.10
+    text: Water of natural resources
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23598-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P56
+    text: 流域规划与江河整治工程
+  plannumber: GB/T 23598

@@ -1,0 +1,70 @@
+---
+id: GB201282024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 惰性气体灭火剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 惰性气体灭火剂
+  type: main
+- language: en
+  script: Latn
+  content: Inert gas extinguishing agent
+  type: title-main
+- language: en
+  script: Latn
+  content: Inert gas extinguishing agent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E428E75F2A48BCE5CF08059446983DE8
+docidentifier:
+- content: GB 20128-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB 20128-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 20128

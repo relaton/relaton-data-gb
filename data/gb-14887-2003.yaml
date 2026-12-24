@@ -1,0 +1,59 @@
+---
+id: GB148872003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路交通信号灯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路交通信号灯
+  type: main
+- language: en
+  script: Latn
+  content: Road traffic signals
+  type: title-main
+- language: en
+  script: Latn
+  content: Road traffic signals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5644DB480110F92C75A02ED7A3A0A673
+docidentifier:
+- content: GB 14887-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 93.080.30
+    text: Road equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 14887-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R80
+    text: 交通管理综合
+  plannumber: GB 14887

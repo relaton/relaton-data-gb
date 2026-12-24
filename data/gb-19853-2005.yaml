@@ -1,0 +1,59 @@
+---
+id: GB198532005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原产地域产品  抚远鲟鱼子、鳇鱼子、大麻(马)哈鱼子
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原产地域产品  抚远鲟鱼子、鳇鱼子、大麻(马)哈鱼子
+  type: main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: title-main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7ACE09D6D2BD9CE515EA7895E7BBC215
+docidentifier:
+- content: GB 19853-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.30
+    text: Fish and fishery products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 19853-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X20
+    text: 水产加工与制品
+  plannumber: GB 19853

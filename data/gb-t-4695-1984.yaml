@@ -1,0 +1,70 @@
+---
+id: GBT46951984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 窄轨机车车辆  车轮踏面形状及尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 窄轨机车车辆  车轮踏面形状及尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Wheel tread and dimensions for narrowgauge locomotives and vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Wheel tread and dimensions for narrowgauge locomotives and vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43FD5348005AB63ABC239CB4C51A27AA
+docidentifier:
+- content: GB/T 4695-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 45.060.20
+    text: Trailing stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4695-1984
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S33
+    text: 走行部分
+  plannumber: GB/T 4695

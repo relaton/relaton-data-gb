@@ -1,0 +1,59 @@
+---
+id: GB20241994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 针炙针
+  type: title-main
+- language: zh
+  script: Hans
+  content: 针炙针
+  type: main
+- language: en
+  script: Latn
+  content: Acupuncture needles
+  type: title-main
+- language: en
+  script: Latn
+  content: Acupuncture needles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=217525CC9E3C10A17968134FC2020E7C
+docidentifier:
+- content: GB 2024-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.60
+    text: Therapy equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 2024-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C36
+    text: 其他专科器械
+  plannumber: GB 2024

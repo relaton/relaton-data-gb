@@ -1,0 +1,72 @@
+---
+id: GBT402012021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农村生活污水处理设施运行效果评价技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农村生活污水处理设施运行效果评价技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for operation performance evaluation of rural domestic
+    sewage treatment facilities
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for operation performance evaluation of rural domestic
+    sewage treatment facilities
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=13478EF6A3F072218C68909914B1BA07
+docidentifier:
+- content: GB/T 40201-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40201-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J88
+    text: 环境保护设备
+  plannumber: GB/T 40201

@@ -1,0 +1,59 @@
+---
+id: GBT1019831988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 传真机技术要求  三类文件传真机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 传真机技术要求  三类文件传真机
+  type: main
+- language: en
+  script: Latn
+  content: Requirements for facsimile apparatus
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for facsimile apparatus
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=18FD22F84E1C43F7BF94BE7D95B6E3F6
+docidentifier:
+- content: GB/T 10198.3-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.70
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1988'
+      content: GB/T 10198.3-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 10198

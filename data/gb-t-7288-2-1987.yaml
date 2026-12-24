@@ -1,0 +1,71 @@
+---
+id: GBT728821987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 设备可靠性试验  推荐的试验条件  固定使用在有气候防护场所设备  精模拟
+  type: title-main
+- language: zh
+  script: Hans
+  content: 设备可靠性试验  推荐的试验条件  固定使用在有气候防护场所设备  精模拟
+  type: main
+- language: en
+  script: Latn
+  content: Equipment reliability testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment reliability testing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=609600C1DD3A45946E3E358E955DCF23
+docidentifier:
+- content: GB/T 7288.2-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1987'
+      content: GB/T 7288.2-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L05
+    text: 可靠性和可维护性
+  plannumber: GB/T 7288

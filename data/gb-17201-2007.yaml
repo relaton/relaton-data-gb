@@ -1,0 +1,59 @@
+---
+id: GB172012007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 组合互感器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 组合互感器
+  type: main
+- language: en
+  script: Latn
+  content: Combined instrument transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Combined instrument transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B3966DBFAFE2A45EB8CCAEB07CC1C13B
+docidentifier:
+- content: GB 17201-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB 17201-2007
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB 17201

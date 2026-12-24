@@ -1,0 +1,59 @@
+---
+id: GBT384942020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 陶瓷器抗冲击试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 陶瓷器抗冲击试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for impact resistance of ceramic wares
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for impact resistance of ceramic wares
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7202109A91BE8E3E536A419429E20332
+docidentifier:
+- content: GB/T 38494-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.060.20
+    text: Ceramic products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38494-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y24
+    text: 日用陶瓷制品
+  plannumber: GB/T 38494

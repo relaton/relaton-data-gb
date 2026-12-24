@@ -1,0 +1,59 @@
+---
+id: GBT134121992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 赛艇、皮艇、划艇及其附件技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 赛艇、皮艇、划艇及其附件技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specification of rowing
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of rowing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B09570BBCA65CE2683B420E47D8A8134
+docidentifier:
+- content: GB/T 13412-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-03-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13412-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U18
+    text: 小型船总体
+  plannumber: GB/T 13412

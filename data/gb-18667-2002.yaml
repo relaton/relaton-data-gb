@@ -1,0 +1,59 @@
+---
+id: GB186672002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路交通事故受伤人员伤残评定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路交通事故受伤人员伤残评定
+  type: main
+- language: en
+  script: Latn
+  content: Assessment for body impairment of the injured in road traffic accident
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment for body impairment of the injured in road traffic accident
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=34BE5399CF616D7761B96609E14CF4DF
+docidentifier:
+- content: GB 18667-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB 18667-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C75
+    text: 劳动保护管理综合
+  plannumber: GB 18667

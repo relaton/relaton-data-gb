@@ -1,0 +1,60 @@
+---
+id: GBT267831995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸浆氯耗量(脱木素程度)的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸浆氯耗量(脱木素程度)的测定
+  type: main
+- language: en
+  script: Latn
+  content: Pulps
+  type: title-main
+- language: en
+  script: Latn
+  content: Pulps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5548B5D68DD0FE0BF6066AC9AADD428C
+docidentifier:
+- content: GB/T 2678.3-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-07-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1995'
+      content: GB/T 2678.3-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y30
+    text: 造纸综合
+  plannumber: GB/T 2678

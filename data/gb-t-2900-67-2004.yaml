@@ -1,0 +1,60 @@
+---
+id: GBT2900672004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  非广播用摄像机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  非广播用摄像机
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2B6BE5CBE51CD12E8B5843E5E1CD6039
+docidentifier:
+- content: GB/T 2900.67-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.33
+    text: Telecommunications. Audio and video engineering (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 67
+      origyr: '2004'
+      content: GB/T 2900.67-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M71
+    text: 录制设备
+  plannumber: GB/T 2900

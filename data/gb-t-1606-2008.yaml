@@ -1,0 +1,59 @@
+---
+id: GBT16062008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业碳酸氢钠
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业碳酸氢钠
+  type: main
+- language: en
+  script: Latn
+  content: Sodium bicarbonate for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Sodium bicarbonate for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=454584A8F8ABDFBF9844954A9A679EB0
+docidentifier:
+- content: GB/T 1606-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 1606-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB/T 1606

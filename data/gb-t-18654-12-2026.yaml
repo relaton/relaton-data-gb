@@ -1,0 +1,70 @@
+---
+id: GBT18654122026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 鱼类种质检验 第12部分：染色体组型分析
+  type: title-main
+- language: zh
+  script: Hans
+  content: 鱼类种质检验 第12部分：染色体组型分析
+  type: main
+- language: en
+  script: Latn
+  content: Inspection of germplasm for fishes
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection of germplasm for fishes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3C69643A84D5B02FC9C992299BFAC3A4
+docidentifier:
+- content: GB/T 18654.12-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.150'
+    text: Fishing and fish breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2026'
+      content: GB/T 18654.12-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B 50
+  plannumber: GB/T 18654

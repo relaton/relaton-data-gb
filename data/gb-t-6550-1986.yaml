@@ -1,0 +1,59 @@
+---
+id: GBT65501986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理交换用9磁道12.7毫米宽63行/毫米调相制记录磁带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理交换用9磁道12.7毫米宽63行/毫米调相制记录磁带
+  type: main
+- language: en
+  script: Latn
+  content: 'Information processing '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information processing '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=013F87EB68AE97892792CC4E2A53BD36
+docidentifier:
+- content: GB/T 6550-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-03-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.220.20
+    text: Magnetic storage devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6550-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G83
+    text: 磁记录材料
+  plannumber: GB/T 6550

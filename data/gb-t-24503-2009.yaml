@@ -1,0 +1,59 @@
+---
+id: GBT245032009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 矿用圆环链驱动链轮
+  type: title-main
+- language: zh
+  script: Hans
+  content: 矿用圆环链驱动链轮
+  type: main
+- language: en
+  script: Latn
+  content: Mining
+  type: title-main
+- language: en
+  script: Latn
+  content: Mining
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0C47EA3371F39E1F5525A18BED0A7983
+docidentifier:
+- content: GB/T 24503-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.100.40
+    text: Haulage and hoisting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24503-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D93
+    text: 提升、贮运设备
+  plannumber: GB/T 24503

@@ -1,0 +1,59 @@
+---
+id: GBT1871963
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 每米38及43公斤钢轨用垫板型式尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 每米38及43公斤钢轨用垫板型式尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Tie
+  type: title-main
+- language: en
+  script: Latn
+  content: Tie
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14AF9462CFD1628625B83196F736C0DF
+docidentifier:
+- content: GB/T 187-1963
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1963-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.080'
+    text: Rails and railway components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1963'
+      content: GB/T 187-1963
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H25
+    text: 金属化学性能试验方法
+  plannumber: GB/T 187

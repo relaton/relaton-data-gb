@@ -1,0 +1,60 @@
+---
+id: GBT1102652010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气绝缘材料  耐热性  第5部分：老化烘箱  温度达300℃的精密烘箱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气绝缘材料  耐热性  第5部分：老化烘箱  温度达300℃的精密烘箱
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical insulating materials '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical insulating materials '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5E8F67CE61EF2996EEA940844E459D2
+docidentifier:
+- content: GB/T 11026.5-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2010'
+      content: GB/T 11026.5-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 11026

@@ -1,0 +1,59 @@
+---
+id: GBT140111992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 阴极射线管X射线辐射测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 阴极射线管X射线辐射测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measurement of X
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement of X
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA92E907B4D5B070D8E5EF4013FA75C0
+docidentifier:
+- content: GB/T 14011-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.120'
+    text: Electronic display devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 14011-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L38
+    text: 电子束管
+  plannumber: GB/T 14011

@@ -1,0 +1,59 @@
+---
+id: GB132522003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装容器  钢提桶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装容器  钢提桶
+  type: main
+- language: en
+  script: Latn
+  content: Packing containers
+  type: title-main
+- language: en
+  script: Latn
+  content: Packing containers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1D25BD31F506CA1773299C099F8010F5
+docidentifier:
+- content: GB 13252-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.140'
+    text: Barrels. Drums. Canisters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 13252-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB 13252

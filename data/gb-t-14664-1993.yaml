@@ -1,0 +1,59 @@
+---
+id: GBT146641993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑封模具尺寸公差规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑封模具尺寸公差规定
+  type: main
+- language: en
+  script: Latn
+  content: Dimensional tolerances stipulation of plastic packaging mould
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensional tolerances stipulation of plastic packaging mould
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86AC4482D9029C044635C15D092FBD8B
+docidentifier:
+- content: GB/T 14664-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-10-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.30
+    text: Moulding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14664-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 14664

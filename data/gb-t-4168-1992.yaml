@@ -1,0 +1,56 @@
+---
+id: GBT41681992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 非自动天平  杠杆式天平
+  type: title-main
+- language: zh
+  script: Hans
+  content: 非自动天平  杠杆式天平
+  type: main
+- language: en
+  script: Latn
+  content: Non
+  type: title-main
+- language: en
+  script: Latn
+  content: Non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D40FD820C27625C12317897D5278C82D
+docidentifier:
+- content: GB/T 4168-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 4168-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N61
+    text: 实验室基础设备
+  plannumber: GB/T 4168

@@ -1,0 +1,70 @@
+---
+id: GBT463542025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据账户资源共享应用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据账户资源共享应用规范
+  type: main
+- language: en
+  script: Latn
+  content: Application specification for resource sharing of data account
+  type: title-main
+- language: en
+  script: Latn
+  content: Application specification for resource sharing of data account
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BB4E8ABCF0BE5B2A23141606209FE60A
+docidentifier:
+- content: GB/T 46354-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.01
+    text: Application of information technology in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 46354-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 46354

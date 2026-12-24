@@ -1,0 +1,59 @@
+---
+id: GBT212952007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 服装理化性能的技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 服装理化性能的技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirement of the garments intrinsic quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirement of the garments intrinsic quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4D6FD9BC55E39E7ED26295955C1E0F63
+docidentifier:
+- content: GB/T 21295-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21295-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y75
+    text: 服装、鞋、帽综合
+  plannumber: GB/T 21295

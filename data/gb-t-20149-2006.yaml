@@ -1,0 +1,58 @@
+---
+id: GBT201492006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路交通信号灯 200mm圆形信号灯的光度特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路交通信号灯 200mm圆形信号灯的光度特性
+  type: main
+- language: en
+  script: Latn
+  content: 'Road traffic lights '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Road traffic lights '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D6A29FBFF66C22781402F05A6D96E75F
+docidentifier:
+- content: GB/T 20149-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 93.080.30;29.140.01
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20149-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K70
+    text: 电气照明综合
+  plannumber: GB/T 20149

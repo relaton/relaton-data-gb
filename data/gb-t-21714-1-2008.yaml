@@ -1,0 +1,60 @@
+---
+id: GBT2171412008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 雷电防护　第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 雷电防护　第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: 'Protection against lightning '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Protection against lightning '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90D8F8A0BED62FACBBC24D30564935A7
+docidentifier:
+- content: GB/T 21714.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 21714.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 21714

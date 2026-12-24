@@ -1,0 +1,59 @@
+---
+id: GBT8971988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 双头螺柱  bm=1d
+  type: title-main
+- language: zh
+  script: Hans
+  content: 双头螺柱  bm=1d
+  type: main
+- language: en
+  script: Latn
+  content: Double end studs
+  type: title-main
+- language: en
+  script: Latn
+  content: Double end studs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA0CDB5C33FD64902019043BAF48373D
+docidentifier:
+- content: GB/T 897-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 897-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 897

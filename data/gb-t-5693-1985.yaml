@@ -1,0 +1,59 @@
+---
+id: GBT56931985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: CAMAC 多机箱系统结构分支信息公路和A1型CAMAC 机箱控制器规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: CAMAC 多机箱系统结构分支信息公路和A1型CAMAC 机箱控制器规范
+  type: main
+- language: en
+  script: Latn
+  content: CAMAC organization of multi
+  type: title-main
+- language: en
+  script: Latn
+  content: CAMAC organization of multi
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B3646A86B974809AAB5B3D95BE46F7A
+docidentifier:
+- content: GB/T 5693-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-11-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5693-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N26
+    text: 综合测试系统
+  plannumber: GB/T 5693

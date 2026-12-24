@@ -1,0 +1,59 @@
+---
+id: GB140491993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压10 kV、35 kV架空绝缘电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压10 kV、35 kV架空绝缘电缆
+  type: main
+- language: en
+  script: Latn
+  content: Aerial insulated cables with rated voltages of 10kV and 35kV
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerial insulated cables with rated voltages of 10kV and 35kV
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F08E5C186D075A90C9DDBD4233112E5B
+docidentifier:
+- content: GB 14049-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14049-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB 14049

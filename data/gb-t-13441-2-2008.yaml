@@ -1,0 +1,71 @@
+---
+id: GBT1344122008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械振动与冲击  人体暴露于全身振动的评价  第2部分：建筑物内的振动（1Hz～80Hz）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械振动与冲击  人体暴露于全身振动的评价  第2部分：建筑物内的振动（1Hz～80Hz）
+  type: main
+- language: en
+  script: Latn
+  content: 'Mechanical vibration and shock '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Mechanical vibration and shock '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=02A45A3D2846BC4D9DB49600A4DBF2C8
+docidentifier:
+- content: GB/T 13441.2-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2008'
+      content: GB/T 13441.2-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB/T 13441

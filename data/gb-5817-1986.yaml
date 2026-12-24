@@ -1,0 +1,59 @@
+---
+id: GB58171986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 生产性粉尘作业危害程度分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 生产性粉尘作业危害程度分级
+  type: main
+- language: en
+  script: Latn
+  content: Classification of hazard levels due to exposure to industrial dust
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of hazard levels due to exposure to industrial dust
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E844002EE5514617515D11E6151BB0C5
+docidentifier:
+- content: GB 5817-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-01-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 5817-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C70
+    text: 工业防尘防毒技术
+  plannumber: GB 5817

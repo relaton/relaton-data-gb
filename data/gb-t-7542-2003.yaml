@@ -1,0 +1,59 @@
+---
+id: GBT75422003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路机车车辆制动用橡胶软管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路机车车辆制动用橡胶软管
+  type: main
+- language: en
+  script: Latn
+  content: Rubber brake hoses for railway locomotive and car
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber brake hoses for railway locomotive and car
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=15AD4F28259ACF4610A028DB8A27D875
+docidentifier:
+- content: GB/T 7542-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.70
+    text: Hoses and hose assemblies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 7542-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/T 7542

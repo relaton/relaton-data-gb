@@ -1,0 +1,71 @@
+---
+id: GBT312752014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 照明设备对人体电磁辐射的评价
+  type: title-main
+- language: zh
+  script: Hans
+  content: 照明设备对人体电磁辐射的评价
+  type: main
+- language: en
+  script: Latn
+  content: Assessment of lighting equipment related to human exposure to electromagnetic
+    fields
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment of lighting equipment related to human exposure to electromagnetic
+    fields
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A2F5A9F71C77EC6C0B7DF458BE200FD
+docidentifier:
+- content: GB/T 31275-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.240;91.160.01
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31275-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K70
+    text: 电气照明综合
+  plannumber: GB/T 31275

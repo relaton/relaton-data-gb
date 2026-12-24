@@ -1,0 +1,70 @@
+---
+id: GBT176412017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土工合成材料 裂膜丝机织土工布
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土工合成材料 裂膜丝机织土工布
+  type: main
+- language: en
+  script: Latn
+  content: Geosynthetics
+  type: title-main
+- language: en
+  script: Latn
+  content: Geosynthetics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2692E498B4002AB36826E342CB7B74B4
+docidentifier:
+- content: GB/T 17641-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.70
+    text: Geotextiles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 17641-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W59
+    text: 其他纺织制品
+  plannumber: GB/T 17641

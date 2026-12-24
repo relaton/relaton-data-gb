@@ -1,0 +1,60 @@
+---
+id: GBT1899812003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用氯化聚氯乙烯(PVC-C)管道系统  第1部分:总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用氯化聚氯乙烯(PVC-C)管道系统  第1部分:总则
+  type: main
+- language: en
+  script: Latn
+  content: Chlorinated poly
+  type: title-main
+- language: en
+  script: Latn
+  content: Chlorinated poly
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=870B388EE2F319A657A42682C831B858
+docidentifier:
+- content: GB/T 18998.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 18998.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 18998

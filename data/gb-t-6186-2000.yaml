@@ -1,0 +1,59 @@
+---
+id: GBT61862000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 2型全金属六角锁紧螺母  9级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 2型全金属六角锁紧螺母  9级
+  type: main
+- language: en
+  script: Latn
+  content: Prevailing torque type all
+  type: title-main
+- language: en
+  script: Latn
+  content: Prevailing torque type all
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB5B0F7D6DCC828626578F7464771479
+docidentifier:
+- content: GB/T 6186-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 6186-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 6186

@@ -1,0 +1,59 @@
+---
+id: GB158922003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水处理剂  聚氯化铝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水处理剂  聚氯化铝
+  type: main
+- language: en
+  script: Latn
+  content: Water treatment chemical
+  type: title-main
+- language: en
+  script: Latn
+  content: Water treatment chemical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A330F9C632EB92360D1137F3C48F13CA
+docidentifier:
+- content: GB 15892-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.80
+    text: Chemicals for purification of water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 15892-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G77
+    text: 水处理剂
+  plannumber: GB 15892

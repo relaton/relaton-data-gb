@@ -1,0 +1,70 @@
+---
+id: GBT381602019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 不锈钢厨房设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 不锈钢厨房设备
+  type: main
+- language: en
+  script: Latn
+  content: Stainless steel kitchen equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Stainless steel kitchen equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D6C0A9343A1ABA886EA856DC4907D438
+docidentifier:
+- content: GB/T 38160-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.040.01
+    text: Kitchen equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38160-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y68
+    text: 炊事机具、基础标准与通用方法
+  plannumber: GB/T 38160

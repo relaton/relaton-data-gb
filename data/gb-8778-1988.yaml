@@ -1,0 +1,59 @@
+---
+id: GB87781988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车间空气中磷胺卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车间空气中磷胺卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for phosphamidon in the air of workplace
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for phosphamidon in the air of workplace
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FC8C0D93A6D3AF7B62418BB7C58E8D5B
+docidentifier:
+- content: GB 8778-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 8778-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C52
+    text: 劳动卫生
+  plannumber: GB 8778

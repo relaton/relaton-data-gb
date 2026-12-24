@@ -1,0 +1,60 @@
+---
+id: GBT4728112000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气简图用图形符号  第11部分:建筑安装平面布置图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气简图用图形符号  第11部分:建筑安装平面布置图
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BDEDB85B04DCE4EDAC5CBC3AA0DD4A8D
+docidentifier:
+- content: GB/T 4728.11-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '2000'
+      content: GB/T 4728.11-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 4728

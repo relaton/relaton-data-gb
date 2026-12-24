@@ -1,0 +1,59 @@
+---
+id: GBT52301995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电解铜箔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电解铜箔
+  type: main
+- language: en
+  script: Latn
+  content: Electrodeposited copper foil
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrodeposited copper foil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=25CA61D014C2A1E92C28BB1FCD91B8FD
+docidentifier:
+- content: GB/T 5230-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-04-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.30
+    text: Copper and copper alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 5230-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 5230

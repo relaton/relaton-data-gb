@@ -1,0 +1,59 @@
+---
+id: GBT79701999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通讯电缆纸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通讯电缆纸
+  type: main
+- language: en
+  script: Latn
+  content: Communication cable paper
+  type: title-main
+- language: en
+  script: Latn
+  content: Communication cable paper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3FE86A0D72DEA9271C08C19685FEFF49
+docidentifier:
+- content: GB/T 7970-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 7970-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y32
+    text: 纸
+  plannumber: GB/T 7970

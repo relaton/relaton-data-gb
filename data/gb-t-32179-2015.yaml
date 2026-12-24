@@ -1,0 +1,70 @@
+---
+id: GBT321792015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 耐火材料化学分析  湿法、原子吸收光谱法（AAS）和电感耦合等离子体原子发射光谱法（ICP-AES）的一般要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 耐火材料化学分析  湿法、原子吸收光谱法（AAS）和电感耦合等离子体原子发射光谱法（ICP-AES）的一般要求
+  type: main
+- language: en
+  script: Latn
+  content: Chemical analysis of refractories
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical analysis of refractories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=020EDB4419F9F3168D531358EE84743E
+docidentifier:
+- content: GB/T 32179-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.080'
+    text: Refractories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32179-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q40
+    text: 耐火材料综合
+  plannumber: GB/T 32179

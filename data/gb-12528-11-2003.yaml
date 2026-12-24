@@ -1,0 +1,60 @@
+---
+id: GB12528112003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流额定电压3 kV及以下铁路机车车辆用电缆(电线)  补充件1:交联聚烯烃绝缘铁路机车车辆用电缆(电线)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流额定电压3 kV及以下铁路机车车辆用电缆(电线)  补充件1:交联聚烯烃绝缘铁路机车车辆用电缆(电线)
+  type: main
+- language: en
+  script: Latn
+  content: Insulated cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulated cables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ADA4D9823DBC86C3B37D1874AE770E17
+docidentifier:
+- content: GB 12528.11-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '2003'
+      content: GB 12528.11-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB 12528

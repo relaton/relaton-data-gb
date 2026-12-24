@@ -1,0 +1,59 @@
+---
+id: GBT164381996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体少长针消雷装置使用的安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体少长针消雷装置使用的安全要求
+  type: main
+- language: en
+  script: Latn
+  content: The safety demands of using semiconductor lightning eliminator
+  type: title-main
+- language: en
+  script: Latn
+  content: The safety demands of using semiconductor lightning eliminator
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1A0162CA379DACA32EE5A2E14325AA9D
+docidentifier:
+- content: GB/T 16438-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16438-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C72
+    text: 生产环境安全卫生设施
+  plannumber: GB/T 16438

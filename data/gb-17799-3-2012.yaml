@@ -1,0 +1,71 @@
+---
+id: GB1779932012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容  通用标准  居住、商业和轻工业环境中的发射
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容  通用标准  居住、商业和轻工业环境中的发射
+  type: main
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5F79749B557D8AA76043CEE1F6F8E087
+docidentifier:
+- content: GB 17799.3-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2012'
+      content: GB 17799.3-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB 17799

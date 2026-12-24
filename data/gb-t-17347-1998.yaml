@@ -1,0 +1,59 @@
+---
+id: GBT173471998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 商用道路车辆  尺寸代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 商用道路车辆  尺寸代码
+  type: main
+- language: en
+  script: Latn
+  content: Commercial road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Commercial road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B960B1A14BE11B399CF6BD0F7F79342
+docidentifier:
+- content: GB/T 17347-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.01
+    text: Commercial vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17347-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T43
+    text: 载货汽车
+  plannumber: GB/T 17347

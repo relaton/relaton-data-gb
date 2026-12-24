@@ -1,0 +1,59 @@
+---
+id: GB92541998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术设备的无线电骚扰限值和测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术设备的无线电骚扰限值和测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Information technology equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EF42851AA33328F89DE94EB1EC129F76
+docidentifier:
+- content: GB 9254-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 9254-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB 9254

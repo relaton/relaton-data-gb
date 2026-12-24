@@ -1,0 +1,59 @@
+---
+id: GBT263292010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 由过程伴生气体驱动的气动仪表  安全安装和操作规程指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 由过程伴生气体驱动的气动仪表  安全安装和操作规程指南
+  type: main
+- language: en
+  script: Latn
+  content: 'Pneumatic instruments driven by associated process gas '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Pneumatic instruments driven by associated process gas '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9738F29F0423777E71E9FE97CFEFBC3
+docidentifier:
+- content: GB/T 26329-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26329-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 26329

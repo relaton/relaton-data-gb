@@ -1,0 +1,60 @@
+---
+id: GBT172153522009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流电测量设备  特殊要求  第52部分：符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流电测量设备  特殊要求  第52部分：符号
+  type: main
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9775679A9F460FF241DFB6559D2A826A
+docidentifier:
+- content: GB/T 17215.352-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 352
+      origyr: '2009'
+      content: GB/T 17215.352-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 17215

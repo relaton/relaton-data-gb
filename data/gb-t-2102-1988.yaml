@@ -1,0 +1,59 @@
+---
+id: GBT21021988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢管的验收、包装、标志和质量证明书
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢管的验收、包装、标志和质量证明书
+  type: main
+- language: en
+  script: Latn
+  content: Acceptance
+  type: title-main
+- language: en
+  script: Latn
+  content: Acceptance
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54F4E2A04A63CC4CD64528E0FD2FDA6E
+docidentifier:
+- content: GB/T 2102-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.70
+    text: Steel profiles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 2102-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H48
+    text: 钢管、铸铁管
+  plannumber: GB/T 2102

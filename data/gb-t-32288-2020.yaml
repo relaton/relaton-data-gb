@@ -1,0 +1,70 @@
+---
+id: GBT322882020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力变压器用电工钢铁心
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力变压器用电工钢铁心
+  type: main
+- language: en
+  script: Latn
+  content: Electrical steel core for power transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical steel core for power transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=173856A753884CBC449227CF9A806ABF
+docidentifier:
+- content: GB/T 32288-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.40
+    text: Steels with special magnetic properties
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 32288-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H53
+    text: 电工用钢
+  plannumber: GB/T 32288

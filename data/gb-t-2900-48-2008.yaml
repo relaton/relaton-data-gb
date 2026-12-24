@@ -1,0 +1,70 @@
+---
+id: GBT2900482008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工名词术语  锅炉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工名词术语  锅炉
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology of boilers
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology of boilers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C052BCFD58C6C665B4C2EF3679550D53
+docidentifier:
+- content: GB/T 2900.48-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.060.30;01.040.23
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 48
+      origyr: '2008'
+      content: GB/T 2900.48-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J98
+    text: 锅炉及其辅助设备
+  plannumber: GB/T 2900

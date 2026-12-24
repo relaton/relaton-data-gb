@@ -1,0 +1,70 @@
+---
+id: GBT2242019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢的脱碳层深度测定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢的脱碳层深度测定法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of the depth of decarburization of steels
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of the depth of decarburization of steels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=898F3DC73DA55662B39526DE48AF5C11
+docidentifier:
+- content: GB/T 224-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.99
+    text: Other methods of testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 224-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H24
+    text: 金相检验方法
+  plannumber: GB/T 224

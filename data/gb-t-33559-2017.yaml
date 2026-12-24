@@ -1,0 +1,72 @@
+---
+id: GBT335592017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地面数字电视信号分析仪技术要求和测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地面数字电视信号分析仪技术要求和测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirement and method of measurement for signal analyzer of
+    digital terrestrial television
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirement and method of measurement for signal analyzer of
+    digital terrestrial television
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=256EA0CA229C0E5AFE4945597A344FAF
+docidentifier:
+- content: GB/T 33559-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33559-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L85
+    text: 电子测量与仪器综合
+  plannumber: GB/T 33559

@@ -1,0 +1,59 @@
+---
+id: GB57251997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 安全网
+  type: title-main
+- language: zh
+  script: Hans
+  content: 安全网
+  type: main
+- language: en
+  script: Latn
+  content: Safety nets
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety nets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=25001EBC514115537471A853A09EBA0B
+docidentifier:
+- content: GB 5725-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-07-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 5725-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 5725

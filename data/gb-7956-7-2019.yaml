@@ -1,0 +1,70 @@
+---
+id: GB795672019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防车 第7部分：泵浦消防车
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防车 第7部分：泵浦消防车
+  type: main
+- language: en
+  script: Latn
+  content: Fire fighting vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire fighting vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB08A968947C21068CAD6503F840B49F
+docidentifier:
+- content: GB 7956.7-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2019'
+      content: GB 7956.7-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: '84'
+  plannumber: GB 7956

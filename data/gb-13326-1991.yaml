@@ -1,0 +1,59 @@
+---
+id: GB133261991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 组合式空气处理机组噪声限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 组合式空气处理机组噪声限值
+  type: main
+- language: en
+  script: Latn
+  content: Sound limit of central station air handlingunits
+  type: title-main
+- language: en
+  script: Latn
+  content: Sound limit of central station air handlingunits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27023096B4BDAB4D3D607E98287DC214
+docidentifier:
+- content: GB 13326-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-12-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 13326-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J72
+    text: 压缩机、风机
+  plannumber: GB 13326

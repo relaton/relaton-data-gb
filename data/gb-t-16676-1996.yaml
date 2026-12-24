@@ -1,0 +1,59 @@
+---
+id: GBT166761996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 银行营业场所安全防范工程设计规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 银行营业场所安全防范工程设计规范
+  type: main
+- language: en
+  script: Latn
+  content: Security and alarm engineering specification for banking business place
+  type: title-main
+- language: en
+  script: Latn
+  content: Security and alarm engineering specification for banking business place
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72D12F8BC2502CFE35FDDD3EF5A2E949
+docidentifier:
+- content: GB/T 16676-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16676-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB/T 16676

@@ -1,0 +1,59 @@
+---
+id: GBT8671986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半圆头铆钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半圆头铆钉
+  type: main
+- language: en
+  script: Latn
+  content: Round head rivets
+  type: title-main
+- language: en
+  script: Latn
+  content: Round head rivets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F96B932A0F6A62CCA2B9E8B0C72FA001
+docidentifier:
+- content: GB/T 867-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.40
+    text: Rivets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 867-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 867

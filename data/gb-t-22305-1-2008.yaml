@@ -1,0 +1,60 @@
+---
+id: GBT2230512008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小豆蔻  第1部分：整果荚
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小豆蔻  第1部分：整果荚
+  type: main
+- language: en
+  script: Latn
+  content: 'Cardamom '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cardamom '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1086603CBA9B6FEEB9F3A756E308EEDA
+docidentifier:
+- content: GB/T 22305.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 22305.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X66
+    text: 调味品
+  plannumber: GB/T 22305

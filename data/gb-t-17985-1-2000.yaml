@@ -1,0 +1,60 @@
+---
+id: GBT1798512000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金车刀  第1部分:代号及标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金车刀  第1部分:代号及标志
+  type: main
+- language: en
+  script: Latn
+  content: Turning tools with carbide tips
+  type: title-main
+- language: en
+  script: Latn
+  content: Turning tools with carbide tips
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=79C01613277A7889F39C6D13F3A33D40
+docidentifier:
+- content: GB/T 17985.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-02-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.10
+    text: Turning tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 17985.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 17985

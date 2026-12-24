@@ -1,0 +1,60 @@
+---
+id: GBT742442003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光缆  第4-1部分:分规范  光纤复合架空地线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光缆  第4-1部分:分规范  光纤复合架空地线
+  type: main
+- language: en
+  script: Latn
+  content: Optical fiber cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Optical fiber cables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B258BEC7C2A6BAA788B69FCACD5AACFC
+docidentifier:
+- content: GB/T 7424.4-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2003'
+      content: GB/T 7424.4-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 7424

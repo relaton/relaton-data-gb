@@ -1,0 +1,59 @@
+---
+id: GBT144821993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械计数器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械计数器
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical counter
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical counter
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=78253ACB065C32EE4A4665B635D256E7
+docidentifier:
+- content: GB/T 14482-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.080'
+    text: Measurement of time, velocity, acceleration, angular velocity
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14482-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N13
+    text: 机械量仪表、自动秤重装置与其他检测仪表
+  plannumber: GB/T 14482

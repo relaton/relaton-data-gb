@@ -1,0 +1,60 @@
+---
+id: GBT697441986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机械名词术语  机构和零部件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机械名词术语  机构和零部件
+  type: main
+- language: en
+  script: Latn
+  content: Lifting appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Lifting appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC64CB608C01DDFE839A4D37DB1BD87A
+docidentifier:
+- content: GB/T 6974.4-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-11-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1986'
+      content: GB/T 6974.4-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 6974

@@ -1,0 +1,59 @@
+---
+id: GBT164411996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 振动与冲击  人体z轴向的机械传递率
+  type: title-main
+- language: zh
+  script: Hans
+  content: 振动与冲击  人体z轴向的机械传递率
+  type: main
+- language: en
+  script: Latn
+  content: Vibration and shock
+  type: title-main
+- language: en
+  script: Latn
+  content: Vibration and shock
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4FBB9E68D0C56800A8BB1417164AFBCC
+docidentifier:
+- content: GB/T 16441-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16441-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 16441

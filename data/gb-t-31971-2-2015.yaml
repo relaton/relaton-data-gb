@@ -1,0 +1,70 @@
+---
+id: GBT3197122015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  海上环境保护：撇油器性能试验  第2部分：静态水条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  海上环境保护：撇油器性能试验  第2部分：静态水条件
+  type: main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1CDE59F45D5144F682DFF304D6D46F8A
+docidentifier:
+- content: GB/T 31971.2-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.020.99;47.020.99
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2015'
+      content: GB/T 31971.2-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U47
+    text: 舱室辅机
+  plannumber: GB/T 31971

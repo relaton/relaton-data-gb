@@ -1,0 +1,59 @@
+---
+id: GBT141541993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料门  垂直荷载试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料门  垂直荷载试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Plastics doors
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics doors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=526A8C80CA310B09E3944A14EA505822
+docidentifier:
+- content: GB/T 14154-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-02-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.060.50
+    text: Doors and windows
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14154-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q74
+    text: 塑料构配件
+  plannumber: GB/T 14154

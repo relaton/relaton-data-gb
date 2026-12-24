@@ -1,0 +1,56 @@
+---
+id: GBT31011993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 有关量、单位和符号的一般原则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 有关量、单位和符号的一般原则
+  type: main
+- language: en
+  script: Latn
+  content: General principles concerning quantities
+  type: title-main
+- language: en
+  script: Latn
+  content: General principles concerning quantities
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B20B8B934FD23161550CF80BEC0F507
+docidentifier:
+- content: GB/T 3101-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-07-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 3101-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A51
+    text: 量和单位
+  plannumber: GB/T 3101

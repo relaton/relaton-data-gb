@@ -1,0 +1,71 @@
+---
+id: GBT3359822020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车用动力电池回收利用 再生利用  第2部分：材料回收要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车用动力电池回收利用 再生利用  第2部分：材料回收要求
+  type: main
+- language: en
+  script: Latn
+  content: Recycling of traction battery used in electric vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Recycling of traction battery used in electric vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=97908F7AAA375BDA99C57E9AC946B0C3
+docidentifier:
+- content: GB/T 33598.2-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2020'
+      content: GB/T 33598.2-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T47
+    text: 新能源汽车及其他类型汽车
+  plannumber: GB/T 33598

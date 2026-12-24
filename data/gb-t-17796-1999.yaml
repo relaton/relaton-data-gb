@@ -1,0 +1,59 @@
+---
+id: GBT177961999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 省级行政区域界线测绘规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 省级行政区域界线测绘规范
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for provincial boundary surveying and mapping
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for provincial boundary surveying and mapping
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=96C19E58893E5B72D659FF4DD2B1FDE7
+docidentifier:
+- content: GB/T 17796-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17796-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A78
+    text: 精密工程与地籍测绘
+  plannumber: GB/T 17796

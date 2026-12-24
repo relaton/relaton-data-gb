@@ -1,0 +1,59 @@
+---
+id: GB27071994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 猪肉卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 猪肉卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for pork
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for pork
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C1E4B2C86952FC627A41873A720DEA38
+docidentifier:
+- content: GB 2707-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-09-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 2707-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 2707

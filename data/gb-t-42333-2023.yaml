@@ -1,0 +1,70 @@
+---
+id: GBT423332023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土壤、水系沉积物 碘含量的测定 氨水封闭溶解-电感耦合等离子体质谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土壤、水系沉积物 碘含量的测定 氨水封闭溶解-电感耦合等离子体质谱法
+  type: main
+- language: en
+  script: Latn
+  content: Soil and stream sediment
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil and stream sediment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D216CBE4296ACD7D6E56D0B99935941
+docidentifier:
+- content: GB/T 42333-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.080'
+    text: Non-metalliferous minerals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 42333-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D47
+    text: 非金属矿综合
+  plannumber: GB/T 42333

@@ -1,0 +1,56 @@
+---
+id: GBT118522003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 圆锥量规公差与技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 圆锥量规公差与技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Tolerances and specification of taper gauges
+  type: title-main
+- language: en
+  script: Latn
+  content: Tolerances and specification of taper gauges
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B60F453BFF9E53B18F184BB4A4C0E38
+docidentifier:
+- content: GB/T 11852-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 11852-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 11852

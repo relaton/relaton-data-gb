@@ -1,0 +1,59 @@
+---
+id: GBT173401998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车安全玻璃的尺寸、形状及外观
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车安全玻璃的尺寸、形状及外观
+  type: main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=431A207FFFE0F6250B8B2A832779453C
+docidentifier:
+- content: GB/T 17340-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-04-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.10
+    text: Raw materials and raw glass
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17340-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q34
+    text: 工业技术玻璃
+  plannumber: GB/T 17340

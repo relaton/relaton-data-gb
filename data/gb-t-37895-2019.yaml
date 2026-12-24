@@ -1,0 +1,72 @@
+---
+id: GBT378952019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带平键和端键传动铣刀杆附件的尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带平键和端键传动铣刀杆附件的尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of accessories for cutter arbors with parallel key and tenon
+    drive
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of accessories for cutter arbors with parallel key and tenon
+    drive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B31534879BEB08C8B0C8EBE0502FC8F
+docidentifier:
+- content: GB/T 37895-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37895-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 37895

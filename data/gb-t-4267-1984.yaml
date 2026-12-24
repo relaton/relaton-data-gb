@@ -1,0 +1,59 @@
+---
+id: GBT42671984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 直柄回转工具用柄部直径和传动方头尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 直柄回转工具用柄部直径和传动方头尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Rotating  tools  with  parallel shanks
+  type: title-main
+- language: en
+  script: Latn
+  content: Rotating  tools  with  parallel shanks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DFD2ADFF8093322A16A522B2870108D3
+docidentifier:
+- content: GB/T 4267-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-03-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.30
+    text: Drills, countersinks, reamers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4267-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 4267

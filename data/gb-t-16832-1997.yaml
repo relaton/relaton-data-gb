@@ -1,0 +1,60 @@
+---
+id: GBT168321997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 格式设计  基本样式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 格式设计  基本样式
+  type: main
+- language: en
+  script: Latn
+  content: Forms design
+  type: title-main
+- language: en
+  script: Latn
+  content: Forms design
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C7718D5EE276713C1C3F3FF6425C9DA8
+docidentifier:
+- content: GB/T 16832-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.03
+    text: Services. Company organization, management and quality. Administration.
+      Transport. Sociology. (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16832-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A13
+    text: 文件格式
+  plannumber: GB/T 16832

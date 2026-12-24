@@ -1,0 +1,59 @@
+---
+id: GBT142152008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 番茄酱罐头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 番茄酱罐头
+  type: main
+- language: en
+  script: Latn
+  content: Canned tomato paste
+  type: title-main
+- language: en
+  script: Latn
+  content: Canned tomato paste
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=378F2B4755301DBC749C3C5CE5AB5B3A
+docidentifier:
+- content: GB/T 14215-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.20
+    text: Vegetables and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 14215-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X77
+    text: 蔬菜罐头
+  plannumber: GB/T 14215

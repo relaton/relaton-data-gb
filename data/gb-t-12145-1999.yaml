@@ -1,0 +1,61 @@
+---
+id: GBT121451999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 火力发电机组及蒸汽动力设备水汽质量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 火力发电机组及蒸汽动力设备水汽质量
+  type: main
+- language: en
+  script: Latn
+  content: Quality criterion of water and steam for generating unit and steam power
+    equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality criterion of water and steam for generating unit and steam power
+    equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4BCD6D94D7164AF2AF46853C5F057502
+docidentifier:
+- content: GB/T 12145-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 12145-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J98
+    text: 锅炉及其辅助设备
+  plannumber: GB/T 12145

@@ -1,0 +1,70 @@
+---
+id: GBT139582008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无直流励磁绕组同步电动机试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无直流励磁绕组同步电动机试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test procedures for non
+  type: title-main
+- language: en
+  script: Latn
+  content: Test procedures for non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A480BB1F24E7A2B7DC6D635208E86344
+docidentifier:
+- content: GB/T 13958-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 13958-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K21
+    text: 同步电机
+  plannumber: GB/T 13958

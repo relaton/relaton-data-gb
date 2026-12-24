@@ -1,0 +1,70 @@
+---
+id: GBT99442025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 不锈钢丝绳
+  type: title-main
+- language: zh
+  script: Hans
+  content: 不锈钢丝绳
+  type: main
+- language: en
+  script: Latn
+  content: Stainless
+  type: title-main
+- language: en
+  script: Latn
+  content: Stainless
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EB8D69D1A00CCC5BE353D74EDB3EE789
+docidentifier:
+- content: GB/T 9944-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.65
+    text: Steel wire, wire ropes and link chains
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 9944-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB/T 9944

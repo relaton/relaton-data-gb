@@ -1,0 +1,70 @@
+---
+id: GB220212008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家大地测量基本技术规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家大地测量基本技术规定
+  type: main
+- language: en
+  script: Latn
+  content: Basic specifications for national geodesy
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic specifications for national geodesy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=28920745EFD7B0781E0B1F6DEF97E15A
+docidentifier:
+- content: GB 22021-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 22021-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A76
+    text: 大地、海洋测绘
+  plannumber: GB 22021

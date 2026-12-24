@@ -1,0 +1,61 @@
+---
+id: GB119201989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电站电气部分集中控制装置通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电站电气部分集中控制装置通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification of central control equipments for electrical parts
+    in power stations and substations
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification of central control equipments for electrical parts
+    in power stations and substations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=995DECD0B4E8058144D4428A878B4E32
+docidentifier:
+- content: GB 11920-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.30
+    text: Control equipment for electric power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11920-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K45
+    text: 继电保护及自动装置
+  plannumber: GB 11920

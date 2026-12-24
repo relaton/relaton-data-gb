@@ -1,0 +1,71 @@
+---
+id: GBT1924712026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制板组装 第1部分：通用规范 采用表面安装和相关组装技术的电子和电气焊接组装的要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制板组装 第1部分：通用规范 采用表面安装和相关组装技术的电子和电气焊接组装的要求
+  type: main
+- language: en
+  script: Latn
+  content: Printed board assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: Printed board assemblies
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE81066461D3469B2BAAFA0CF0D4255F
+docidentifier:
+- content: GB/T 19247.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 19247.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 19247

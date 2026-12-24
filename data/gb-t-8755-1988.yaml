@@ -1,0 +1,59 @@
+---
+id: GBT87551988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钛及钛合金术语金相图谱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钛及钛合金术语金相图谱
+  type: main
+- language: en
+  script: Latn
+  content: Collection of metallographs on titanium and titanium alloy terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Collection of metallographs on titanium and titanium alloy terms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E0B8FF79C6BEFFE744DF58F6AA61B439
+docidentifier:
+- content: GB/T 8755-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 8755-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H24
+    text: 金相检验方法
+  plannumber: GB/T 8755

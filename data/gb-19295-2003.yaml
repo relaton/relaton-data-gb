@@ -1,0 +1,59 @@
+---
+id: GB192952003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 速冻预包装面米食品卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 速冻预包装面米食品卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for quick
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for quick
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=183CAF193A9E153AAEA015BBCD4144FD
+docidentifier:
+- content: GB 19295-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.020'
+    text: Processes in the food industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19295-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 19295

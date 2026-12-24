@@ -1,0 +1,70 @@
+---
+id: GBT346822017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 含有活性稀释剂的涂料中挥发性有机化合物（VOC）含量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 含有活性稀释剂的涂料中挥发性有机化合物（VOC）含量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Determination of volatile organic compound
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of volatile organic compound
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C28E2BD38CF46ED9A842807A5C7627B8
+docidentifier:
+- content: GB/T 34682-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34682-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G50
+    text: 涂料基础标准与通用方法
+  plannumber: GB/T 34682

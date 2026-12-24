@@ -1,0 +1,59 @@
+---
+id: GBT65711995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件  第3部分:信号(包括开关)和调整二极管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件  第3部分:信号(包括开关)和调整二极管
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductordevices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductordevices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B7751961F8B130AA1C14C018F933A22A
+docidentifier:
+- content: GB/T 6571-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-07-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.10
+    text: Diodes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 6571-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L42
+    text: 半导体三极管
+  plannumber: GB/T 6571

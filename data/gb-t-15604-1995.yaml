@@ -1,0 +1,59 @@
+---
+id: GBT156041995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粉尘防爆术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粉尘防爆术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for dust explosion prevention
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for dust explosion prevention
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F96CB731CB96B84BC0ECB9978601150D
+docidentifier:
+- content: GB/T 15604-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-06-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.230'
+    text: Explosion protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15604-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C67
+    text: 工厂防火防爆安全技术
+  plannumber: GB/T 15604

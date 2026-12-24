@@ -1,0 +1,59 @@
+---
+id: GBT86131999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 淀粉发酵工业用玉米
+  type: title-main
+- language: zh
+  script: Hans
+  content: 淀粉发酵工业用玉米
+  type: main
+- language: en
+  script: Latn
+  content: Maize for starch fermentation industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Maize for starch fermentation industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14C89967396A90413F5F754F4277CD65
+docidentifier:
+- content: GB/T 8613-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 8613-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B22
+    text: 禾谷类作物与产品
+  plannumber: GB/T 8613

@@ -1,0 +1,71 @@
+---
+id: GBT440362024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中药饮片自动调剂系统技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中药饮片自动调剂系统技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for automatic dispensing system of Chinese herbal
+    pieces
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for automatic dispensing system of Chinese herbal
+    pieces
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=60361410C589F6932A9A07D4B7F168F1
+docidentifier:
+- content: GB/T 44036-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.120.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44036-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C93
+    text: 药材采取与中药加工机械
+  plannumber: GB/T 44036

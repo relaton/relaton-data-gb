@@ -1,0 +1,70 @@
+---
+id: GBT83382023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 照相机快门  时间的测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 照相机快门  时间的测量
+  type: main
+- language: en
+  script: Latn
+  content: Camera shutters
+  type: title-main
+- language: en
+  script: Latn
+  content: Camera shutters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=03B9813C22172FBF8F14A65ECE4EA362
+docidentifier:
+- content: GB/T 8338-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 8338-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N46
+    text: 照相机与照相器具
+  plannumber: GB/T 8338

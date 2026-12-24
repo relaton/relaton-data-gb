@@ -1,0 +1,59 @@
+---
+id: GB192142003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气附件  家用和类似用途剩余电流监视器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气附件  家用和类似用途剩余电流监视器
+  type: main
+- language: en
+  script: Latn
+  content: Electrical accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical accessories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A3FDFF19A58F90EB90DEB4C497E29622
+docidentifier:
+- content: GB 19214-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.130'
+    text: Switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19214-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB 19214

@@ -1,0 +1,56 @@
+---
+id: GBT246282009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌  生物与化学指示物  测试设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌  生物与化学指示物  测试设备
+  type: main
+- language: en
+  script: Latn
+  content: 'Sterilization of health care products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Sterilization of health care products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B37436B2D615DE075A707F7E6DCE8D9
+docidentifier:
+- content: GB/T 24628-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24628-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C47
+    text: 公共医疗设备
+  plannumber: GB/T 24628

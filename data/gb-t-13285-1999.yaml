@@ -1,0 +1,59 @@
+---
+id: GBT132851999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂安全重要系统和部件的实体防护
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂安全重要系统和部件的实体防护
+  type: main
+- language: en
+  script: Latn
+  content: Physical protection for safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Physical protection for safety
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=80371AEE56668270653D7FAE8C4D4AEB
+docidentifier:
+- content: GB/T 13285-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 13285-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F65
+    text: 核电厂核岛
+  plannumber: GB/T 13285

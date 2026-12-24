@@ -1,0 +1,60 @@
+---
+id: GBT2900511998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  架空线路
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  架空线路
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=53508E2C42F1E694DAC8470FA0A7D917
+docidentifier:
+- content: GB/T 2900.51-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 51
+      origyr: '1998'
+      content: GB/T 2900.51-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K47
+    text: 输电线路器材
+  plannumber: GB/T 2900

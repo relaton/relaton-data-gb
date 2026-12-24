@@ -1,0 +1,59 @@
+---
+id: GB145911993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 净水剂  聚合硫酸铁
+  type: title-main
+- language: zh
+  script: Hans
+  content: 净水剂  聚合硫酸铁
+  type: main
+- language: en
+  script: Latn
+  content: Water clarfying agent
+  type: title-main
+- language: en
+  script: Latn
+  content: Water clarfying agent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CC7C2AAD3ACEB7F4AEEB2335E9BB8BD1
+docidentifier:
+- content: GB 14591-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14591-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G77
+    text: 水处理剂
+  plannumber: GB 14591

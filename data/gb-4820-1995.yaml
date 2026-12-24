@@ -1,0 +1,59 @@
+---
+id: GB48201995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 罐道木
+  type: title-main
+- language: zh
+  script: Hans
+  content: 罐道木
+  type: main
+- language: en
+  script: Latn
+  content: Sawn timber for shaft lifting guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Sawn timber for shaft lifting guide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B4F63FFEE673CEB51AC7FE5E6400B4F2
+docidentifier:
+- content: GB 4820-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 4820-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B69
+    text: 木材加工材
+  plannumber: GB 4820

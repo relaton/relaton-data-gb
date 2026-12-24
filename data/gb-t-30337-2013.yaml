@@ -1,0 +1,70 @@
+---
+id: GBT303372013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 物流园区统计指标体系
+  type: title-main
+- language: zh
+  script: Hans
+  content: 物流园区统计指标体系
+  type: main
+- language: en
+  script: Latn
+  content: Logistics park statistical indicator system
+  type: title-main
+- language: en
+  script: Latn
+  content: Logistics park statistical indicator system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7B56E919EA045CD44B3170BA6F421E0
+docidentifier:
+- content: GB/T 30337-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30337-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A20
+    text: 综合技术
+  plannumber: GB/T 30337

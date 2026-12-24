@@ -1,0 +1,71 @@
+---
+id: GBT1017512008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土方机械  装载机和挖掘装载机  第1部分：额定工作载荷的计算和验证倾翻载荷计算值的测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土方机械  装载机和挖掘装载机  第1部分：额定工作载荷的计算和验证倾翻载荷计算值的测试方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Earth moving machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Earth moving machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3903A6634BD49E3DDC43803B38216EC7
+docidentifier:
+- content: GB/T 10175.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 10175.1-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 10175

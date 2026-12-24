@@ -1,0 +1,59 @@
+---
+id: GBT149151994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子数据交换术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子数据交换术语
+  type: main
+- language: en
+  script: Latn
+  content: The terms of electronic data interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: The terms of electronic data interchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9EDA59A36C370BE7895155AB2CF9043
+docidentifier:
+- content: GB/T 14915-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 14915-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L04
+    text: 基础标准与通用方法
+  plannumber: GB/T 14915

@@ -1,0 +1,59 @@
+---
+id: GB102521996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钴-60辐照装置的辐射防护与安全标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钴-60辐照装置的辐射防护与安全标准
+  type: main
+- language: en
+  script: Latn
+  content: Standards for radiation protection and safety of 60Co irradiation facility
+  type: title-main
+- language: en
+  script: Latn
+  content: Standards for radiation protection and safety of 60Co irradiation facility
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5902A908A1BFC195AC39810EEF456AE1
+docidentifier:
+- content: GB 10252-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 10252-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F51
+    text: 放射源
+  plannumber: GB 10252

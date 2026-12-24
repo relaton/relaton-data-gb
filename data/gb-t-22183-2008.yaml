@@ -1,0 +1,59 @@
+---
+id: GBT221832008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 谷物检验筛
+  type: title-main
+- language: zh
+  script: Hans
+  content: 谷物检验筛
+  type: main
+- language: en
+  script: Latn
+  content: Test sieves for cereals
+  type: title-main
+- language: en
+  script: Latn
+  content: Test sieves for cereals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=415087E1B20B41B66BD3BD0BF2C4B231
+docidentifier:
+- content: GB/T 22183-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22183-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N50
+    text: 物质成份分析仪器与环境监测仪器综合
+  plannumber: GB/T 22183

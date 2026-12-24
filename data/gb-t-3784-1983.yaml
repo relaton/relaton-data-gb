@@ -1,0 +1,56 @@
+---
+id: GBT37841983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 雷达名词术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 雷达名词术语
+  type: main
+- language: en
+  script: Latn
+  content: The terms and definitions related to radar
+  type: title-main
+- language: en
+  script: Latn
+  content: The terms and definitions related to radar
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BDE4085CBEAADEBFF239BD24ACD18333
+docidentifier:
+- content: GB/T 3784-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-06-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 3784-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M53
+    text: 雷达、导航设备与系统
+  plannumber: GB/T 3784

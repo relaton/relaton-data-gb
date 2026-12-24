@@ -1,0 +1,59 @@
+---
+id: GBT86941988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织纱线及有关产品捻向的标示
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织纱线及有关产品捻向的标示
+  type: main
+- language: en
+  script: Latn
+  content: Textiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C5AE14AD01AFE0F4023D1E1CCDC85A32
+docidentifier:
+- content: GB/T 8694-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.20
+    text: Yarns
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 8694-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W04
+    text: 基础标准与通用方法
+  plannumber: GB/T 8694

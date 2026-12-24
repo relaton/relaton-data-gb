@@ -1,0 +1,70 @@
+---
+id: GBT226832008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途控制器  产品型号编制方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途控制器  产品型号编制方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods used to designate model of controls for household and similar use
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods used to designate model of controls for household and similar use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7848DDE2A8CF00B7A3F4A9A2E08C8ABD
+docidentifier:
+- content: GB/T 22683-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.120'
+    text: Electrical accessories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22683-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K32
+    text: 控制电器
+  plannumber: GB/T 22683

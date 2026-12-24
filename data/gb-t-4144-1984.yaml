@@ -1,0 +1,59 @@
+---
+id: GBT41441984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 程序设计语言  最小 BASIC
+  type: title-main
+- language: zh
+  script: Hans
+  content: 程序设计语言  最小 BASIC
+  type: main
+- language: en
+  script: Latn
+  content: Programming languages
+  type: title-main
+- language: en
+  script: Latn
+  content: Programming languages
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7688956A52D243DE9A24406F0EB5FD34
+docidentifier:
+- content: GB/T 4144-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.060'
+    text: Languages used in information technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4144-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L74
+    text: 程序语言
+  plannumber: GB/T 4144

@@ -1,0 +1,59 @@
+---
+id: GBT189892013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 放射性核素成像设备  性能和试验规则  伽玛照相机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 放射性核素成像设备  性能和试验规则  伽玛照相机
+  type: main
+- language: en
+  script: Latn
+  content: Radionuclide imaging device
+  type: title-main
+- language: en
+  script: Latn
+  content: Radionuclide imaging device
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C62CCFEE1A532062658B6D769D911631
+docidentifier:
+- content: GB/T 18989-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 18989-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C43
+    text: 医用射线设备
+  plannumber: GB/T 18989

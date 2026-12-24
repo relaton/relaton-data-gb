@@ -1,0 +1,59 @@
+---
+id: GBT183352001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 有贯穿连接的刚挠多层印制板规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 有贯穿连接的刚挠多层印制板规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for flex
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for flex
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=04D3C917BE15CC80930B1CCBD1C8CC9A
+docidentifier:
+- content: GB/T 18335-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-03-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18335-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 18335

@@ -1,0 +1,69 @@
+---
+id: GBT5169192022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品着火危险试验 第19部分：非正常热 模压应力释放变形试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品着火危险试验 第19部分：非正常热 模压应力释放变形试验
+  type: main
+- language: en
+  script: Latn
+  content: Fire hazard testing for electric and electronic products
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire hazard testing for electric and electronic products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D18678D3B30002C3044466A0EBC575B2
+docidentifier:
+- content: GB/T 5169.19-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.40;29.020
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 19
+      origyr: '2022'
+      content: GB/T 5169.19-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K 04
+  plannumber: GB/T 5169

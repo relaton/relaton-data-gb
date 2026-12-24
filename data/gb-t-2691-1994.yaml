@@ -1,0 +1,59 @@
+---
+id: GBT26911994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电阻器和电容器的标志代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电阻器和电容器的标志代码
+  type: main
+- language: en
+  script: Latn
+  content: Marking codes for resistors and capacitors
+  type: title-main
+- language: en
+  script: Latn
+  content: Marking codes for resistors and capacitors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63DF417D8CB49C36C5E48154E48F2D0B
+docidentifier:
+- content: GB/T 2691-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 2691-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L04
+    text: 基础标准与通用方法
+  plannumber: GB/T 2691

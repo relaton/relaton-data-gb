@@ -1,0 +1,61 @@
+---
+id: GBT89111988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 居住区大气中一氧化碳卫生标准检验方法  汞置换法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 居住区大气中一氧化碳卫生标准检验方法  汞置换法
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic determination method of carbon monoxide in air of residential
+    areas
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic determination method of carbon monoxide in air of residential
+    areas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2FA8E454F27030CB52AB50D243CAC6D0
+docidentifier:
+- content: GB/T 8911-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 8911-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB/T 8911

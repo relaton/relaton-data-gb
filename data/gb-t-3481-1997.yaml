@@ -1,0 +1,59 @@
+---
+id: GBT34811997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 齿轮轮齿磨损和损伤术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 齿轮轮齿磨损和损伤术语
+  type: main
+- language: en
+  script: Latn
+  content: Cears
+  type: title-main
+- language: en
+  script: Latn
+  content: Cears
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D3215C1839CF7CC95317EEA5E5F14E9B
+docidentifier:
+- content: GB/T 3481-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-03-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.21
+    text: Mechanical systems and components for general use (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 3481-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/T 3481

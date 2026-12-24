@@ -1,0 +1,70 @@
+---
+id: GBT418272022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土工用聚烯烃渗排水网状管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土工用聚烯烃渗排水网状管
+  type: main
+- language: en
+  script: Latn
+  content: Polyolefin infiltration drainage mesh pipe for civil engineering application
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyolefin infiltration drainage mesh pipe for civil engineering application
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58A552B6F17476CB39D6AF1F43E574CC
+docidentifier:
+- content: GB/T 41827-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41827-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y28
+    text: 日用塑料制品
+  plannumber: GB/T 41827

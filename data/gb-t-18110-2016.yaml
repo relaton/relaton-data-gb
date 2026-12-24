@@ -1,0 +1,59 @@
+---
+id: GBT181102016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小型水电站机电设备导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小型水电站机电设备导则
+  type: main
+- language: en
+  script: Latn
+  content: Electromechanical equipment guide for small hydroelectric installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromechanical equipment guide for small hydroelectric installations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E005C6314C6BA14531895BBE6FB5D26D
+docidentifier:
+- content: GB/T 18110-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-06-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 18110-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P59
+    text: 水电工程
+  plannumber: GB/T 18110

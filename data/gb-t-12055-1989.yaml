@@ -1,0 +1,59 @@
+---
+id: GBT120551989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理  信息交换用的盒式磁带和卡式磁带的标号和文卷结构
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理  信息交换用的盒式磁带和卡式磁带的标号和文卷结构
+  type: main
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C5B606A1F37EDE9174B8AA9FD378C4D
+docidentifier:
+- content: GB/T 12055-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.220.20
+    text: Magnetic storage devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 12055-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L75
+    text: 标号和文卷结构
+  plannumber: GB/T 12055

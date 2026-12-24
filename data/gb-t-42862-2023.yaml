@@ -1,0 +1,72 @@
+---
+id: GBT428622023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用大中型无人直升机飞行控制系统通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用大中型无人直升机飞行控制系统通用要求
+  type: main
+- language: en
+  script: Latn
+  content: General requirements for flight control systems of civil large and medium
+    unmanned helicopter
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements for flight control systems of civil large and medium
+    unmanned helicopter
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=010DF9EE64D491B452C1549F3B063E09
+docidentifier:
+- content: GB/T 42862-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 42862-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V37
+    text: 操纵系统及其附件
+  plannumber: GB/T 42862

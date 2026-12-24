@@ -1,0 +1,72 @@
+---
+id: GBT378252019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑玻璃均布静载模拟风压试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑玻璃均布静载模拟风压试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for simulating wind pressure resistance of building glass under
+    the uniform static loads
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for simulating wind pressure resistance of building glass under
+    the uniform static loads
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DB2D6E21E43A3C8C4D433E59E23A5A50
+docidentifier:
+- content: GB/T 37825-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.20
+    text: Glass in building
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37825-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q30
+    text: 陶瓷、玻璃综合
+  plannumber: GB/T 37825

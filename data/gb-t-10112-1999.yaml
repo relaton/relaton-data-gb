@@ -1,0 +1,59 @@
+---
+id: GBT101121999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 术语工作  原则与方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 术语工作  原则与方法
+  type: main
+- language: en
+  script: Latn
+  content: Terminology work
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology work
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5D5E375D3292A2FAAE7EB80B67DC0329
+docidentifier:
+- content: GB/T 10112-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.020'
+    text: Terminology (principles and coordination)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 10112-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 10112

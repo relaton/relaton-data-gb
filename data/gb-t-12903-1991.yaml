@@ -1,0 +1,59 @@
+---
+id: GBT129031991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 个人防护用品术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 个人防护用品术语
+  type: main
+- language: en
+  script: Latn
+  content: Personal protective equipment terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Personal protective equipment terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=57F90BBA077A8A16F2398FC105BA6FD0
+docidentifier:
+- content: GB/T 12903-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-05-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.20
+    text: Head protective equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12903-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB/T 12903

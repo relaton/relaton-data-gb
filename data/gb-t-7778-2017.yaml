@@ -1,0 +1,70 @@
+---
+id: GBT77782017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 制冷剂编号方法和安全性分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 制冷剂编号方法和安全性分类
+  type: main
+- language: en
+  script: Latn
+  content: Number designation and safety classification of refrigerants
+  type: title-main
+- language: en
+  script: Latn
+  content: Number designation and safety classification of refrigerants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ABEBF9FABAB50352DC6364074A45B3CF
+docidentifier:
+- content: GB/T 7778-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.200'
+    text: Refrigerating technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 7778-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB/T 7778

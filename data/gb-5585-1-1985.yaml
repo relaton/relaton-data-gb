@@ -1,0 +1,60 @@
+---
+id: GB558511985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工用铜、铝及其合金母线  第1 部分:一般规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工用铜、铝及其合金母线  第1 部分:一般规定
+  type: main
+- language: en
+  script: Latn
+  content: Copper or aluminium and its alloy bus bars for electrical purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper or aluminium and its alloy bus bars for electrical purposes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0E559A56B83A2C3C44E3444A52FF6C65
+docidentifier:
+- content: GB 5585.1-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-11-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1985'
+      content: GB 5585.1-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K11
+    text: 裸电线
+  plannumber: GB 5585

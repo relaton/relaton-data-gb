@@ -1,0 +1,59 @@
+---
+id: GBT116701989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  实验室标准电容传声器的特性与规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  实验室标准电容传声器的特性与规范
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=00AFB6FCD3A4583CD8BABC8424CDB024
+docidentifier:
+- content: GB/T 11670-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-10-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.140'
+    text: Acoustics and acoustic measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11670-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A42
+    text: 物理学与力学
+  plannumber: GB/T 11670

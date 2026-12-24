@@ -1,0 +1,70 @@
+---
+id: GBT7920172009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢筋加工机械 术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢筋加工机械 术语
+  type: main
+- language: en
+  script: Latn
+  content: 'Steel reinforcement '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Steel reinforcement '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DD18D4C0DE8299A33B47E43785D5519
+docidentifier:
+- content: GB/T 7920.17-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.91;91.220
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 17
+      origyr: '2009'
+      content: GB/T 7920.17-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P95
+    text: 施工机械设备综合
+  plannumber: GB/T 7920

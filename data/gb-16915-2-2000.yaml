@@ -1,0 +1,60 @@
+---
+id: GB1691522000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的开关  第2部分:特殊要求  第1节:电子开关
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的开关  第2部分:特殊要求  第1节:电子开关
+  type: main
+- language: en
+  script: Latn
+  content: Switches for household and similar fixed
+  type: title-main
+- language: en
+  script: Latn
+  content: Switches for household and similar fixed
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1A000DCE7639AB988EBBF2FADAE0C8DE
+docidentifier:
+- content: GB 16915.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB 16915.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K60
+    text: 电气设备与器具综合
+  plannumber: GB 16915

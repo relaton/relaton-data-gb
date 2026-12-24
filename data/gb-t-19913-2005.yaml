@@ -1,0 +1,70 @@
+---
+id: GBT199132005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸铁采暖散热器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸铁采暖散热器
+  type: main
+- language: en
+  script: Latn
+  content: Cast iron heating radiator
+  type: title-main
+- language: en
+  script: Latn
+  content: Cast iron heating radiator
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BDFB60165207AECBA35667AE12F2A403
+docidentifier:
+- content: GB/T 19913-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.140'
+    text: Installations in buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19913-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q83
+    text: 供热器材设备
+  plannumber: GB/T 19913

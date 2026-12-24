@@ -1,0 +1,70 @@
+---
+id: GBT482892026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息与文献 纸和羊皮纸文件存储用纤维素材料制成的文件盒、文件夹和其他装具
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息与文献 纸和羊皮纸文件存储用纤维素材料制成的文件盒、文件夹和其他装具
+  type: main
+- language: en
+  script: Latn
+  content: Information and documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95FE5E42359297448CDFCC2CF9B14921
+docidentifier:
+- content: GB/T 48289-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 48289-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/T 48289

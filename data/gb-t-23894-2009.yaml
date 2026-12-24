@@ -1,0 +1,59 @@
+---
+id: GBT238942009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑动轴承  铜合金镶嵌固体润滑轴承
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑动轴承  铜合金镶嵌固体润滑轴承
+  type: main
+- language: en
+  script: Latn
+  content: 'Plain bearing '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plain bearing '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B64F0034AECFFCF2620234A421C39C95
+docidentifier:
+- content: GB/T 23894-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23894-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 23894

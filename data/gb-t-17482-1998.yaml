@@ -1,0 +1,59 @@
+---
+id: GBT174821998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 输送用模锻易拆链
+  type: title-main
+- language: zh
+  script: Hans
+  content: 输送用模锻易拆链
+  type: main
+- language: en
+  script: Latn
+  content: Drop
+  type: title-main
+- language: en
+  script: Latn
+  content: Drop
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EDAE665D44F41967C55519863E1DCAF4
+docidentifier:
+- content: GB/T 17482-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.040.20
+    text: Components for conveyors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17482-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J81
+    text: 输送机械
+  plannumber: GB/T 17482

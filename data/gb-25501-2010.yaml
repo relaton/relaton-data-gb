@@ -1,0 +1,72 @@
+---
+id: GB255012010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水嘴用水效率限定值及用水效率等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水嘴用水效率限定值及用水效率等级
+  type: main
+- language: en
+  script: Latn
+  content: Minimum allowable values of water efficiency and water efficiency grades
+    for faucets
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum allowable values of water efficiency and water efficiency grades
+    for faucets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=60A3B475678A5B1F84CDBE9067452B7B
+docidentifier:
+- content: GB 25501-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.060'
+    text: Elements of buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB 25501-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y71
+    text: 建筑五金
+  plannumber: GB 25501

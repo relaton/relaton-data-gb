@@ -1,0 +1,70 @@
+---
+id: GB180402008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用运输机场应急救护设施配备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用运输机场应急救护设施配备
+  type: main
+- language: en
+  script: Latn
+  content: Requirement of airports facilities for emergency medical services
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirement of airports facilities for emergency medical services
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A691D1D4FD5370692AE1A5AA8DD7108
+docidentifier:
+- content: GB 18040-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.160'
+    text: First aid
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 18040-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C46
+    text: 手术室设备
+  plannumber: GB 18040

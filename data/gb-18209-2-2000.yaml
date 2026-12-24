@@ -1,0 +1,57 @@
+---
+id: GB1820922000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全  指示、标志和操作  第2部分:标志要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全  指示、标志和操作  第2部分:标志要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F9E6460DA74C677EA74715FF4F8B5B0
+docidentifier:
+- content: GB 18209.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB 18209.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 18209

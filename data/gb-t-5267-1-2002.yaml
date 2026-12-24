@@ -1,0 +1,60 @@
+---
+id: GBT526712002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件  电镀层
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件  电镀层
+  type: main
+- language: en
+  script: Latn
+  content: Fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=39FA0D0399339E5229CE0D4F5F685193
+docidentifier:
+- content: GB/T 5267.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.01
+    text: Fasteners in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 5267.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 5267

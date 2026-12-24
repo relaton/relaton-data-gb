@@ -1,0 +1,59 @@
+---
+id: GBT64691986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卧轴矩台平面磨床  参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卧轴矩台平面磨床  参数
+  type: main
+- language: en
+  script: Latn
+  content: Surface grinding machines with horizontal spindle and rectangular table
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface grinding machines with horizontal spindle and rectangular table
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E5C855318073A136B114813CAA185C6C
+docidentifier:
+- content: GB/T 6469-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.50
+    text: Grinding and polishing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6469-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J55
+    text: 磨床
+  plannumber: GB/T 6469

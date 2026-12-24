@@ -1,0 +1,59 @@
+---
+id: GBT166771996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 报警图像信号有线传输装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 报警图像信号有线传输装置
+  type: main
+- language: en
+  script: Latn
+  content: Transfer equipment of alarm picture signal through cable
+  type: title-main
+- language: en
+  script: Latn
+  content: Transfer equipment of alarm picture signal through cable
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6C41FC070289C6FDD04D049DCF74ED59
+docidentifier:
+- content: GB/T 16677-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16677-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB/T 16677

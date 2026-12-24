@@ -1,0 +1,60 @@
+---
+id: GBT1505721994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化工用石灰石中氧化钙和氧化镁含量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化工用石灰石中氧化钙和氧化镁含量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Limestone for chemical industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Limestone for chemical industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65A87655856C9CF4F44C145E2EF00FBA
+docidentifier:
+- content: GB/T 15057.2-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-05-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.080'
+    text: Non-metalliferous minerals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1994'
+      content: GB/T 15057.2-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D51
+    text: 化工原料矿
+  plannumber: GB/T 15057

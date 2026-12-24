@@ -1,0 +1,71 @@
+---
+id: GBT2389222009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑动轴承  稳态条件下流体动压可倾瓦块止推轴承  第2部分：可倾瓦块止推轴承的计算函数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑动轴承  稳态条件下流体动压可倾瓦块止推轴承  第2部分：可倾瓦块止推轴承的计算函数
+  type: main
+- language: en
+  script: Latn
+  content: 'Plain bearings '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plain bearings '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3145CC96E8A2BB145E02162BDC0AA262
+docidentifier:
+- content: GB/T 23892.2-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2009'
+      content: GB/T 23892.2-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 23892

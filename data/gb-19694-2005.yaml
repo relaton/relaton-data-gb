@@ -1,0 +1,59 @@
+---
+id: GB196942005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原产地域产品  平遥牛肉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原产地域产品  平遥牛肉
+  type: main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical Indication
+  type: title-main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical Indication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A82EC06755C1F21E2F67524B8D754D9E
+docidentifier:
+- content: GB 19694-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.10
+    text: Meat and meat products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 19694-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X22
+    text: 肉类加工制品
+  plannumber: GB 19694

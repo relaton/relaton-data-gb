@@ -1,0 +1,59 @@
+---
+id: GBT244522009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑物内排污、废水（高、低温）用氯化聚氯乙烯（PVC-C）管材和管件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑物内排污、废水（高、低温）用氯化聚氯乙烯（PVC-C）管材和管件
+  type: main
+- language: en
+  script: Latn
+  content: 'Plastics piping systems for soil and waste discharge '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plastics piping systems for soil and waste discharge '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE55C6C427CD46793A62991F552E8783
+docidentifier:
+- content: GB/T 24452-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24452-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 24452

@@ -1,0 +1,60 @@
+---
+id: GBT1691552012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的开关  第2-4部分：隔离开关的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的开关  第2-4部分：隔离开关的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Switches for household and similar fixed electrical installations '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Switches for household and similar fixed electrical installations '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4554F43631DF400A478653E21327BA74
+docidentifier:
+- content: GB/T 16915.5-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2012'
+      content: GB/T 16915.5-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K60
+    text: 电气设备与器具综合
+  plannumber: GB/T 16915

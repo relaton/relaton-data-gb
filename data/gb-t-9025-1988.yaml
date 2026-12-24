@@ -1,0 +1,61 @@
+---
+id: GBT90251988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 30 MHz～1GHz声音和电视信号的电缆分配系统  机电配接值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 30 MHz～1GHz声音和电视信号的电缆分配系统  机电配接值
+  type: main
+- language: en
+  script: Latn
+  content: Cabled distribution systems primarily intended for sound and television
+    signals operating between30 MHz and 1 GHz
+  type: title-main
+- language: en
+  script: Latn
+  content: Cabled distribution systems primarily intended for sound and television
+    signals operating between30 MHz and 1 GHz
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A41FF1C9BA5738FFDBAD5ACEBF6F120
+docidentifier:
+- content: GB/T 9025-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-04-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9025-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M70
+    text: 广播、电视设备综合
+  plannumber: GB/T 9025

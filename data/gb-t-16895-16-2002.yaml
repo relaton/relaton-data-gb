@@ -1,0 +1,60 @@
+---
+id: GBT16895162002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑物电气装置  第4部分:安全防护  第44章:过电压保护  第444节:建筑物电气装置电磁干扰(EMI)防护
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑物电气装置  第4部分:安全防护  第44章:过电压保护  第444节:建筑物电气装置电磁干扰(EMI)防护
+  type: main
+- language: en
+  script: Latn
+  content: Electrical installations of buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations of buildings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F93391C234CE81436B65906C387F7F75
+docidentifier:
+- content: GB/T 16895.16-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 16
+      origyr: '2002'
+      content: GB/T 16895.16-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q77
+    text: 建筑电器与防火器材设备
+  plannumber: GB/T 16895

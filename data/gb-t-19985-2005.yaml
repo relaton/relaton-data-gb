@@ -1,0 +1,59 @@
+---
+id: GBT199852005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木工机床 镂铣机 术语和精度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木工机床 镂铣机 术语和精度
+  type: main
+- language: en
+  script: Latn
+  content: Woodworking machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Woodworking machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5D683E7C5DE80161004C063439088EB6
+docidentifier:
+- content: GB/T 19985-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.120.10
+    text: Woodworking machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19985-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J65
+    text: 木工机床及机用工具
+  plannumber: GB/T 19985

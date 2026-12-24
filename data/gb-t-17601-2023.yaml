@@ -1,0 +1,70 @@
+---
+id: GBT176012023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 耐火材料 耐酸性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 耐火材料 耐酸性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Refractory products
+  type: title-main
+- language: en
+  script: Latn
+  content: Refractory products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E5D612D50A55E6E37183382A6211AE95
+docidentifier:
+- content: GB/T 17601-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.080'
+    text: Refractories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 17601-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q40
+    text: 耐火材料综合
+  plannumber: GB/T 17601

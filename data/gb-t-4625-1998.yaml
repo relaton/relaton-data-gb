@@ -1,0 +1,59 @@
+---
+id: GBT46251998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 螺钉和螺母的装配工具术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 螺钉和螺母的装配工具术语
+  type: main
+- language: en
+  script: Latn
+  content: Assembly tools for screws and nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Assembly tools for screws and nuts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=013C2E10616E8F7B8C4933F1B797BD44
+docidentifier:
+- content: GB/T 4625-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.140'
+    text: Hand-held tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 4625-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J47
+    text: 手工工具
+  plannumber: GB/T 4625

@@ -1,0 +1,59 @@
+---
+id: GBT14452000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 绵白糖
+  type: title-main
+- language: zh
+  script: Hans
+  content: 绵白糖
+  type: main
+- language: en
+  script: Latn
+  content: White soft sugar
+  type: title-main
+- language: en
+  script: Latn
+  content: White soft sugar
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81094D28FFBF00FB16D252DCC3B45910
+docidentifier:
+- content: GB/T 1445-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-11-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.180.10
+    text: Sugar and sugar products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 1445-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X31
+    text: 制糖
+  plannumber: GB/T 1445

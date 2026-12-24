@@ -1,0 +1,60 @@
+---
+id: GBT267981995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸和纸板环压强度的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸和纸板环压强度的测定
+  type: main
+- language: en
+  script: Latn
+  content: Paper and board
+  type: title-main
+- language: en
+  script: Latn
+  content: Paper and board
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=547B0A4BC28280091E8FC0E331EE24CE
+docidentifier:
+- content: GB/T 2679.8-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-07-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '1995'
+      content: GB/T 2679.8-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y30
+    text: 造纸综合
+  plannumber: GB/T 2679

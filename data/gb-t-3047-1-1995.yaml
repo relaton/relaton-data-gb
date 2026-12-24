@@ -1,0 +1,60 @@
+---
+id: GBT304711995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高度进制为20mm的面板、架和柜的基本尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高度进制为20mm的面板、架和柜的基本尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Series of basic dimensions of panels
+  type: title-main
+- language: en
+  script: Latn
+  content: Series of basic dimensions of panels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AAC6441873AE94D6A572B652552E64DA
+docidentifier:
+- content: GB/T 3047.1-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1995'
+      content: GB/T 3047.1-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K05
+    text: 电工产品机械结构
+  plannumber: GB/T 3047

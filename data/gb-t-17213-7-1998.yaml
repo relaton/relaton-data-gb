@@ -1,0 +1,60 @@
+---
+id: GBT1721371998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业过程控制阀  第7部分:控制阀数据单
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业过程控制阀  第7部分:控制阀数据单
+  type: main
+- language: en
+  script: Latn
+  content: Industrial
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1DE2DDC4DF70E2F6843B22DEA7417A20
+docidentifier:
+- content: GB/T 17213.7-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-01-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.060.01
+    text: Valves in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1998'
+      content: GB/T 17213.7-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N16
+    text: 执行器
+  plannumber: GB/T 17213

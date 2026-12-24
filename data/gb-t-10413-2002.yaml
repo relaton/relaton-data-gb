@@ -1,0 +1,59 @@
+---
+id: GBT104132002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 窄V带轮(有效宽度制)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 窄V带轮(有效宽度制)
+  type: main
+- language: en
+  script: Latn
+  content: Grooved pulleys for narrow V
+  type: title-main
+- language: en
+  script: Latn
+  content: Grooved pulleys for narrow V
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=39B77827CA68547726D05100929B77F4
+docidentifier:
+- content: GB/T 10413-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-10-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 10413-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 10413

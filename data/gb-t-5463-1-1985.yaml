@@ -1,0 +1,57 @@
+---
+id: GBT546311985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 非金属矿产品通用名词术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 非金属矿产品通用名词术语
+  type: main
+- language: en
+  script: Latn
+  content: Non
+  type: title-main
+- language: en
+  script: Latn
+  content: Non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=249BF130D6F64D3F6B07843FE98111E2
+docidentifier:
+- content: GB/T 5463.1-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-10-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.080'
+    text: Non-metalliferous minerals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1985'
+      content: GB/T 5463.1-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 5463

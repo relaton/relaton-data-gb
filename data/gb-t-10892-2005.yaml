@@ -1,0 +1,59 @@
+---
+id: GBT108922005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固定的空气压缩机 安全规则和操作规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固定的空气压缩机 安全规则和操作规程
+  type: main
+- language: en
+  script: Latn
+  content: Stationary air compressors
+  type: title-main
+- language: en
+  script: Latn
+  content: Stationary air compressors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A3EA45CCCF9AE14BB43BF473DA6E0C8F
+docidentifier:
+- content: GB/T 10892-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-08-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 10892-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J72
+    text: 压缩机、风机
+  plannumber: GB/T 10892

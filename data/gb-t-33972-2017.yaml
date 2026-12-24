@@ -1,0 +1,70 @@
+---
+id: GBT339722017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高速列车转向架构架用热轧钢板及钢带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高速列车转向架构架用热轧钢板及钢带
+  type: main
+- language: en
+  script: Latn
+  content: Hot rolled steel sheet and strip for bogie frame of high
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot rolled steel sheet and strip for bogie frame of high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B505F8498D3DECEE317F83A077C74DAF
+docidentifier:
+- content: GB/T 33972-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33972-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 33972

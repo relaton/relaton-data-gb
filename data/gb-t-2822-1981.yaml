@@ -1,0 +1,59 @@
+---
+id: GBT28221981
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Standard linear dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard linear dimensions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EAE66F858C9663B6514B70C393987535
+docidentifier:
+- content: GB/T 2822-1981
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-12-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1981'
+      content: GB/T 2822-1981
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A20
+    text: 综合技术
+  plannumber: GB/T 2822

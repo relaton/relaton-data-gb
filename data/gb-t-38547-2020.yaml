@@ -1,0 +1,59 @@
+---
+id: GBT385472020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 旅游度假租赁公寓  基本要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 旅游度假租赁公寓  基本要求
+  type: main
+- language: en
+  script: Latn
+  content: Tourism and vacation rental apartments
+  type: title-main
+- language: en
+  script: Latn
+  content: Tourism and vacation rental apartments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8185E0D40AC2C466C7F27B05CFB7B069
+docidentifier:
+- content: GB/T 38547-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.200'
+    text: Leisure. Tourism
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38547-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A12
+    text: 供应与使用关系
+  plannumber: GB/T 38547

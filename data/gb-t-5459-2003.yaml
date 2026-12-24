@@ -1,0 +1,59 @@
+---
+id: GBT54592003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  环锭细纱机和环锭捻线机  锭距
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  环锭细纱机和环锭捻线机  锭距
+  type: main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9087AD29E7D5B8E7F2BDD7A3B99CAFC
+docidentifier:
+- content: GB/T 5459-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.10
+    text: Spinning, twisting and texturing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 5459-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 5459

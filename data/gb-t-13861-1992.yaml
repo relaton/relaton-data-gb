@@ -1,0 +1,58 @@
+---
+id: GBT138611992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 生产过程危险和有害因素分类与代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 生产过程危险和有害因素分类与代码
+  type: main
+- language: en
+  script: Latn
+  content: Classification and code for the hazardous and harmful factors in production
+    process
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification and code for the hazardous and harmful factors in production
+    process
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3BD474306E40EBD670CC9D02F0987028
+docidentifier:
+- content: GB/T 13861-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13861-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C72
+    text: 生产环境安全卫生设施
+  plannumber: GB/T 13861

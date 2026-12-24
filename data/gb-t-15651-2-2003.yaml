@@ -1,0 +1,60 @@
+---
+id: GBT1565122003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体分立器件和集成电路  第5-2部分:光电子器件  基本额定值和特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体分立器件和集成电路  第5-2部分:光电子器件  基本额定值和特性
+  type: main
+- language: en
+  script: Latn
+  content: Discrete semiconductor devices and integrated circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Discrete semiconductor devices and integrated circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E0CC7B379ABA6E3D0554495EADC304E9
+docidentifier:
+- content: GB/T 15651.2-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2003'
+      content: GB/T 15651.2-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L50
+    text: 光电子器件综合
+  plannumber: GB/T 15651

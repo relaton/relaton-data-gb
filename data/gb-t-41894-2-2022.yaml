@@ -1,0 +1,71 @@
+---
+id: GBT4189422022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶与海上技术 通过测量轴变形量确定船舶推进系统轴功率 第2部分：光学反射法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶与海上技术 通过测量轴变形量确定船舶推进系统轴功率 第2部分：光学反射法
+  type: main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=823172C1376A9824C7B50965D3B9C0DC
+docidentifier:
+- content: GB/T 41894.2-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2022'
+      content: GB/T 41894.2-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U40
+    text: 船用主辅机综合
+  plannumber: GB/T 41894

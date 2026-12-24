@@ -1,0 +1,71 @@
+---
+id: GB522642005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全 机械电气设备 第31部分：缝纫机、缝制单元和缝制系统的特殊安全和EMC要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全 机械电气设备 第31部分：缝纫机、缝制单元和缝制系统的特殊安全和EMC要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C07FECDCE63279478010424AA7C28281
+docidentifier:
+- content: GB 5226.4-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2005'
+      content: GB 5226.4-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 5226

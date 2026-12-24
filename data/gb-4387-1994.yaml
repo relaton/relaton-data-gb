@@ -1,0 +1,58 @@
+---
+id: GB43871994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业企业厂内铁路、道路运输安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业企业厂内铁路、道路运输安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety regulation for railway and road transportation in plants of industrial
+    enterprises
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety regulation for railway and road transportation in plants of industrial
+    enterprises
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E5229A49AEA537F55CBF4C331980D89F
+docidentifier:
+- content: GB 4387-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 4387-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C66
+    text: 安全控制技术
+  plannumber: GB 4387

@@ -1,0 +1,59 @@
+---
+id: GB18881998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  碳酸氢铵
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  碳酸氢铵
+  type: main
+- language: en
+  script: Latn
+  content: Food additive
+  type: title-main
+- language: en
+  script: Latn
+  content: Food additive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7A561EE1FCD009AAFDDA5EBA2D506818
+docidentifier:
+- content: GB 1888-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 1888-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X42
+    text: 合成食品添加剂
+  plannumber: GB 1888

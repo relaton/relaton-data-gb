@@ -1,0 +1,71 @@
+---
+id: GBT2265712008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 邮件封面书写规范  第1部分：国内
+  type: title-main
+- language: zh
+  script: Hans
+  content: 邮件封面书写规范  第1部分：国内
+  type: main
+- language: en
+  script: Latn
+  content: 'Writing specifications on mail item '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Writing specifications on mail item '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D05A521D1FE8FE9DCD4A600172B3F03F
+docidentifier:
+- content: GB/T 22657.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.240'
+    text: Postal services
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 22657.1-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M83
+    text: 邮件封装
+  plannumber: GB/T 22657

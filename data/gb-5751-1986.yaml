@@ -1,0 +1,59 @@
+---
+id: GB57511986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国煤炭分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国煤炭分类
+  type: main
+- language: en
+  script: Latn
+  content: Classification of Chinese coals
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of Chinese coals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E171F91A4C252BEE8BDE5C6853A5F689
+docidentifier:
+- content: GB 5751-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-01-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 5751-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: D20
+    text: 固体燃料矿综合
+  plannumber: GB 5751

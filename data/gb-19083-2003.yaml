@@ -1,0 +1,59 @@
+---
+id: GB190832003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用防护口罩技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用防护口罩技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for protective face mask for medical use
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for protective face mask for medical use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D9375A2FA61836501C111B8CF48305B9
+docidentifier:
+- content: GB 19083-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.040'
+    text: Medical equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19083-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C48
+    text: 医用卫生用品
+  plannumber: GB 19083

@@ -1,0 +1,59 @@
+---
+id: GBT182232000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木工机床  升降台  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木工机床  升降台  术语
+  type: main
+- language: en
+  script: Latn
+  content: Woodworking machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Woodworking machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58F7715929C91CB247DA1F1482E95721
+docidentifier:
+- content: GB/T 18223-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.120.10
+    text: Woodworking machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18223-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J65
+    text: 木工机床及机用工具
+  plannumber: GB/T 18223

@@ -1,0 +1,59 @@
+---
+id: GBT207142006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 火花塞  接线端子
+  type: title-main
+- language: zh
+  script: Hans
+  content: 火花塞  接线端子
+  type: main
+- language: en
+  script: Latn
+  content: Spark
+  type: title-main
+- language: en
+  script: Latn
+  content: Spark
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F3F6E58F83C60BA648BAB05D827EFF32
+docidentifier:
+- content: GB/T 20714-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.060.50
+    text: Electrical and electronic equipment. Control systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20714-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T37
+    text: 点火装置
+  plannumber: GB/T 20714

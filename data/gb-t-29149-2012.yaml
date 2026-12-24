@@ -1,0 +1,72 @@
+---
+id: GBT291492012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公共机构能源资源计量器具配备和管理要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公共机构能源资源计量器具配备和管理要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements for equipping and managing of measuring instruments of energy
+    and resource in public institutions
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for equipping and managing of measuring instruments of energy
+    and resource in public institutions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7ABE349A8B6A1DF2E52BCE33E82B5115
+docidentifier:
+- content: GB/T 29149-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 29149-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB/T 29149

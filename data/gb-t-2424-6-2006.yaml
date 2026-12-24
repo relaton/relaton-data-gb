@@ -1,0 +1,60 @@
+---
+id: GBT242462006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品环境试验  温度/湿度试验箱性能确认
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品环境试验  温度/湿度试验箱性能确认
+  type: main
+- language: en
+  script: Latn
+  content: 'Environmental testing for electric and electronic products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Environmental testing for electric and electronic products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9E3EDEF0AAC261EF09ADC3C3BC93424F
+docidentifier:
+- content: GB/T 2424.6-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2006'
+      content: GB/T 2424.6-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2424

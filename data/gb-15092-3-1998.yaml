@@ -1,0 +1,60 @@
+---
+id: GB1509231998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 器具开关  第2部分:转换选择器的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 器具开关  第2部分:转换选择器的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Switches for appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Switches for appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1C10A130C4C6F8B20908F03B7455459A
+docidentifier:
+- content: GB 15092.3-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1998'
+      content: GB 15092.3-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K65
+    text: 其它电气器具
+  plannumber: GB 15092

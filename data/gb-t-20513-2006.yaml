@@ -1,0 +1,70 @@
+---
+id: GBT205132006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光伏系统性能监测  测量、数据交换和分析导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光伏系统性能监测  测量、数据交换和分析导则
+  type: main
+- language: en
+  script: Latn
+  content: 'Photovoltaic system performance monitoring '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Photovoltaic system performance monitoring '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4758F16D8BCBBED5E7B9EC4289213E8A
+docidentifier:
+- content: GB/T 20513-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20513-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K83
+    text: 物理电源
+  plannumber: GB/T 20513

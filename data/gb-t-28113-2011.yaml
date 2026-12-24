@@ -1,0 +1,70 @@
+---
+id: GBT281132011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用双酚A
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用双酚A
+  type: main
+- language: en
+  script: Latn
+  content: Bisphenol A for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Bisphenol A for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=44569B6B86E03B0641A5AFA535EA6686
+docidentifier:
+- content: GB/T 28113-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.90
+    text: Phenols
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 28113-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G17
+    text: 一般有机化工原料
+  plannumber: GB/T 28113

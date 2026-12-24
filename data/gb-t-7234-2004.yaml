@@ -1,0 +1,70 @@
+---
+id: GBT72342004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 产品几何量技术规范(GPS)  圆度测量  术语、定义及参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 产品几何量技术规范(GPS)  圆度测量  术语、定义及参数
+  type: main
+- language: en
+  script: Latn
+  content: Geometrical Product Specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical Product Specifications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C654FE84EBB8FDC54A35600B90929379
+docidentifier:
+- content: GB/T 7234-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-11-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 7234-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 7234

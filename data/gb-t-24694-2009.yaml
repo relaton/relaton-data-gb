@@ -1,0 +1,70 @@
+---
+id: GBT246942009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玻璃容器  白酒瓶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玻璃容器  白酒瓶
+  type: main
+- language: en
+  script: Latn
+  content: 'Glass containers '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Glass containers '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C6708826F73AA2215D26E3AFF71D010A
+docidentifier:
+- content: GB/T 24694-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.30
+    text: Glass products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24694-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y22
+    text: 日用玻璃制品
+  plannumber: GB/T 24694

@@ -1,0 +1,59 @@
+---
+id: GBT132421991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁矿石  低温粉化试验  静态还原后使用冷转鼓的方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁矿石  低温粉化试验  静态还原后使用冷转鼓的方法
+  type: main
+- language: en
+  script: Latn
+  content: Iron ores
+  type: title-main
+- language: en
+  script: Latn
+  content: Iron ores
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DFDFA4753B953301BC22A003A60E4E14
+docidentifier:
+- content: GB/T 13242-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-11-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.060'
+    text: Metalliferous minerals and their concentrates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13242-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D31
+    text: 铁矿
+  plannumber: GB/T 13242

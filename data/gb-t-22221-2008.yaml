@@ -1,0 +1,67 @@
+---
+id: GBT222212008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品中果糖、葡萄糖、蔗糖、麦芽糖、乳糖的测定  高效液相色谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品中果糖、葡萄糖、蔗糖、麦芽糖、乳糖的测定  高效液相色谱法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of fructose
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of fructose
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FC165F6C5A66394212B84A80469D57E8
+docidentifier:
+- content: GB/T 22221-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22221-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X04
+    text: 基础标准与通用方法
+  plannumber: GB/T 22221

@@ -1,0 +1,60 @@
+---
+id: GBT726032003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '不间断电源设备(UPS)  第3部分: 确定性能的方法和试验要求'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '不间断电源设备(UPS)  第3部分: 确定性能的方法和试验要求'
+  type: main
+- language: en
+  script: Latn
+  content: Uninterruptiblepower systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Uninterruptiblepower systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CDD0B105B63EE69C2BF991A98E6F605B
+docidentifier:
+- content: GB/T 7260.3-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-02-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2003'
+      content: GB/T 7260.3-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K85
+    text: 电源设备
+  plannumber: GB/T 7260

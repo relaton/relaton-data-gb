@@ -1,0 +1,59 @@
+---
+id: GBT315172015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海上风力发电机组  设计要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海上风力发电机组  设计要求
+  type: main
+- language: en
+  script: Latn
+  content: Design requirements for offshore wind turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: Design requirements for offshore wind turbines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=274277D3074E30256F451E7903F13AF0
+docidentifier:
+- content: GB/T 31517-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-05-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31517-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F11
+    text: 风能
+  plannumber: GB/T 31517

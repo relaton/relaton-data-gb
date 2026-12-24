@@ -1,0 +1,71 @@
+---
+id: GBT2352742025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 酶制剂质量要求 第4部分：固定化葡萄糖异构酶制剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 酶制剂质量要求 第4部分：固定化葡萄糖异构酶制剂
+  type: main
+- language: en
+  script: Latn
+  content: Quality requirements for enzyme preparations
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality requirements for enzyme preparations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=113AFF9CA0AA3CBD82601F84A53ABF23
+docidentifier:
+- content: GB/T 23527.4-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2025'
+      content: GB/T 23527.4-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X60
+    text: 食品发酵、酿造综合
+  plannumber: GB/T 23527

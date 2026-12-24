@@ -1,0 +1,70 @@
+---
+id: GB277422011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可免于辐射防护监管的物料中放射性核素活度浓度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可免于辐射防护监管的物料中放射性核素活度浓度
+  type: main
+- language: en
+  script: Latn
+  content: Activity concentration for material not requiring radiological regulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Activity concentration for material not requiring radiological regulation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EEB768EBE0A2EE8C49139DB922AC579E
+docidentifier:
+- content: GB 27742-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB 27742-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F70
+    text: 辐射防护与监测综合
+  plannumber: GB 27742

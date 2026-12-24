@@ -1,0 +1,59 @@
+---
+id: GBT242962009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烧结软磁材料技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烧结软磁材料技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Standard specifications for sintered soft magnetic materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard specifications for sintered soft magnetic materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3487FE84E01CE19AB650C40FFFF7B5BD
+docidentifier:
+- content: GB/T 24296-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.030'
+    text: Magnetic materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24296-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K14
+    text: 电工合金零件
+  plannumber: GB/T 24296

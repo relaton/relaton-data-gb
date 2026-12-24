@@ -1,0 +1,70 @@
+---
+id: GB183502013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 变性燃料乙醇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 变性燃料乙醇
+  type: main
+- language: en
+  script: Latn
+  content: Denatured fuel ethanol
+  type: title-main
+- language: en
+  script: Latn
+  content: Denatured fuel ethanol
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D0FE4BE127AAC4ACC8BC0C0A36218D8D
+docidentifier:
+- content: GB 18350-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB 18350-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E31
+    text: 燃料油
+  plannumber: GB 18350

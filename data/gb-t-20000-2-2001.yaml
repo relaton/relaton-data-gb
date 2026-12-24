@@ -1,0 +1,60 @@
+---
+id: GBT2000022001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准化工作指南  第2部分:采用国际标准的规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准化工作指南  第2部分:采用国际标准的规则
+  type: main
+- language: en
+  script: Latn
+  content: Guides for standardization
+  type: title-main
+- language: en
+  script: Latn
+  content: Guides for standardization
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54423115A88F4B7D0C6364BE19DB2768
+docidentifier:
+- content: GB/T 20000.2-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-04-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2001'
+      content: GB/T 20000.2-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 20000

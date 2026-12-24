@@ -1,0 +1,59 @@
+---
+id: GBT50391999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 杉原条
+  type: title-main
+- language: zh
+  script: Hans
+  content: 杉原条
+  type: main
+- language: en
+  script: Latn
+  content: Chinese fir
+  type: title-main
+- language: en
+  script: Latn
+  content: Chinese fir
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=47FB294A3623B2E12A4AE72E92DB5C0F
+docidentifier:
+- content: GB/T 5039-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-01-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 5039-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B68
+    text: 原条与原木
+  plannumber: GB/T 5039

@@ -1,0 +1,59 @@
+---
+id: GBT140701993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气体分析  校准用混合气体的制备  压力法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气体分析  校准用混合气体的制备  压力法
+  type: main
+- language: en
+  script: Latn
+  content: Gas analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas analysis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B0FA34E84D0EDE4A1F85B654D0D0B9D
+docidentifier:
+- content: GB/T 14070-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14070-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N50
+    text: 物质成份分析仪器与环境监测仪器综合
+  plannumber: GB/T 14070

@@ -1,0 +1,71 @@
+---
+id: GBT2014722026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 色度学 第2部分：CIE标准照明体
+  type: title-main
+- language: zh
+  script: Hans
+  content: 色度学 第2部分：CIE标准照明体
+  type: main
+- language: en
+  script: Latn
+  content: Colorimetry
+  type: title-main
+- language: en
+  script: Latn
+  content: Colorimetry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E62BF53C165BCB0FC1BBA880655ABDD3
+docidentifier:
+- content: GB/T 20147.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/T 20147.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K70
+    text: 电气照明综合
+  plannumber: GB/T 20147

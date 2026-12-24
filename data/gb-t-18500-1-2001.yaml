@@ -1,0 +1,60 @@
+---
+id: GBT1850012001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  集成电路  第4部分:接口集成电路  第一篇:线性数字/模拟转换器(DAC)空白详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  集成电路  第4部分:接口集成电路  第一篇:线性数字/模拟转换器(DAC)空白详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C6E8FE19727C768EB90361804EC208EF
+docidentifier:
+- content: GB/T 18500.1-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2001'
+      content: GB/T 18500.1-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 18500

@@ -1,0 +1,71 @@
+---
+id: GBT1556672007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '公共信息导向系统  设置原则与要求  第7部分: 运动场所'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '公共信息导向系统  设置原则与要求  第7部分: 运动场所'
+  type: main
+- language: en
+  script: Latn
+  content: 'Guidance system for public information '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Guidance system for public information '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19D78644693457B08A9823CC6501506B
+docidentifier:
+- content: GB/T 15566.7-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.01
+    text: Graphical symbols in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2007'
+      content: GB/T 15566.7-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 15566

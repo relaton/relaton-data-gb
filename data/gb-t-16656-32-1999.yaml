@@ -1,0 +1,60 @@
+---
+id: GBT16656321999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化系统与集成  产品数据的表达与交换  第32部分:一致性测试方法论与框架:对测试实验室和客户的要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化系统与集成  产品数据的表达与交换  第32部分:一致性测试方法论与框架:对测试实验室和客户的要求
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=730F6ED3D86DB59638883A6EA3E70E10
+docidentifier:
+- content: GB/T 16656.32-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 32
+      origyr: '1999'
+      content: GB/T 16656.32-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N18
+    text: 工业控制机与计算技术应用装置
+  plannumber: GB/T 16656

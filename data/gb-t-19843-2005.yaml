@@ -1,0 +1,70 @@
+---
+id: GBT198432005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业通风机  射流风机的性能试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业通风机  射流风机的性能试验
+  type: main
+- language: en
+  script: Latn
+  content: Industrial fan
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial fan
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6BBFBA0496E54D4CAD629FB17A2511D5
+docidentifier:
+- content: GB/T 19843-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19843-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J72
+    text: 压缩机、风机
+  plannumber: GB/T 19843

@@ -1,0 +1,72 @@
+---
+id: GBT459792025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 采煤沉陷区卫星遥感动态监测技术规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 采煤沉陷区卫星遥感动态监测技术规程
+  type: main
+- language: en
+  script: Latn
+  content: Technical code of practice for dynamic monitoring of coal mining subsidence
+    area by satellite remote sensing
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical code of practice for dynamic monitoring of coal mining subsidence
+    area by satellite remote sensing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8F7F4F84287B84CEE8C58EB7AE14F67B
+docidentifier:
+- content: GB/T 45979-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45979-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P14
+    text: 工程物探与遥感勘探
+  plannumber: GB/T 45979

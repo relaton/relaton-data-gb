@@ -1,0 +1,70 @@
+---
+id: GBT136112006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城镇燃气分类和基本特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城镇燃气分类和基本特性
+  type: main
+- language: en
+  script: Latn
+  content: Classification and essential property of city gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification and essential property of city gas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CC6A81D7CD3B248055481D45D200A257
+docidentifier:
+- content: GB/T 13611-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-09-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 13611-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P45
+    text: 供热、供气、空调及制冷工程综合
+  plannumber: GB/T 13611

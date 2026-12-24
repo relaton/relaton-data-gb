@@ -1,0 +1,59 @@
+---
+id: GB38041990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 3~63kV交流高压负荷开关
+  type: title-main
+- language: zh
+  script: Hans
+  content: 3~63kV交流高压负荷开关
+  type: main
+- language: en
+  script: Latn
+  content: A
+  type: title-main
+- language: en
+  script: Latn
+  content: A
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C60368B32A14E940253E062AB2074BBA
+docidentifier:
+- content: GB 3804-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-07-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 3804-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB 3804

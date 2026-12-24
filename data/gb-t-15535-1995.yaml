@@ -1,0 +1,59 @@
+---
+id: GBT155351995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理  单命中判定表规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理  单命中判定表规范
+  type: main
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=76C181BAA21C4F350FD96B307FE95053
+docidentifier:
+- content: GB/T 15535-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-04-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15535-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L73
+    text: 信息处理系统设计与文件编制
+  plannumber: GB/T 15535

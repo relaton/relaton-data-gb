@@ -1,0 +1,59 @@
+---
+id: GBT193452003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 非晶、纳米晶软磁合金带材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 非晶、纳米晶软磁合金带材
+  type: main
+- language: en
+  script: Latn
+  content: Amorphous and nanocrystalline soft magnetic alloy strips
+  type: title-main
+- language: en
+  script: Latn
+  content: Amorphous and nanocrystalline soft magnetic alloy strips
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DF6132139F6FD735DEA9C3F3A5201502
+docidentifier:
+- content: GB/T 19345-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.40
+    text: Steels with special magnetic properties
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19345-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H58
+    text: 精密合金
+  plannumber: GB/T 19345

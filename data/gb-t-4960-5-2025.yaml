@@ -1,0 +1,70 @@
+---
+id: GBT496052025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核科学技术术语 第5部分：辐射防护与辐射源安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核科学技术术语 第5部分：辐射防护与辐射源安全
+  type: main
+- language: en
+  script: Latn
+  content: Glossary of nuclear science and technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of nuclear science and technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=02C5B1414FFE38013FAC5FD8729BF2B7
+docidentifier:
+- content: GB/T 4960.5-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.120'
+    text: Nuclear energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2025'
+      content: GB/T 4960.5-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F 04
+  plannumber: GB/T 4960

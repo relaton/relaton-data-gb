@@ -1,0 +1,59 @@
+---
+id: GB69461993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢丝绳铝合金压制接头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢丝绳铝合金压制接头
+  type: main
+- language: en
+  script: Latn
+  content: Aluminium
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FE3718869BCCF6073C378B1621795E13
+docidentifier:
+- content: GB 6946-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 6946-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB 6946

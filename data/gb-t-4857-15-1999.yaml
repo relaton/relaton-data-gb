@@ -1,0 +1,60 @@
+---
+id: GBT4857151999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装  运输包装件  可控水平冲击试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装  运输包装件  可控水平冲击试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=150B6B118F926F9DA12550E40A45FDB5
+docidentifier:
+- content: GB/T 4857.15-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 15
+      origyr: '1999'
+      content: GB/T 4857.15-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A83
+    text: 包装方法
+  plannumber: GB/T 4857

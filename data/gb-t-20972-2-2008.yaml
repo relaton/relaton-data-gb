@@ -1,0 +1,60 @@
+---
+id: GBT2097222008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气工业  油气开采中用于含硫化氢环境的材料 第2部分：抗开裂碳钢、低合金钢和铸铁
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气工业  油气开采中用于含硫化氢环境的材料 第2部分：抗开裂碳钢、低合金钢和铸铁
+  type: main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=94D11E7180195F0401A6C948FD74E5B2
+docidentifier:
+- content: GB/T 20972.2-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.01
+    text: Equipment for petroleum and natural gas industries in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2008'
+      content: GB/T 20972.2-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E10
+    text: 石油勘探、开发与集输工程综合
+  plannumber: GB/T 20972

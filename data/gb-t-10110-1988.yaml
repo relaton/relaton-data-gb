@@ -1,0 +1,59 @@
+---
+id: GBT101101988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 出口和服坯绸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 出口和服坯绸
+  type: main
+- language: en
+  script: Latn
+  content: Grey kimono silk for export
+  type: title-main
+- language: en
+  script: Latn
+  content: Grey kimono silk for export
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=953D3004E3CF9D0893041FDC83E7EF8A
+docidentifier:
+- content: GB/T 10110-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10110-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W43
+    text: 丝和丝交织品
+  plannumber: GB/T 10110

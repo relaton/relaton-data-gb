@@ -1,0 +1,70 @@
+---
+id: GBT301182026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声表面波（SAW）器件用单晶晶片 规范与测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声表面波（SAW）器件用单晶晶片 规范与测量方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Single crystal wafers for surface acoustic wave '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Single crystal wafers for surface acoustic wave '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=203708BF40401902AE8BAF2B5C152C5F
+docidentifier:
+- content: GB/T 30118-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 30118-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L21
+    text: 石英晶体、压电元件
+  plannumber: GB/T 30118

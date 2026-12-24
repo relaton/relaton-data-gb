@@ -1,0 +1,59 @@
+---
+id: GB184422001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低温绝热压力容器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低温绝热压力容器
+  type: main
+- language: en
+  script: Latn
+  content: Cryo
+  type: title-main
+- language: en
+  script: Latn
+  content: Cryo
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B645340BD0B02F69E24EEDE484B87BFB
+docidentifier:
+- content: GB 18442-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.020'
+    text: Fluid storage devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18442-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J76
+    text: 气体分离与液化设备
+  plannumber: GB 18442

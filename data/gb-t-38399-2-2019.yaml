@@ -1,0 +1,70 @@
+---
+id: GBT3839922019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械与附件 平型经编机词汇 第2部分：送经、织物牵拉和卷取
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械与附件 平型经编机词汇 第2部分：送经、织物牵拉和卷取
+  type: main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=26C7848C265130060E3FC65234F5B007
+docidentifier:
+- content: GB/T 38399.2-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.40;01.040.59
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2019'
+      content: GB/T 38399.2-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 38399

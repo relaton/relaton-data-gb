@@ -1,0 +1,59 @@
+---
+id: GB125232011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑施工场界环境噪声排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑施工场界环境噪声排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emisson standard of environment noise for boundary of construction site
+  type: title-main
+- language: en
+  script: Latn
+  content: Emisson standard of environment noise for boundary of construction site
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5478DC7FFED9509F992DFF2C7C0F5D89
+docidentifier:
+- content: GB 12523-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB 12523-2011
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z52
+    text: 区域环境质量标准
+  plannumber: GB 12523

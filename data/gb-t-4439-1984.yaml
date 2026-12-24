@@ -1,0 +1,59 @@
+---
+id: GBT44391984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化仪表工作条件  振动
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化仪表工作条件  振动
+  type: main
+- language: en
+  script: Latn
+  content: Industrial process measurement and control instrument operating conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial process measurement and control instrument operating conditions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86FF5E1EFC75FFBB56F450C3B826CFAA
+docidentifier:
+- content: GB/T 4439-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-05-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4439-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 4439

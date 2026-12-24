@@ -1,0 +1,71 @@
+---
+id: GBT3271042016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 环境试验仪器及设备安全规范  第4部分：高温恒温循环装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 环境试验仪器及设备安全规范  第4部分：高温恒温循环装置
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for environmental testing and conditioning equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for environmental testing and conditioning equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8E3C9C79CA506C7777498A4847B04C92
+docidentifier:
+- content: GB/T 32710.4-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-06-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2016'
+      content: GB/T 32710.4-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N61
+    text: 实验室基础设备
+  plannumber: GB/T 32710

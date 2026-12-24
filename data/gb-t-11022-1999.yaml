@@ -1,0 +1,58 @@
+---
+id: GBT110221999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压开关设备和控制设备标准的共同技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压开关设备和控制设备标准的共同技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Common specifications for high
+  type: title-main
+- language: en
+  script: Latn
+  content: Common specifications for high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=61D8CF7AA8C890F775FE9358AC7FC3F7
+docidentifier:
+- content: GB/T 11022-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 11022-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB/T 11022

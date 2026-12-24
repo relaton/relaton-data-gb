@@ -1,0 +1,70 @@
+---
+id: GBT455412025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: PEM电解槽性能测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: PEM电解槽性能测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Testing method for proton exchange membrane electrolyzer performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing method for proton exchange membrane electrolyzer performance
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71895B3EA8A913192043F4B0B4038EDC
+docidentifier:
+- content: GB/T 45541-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-03-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45541-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F19
+    text: 新能源及其他
+  plannumber: GB/T 45541

@@ -1,0 +1,59 @@
+---
+id: GBT94121988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于60～108 kHz基群电路的48 kbit/s数据传输的调制解调器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于60～108 kHz基群电路的48 kbit/s数据传输的调制解调器
+  type: main
+- language: en
+  script: Latn
+  content: Modems for date transmission at 48 kilobits per second using 60
+  type: title-main
+- language: en
+  script: Latn
+  content: Modems for date transmission at 48 kilobits per second using 60
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=16196064565C347009F27AF86D11DF7A
+docidentifier:
+- content: GB/T 9412-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9412-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 9412

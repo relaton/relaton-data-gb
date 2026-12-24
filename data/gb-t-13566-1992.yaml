@@ -1,0 +1,59 @@
+---
+id: GBT135661992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 肥料  堆密度的测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 肥料  堆密度的测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of bulk density for fertilizers
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of bulk density for fertilizers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=80A2755DFF46561CB81FB516CDEC2547
+docidentifier:
+- content: GB/T 13566-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13566-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G20
+    text: 化肥基础标准与通用方法
+  plannumber: GB/T 13566

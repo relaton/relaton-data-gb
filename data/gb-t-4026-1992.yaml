@@ -1,0 +1,61 @@
+---
+id: GBT40261992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电器设备接线端子和特定导线线端的识别及应用字母数字系统的通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电器设备接线端子和特定导线线端的识别及应用字母数字系统的通则
+  type: main
+- language: en
+  script: Latn
+  content: Identification of electric equipment terminals and of terminations of certain
+    designated conductors
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification of electric equipment terminals and of terminations of certain
+    designated conductors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7536B1319F8B1761BC63B484FAE44E4
+docidentifier:
+- content: GB/T 4026-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 4026-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 4026

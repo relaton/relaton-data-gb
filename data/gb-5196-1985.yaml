@@ -1,0 +1,59 @@
+---
+id: GB51961985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 绳索  鉴别用的颜色标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 绳索  鉴别用的颜色标记
+  type: main
+- language: en
+  script: Latn
+  content: Ropes and cordage
+  type: title-main
+- language: en
+  script: Latn
+  content: Ropes and cordage
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=02234E07F1D92F09C3C5B06DDDC0DC33
+docidentifier:
+- content: GB 5196-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-05-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.50
+    text: Ropes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB 5196-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: W58
+    text: 线 、带、绳
+  plannumber: GB 5196

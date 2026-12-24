@@ -1,0 +1,61 @@
+---
+id: GB215202008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 计算机显示器能效限定值及能效等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 计算机显示器能效限定值及能效等级
+  type: main
+- language: en
+  script: Latn
+  content: Minimum allowable values of energy efficiency and energy efficiency grades
+    for computer monitors
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum allowable values of energy efficiency and energy efficiency grades
+    for computer monitors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E6E5DE2FF8E4614873BE4C71A6667A9F
+docidentifier:
+- content: GB 21520-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 21520-2008
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 21520

@@ -1,0 +1,70 @@
+---
+id: GB158112016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 一次性使用无菌注射针
+  type: title-main
+- language: zh
+  script: Hans
+  content: 一次性使用无菌注射针
+  type: main
+- language: en
+  script: Latn
+  content: Sterile hypodermic needles for single use
+  type: title-main
+- language: en
+  script: Latn
+  content: Sterile hypodermic needles for single use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF801621DED7ACBC08DEA6674921EE6A
+docidentifier:
+- content: GB 15811-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-06-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB 15811-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C31
+    text: 一般与显微外科器械
+  plannumber: GB 15811

@@ -1,0 +1,59 @@
+---
+id: GBT192522003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子商务协议
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子商务协议
+  type: main
+- language: en
+  script: Latn
+  content: Electronic commerce agreement
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic commerce agreement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7E618B23C0B145EC4FE9C106AE74B9B8
+docidentifier:
+- content: GB/T 19252-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.100.20
+    text: Trade. Commercial function. Marketing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19252-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A10
+    text: 商业、贸易、合同
+  plannumber: GB/T 19252

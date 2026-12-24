@@ -1,0 +1,70 @@
+---
+id: GB122632017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 心肺转流系统 热交换水箱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 心肺转流系统 热交换水箱
+  type: main
+- language: en
+  script: Latn
+  content: Cardiopulmonary bypass systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Cardiopulmonary bypass systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF8534E9C7B56B95F20462F56DF98BC6
+docidentifier:
+- content: GB 12263-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB 12263-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C45
+    text: 体外循环、人工脏器、假体装置
+  plannumber: GB 12263

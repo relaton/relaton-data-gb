@@ -1,0 +1,71 @@
+---
+id: GBT3393322017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然石开采设备 安全要求 第2部分：金刚石串珠锯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然石开采设备 安全要求 第2部分：金刚石串珠锯
+  type: main
+- language: en
+  script: Latn
+  content: Natural stone mining equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural stone mining equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D70B40487DB57B45FE1793180A8E6763
+docidentifier:
+- content: GB/T 33933.2-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.100.30
+    text: Equipment for drilling and mine excavation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2017'
+      content: GB/T 33933.2-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D92
+    text: 采掘设备
+  plannumber: GB/T 33933

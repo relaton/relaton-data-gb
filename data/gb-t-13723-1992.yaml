@@ -1,0 +1,59 @@
+---
+id: GBT137231992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中型数字电子计算机通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中型数字电子计算机通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Generic specification for medium size computer
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification for medium size computer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=69BC8582B604EBB30530D5B687A00056
+docidentifier:
+- content: GB/T 13723-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-10-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.160'
+    text: Microprocessor systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13723-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L62
+    text: 计算机设备
+  plannumber: GB/T 13723

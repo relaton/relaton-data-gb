@@ -1,0 +1,59 @@
+---
+id: GBT184042001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铠装热电偶电缆及铠装热电偶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铠装热电偶电缆及铠装热电偶
+  type: main
+- language: en
+  script: Latn
+  content: Mineral insulated thermocouple cables and thermocouples
+  type: title-main
+- language: en
+  script: Latn
+  content: Mineral insulated thermocouple cables and thermocouples
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7385A3C074A5C5FF56E230CB9B4C8B94
+docidentifier:
+- content: GB/T 18404-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-08-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18404-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N05
+    text: 仪器、仪表用材料和元件
+  plannumber: GB/T 18404

@@ -1,0 +1,71 @@
+---
+id: GBT2871242012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热交换器型式与基本参数  第4部分：立式热虹吸式重沸器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热交换器型式与基本参数  第4部分：立式热虹吸式重沸器
+  type: main
+- language: en
+  script: Latn
+  content: 'Types and basic parameters of heat exchangers '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Types and basic parameters of heat exchangers '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=090F68C7F3219E28821AFAFA27C28E6A
+docidentifier:
+- content: GB/T 28712.4-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.120.30
+    text: Heat exchangers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2012'
+      content: GB/T 28712.4-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J75
+    text: 换热设备
+  plannumber: GB/T 28712

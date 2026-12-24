@@ -1,0 +1,71 @@
+---
+id: GBT2847422012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业过程测量和控制系统用压力/差压变送器  第2部分：性能评定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业过程测量和控制系统用压力/差压变送器  第2部分：性能评定方法
+  type: main
+- language: en
+  script: Latn
+  content: Pressure
+  type: title-main
+- language: en
+  script: Latn
+  content: Pressure
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86C4285C7F3C61420A6C60BC0DC6AC42
+docidentifier:
+- content: GB/T 28474.2-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2012'
+      content: GB/T 28474.2-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 28474

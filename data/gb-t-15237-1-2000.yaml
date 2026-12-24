@@ -1,0 +1,60 @@
+---
+id: GBT1523712000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 术语工作  词汇  第1部分:理论与应用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 术语工作  词汇  第1部分:理论与应用
+  type: main
+- language: en
+  script: Latn
+  content: Terminology work
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology work
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=69364A24C567645274B9761573144D26
+docidentifier:
+- content: GB/T 15237.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.01
+    text: Generalities. Terminology. Standardization. Documentation (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 15237.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 15237

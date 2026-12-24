@@ -1,0 +1,60 @@
+---
+id: GB1757711998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中华人民共和国中文航行警告标准格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中华人民共和国中文航行警告标准格式
+  type: main
+- language: en
+  script: Latn
+  content: The standard form of P
+  type: title-main
+- language: en
+  script: Latn
+  content: The standard form of P
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82A2DC17DDCFD2BC1E77A39515F70AE6
+docidentifier:
+- content: GB 17577.1-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.080'
+    text: Integrated Services Digital Network (ISDN)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1998'
+      content: GB 17577.1-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M36
+    text: 无线电通信设备
+  plannumber: GB 17577

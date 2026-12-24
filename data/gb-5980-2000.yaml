@@ -1,0 +1,59 @@
+---
+id: GB59802000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内河船舶噪声级规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内河船舶噪声级规定
+  type: main
+- language: en
+  script: Latn
+  content: Regulation on noise levels on board inland ships
+  type: title-main
+- language: en
+  script: Latn
+  content: Regulation on noise levels on board inland ships
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F6985E676F76B0521C8D713624BBE1D
+docidentifier:
+- content: GB 5980-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 5980-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z67
+    text: 物理污染控制标准
+  plannumber: GB 5980

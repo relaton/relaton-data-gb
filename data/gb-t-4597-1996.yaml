@@ -1,0 +1,59 @@
+---
+id: GBT45971996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子管词汇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子管词汇
+  type: main
+- language: en
+  script: Latn
+  content: Vocabulary of electronic tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary of electronic tubes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=987592CCDB552B0B537820A08E266EDF
+docidentifier:
+- content: GB/T 4597-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-07-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.100'
+    text: Electronic tubes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 4597-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L35
+    text: 电真空器件综合
+  plannumber: GB/T 4597

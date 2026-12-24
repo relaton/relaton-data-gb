@@ -1,0 +1,59 @@
+---
+id: GBT235812009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 散状物料用贮存设备  安全规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 散状物料用贮存设备  安全规范
+  type: main
+- language: en
+  script: Latn
+  content: 'Storage equipment for loose bulk materials '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Storage equipment for loose bulk materials '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C0973FDB62A363E61ED83F673CA722F
+docidentifier:
+- content: GB/T 23581-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.080'
+    text: Storage equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23581-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J83
+    text: 仓储设备、装卸机械
+  plannumber: GB/T 23581

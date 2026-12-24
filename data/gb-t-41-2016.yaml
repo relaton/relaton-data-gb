@@ -1,0 +1,59 @@
+---
+id: GBT412016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 1型六角螺母  C级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 1型六角螺母  C级
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon nuts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3FB2861BC4E55D4A13C5CEC4226585C6
+docidentifier:
+- content: GB/T 41-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 41-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 41

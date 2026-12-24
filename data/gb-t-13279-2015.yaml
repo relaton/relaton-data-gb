@@ -1,0 +1,70 @@
+---
+id: GBT132792015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 一般用固定的往复活塞空气压缩机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 一般用固定的往复活塞空气压缩机
+  type: main
+- language: en
+  script: Latn
+  content: Stationary reciprocating air compressors for general use
+  type: title-main
+- language: en
+  script: Latn
+  content: Stationary reciprocating air compressors for general use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=18749EF4B635E74DEFECCB6D9BCB2621
+docidentifier:
+- content: GB/T 13279-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 13279-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J72
+    text: 压缩机、风机
+  plannumber: GB/T 13279

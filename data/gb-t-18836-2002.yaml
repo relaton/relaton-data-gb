@@ -1,0 +1,59 @@
+---
+id: GBT188362002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 风管送风式空调(热泵)机组
+  type: title-main
+- language: zh
+  script: Hans
+  content: 风管送风式空调(热泵)机组
+  type: main
+- language: en
+  script: Latn
+  content: Ducted air
+  type: title-main
+- language: en
+  script: Latn
+  content: Ducted air
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5F3D26963918B581078BC6B66DD6012E
+docidentifier:
+- content: GB/T 18836-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.200'
+    text: Refrigerating technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18836-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB/T 18836

@@ -1,0 +1,59 @@
+---
+id: GBT132381991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铜钢复合钢板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铜钢复合钢板
+  type: main
+- language: en
+  script: Latn
+  content: Copper
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=012BB0E6A8BAF57B80FCDEC592408036
+docidentifier:
+- content: GB/T 13238-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-11-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13238-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 13238

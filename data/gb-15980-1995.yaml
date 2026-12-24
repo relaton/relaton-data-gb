@@ -1,0 +1,59 @@
+---
+id: GB159801995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 一次性使用医疗用品卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 一次性使用医疗用品卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard of disinfection for single use medical products
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard of disinfection for single use medical products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BEC7F6B85595164816BF6A0D5DAE9C44
+docidentifier:
+- content: GB 15980-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.120.20
+    text: Wound dressings and compresses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 15980-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C59
+    text: 传染病与消毒
+  plannumber: GB 15980

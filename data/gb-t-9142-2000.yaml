@@ -1,0 +1,59 @@
+---
+id: GBT91422000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 混凝土搅拌机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 混凝土搅拌机
+  type: main
+- language: en
+  script: Latn
+  content: Concrete mixers
+  type: title-main
+- language: en
+  script: Latn
+  content: Concrete mixers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=141BDD470A4AB46B225934B8342FF783
+docidentifier:
+- content: GB/T 9142-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 9142-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 9142

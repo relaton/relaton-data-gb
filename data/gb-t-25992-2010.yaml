@@ -1,0 +1,59 @@
+---
+id: GBT259922010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 整体硬质合金和陶瓷直柄球头立铣刀  尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 整体硬质合金和陶瓷直柄球头立铣刀  尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Solid ball
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid ball
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DD87906D06143A80E7A7374C3D92A1D5
+docidentifier:
+- content: GB/T 25992-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25992-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 25992

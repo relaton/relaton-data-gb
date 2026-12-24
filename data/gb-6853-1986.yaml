@@ -1,0 +1,59 @@
+---
+id: GB68531986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: pH 基准试剂  磷酸二氢钾
+  type: title-main
+- language: zh
+  script: Hans
+  content: pH 基准试剂  磷酸二氢钾
+  type: main
+- language: en
+  script: Latn
+  content: pH Basic line
+  type: title-main
+- language: en
+  script: Latn
+  content: pH Basic line
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7CEEEA79CBEEB5F5C83A8B871C2C2BC7
+docidentifier:
+- content: GB 6853-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-09-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 6853-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G61
+    text: 基准试剂
+  plannumber: GB 6853

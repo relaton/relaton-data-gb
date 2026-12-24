@@ -1,0 +1,60 @@
+---
+id: GBT1766941999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑石膏  净浆物理性能的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑石膏  净浆物理性能的测定
+  type: main
+- language: en
+  script: Latn
+  content: Gypsum plasters
+  type: title-main
+- language: en
+  script: Latn
+  content: Gypsum plasters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=130B1D15A6F59D2F5C0459015B6B5B85
+docidentifier:
+- content: GB/T 17669.4-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-02-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1999'
+      content: GB/T 17669.4-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q62
+    text: 石膏制品
+  plannumber: GB/T 17669

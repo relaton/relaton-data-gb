@@ -1,0 +1,70 @@
+---
+id: GBT258852010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 羊毛纤维平均直径及其分布试验方法  激光扫描仪法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 羊毛纤维平均直径及其分布试验方法  激光扫描仪法
+  type: main
+- language: en
+  script: Latn
+  content: 'Measurement of the mean and distribution of fibre diameter for wool '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Measurement of the mean and distribution of fibre diameter for wool '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=373CCD60211EB7AD090A0B78B1C24337
+docidentifier:
+- content: GB/T 25885-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.060.10
+    text: Natural fibres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25885-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W04
+    text: 基础标准与通用方法
+  plannumber: GB/T 25885

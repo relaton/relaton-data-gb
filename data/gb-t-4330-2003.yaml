@@ -1,0 +1,59 @@
+---
+id: GBT43302003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农用挂车
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农用挂车
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural trailer
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural trailer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AB2C0AFE5527C777636BB424210575C8
+docidentifier:
+- content: GB/T 4330-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 4330-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T71
+    text: 挂车
+  plannumber: GB/T 4330

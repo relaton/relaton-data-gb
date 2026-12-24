@@ -1,0 +1,59 @@
+---
+id: GBT178051999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 柴油机进、排气流量的测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 柴油机进、排气流量的测量
+  type: main
+- language: en
+  script: Latn
+  content: Measurement of intake air or exhaust gasflow of diesel engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of intake air or exhaust gasflow of diesel engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=18B9812360E88E06654680E2F59E86BA
+docidentifier:
+- content: GB/T 17805-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17805-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J90
+    text: 活塞式内燃机与其它动力设备综合
+  plannumber: GB/T 17805

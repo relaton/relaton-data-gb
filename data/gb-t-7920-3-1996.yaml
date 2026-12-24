@@ -1,0 +1,60 @@
+---
+id: GBT792031996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 施工升降机  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 施工升降机  术语
+  type: main
+- language: en
+  script: Latn
+  content: Builder
+  type: title-main
+- language: en
+  script: Latn
+  content: Builder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=781D0E5C0BC5FE0A9745EA532C0547BE
+docidentifier:
+- content: GB/T 7920.3-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-06-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1996'
+      content: GB/T 7920.3-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 7920

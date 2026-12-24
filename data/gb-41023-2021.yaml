@@ -1,0 +1,70 @@
+---
+id: GB410232021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 客滚船码头安全技术及管理要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 客滚船码头安全技术及管理要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements of safety technology and operation for ro
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements of safety technology and operation for ro
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7DCB7566A3BB962F3D09C762A82062E6
+docidentifier:
+- content: GB 41023-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB 41023-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R43
+    text: 港口装卸作业
+  plannumber: GB 41023

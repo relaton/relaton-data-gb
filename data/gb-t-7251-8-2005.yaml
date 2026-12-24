@@ -1,0 +1,71 @@
+---
+id: GBT725182005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备  智能型成套设备通用技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备  智能型成套设备通用技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E6D17014154ACFE9F38A2FFC7F210CAF
+docidentifier:
+- content: GB/T 7251.8-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.20
+    text: Connecting devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2005'
+      content: GB/T 7251.8-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 7251

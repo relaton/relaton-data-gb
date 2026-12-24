@@ -1,0 +1,71 @@
+---
+id: GB1247622010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可燃性粉尘环境用电气设备  第2部分：选型和安装
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可燃性粉尘环境用电气设备  第2部分：选型和安装
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical apparatus for use in the presence of combustible dust '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical apparatus for use in the presence of combustible dust '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E44B721209E97A3ED6C13D69D0E0A6D9
+docidentifier:
+- content: GB 12476.2-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2010'
+      content: GB 12476.2-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K35
+    text: 防爆电器
+  plannumber: GB 12476

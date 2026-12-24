@@ -1,0 +1,70 @@
+---
+id: GBT208322007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属材料 试样轴线相对于产品织构的标识
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属材料 试样轴线相对于产品织构的标识
+  type: main
+- language: en
+  script: Latn
+  content: 'Metallic materials '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Metallic materials '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=038EBDB97025F9F5469D50CC9BAD9410
+docidentifier:
+- content: GB/T 20832-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 20832-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H22
+    text: 金属力学性能试验方法
+  plannumber: GB/T 20832

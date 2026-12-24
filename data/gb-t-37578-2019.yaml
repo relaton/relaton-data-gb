@@ -1,0 +1,70 @@
+---
+id: GBT375782019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 尿素级超低碳奥氏体不锈钢无缝钢管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 尿素级超低碳奥氏体不锈钢无缝钢管
+  type: main
+- language: en
+  script: Latn
+  content: Urea grade ultra
+  type: title-main
+- language: en
+  script: Latn
+  content: Urea grade ultra
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C29AFFED2A9827A97D7B31BA3BA62CED
+docidentifier:
+- content: GB/T 37578-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.75
+    text: Steel pipes and tubes for specific use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37578-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H48
+    text: 钢管、铸铁管
+  plannumber: GB/T 37578

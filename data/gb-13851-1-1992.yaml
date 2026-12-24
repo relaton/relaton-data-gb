@@ -1,0 +1,57 @@
+---
+id: GB1385111992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内河交通安全标志  总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内河交通安全标志  总则
+  type: main
+- language: en
+  script: Latn
+  content: Traffic safety signs on inland waterways
+  type: title-main
+- language: en
+  script: Latn
+  content: Traffic safety signs on inland waterways
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4BBB81A3B12239F4A42E447FF5725519
+docidentifier:
+- content: GB 13851.1-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1992'
+      content: GB 13851.1-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R22
+    text: 船舶航行安全与船舶安全标准
+  plannumber: GB 13851

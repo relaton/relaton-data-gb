@@ -1,0 +1,60 @@
+---
+id: GBT1494941994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锰矿石化学分析方法  钒量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锰矿石化学分析方法  钒量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Manganese ores
+  type: title-main
+- language: en
+  script: Latn
+  content: Manganese ores
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=98F390CA23188A63361F446D778FA2AD
+docidentifier:
+- content: GB/T 14949.4-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.060'
+    text: Metalliferous minerals and their concentrates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1994'
+      content: GB/T 14949.4-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D32
+    text: 锰矿
+  plannumber: GB/T 14949

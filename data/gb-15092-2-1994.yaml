@@ -1,0 +1,60 @@
+---
+id: GB1509221994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 器具开关  第2部分:软线开关的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 器具开关  第2部分:软线开关的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Switches for appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Switches for appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5C778C6530144E630940D52CA3F9AE71
+docidentifier:
+- content: GB 15092.2-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-05-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1994'
+      content: GB 15092.2-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K65
+    text: 其它电气器具
+  plannumber: GB 15092

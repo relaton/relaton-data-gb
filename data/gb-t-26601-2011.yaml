@@ -1,0 +1,59 @@
+---
+id: GBT266012011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 显微镜  光谱滤光片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 显微镜  光谱滤光片
+  type: main
+- language: en
+  script: Latn
+  content: 'Microscopes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Microscopes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E98755FF76BB3471F45184DBDF64DE11
+docidentifier:
+- content: GB/T 26601-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-06-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26601-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N32
+    text: 放大镜与显微镜
+  plannumber: GB/T 26601

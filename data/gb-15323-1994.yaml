@@ -1,0 +1,59 @@
+---
+id: GB153231994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航空轮胎内胎
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航空轮胎内胎
+  type: main
+- language: en
+  script: Latn
+  content: Inner tube for pneumatic tyre of aircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Inner tube for pneumatic tyre of aircraft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F1311AA8E91105794DD961B7CDC047FD
+docidentifier:
+- content: GB 15323-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.20
+    text: Aircraft tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15323-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB 15323

@@ -1,0 +1,59 @@
+---
+id: GB212572007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烧碱单位产品能源消耗限额
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烧碱单位产品能源消耗限额
+  type: main
+- language: en
+  script: Latn
+  content: The norm of energy consumption per unit product of caustic soda
+  type: title-main
+- language: en
+  script: Latn
+  content: The norm of energy consumption per unit product of caustic soda
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=87EB041DD5FEF710AC681D4CF2BF4D76
+docidentifier:
+- content: GB 21257-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-12-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB 21257-2007
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 21257

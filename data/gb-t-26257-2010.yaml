@@ -1,0 +1,72 @@
+---
+id: GBT262572010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手柄电话助听器耦合技术要求和测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手柄电话助听器耦合技术要求和测量方法
+  type: main
+- language: en
+  script: Latn
+  content: The requirements of hearing aids compatibility and measurement methods
+    for telephone handset
+  type: title-main
+- language: en
+  script: Latn
+  content: The requirements of hearing aids compatibility and measurement methods
+    for telephone handset
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E551704705B0637EE1070C651A016DE9
+docidentifier:
+- content: GB/T 26257-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.050.10
+    text: Telephone equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26257-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M40
+    text: 电话通信设备
+  plannumber: GB/T 26257

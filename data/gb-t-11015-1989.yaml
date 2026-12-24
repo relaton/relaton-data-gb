@@ -1,0 +1,61 @@
+---
+id: GBT110151989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据通信用数据终端设备和自动呼叫设备之间的接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据通信用数据终端设备和自动呼叫设备之间的接口
+  type: main
+- language: en
+  script: Latn
+  content: Interface between data terminal equipment and automatic calling equipment
+    for data communication
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface between data terminal equipment and automatic calling equipment
+    for data communication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7914DCBE620B781430E78BE6084482F
+docidentifier:
+- content: GB/T 11015-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11015-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 11015

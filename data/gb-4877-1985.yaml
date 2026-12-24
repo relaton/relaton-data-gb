@@ -1,0 +1,59 @@
+---
+id: GB48771985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电视中间频率
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电视中间频率
+  type: main
+- language: en
+  script: Latn
+  content: Intermediate frequencies of television
+  type: title-main
+- language: en
+  script: Latn
+  content: Intermediate frequencies of television
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E1C82500DA4D01C74D9904BE8B6B2BBF
+docidentifier:
+- content: GB 4877-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-01-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB 4877-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M60
+    text: 广播、电视网综合
+  plannumber: GB 4877

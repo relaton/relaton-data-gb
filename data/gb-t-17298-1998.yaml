@@ -1,0 +1,59 @@
+---
+id: GBT172981998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 单证标准编制规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 单证标准编制规则
+  type: main
+- language: en
+  script: Latn
+  content: Drafting rules for document standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Drafting rules for document standards
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1DF853423E467595D4216145EF792AC2
+docidentifier:
+- content: GB/T 17298-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.30
+    text: Documents in administration, commerce and industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17298-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A13
+    text: 文件格式
+  plannumber: GB/T 17298

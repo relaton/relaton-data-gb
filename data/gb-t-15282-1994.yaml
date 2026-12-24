@@ -1,0 +1,59 @@
+---
+id: GBT152821994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无功电度表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无功电度表
+  type: main
+- language: en
+  script: Latn
+  content: Reactive energy meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Reactive energy meters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F76D30B44FADBA1E3934A9C0415A06BC
+docidentifier:
+- content: GB/T 15282-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15282-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 15282

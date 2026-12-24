@@ -1,0 +1,59 @@
+---
+id: GBT23062008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  氢氧化钾
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  氢氧化钾
+  type: main
+- language: en
+  script: Latn
+  content: 'Chemical reagent '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Chemical reagent '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D0315F8D70E8427296471A7A49E83A47
+docidentifier:
+- content: GB/T 2306-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 2306-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G62
+    text: 一般无机试剂
+  plannumber: GB/T 2306

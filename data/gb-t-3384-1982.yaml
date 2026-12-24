@@ -1,0 +1,59 @@
+---
+id: GBT33841982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 模拟载波通信系统网路接口参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 模拟载波通信系统网路接口参数
+  type: main
+- language: en
+  script: Latn
+  content: Parameters of interface for the analogue carrier systems over the network
+  type: title-main
+- language: en
+  script: Latn
+  content: Parameters of interface for the analogue carrier systems over the network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0BF26EB4CA3DF70B03A7D501939ABB5C
+docidentifier:
+- content: GB/T 3384-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-12-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3384-1982
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M14
+    text: 通信网传输系统接口
+  plannumber: GB/T 3384

@@ -1,0 +1,59 @@
+---
+id: GBT5131977
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 润滑脂机械杂质测定法 (酸分解法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 润滑脂机械杂质测定法 (酸分解法)
+  type: main
+- language: en
+  script: Latn
+  content: 'Determination of mechanical impuritiesin lubricating greases '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Determination of mechanical impuritiesin lubricating greases '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F4C2FF724503E9A7A2991E7028DCF2DA
+docidentifier:
+- content: GB/T 513-1977
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1977-02-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1977'
+      content: GB/T 513-1977
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E36
+    text: 润滑脂
+  plannumber: GB/T 513

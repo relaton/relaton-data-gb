@@ -1,0 +1,59 @@
+---
+id: GB71441999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气瓶颜色标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气瓶颜色标志
+  type: main
+- language: en
+  script: Latn
+  content: Coloured cylinder mark for gases
+  type: title-main
+- language: en
+  script: Latn
+  content: Coloured cylinder mark for gases
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14903C20B8004BB5B3734C7F4668127E
+docidentifier:
+- content: GB 7144-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 7144-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB 7144

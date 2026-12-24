@@ -1,0 +1,59 @@
+---
+id: GBT23362000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 防振锤技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 防振锤技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for damper
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for damper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=035AF4F82102CEF4C7D7D410FA1CCE7A
+docidentifier:
+- content: GB/T 2336-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 2336-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K51
+    text: 电站设备自动化装置
+  plannumber: GB/T 2336

@@ -1,0 +1,61 @@
+---
+id: GB186132006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中小型三相异步电动机能效限定值及能效等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中小型三相异步电动机能效限定值及能效等级
+  type: main
+- language: en
+  script: Latn
+  content: The minimum allowable values of energy efficiency and the energy efficiency
+    grades for small and medium three
+  type: title-main
+- language: en
+  script: Latn
+  content: The minimum allowable values of energy efficiency and the energy efficiency
+    grades for small and medium three
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3A9E2C78E5D5806739DBDC34B0DA00AB
+docidentifier:
+- content: GB 18613-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB 18613-2006
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 18613

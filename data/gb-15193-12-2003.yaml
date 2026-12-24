@@ -1,0 +1,60 @@
+---
+id: GB15193122003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 体外哺乳类细胞(V79/HGPRT)基因突变试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 体外哺乳类细胞(V79/HGPRT)基因突变试验
+  type: main
+- language: en
+  script: Latn
+  content: V79
+  type: title-main
+- language: en
+  script: Latn
+  content: V79
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=438B1672300ED6B23176B1468A771FAB
+docidentifier:
+- content: GB 15193.12-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2003'
+      content: GB 15193.12-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 15193

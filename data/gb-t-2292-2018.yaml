@@ -1,0 +1,70 @@
+---
+id: GBT22922018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焦化产品甲苯不溶物含量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焦化产品甲苯不溶物含量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Determination of toluene insoluble content for coking products
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of toluene insoluble content for coking products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EA5BFD7C1E8CD5C70F1F02EF7AB754D8
+docidentifier:
+- content: GB/T 2292-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.080'
+    text: Organic chemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 2292-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G18
+    text: 煤焦油加工产品
+  plannumber: GB/T 2292

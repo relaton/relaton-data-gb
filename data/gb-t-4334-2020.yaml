@@ -1,0 +1,70 @@
+---
+id: GBT43342020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  奥氏体及铁素体-奥氏体（双相）不锈钢晶间腐蚀试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  奥氏体及铁素体-奥氏体（双相）不锈钢晶间腐蚀试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D77887D7D74C2A1AFE24ECB31DF3C013
+docidentifier:
+- content: GB/T 4334-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 4334-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H25
+    text: 金属化学性能试验方法
+  plannumber: GB/T 4334

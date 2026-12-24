@@ -1,0 +1,60 @@
+---
+id: GBT1821412000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 全球导航卫星系统(GNSS)  第1部分:全球定位系统(GPS)  接收设备性能标准、测试方法和要求的测试结果
+  type: title-main
+- language: zh
+  script: Hans
+  content: 全球导航卫星系统(GNSS)  第1部分:全球定位系统(GPS)  接收设备性能标准、测试方法和要求的测试结果
+  type: main
+- language: en
+  script: Latn
+  content: Global navigation satellite systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Global navigation satellite systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=646E9EE278D36ECC7D58F4B2C86DFBC3
+docidentifier:
+- content: GB/T 18214.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 18214.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K35
+    text: 防爆电器
+  plannumber: GB/T 18214

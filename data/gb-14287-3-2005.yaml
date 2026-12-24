@@ -1,0 +1,60 @@
+---
+id: GB1428732005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气火灾监控系统 第3部分：测温式电气火灾监控探测器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气火灾监控系统 第3部分：测温式电气火灾监控探测器
+  type: main
+- language: en
+  script: Latn
+  content: Alarm and control system for electric fire protection Part3
+  type: title-main
+- language: en
+  script: Latn
+  content: Alarm and control system for electric fire protection Part3
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B532EF1FA53BA3A777826CE37B5BDCC
+docidentifier:
+- content: GB 14287.3-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2005'
+      content: GB 14287.3-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C81
+    text: 火警监视、报警与消防调度系统
+  plannumber: GB 14287

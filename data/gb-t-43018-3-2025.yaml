@@ -1,0 +1,71 @@
+---
+id: GBT4301832025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织装备互联互通与互操作  第3部分：化纤
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织装备互联互通与互操作  第3部分：化纤
+  type: main
+- language: en
+  script: Latn
+  content: Interconnection and interoperation for textile equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Interconnection and interoperation for textile equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8C393F94E22FB1557DE0ED6998050EC2
+docidentifier:
+- content: GB/T 43018.3-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.01
+    text: Textile machinery in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2025'
+      content: GB/T 43018.3-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 43018

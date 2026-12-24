@@ -1,0 +1,56 @@
+---
+id: GB35521983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Effluent standard for pollutants from ship
+  type: title-main
+- language: en
+  script: Latn
+  content: Effluent standard for pollutants from ship
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5C257AC9068D99F8A5BD249C257AFCD4
+docidentifier:
+- content: GB 3552-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-04-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB 3552-1983
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z61
+    text: 矿区、原材料等工业污染物排放标准
+  plannumber: GB 3552

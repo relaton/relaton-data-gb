@@ -1,0 +1,59 @@
+---
+id: GBT17221992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 清漆、清油及稀释剂颜色测定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 清漆、清油及稀释剂颜色测定法
+  type: main
+- language: en
+  script: Latn
+  content: Estimation of colour of varnishes
+  type: title-main
+- language: en
+  script: Latn
+  content: Estimation of colour of varnishes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86F9CE2FBA38E3238BFBB5F75EE9931D
+docidentifier:
+- content: GB/T 1722-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 1722-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G50
+    text: 涂料基础标准与通用方法
+  plannumber: GB/T 1722

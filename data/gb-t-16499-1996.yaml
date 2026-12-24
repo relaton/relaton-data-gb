@@ -1,0 +1,59 @@
+---
+id: GBT164991996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 编制电气安全标准的导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 编制电气安全标准的导则
+  type: main
+- language: en
+  script: Latn
+  content: Guide to the drafting of electrical safety standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide to the drafting of electrical safety standards
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=072B2614CB23F283C2F7C85AB5B4DD43
+docidentifier:
+- content: GB/T 16499-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-08-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16499-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K00
+    text: 标准化、质量管理
+  plannumber: GB/T 16499

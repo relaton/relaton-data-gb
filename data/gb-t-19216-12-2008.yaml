@@ -1,0 +1,71 @@
+---
+id: GBT19216122008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 在火焰条件下电缆或光缆的线路完整性试验  第12部分：试验装置  火焰温度不低于830℃的供火并施加冲击
+  type: title-main
+- language: zh
+  script: Hans
+  content: 在火焰条件下电缆或光缆的线路完整性试验  第12部分：试验装置  火焰温度不低于830℃的供火并施加冲击
+  type: main
+- language: en
+  script: Latn
+  content: 'Tests for electric or optical fibre cables under fire conditions '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Tests for electric or optical fibre cables under fire conditions '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=570ADA715F68003311A7110D8DAEB3EC
+docidentifier:
+- content: GB/T 19216.12-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2008'
+      content: GB/T 19216.12-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 19216

@@ -1,0 +1,59 @@
+---
+id: GBT116262009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶和海上技术  吊放式救生艇降放装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶和海上技术  吊放式救生艇降放装置
+  type: main
+- language: en
+  script: Latn
+  content: 'Ships and marine technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ships and marine technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E487EE2BA9D83DF1D9EED405760BB1C3
+docidentifier:
+- content: GB/T 11626-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 11626-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U27
+    text: 救生设备
+  plannumber: GB/T 11626

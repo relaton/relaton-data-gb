@@ -1,0 +1,71 @@
+---
+id: GBT3280082023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手持式非电类动力工具  安全要求  第8部分：磨光机和抛光机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手持式非电类动力工具  安全要求  第8部分：磨光机和抛光机
+  type: main
+- language: en
+  script: Latn
+  content: Hand
+  type: title-main
+- language: en
+  script: Latn
+  content: Hand
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=852F48015D567329B5CB808223636BB5
+docidentifier:
+- content: GB/T 32800.8-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.10
+    text: Pneumatic tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2023'
+      content: GB/T 32800.8-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J48
+    text: 气动工具
+  plannumber: GB/T 32800

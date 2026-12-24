@@ -1,0 +1,73 @@
+---
+id: GBT1690112008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 技术文件用图形符号表示规则  第1部分:基本规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 技术文件用图形符号表示规则  第1部分:基本规则
+  type: main
+- language: en
+  script: Latn
+  content: Rules for the presentation of graphical symbols for use in technical product
+    documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules for the presentation of graphical symbols for use in technical product
+    documentation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B3DCB4649A541E7FE0774B9F50768A2
+docidentifier:
+- content: GB/T 16901.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 16901.1-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 16901

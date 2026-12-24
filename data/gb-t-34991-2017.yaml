@@ -1,0 +1,70 @@
+---
+id: GBT349912017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基于12.5kHz信道的时分多址（TDMA）专用数字集群通信系统 空中接口物理层及数据链路层技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基于12.5kHz信道的时分多址（TDMA）专用数字集群通信系统 空中接口物理层及数据链路层技术规范
+  type: main
+- language: en
+  script: Latn
+  content: '12'
+  type: title-main
+- language: en
+  script: Latn
+  content: '12'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B971A4B6004F8D7D00654ABC7DB5D0F
+docidentifier:
+- content: GB/T 34991-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.99
+    text: Other equipment for radiocommunications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34991-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M36
+    text: 无线电通信设备
+  plannumber: GB/T 34991

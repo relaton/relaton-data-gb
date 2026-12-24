@@ -1,0 +1,61 @@
+---
+id: GB114111989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 发播航行警告、气象信息和紧急信息系统(NAVTEX)技术条件和使用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 发播航行警告、气象信息和紧急信息系统(NAVTEX)技术条件和使用要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications and operational requirements for the systems for
+    promulgation of navigational and meteorological warnings and urgent information
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications and operational requirements for the systems for
+    promulgation of navigational and meteorological warnings and urgent information
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C803100CBCF662E183920D81A7D34F23
+docidentifier:
+- content: GB 11411-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-05-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11411-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U66
+    text: 船舶通信设备
+  plannumber: GB 11411

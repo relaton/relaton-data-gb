@@ -1,0 +1,71 @@
+---
+id: GBT4785842026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆 用于评估主动安全功能的目标车辆、易受伤害的道路使用者和其他物体的测试设备 第4部分：自行车骑行者目标物要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆 用于评估主动安全功能的目标车辆、易受伤害的道路使用者和其他物体的测试设备 第4部分：自行车骑行者目标物要求
+  type: main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12A384A9F4E295F71D8194841EE22E60
+docidentifier:
+- content: GB/T 47858.4-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2026'
+      content: GB/T 47858.4-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T39
+    text: 车用仪表及测试设备
+  plannumber: GB/T 47858

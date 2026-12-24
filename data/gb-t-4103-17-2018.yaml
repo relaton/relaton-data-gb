@@ -1,0 +1,71 @@
+---
+id: GBT4103172018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铅及铅合金化学分析方法 第17部分：钠量、镁量的测定  火焰原子吸收光谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铅及铅合金化学分析方法 第17部分：钠量、镁量的测定  火焰原子吸收光谱法
+  type: main
+- language: en
+  script: Latn
+  content: Method for chemical analysis of lead and lead alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for chemical analysis of lead and lead alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9E0C1F1FABF4B0C24A5E3F032AADD551
+docidentifier:
+- content: GB/T 4103.17-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-09-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 17
+      origyr: '2018'
+      content: GB/T 4103.17-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H13
+    text: 重金属及其合金分析方法
+  plannumber: GB/T 4103

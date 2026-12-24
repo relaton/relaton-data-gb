@@ -1,0 +1,75 @@
+---
+id: GBT1270622020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压1 kV(Um=1.2 kV)到35 kV(Um=40.5 kV)挤包绝缘电力电缆及附件 第2部分：额定电压6 kV(Um=7.2kV)到30
+    kV(Um=36 kV)电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压1 kV(Um=1.2 kV)到35 kV(Um=40.5 kV)挤包绝缘电力电缆及附件 第2部分：额定电压6 kV(Um=7.2kV)到30
+    kV(Um=36 kV)电缆
+  type: main
+- language: en
+  script: Latn
+  content: 'Power cables with extruded insulation and their accessories for rated
+    voltages from  1 kV '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Power cables with extruded insulation and their accessories for rated
+    voltages from  1 kV '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FF02D64568B22C7D9BF3462B27B2CB8E
+docidentifier:
+- content: GB/T 12706.2-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2020'
+      content: GB/T 12706.2-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 12706

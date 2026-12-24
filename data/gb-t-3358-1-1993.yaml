@@ -1,0 +1,57 @@
+---
+id: GBT335811993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 统计学术语  第一部分  一般统计术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 统计学术语  第一部分  一般统计术语
+  type: main
+- language: en
+  script: Latn
+  content: Terms for statistics
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms for statistics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FF6C7C212CD2EDE1D52CED389B6A1263
+docidentifier:
+- content: GB/T 3358.1-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1993'
+      content: GB/T 3358.1-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 3358

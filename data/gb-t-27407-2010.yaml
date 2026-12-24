@@ -1,0 +1,72 @@
+---
+id: GBT274072010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 实验室质量控制  利用统计质量保证和控制图技术  评价分析测量系统的性能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 实验室质量控制  利用统计质量保证和控制图技术  评价分析测量系统的性能
+  type: main
+- language: en
+  script: Latn
+  content: Quality control in laboratories applying statistical quality assurance
+    and control charting techniques to evaluate analytical measurement system performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality control in laboratories applying statistical quality assurance
+    and control charting techniques to evaluate analytical measurement system performance
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=029573C1B3636BEDB056D8454E16F90B
+docidentifier:
+- content: GB/T 27407-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 27407-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 27407

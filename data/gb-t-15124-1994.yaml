@@ -1,0 +1,59 @@
+---
+id: GBT151241994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理系统  数据通信  多链路规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理系统  数据通信  多链路规程
+  type: main
+- language: en
+  script: Latn
+  content: Information processing system
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=828ECB3139373EC4E803CD8B8096CD75
+docidentifier:
+- content: GB/T 15124-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15124-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 15124

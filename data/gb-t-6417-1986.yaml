@@ -1,0 +1,59 @@
+---
+id: GBT64171986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属熔化焊焊缝缺陷分类及说明
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属熔化焊焊缝缺陷分类及说明
+  type: main
+- language: en
+  script: Latn
+  content: Classification of imperfections in metallic fusion welds
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of imperfections in metallic fusion welds
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E88A8C95A1F72072B91F4F1C74E98119
+docidentifier:
+- content: GB/T 6417-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-05-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6417-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 6417

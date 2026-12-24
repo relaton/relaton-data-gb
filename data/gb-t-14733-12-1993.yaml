@@ -1,0 +1,60 @@
+---
+id: GBT14733121993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电信术语  光纤通信
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电信术语  光纤通信
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for telecommnications
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for telecommnications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B831E79203A47061AD672636E0FDB02
+docidentifier:
+- content: GB/T 14733.12-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.180'
+    text: Fibre optic communications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '1993'
+      content: GB/T 14733.12-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M04
+    text: 基础标准和通用方法
+  plannumber: GB/T 14733

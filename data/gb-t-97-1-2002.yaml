@@ -1,0 +1,60 @@
+---
+id: GBT9712002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 平垫圈  A级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 平垫圈  A级
+  type: main
+- language: en
+  script: Latn
+  content: Plain washers
+  type: title-main
+- language: en
+  script: Latn
+  content: Plain washers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=199E0585386FDF8B9CACF6225BA5F924
+docidentifier:
+- content: GB/T 97.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.30
+    text: Washers, locking elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 97.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 97

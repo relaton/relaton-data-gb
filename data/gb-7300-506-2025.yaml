@@ -1,0 +1,71 @@
+---
+id: GB73005062025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饲料添加剂 第5部分：微生物  德式乳杆菌乳酸亚种
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饲料添加剂 第5部分：微生物  德式乳杆菌乳酸亚种
+  type: main
+- language: en
+  script: Latn
+  content: Feed additives
+  type: title-main
+- language: en
+  script: Latn
+  content: Feed additives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7E3F6F245B0744198B2AB058CC8F4B72
+docidentifier:
+- content: GB 7300.506-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 506
+      origyr: '2025'
+      content: GB 7300.506-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B46
+    text: 畜禽饲料与添加剂
+  plannumber: GB 7300

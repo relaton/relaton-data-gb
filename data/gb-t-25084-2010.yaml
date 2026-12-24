@@ -1,0 +1,72 @@
+---
+id: GBT250842010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标称电压高于1000V的架空线路用绝缘子串和绝缘子串组  交流工频电弧试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标称电压高于1000V的架空线路用绝缘子串和绝缘子串组  交流工频电弧试验
+  type: main
+- language: en
+  script: Latn
+  content: 'Insulator strings and sets for overhead lines with a nominal voltage greater
+    than 1000V '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Insulator strings and sets for overhead lines with a nominal voltage greater
+    than 1000V '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CEC31BFCAD2ED609C5327663DC2B29AA
+docidentifier:
+- content: GB/T 25084-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25084-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K48
+    text: 绝缘子
+  plannumber: GB/T 25084

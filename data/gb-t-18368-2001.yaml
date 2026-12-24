@@ -1,0 +1,59 @@
+---
+id: GBT183682001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卧姿人体全身振动舒适性的评价
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卧姿人体全身振动舒适性的评价
+  type: main
+- language: en
+  script: Latn
+  content: Comfort evaluation of human exposure to whole
+  type: title-main
+- language: en
+  script: Latn
+  content: Comfort evaluation of human exposure to whole
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B649CB21E80C808D93ED7BBF94ECD958
+docidentifier:
+- content: GB/T 18368-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-05-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18368-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 18368

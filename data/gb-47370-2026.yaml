@@ -1,0 +1,70 @@
+---
+id: GB473702026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热气溶胶灭火装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热气溶胶灭火装置
+  type: main
+- language: en
+  script: Latn
+  content: Condensed aerosol fire extinguishing equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Condensed aerosol fire extinguishing equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A5495CE12B783B765EC023198E6E0315
+docidentifier:
+- content: GB 47370-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB 47370-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C83
+    text: 灭火技术
+  plannumber: GB 47370

@@ -1,0 +1,73 @@
+---
+id: GBT4185022026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械振动 机器振动的测量和评价 第2部分：40 MW以上，使用滑动轴承的，额定转速为1500 r/min、1800 r/min、3000 r/min和3600
+    r/min陆地安装的燃气轮机、汽轮机和发电机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械振动 机器振动的测量和评价 第2部分：40 MW以上，使用滑动轴承的，额定转速为1500 r/min、1800 r/min、3000 r/min和3600
+    r/min陆地安装的燃气轮机、汽轮机和发电机
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical vibration
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BFA9E70C2BA3B7F4F3C8F301BBB976A0
+docidentifier:
+- content: GB/T 41850.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/T 41850.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 41850

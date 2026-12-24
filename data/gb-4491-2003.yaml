@@ -1,0 +1,59 @@
+---
+id: GB44912003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶输血胶管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶输血胶管
+  type: main
+- language: en
+  script: Latn
+  content: Rubber transfusion tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber transfusion tubes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0BFDC78B0C81D21123D00D6D5C7533D9
+docidentifier:
+- content: GB 4491-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 4491-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G45
+    text: 医用和食品工业用橡胶制品
+  plannumber: GB 4491

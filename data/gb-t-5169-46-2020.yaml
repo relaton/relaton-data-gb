@@ -1,0 +1,70 @@
+---
+id: GBT5169462020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品着火危险试验 第46部分：试验火焰 非接触火焰源中起燃时特征热通量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品着火危险试验 第46部分：试验火焰 非接触火焰源中起燃时特征热通量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Fire hazard testing for electric and electronic products
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire hazard testing for electric and electronic products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1E629B573EBC446530C073999C479D92
+docidentifier:
+- content: GB/T 5169.46-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.40;29.020
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 46
+      origyr: '2020'
+      content: GB/T 5169.46-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 5169

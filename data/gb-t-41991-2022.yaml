@@ -1,0 +1,70 @@
+---
+id: GBT419912022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基于氘-氘中子俘获技术的爆炸物探测设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基于氘-氘中子俘获技术的爆炸物探测设备
+  type: main
+- language: en
+  script: Latn
+  content: Explosive detection equipment based on D
+  type: title-main
+- language: en
+  script: Latn
+  content: Explosive detection equipment based on D
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E76B63EC0CF1D06558AAB2C9ACA9E5FE
+docidentifier:
+- content: GB/T 41991-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.99
+    text: Other standards related to nuclear energy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41991-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F80
+    text: 核仪器与核探测器综合
+  plannumber: GB/T 41991

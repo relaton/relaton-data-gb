@@ -1,0 +1,62 @@
+---
+id: GB996911998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业产品使用说明书  总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业产品使用说明书  总则
+  type: main
+- language: en
+  script: Latn
+  content: General principles for preparation of instructions for use of industrial
+    products
+  type: title-main
+- language: en
+  script: Latn
+  content: General principles for preparation of instructions for use of industrial
+    products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C30FF022B889C1B2BDC3360080997860
+docidentifier:
+- content: GB 9969.1-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1998'
+      content: GB 9969.1-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A12
+    text: 供应与使用关系
+  plannumber: GB 9969

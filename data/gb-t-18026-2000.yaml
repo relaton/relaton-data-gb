@@ -1,0 +1,59 @@
+---
+id: GBT180262000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸品装卸、储运安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸品装卸、储运安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for paper products handlingand storage
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for paper products handlingand storage
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=907BAAAB490CD36DD335E40B14ADDE9A
+docidentifier:
+- content: GB/T 18026-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18026-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 18026

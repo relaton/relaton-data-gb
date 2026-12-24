@@ -1,0 +1,57 @@
+---
+id: GBT2900251994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  旋转电机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  旋转电机
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DD3B203F6C2BFEDAAC8DB632912FE786
+docidentifier:
+- content: GB/T 2900.25-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 25
+      origyr: '1994'
+      content: GB/T 2900.25-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2900

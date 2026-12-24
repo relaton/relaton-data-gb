@@ -1,0 +1,61 @@
+---
+id: GBT183872008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动车辆的电磁场发射强度的限值和测量方法,宽带,9kHz～30MHz
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动车辆的电磁场发射强度的限值和测量方法,宽带,9kHz～30MHz
+  type: main
+- language: en
+  script: Latn
+  content: Limits and test methods of magnetic and electric field strength from electric
+    vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and test methods of magnetic and electric field strength from electric
+    vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B1429134577165294F6A5AE89ACB867
+docidentifier:
+- content: GB/T 18387-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-01-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 18387-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 18387

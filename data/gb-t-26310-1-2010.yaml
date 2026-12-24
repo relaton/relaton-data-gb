@@ -1,0 +1,71 @@
+---
+id: GBT2631012010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原铝生产用煅后石油焦检测方法  第1部分：二甲苯中密度的测定  比重瓶法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原铝生产用煅后石油焦检测方法  第1部分：二甲苯中密度的测定  比重瓶法
+  type: main
+- language: en
+  script: Latn
+  content: 'Carbonaceous materials used in the production of aluminium '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Carbonaceous materials used in the production of aluminium '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FC71897EE564330C747814EF3794C5A9
+docidentifier:
+- content: GB/T 26310.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.10
+    text: Materials for aluminium production
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 26310.1-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q52
+    text: 炭素材料
+  plannumber: GB/T 26310

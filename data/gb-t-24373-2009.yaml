@@ -1,0 +1,59 @@
+---
+id: GBT243732009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  梳理机用隔距片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  梳理机用隔距片
+  type: main
+- language: en
+  script: Latn
+  content: 'Textile machinery and accessories '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Textile machinery and accessories '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1DE0E479BD74B9D27A7BB38A926502E4
+docidentifier:
+- content: GB/T 24373-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.10
+    text: Spinning, twisting and texturing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24373-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 24373

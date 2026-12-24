@@ -1,0 +1,60 @@
+---
+id: GB31111997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压输变电设备的绝缘配合
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压输变电设备的绝缘配合
+  type: main
+- language: en
+  script: Latn
+  content: Insulation co
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulation co
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1AE4C67489C349F4EBC64D784B55F732
+docidentifier:
+- content: GB 311.1-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-07-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1997'
+      content: GB 311.1-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB 311

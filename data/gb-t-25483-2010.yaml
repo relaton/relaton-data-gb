@@ -1,0 +1,72 @@
+---
+id: GBT254832010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 面向制造业信息化的企业集成平台测评规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 面向制造业信息化的企业集成平台测评规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification of testing enterprise integration platform for manufacturing
+    informatization
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of testing enterprise integration platform for manufacturing
+    informatization
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CDF5A4AB297E847F7E93DC1F5C0CF7E8
+docidentifier:
+- content: GB/T 25483-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25483-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 25483

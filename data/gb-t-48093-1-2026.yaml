@@ -1,0 +1,71 @@
+---
+id: GBT4809312026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车用固态电池 第1部分：术语和分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车用固态电池 第1部分：术语和分类
+  type: main
+- language: en
+  script: Latn
+  content: Solid
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0DDCACACCCCB7818FBB76F0C42E022D3
+docidentifier:
+- content: GB/T 48093.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 48093.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T47
+    text: 新能源汽车及其他类型汽车
+  plannumber: GB/T 48093

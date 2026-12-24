@@ -1,0 +1,70 @@
+---
+id: GBT390672020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 商务楼宇公共服务规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 商务楼宇公共服务规范
+  type: main
+- language: en
+  script: Latn
+  content: Public service specification for office building
+  type: title-main
+- language: en
+  script: Latn
+  content: Public service specification for office building
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3E6F93123AB7217B438DC2CCED3032F0
+docidentifier:
+- content: GB/T 39067-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.080.01
+    text: Services in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39067-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A16
+    text: 服务标准
+  plannumber: GB/T 39067

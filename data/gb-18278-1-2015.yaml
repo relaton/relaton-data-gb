@@ -1,0 +1,71 @@
+---
+id: GB1827812015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌  湿热  第1部分：医疗器械灭菌过程的开发、确认和常规控制要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌  湿热  第1部分：医疗器械灭菌过程的开发、确认和常规控制要求
+  type: main
+- language: en
+  script: Latn
+  content: Sterilization of health care products
+  type: title-main
+- language: en
+  script: Latn
+  content: Sterilization of health care products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B196B59EEF64CAD2AB3FB5B7270FB4A
+docidentifier:
+- content: GB 18278.1-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.080.01
+    text: Sterilization and disinfection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2015'
+      content: GB 18278.1-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C47
+    text: 公共医疗设备
+  plannumber: GB 18278

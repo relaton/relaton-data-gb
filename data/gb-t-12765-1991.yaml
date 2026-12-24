@@ -1,0 +1,59 @@
+---
+id: GBT127651991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 关节轴承  安装尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 关节轴承  安装尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Spherical plain bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Spherical plain bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D4E1C17CF878A3574E806ECC65B84C90
+docidentifier:
+- content: GB/T 12765-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12765-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 12765

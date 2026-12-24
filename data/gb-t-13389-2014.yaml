@@ -1,0 +1,70 @@
+---
+id: GBT133892014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 掺硼掺磷掺砷硅单晶电阻率与掺杂剂浓度换算规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 掺硼掺磷掺砷硅单晶电阻率与掺杂剂浓度换算规程
+  type: main
+- language: en
+  script: Latn
+  content: Practice for conversion between resistivity and dopant density for boron
+  type: title-main
+- language: en
+  script: Latn
+  content: Practice for conversion between resistivity and dopant density for boron
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=432657716FCF1D79DF28F288EA1D79A0
+docidentifier:
+- content: GB/T 13389-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.045'
+    text: Semiconducting materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 13389-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H80
+    text: 半金属与半导体材料综合
+  plannumber: GB/T 13389

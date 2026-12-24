@@ -1,0 +1,59 @@
+---
+id: GBT46841994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 外圆磨床  参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 外圆磨床  参数
+  type: main
+- language: en
+  script: Latn
+  content: External cylindrical grinding machines
+  type: title-main
+- language: en
+  script: Latn
+  content: External cylindrical grinding machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CC0F60CCFC46AD29EA92AA6DC886C98A
+docidentifier:
+- content: GB/T 4684-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.50
+    text: Grinding and polishing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 4684-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J55
+    text: 磨床
+  plannumber: GB/T 4684

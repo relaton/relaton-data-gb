@@ -1,0 +1,60 @@
+---
+id: GBT90232008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 储能焊用焊接螺柱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 储能焊用焊接螺柱
+  type: main
+- language: en
+  script: Latn
+  content: Weld studs for capacitor discharge welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Weld studs for capacitor discharge welding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D054A68C898F35FE1A9CA9AEA1F6EA40
+docidentifier:
+- content: GB/T 902.3-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2008'
+      content: GB/T 902.3-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 902

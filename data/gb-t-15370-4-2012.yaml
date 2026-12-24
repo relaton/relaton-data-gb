@@ -1,0 +1,71 @@
+---
+id: GBT1537042012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业拖拉机  通用技术条件  第4部分：履带拖拉机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业拖拉机  通用技术条件  第4部分：履带拖拉机
+  type: main
+- language: en
+  script: Latn
+  content: 'General requirement of agricultural tractors '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'General requirement of agricultural tractors '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8CDD531DEADBCA565410ECF6260736B2
+docidentifier:
+- content: GB/T 15370.4-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-05-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2012'
+      content: GB/T 15370.4-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T61
+    text: 拖拉机
+  plannumber: GB/T 15370

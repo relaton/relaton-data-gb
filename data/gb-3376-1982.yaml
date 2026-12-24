@@ -1,0 +1,72 @@
+---
+id: GB33761982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电话自动交换网带内单频脉冲线路信号方式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电话自动交换网带内单频脉冲线路信号方式
+  type: main
+- language: en
+  script: Latn
+  content: Inband pulsing single frequencyline signalling system for telephone automatic
+    switching network
+  type: title-main
+- language: en
+  script: Latn
+  content: Inband pulsing single frequencyline signalling system for telephone automatic
+    switching network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0CCCC0537ED3A05FEF56D66852916531
+docidentifier:
+- content: GB 3376-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.30
+    text: Switching and signalling systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB 3376-1982
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M12
+    text: 通信网编号、信号、接续
+  plannumber: GB 3376

@@ -1,0 +1,71 @@
+---
+id: GBT25102122018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电声学 助听器 第12部分：电连接器系统的尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电声学 助听器 第12部分：电连接器系统的尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=160758BB2FA6059304A9040D62CAB2D0
+docidentifier:
+- content: GB/T 25102.12-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2018'
+      content: GB/T 25102.12-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M72
+    text: 音响、电声设备
+  plannumber: GB/T 25102

@@ -1,0 +1,71 @@
+---
+id: GBT2880722017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通 机车车辆和列车检测系统的兼容性 第2部分：与轨道电路的兼容性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通 机车车辆和列车检测系统的兼容性 第2部分：与轨道电路的兼容性
+  type: main
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=241827BC433B658A7D44C85941E30CE2
+docidentifier:
+- content: GB/T 28807.2-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2017'
+      content: GB/T 28807.2-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S04
+    text: 基础标准与通用方法
+  plannumber: GB/T 28807

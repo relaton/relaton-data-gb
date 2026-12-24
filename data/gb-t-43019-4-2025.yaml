@@ -1,0 +1,71 @@
+---
+id: GBT4301942025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '塑料薄膜和薄片水蒸气透过率的测定 第4部分: 气相色谱法'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '塑料薄膜和薄片水蒸气透过率的测定 第4部分: 气相色谱法'
+  type: main
+- language: en
+  script: Latn
+  content: Determination of water vapour transmission rate for plastics film and sheeting
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of water vapour transmission rate for plastics film and sheeting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E7B574521A2CBA53C204B10FC1D9DDEB
+docidentifier:
+- content: GB/T 43019.4-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2025'
+      content: GB/T 43019.4-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G31
+    text: 合成树脂、塑料基础标准与通用方法
+  plannumber: GB/T 43019

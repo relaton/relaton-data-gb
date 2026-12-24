@@ -1,0 +1,59 @@
+---
+id: GBT47211992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制电路用覆铜箔层压板通用规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制电路用覆铜箔层压板通用规则
+  type: main
+- language: en
+  script: Latn
+  content: General rules for copper
+  type: title-main
+- language: en
+  script: Latn
+  content: General rules for copper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8B78AC1A08E1D3538717F750C31D9DDF
+docidentifier:
+- content: GB/T 4721-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 4721-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 4721

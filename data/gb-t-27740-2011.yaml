@@ -1,0 +1,59 @@
+---
+id: GBT277402011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 流延聚丙烯(CPP)薄膜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 流延聚丙烯(CPP)薄膜
+  type: main
+- language: en
+  script: Latn
+  content: Cast polypropylene
+  type: title-main
+- language: en
+  script: Latn
+  content: Cast polypropylene
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D091E4BD3CC9AB8285F1342431144FC2
+docidentifier:
+- content: GB/T 27740-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 27740-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 27740

@@ -1,0 +1,59 @@
+---
+id: GBT139471992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子元器件塑料封装设备通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子元器件塑料封装设备通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification for electronic components plastic packaging equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for electronic components plastic packaging equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FE5C14D717EF42CB67753CBE6A9CD183
+docidentifier:
+- content: GB/T 13947-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13947-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L99
+    text: 其他生产设备
+  plannumber: GB/T 13947

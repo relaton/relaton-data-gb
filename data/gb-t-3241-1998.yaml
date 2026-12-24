@@ -1,0 +1,59 @@
+---
+id: GBT32411998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 倍频程和分数倍频程滤波器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 倍频程和分数倍频程滤波器
+  type: main
+- language: en
+  script: Latn
+  content: Octave
+  type: title-main
+- language: en
+  script: Latn
+  content: Octave
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E0EBC6A770F36D6554E3C516C1992587
+docidentifier:
+- content: GB/T 3241-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.140'
+    text: Special measuring equipment for use in telecommunications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 3241-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L88
+    text: 其他电子仪器设备
+  plannumber: GB/T 3241

@@ -1,0 +1,59 @@
+---
+id: GBT181062000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 零售业态分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 零售业态分类
+  type: main
+- language: en
+  script: Latn
+  content: Classification of types of operation in retail business
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of types of operation in retail business
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C4D77AFBC6C0C57CD92391F210193A2E
+docidentifier:
+- content: GB/T 18106-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.100.20
+    text: Trade. Commercial function. Marketing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18106-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A10
+    text: 商业、贸易、合同
+  plannumber: GB/T 18106

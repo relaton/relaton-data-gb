@@ -1,0 +1,59 @@
+---
+id: GB191592003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车用液化石油气
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车用液化石油气
+  type: main
+- language: en
+  script: Latn
+  content: Automotive liquefied petroleum gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Automotive liquefied petroleum gas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C5821826FF847FFCD20AB8C30198249C
+docidentifier:
+- content: GB 19159-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19159-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E46
+    text: 炼厂气体
+  plannumber: GB 19159

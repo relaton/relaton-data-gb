@@ -1,0 +1,59 @@
+---
+id: GB120141989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 防静电工作服
+  type: title-main
+- language: zh
+  script: Hans
+  content: 防静电工作服
+  type: main
+- language: en
+  script: Latn
+  content: Working clothing of anti
+  type: title-main
+- language: en
+  script: Latn
+  content: Working clothing of anti
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=520F6CBD379B105FE9487EE5CE8721CE
+docidentifier:
+- content: GB 12014-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 12014-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 12014

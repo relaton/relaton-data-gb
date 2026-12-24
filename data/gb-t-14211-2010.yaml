@@ -1,0 +1,70 @@
+---
+id: GBT142112010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械密封试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械密封试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method of mechanical seal
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method of mechanical seal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=49F8E079C790968830DB447B9E9E3ACA
+docidentifier:
+- content: GB/T 14211-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.140'
+    text: Seals, glands
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 14211-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J22
+    text: 密封与密封装置
+  plannumber: GB/T 14211

@@ -1,0 +1,60 @@
+---
+id: GBT613112006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铣刀直柄  第1部分：普通直柄的型式和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铣刀直柄  第1部分：普通直柄的型式和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: 'Cylindrical shanks for milling cutters '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cylindrical shanks for milling cutters '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A545834D5CECC37DA4DED061A3FAECF
+docidentifier:
+- content: GB/T 6131.1-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2006'
+      content: GB/T 6131.1-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 6131

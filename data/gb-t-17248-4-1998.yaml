@@ -1,0 +1,60 @@
+---
+id: GBT1724841998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  机器和设备发射的噪声  由声功率级确定工作位置和其他指定位置的发射声压级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  机器和设备发射的噪声  由声功率级确定工作位置和其他指定位置的发射声压级
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D45BC9D6CDE10C935A4A95E6D961D639
+docidentifier:
+- content: GB/T 17248.4-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.140'
+    text: Acoustics and acoustic measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1998'
+      content: GB/T 17248.4-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/T 17248

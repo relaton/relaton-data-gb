@@ -1,0 +1,60 @@
+---
+id: GBT2001342010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核医学仪器  例行试验  第4部分：放射性核素校准仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核医学仪器  例行试验  第4部分：放射性核素校准仪
+  type: main
+- language: en
+  script: Latn
+  content: 'Nuclear medicine instrumentation '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Nuclear medicine instrumentation '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=109C3A3944F66D37C05FA0BFE4811035
+docidentifier:
+- content: GB/T 20013.4-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2010'
+      content: GB/T 20013.4-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C43
+    text: 医用射线设备
+  plannumber: GB/T 20013

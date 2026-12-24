@@ -1,0 +1,69 @@
+---
+id: GBT393062020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 再生水水质 总砷的测定 原子荧光光谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 再生水水质 总砷的测定 原子荧光光谱法
+  type: main
+- language: en
+  script: Latn
+  content: Reclaimed water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Reclaimed water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD7438D92FB4C5ADD1468AD9FD6CDD4F
+docidentifier:
+- content: GB/T 39306-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.50;71.040.40
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39306-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G76
+    text: 水处理剂基础标准与通用方法
+  plannumber: GB/T 39306

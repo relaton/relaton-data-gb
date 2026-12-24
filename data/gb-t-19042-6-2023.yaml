@@ -1,0 +1,71 @@
+---
+id: GBT1904262023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用成像部门的评价及例行试验 第3-6部分:乳腺断层合成成像模式下乳腺摄影X射线设备成像性能验收与稳定性试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用成像部门的评价及例行试验 第3-6部分:乳腺断层合成成像模式下乳腺摄影X射线设备成像性能验收与稳定性试验
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E9E77B7C53BD1F2359D96377F00621B6
+docidentifier:
+- content: GB/T 19042.6-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2023'
+      content: GB/T 19042.6-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C43
+    text: 医用射线设备
+  plannumber: GB/T 19042

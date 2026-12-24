@@ -1,0 +1,59 @@
+---
+id: GBT141231993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冲击台的特性描述
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冲击台的特性描述
+  type: main
+- language: en
+  script: Latn
+  content: Characteristics description for shock testing machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Characteristics description for shock testing machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C1574E8471885A8F214440DDE8FDC2B2
+docidentifier:
+- content: GB/T 14123-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-02-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14123-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N73
+    text: 机械振动、冲击设备与动平衡机
+  plannumber: GB/T 14123

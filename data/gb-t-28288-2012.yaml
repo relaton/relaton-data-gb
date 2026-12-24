@@ -1,0 +1,56 @@
+---
+id: GBT282882012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 足部防护  足趾保护包头和防刺穿垫
+  type: title-main
+- language: zh
+  script: Hans
+  content: 足部防护  足趾保护包头和防刺穿垫
+  type: main
+- language: en
+  script: Latn
+  content: 'Foot protection '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Foot protection '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=13896DB4A7CF34260256CF3D7A9AFD7F
+docidentifier:
+- content: GB/T 28288-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-05-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28288-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB/T 28288

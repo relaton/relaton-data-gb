@@ -1,0 +1,60 @@
+---
+id: GBT2372412016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机  检查  第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机  检查  第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: Cranes
+  type: title-main
+- language: en
+  script: Latn
+  content: Cranes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1E3F1B20921907B8CDA5585A6AE9B7C8
+docidentifier:
+- content: GB/T 23724.1-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2016'
+      content: GB/T 23724.1-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 23724

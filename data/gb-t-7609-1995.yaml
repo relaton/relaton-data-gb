@@ -1,0 +1,61 @@
+---
+id: GBT76091995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电信网中脉冲编码调制音频通路传输特性常用测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电信网中脉冲编码调制音频通路传输特性常用测试方法
+  type: main
+- language: en
+  script: Latn
+  content: General test method for transmission performance of PCM voice channel in
+    telecommunication network
+  type: title-main
+- language: en
+  script: Latn
+  content: General test method for transmission performance of PCM voice channel in
+    telecommunication network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D4C187108596ECA8D659F9AEE7B27CDB
+docidentifier:
+- content: GB/T 7609-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 7609-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M15
+    text: 通信网性能指标及测试
+  plannumber: GB/T 7609

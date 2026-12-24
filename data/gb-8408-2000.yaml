@@ -1,0 +1,59 @@
+---
+id: GB84082000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 游艺机和游乐设施安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 游艺机和游乐设施安全
+  type: main
+- language: en
+  script: Latn
+  content: Safety of amusement machines and amusement parkequipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of amusement machines and amusement parkequipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DEBFB30EE1208B86C6C477AA14AD8D64
+docidentifier:
+- content: GB 8408-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.200.40
+    text: Playgrounds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 8408-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y57
+    text: 玩具
+  plannumber: GB 8408

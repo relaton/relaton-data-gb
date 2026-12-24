@@ -1,0 +1,72 @@
+---
+id: GBT244672009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通用机械零部件产品数据字典层次结构的构成规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通用机械零部件产品数据字典层次结构的构成规则
+  type: main
+- language: en
+  script: Latn
+  content: The rules of constitute hierarchy for product data dictionary of general
+    mechanical parts and components
+  type: title-main
+- language: en
+  script: Latn
+  content: The rules of constitute hierarchy for product data dictionary of general
+    mechanical parts and components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED5ABFA9230BD17D32EE9BDD556BCF34
+docidentifier:
+- content: GB/T 24467-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24467-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 24467

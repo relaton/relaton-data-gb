@@ -1,0 +1,59 @@
+---
+id: GBT385202020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用超低温拉断阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用超低温拉断阀
+  type: main
+- language: en
+  script: Latn
+  content: Marine cryogenic breakaway coupling
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine cryogenic breakaway coupling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5B256789345064C2858E5AC79FFA22AB
+docidentifier:
+- content: GB/T 38520-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.99
+    text: Other standards related to shipbuilding and marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38520-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U52
+    text: 船用阀件
+  plannumber: GB/T 38520

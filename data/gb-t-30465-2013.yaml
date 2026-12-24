@@ -1,0 +1,59 @@
+---
+id: GBT304652013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业机械  牵引车辆和被牵引车辆间的机械连接  与拖拉机牵引装置联结的农具挂接环和连接装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业机械  牵引车辆和被牵引车辆间的机械连接  与拖拉机牵引装置联结的农具挂接环和连接装置
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4FF7DD575523C4EF2ECBC81468C9C480
+docidentifier:
+- content: GB/T 30465-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30465-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 30465

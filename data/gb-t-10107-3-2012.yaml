@@ -1,0 +1,71 @@
+---
+id: GBT1010732012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 摆线针轮行星传动   第3部分：几何要素代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 摆线针轮行星传动   第3部分：几何要素代号
+  type: main
+- language: en
+  script: Latn
+  content: 'Cycloidal drives '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cycloidal drives '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D2DA212D8F6E8842DE6CC440C175CA4A
+docidentifier:
+- content: GB/T 10107.3-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.120'
+    text: Shafts and couplings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2012'
+      content: GB/T 10107.3-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J19
+    text: 联轴器、制动器与变速器
+  plannumber: GB/T 10107

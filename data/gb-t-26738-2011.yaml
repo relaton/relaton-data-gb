@@ -1,0 +1,59 @@
+---
+id: GBT267382011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆  制动衬片摩擦材料  产品确认和质量保证
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆  制动衬片摩擦材料  产品确认和质量保证
+  type: main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E1A69B1C7495284B2F588E4F74CA3BC1
+docidentifier:
+- content: GB/T 26738-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26738-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q69
+    text: 其他非金属矿制品
+  plannumber: GB/T 26738

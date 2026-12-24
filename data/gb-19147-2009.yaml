@@ -1,0 +1,59 @@
+---
+id: GB191472009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车用柴油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车用柴油
+  type: main
+- language: en
+  script: Latn
+  content: Automobile diesel fuels
+  type: title-main
+- language: en
+  script: Latn
+  content: Automobile diesel fuels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58D50B63889AFB0E343BFC6FD0230CA8
+docidentifier:
+- content: GB 19147-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-06-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB 19147-2009
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E31
+    text: 燃料油
+  plannumber: GB 19147

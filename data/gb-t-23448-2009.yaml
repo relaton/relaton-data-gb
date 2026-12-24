@@ -1,0 +1,59 @@
+---
+id: GBT234482009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卫生洁具  软管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卫生洁具  软管
+  type: main
+- language: en
+  script: Latn
+  content: Flexible hose for sanitary tapware
+  type: title-main
+- language: en
+  script: Latn
+  content: Flexible hose for sanitary tapware
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CAA5F5048C85C61B5D6A6AFB7957C0B9
+docidentifier:
+- content: GB/T 23448-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.70
+    text: Sanitary installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23448-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q31
+    text: 建筑卫生陶瓷
+  plannumber: GB/T 23448

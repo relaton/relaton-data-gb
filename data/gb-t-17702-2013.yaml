@@ -1,0 +1,59 @@
+---
+id: GBT177022013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力电子电容器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力电子电容器
+  type: main
+- language: en
+  script: Latn
+  content: Capacitors for power electronics
+  type: title-main
+- language: en
+  script: Latn
+  content: Capacitors for power electronics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DBDFC2970033D45AB579CF0937117556
+docidentifier:
+- content: GB/T 17702-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 17702-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB/T 17702

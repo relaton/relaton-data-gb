@@ -1,0 +1,59 @@
+---
+id: GBT180842000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 植物检疫  地中海实蝇检疫鉴定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 植物检疫  地中海实蝇检疫鉴定方法
+  type: main
+- language: en
+  script: Latn
+  content: Plant quarantine
+  type: title-main
+- language: en
+  script: Latn
+  content: Plant quarantine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3C57E6F1748739AF46C809B61B139E51
+docidentifier:
+- content: GB/T 18084-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.020'
+    text: Farming and forestry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18084-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B16
+    text: 植物检疫、病虫害防治
+  plannumber: GB/T 18084

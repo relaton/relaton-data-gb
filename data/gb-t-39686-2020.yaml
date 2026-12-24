@@ -1,0 +1,72 @@
+---
+id: GBT396862020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 陶瓷厚涂层的弹性模量与强度试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 陶瓷厚涂层的弹性模量与强度试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for determining elastic modulus and strength of thick ceramic
+    coatings
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for determining elastic modulus and strength of thick ceramic
+    coatings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B957B25FC2AD577EFFD96BAF42CAEA27
+docidentifier:
+- content: GB/T 39686-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39686-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q32
+    text: 特种陶瓷
+  plannumber: GB/T 39686

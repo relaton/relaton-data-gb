@@ -1,0 +1,59 @@
+---
+id: GB163561996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地下建筑氡及其子体控制标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地下建筑氡及其子体控制标准
+  type: main
+- language: en
+  script: Latn
+  content: Standard for controlling radon and its daughters in underground space
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for controlling radon and its daughters in underground space
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF38F7BFC2AA5E69EF9146A0AD39AD87
+docidentifier:
+- content: GB 16356-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-05-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16356-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C57
+    text: 放射卫生防护
+  plannumber: GB 16356

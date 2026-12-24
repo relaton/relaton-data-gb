@@ -1,0 +1,60 @@
+---
+id: GBT1512121994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理系统  计算机图形  存储和传送图片描述信息的元文卷  第二部分:字符编码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理系统  计算机图形  存储和传送图片描述信息的元文卷  第二部分:字符编码
+  type: main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C87C3067A1648FF91FA912487D891771
+docidentifier:
+- content: GB/T 15121.2-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.140'
+    text: Computer graphics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1994'
+      content: GB/T 15121.2-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L81
+    text: 计算机图形
+  plannumber: GB/T 15121

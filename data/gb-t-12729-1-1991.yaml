@@ -1,0 +1,60 @@
+---
+id: GBT1272911991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 香辛料和调味品  名称
+  type: title-main
+- language: zh
+  script: Hans
+  content: 香辛料和调味品  名称
+  type: main
+- language: en
+  script: Latn
+  content: Spices and condiments
+  type: title-main
+- language: en
+  script: Latn
+  content: Spices and condiments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A384F24B59375D523D8E32AE84A1BB8C
+docidentifier:
+- content: GB/T 12729.1-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-02-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1991'
+      content: GB/T 12729.1-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B36
+    text: 香料、佐料作物与产品
+  plannumber: GB/T 12729

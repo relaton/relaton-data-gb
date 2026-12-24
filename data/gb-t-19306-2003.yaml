@@ -1,0 +1,59 @@
+---
+id: GBT193062003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业氰化钠
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业氰化钠
+  type: main
+- language: en
+  script: Latn
+  content: Sodium cyanide for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Sodium cyanide for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A05F4DBD950D0D71D89AB182D2D0C7C2
+docidentifier:
+- content: GB/T 19306-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19306-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB/T 19306

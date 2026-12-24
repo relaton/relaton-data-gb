@@ -1,0 +1,71 @@
+---
+id: GB97062242021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用电气设备 第2-24部分：输液泵和输液控制器的基本安全和基本性能专用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用电气设备 第2-24部分：输液泵和输液控制器的基本安全和基本性能专用要求
+  type: main
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DAFFA0FFC0E9D6317BA3E81FBEEF00FF
+docidentifier:
+- content: GB 9706.224-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 224
+      origyr: '2021'
+      content: GB 9706.224-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C31
+    text: 一般与显微外科器械
+  plannumber: GB 9706

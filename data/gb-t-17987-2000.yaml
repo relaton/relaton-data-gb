@@ -1,0 +1,59 @@
+---
+id: GBT179872000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 沥青防水卷材用基胎  聚酯非织造布
+  type: title-main
+- language: zh
+  script: Hans
+  content: 沥青防水卷材用基胎  聚酯非织造布
+  type: main
+- language: en
+  script: Latn
+  content: Base for bitumen felts
+  type: title-main
+- language: en
+  script: Latn
+  content: Base for bitumen felts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=13EDBDEA3ED4CE4CF93F71E74D368982
+docidentifier:
+- content: GB/T 17987-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-03-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 17987-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W59
+    text: 其他纺织制品
+  plannumber: GB/T 17987

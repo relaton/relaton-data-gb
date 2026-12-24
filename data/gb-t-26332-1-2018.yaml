@@ -1,0 +1,71 @@
+---
+id: GBT2633212018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光学和光子学 光学薄膜 第1部分：定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光学和光子学 光学薄膜 第1部分：定义
+  type: main
+- language: en
+  script: Latn
+  content: Optics and photonics
+  type: title-main
+- language: en
+  script: Latn
+  content: Optics and photonics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AFE983C1CCF36AC91C15905C94A59C38
+docidentifier:
+- content: GB/T 26332.1-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.180'
+    text: Optics and optical measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2018'
+      content: GB/T 26332.1-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N30
+    text: 光学仪器综合
+  plannumber: GB/T 26332

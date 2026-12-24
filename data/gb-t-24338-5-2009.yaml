@@ -1,0 +1,60 @@
+---
+id: GBT2433852009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通  电磁兼容  第4部分：信号和通信设备的发射与抗扰度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通  电磁兼容  第4部分：信号和通信设备的发射与抗扰度
+  type: main
+- language: en
+  script: Latn
+  content: 'Railway applications '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Railway applications '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=385480721F81E5389B2CE8B3B23B01A0
+docidentifier:
+- content: GB/T 24338.5-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2009'
+      content: GB/T 24338.5-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S35
+    text: 牵引电气设备
+  plannumber: GB/T 24338

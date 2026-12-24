@@ -1,0 +1,59 @@
+---
+id: GBT48862002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带警戒限的均值控制图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带警戒限的均值控制图
+  type: main
+- language: en
+  script: Latn
+  content: Control charts for arithmetic average with warning limits
+  type: title-main
+- language: en
+  script: Latn
+  content: Control charts for arithmetic average with warning limits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C918AF362433A6432EE0B5D30CB77CA7
+docidentifier:
+- content: GB/T 4886-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-07-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 4886-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 4886

@@ -1,0 +1,60 @@
+---
+id: GB4706252002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  洗碟机的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  洗碟机的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=88A6BCDB704F8F9D2910B2F546CD6506
+docidentifier:
+- content: GB 4706.25-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.040.40
+    text: Dishwashers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 25
+      origyr: '2002'
+      content: GB 4706.25-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y68
+    text: 炊事机具、基础标准与通用方法
+  plannumber: GB 4706

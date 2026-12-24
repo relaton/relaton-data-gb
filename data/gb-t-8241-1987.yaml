@@ -1,0 +1,59 @@
+---
+id: GBT82411987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶舱室设备术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶舱室设备术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for ship accommodation equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for ship accommodation equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A12C2D57F94F47610841EDEDE4A1EA66
+docidentifier:
+- content: GB/T 8241-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.80
+    text: Accommodation spaces
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 8241-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U04
+    text: 基础标准与通用方法
+  plannumber: GB/T 8241

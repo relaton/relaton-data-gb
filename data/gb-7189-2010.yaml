@@ -1,0 +1,59 @@
+---
+id: GB71892010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品级石蜡
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品级石蜡
+  type: main
+- language: en
+  script: Latn
+  content: Food grade paraffin wax
+  type: title-main
+- language: en
+  script: Latn
+  content: Food grade paraffin wax
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=20A19671235275ED507E45B9D877B954
+docidentifier:
+- content: GB 7189-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.140'
+    text: Waxes, bituminous materials and other petroleum products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB 7189-2010
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E42
+    text: 石油蜡
+  plannumber: GB 7189

@@ -1,0 +1,60 @@
+---
+id: GB1972612005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 林业机械  油锯  安全要求和试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 林业机械  油锯  安全要求和试验
+  type: main
+- language: en
+  script: Latn
+  content: Forestry machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Forestry machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D4EABC893BCF07FEB1710BE4DF05CA51
+docidentifier:
+- content: GB 19726.1-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.80
+    text: Forestry equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2005'
+      content: GB 19726.1-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B95
+    text: 营林机械与机具
+  plannumber: GB 19726

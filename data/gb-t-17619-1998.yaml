@@ -1,0 +1,59 @@
+---
+id: GBT176191998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机动车电子电器组件的电磁辐射抗扰性限值和测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机动车电子电器组件的电磁辐射抗扰性限值和测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Limits and methods of testing for immunity of electrical
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and methods of testing for immunity of electrical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27B993CE6720DAC4FD8DDAF56AC3160B
+docidentifier:
+- content: GB/T 17619-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17619-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 17619

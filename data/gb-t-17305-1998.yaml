@@ -1,0 +1,61 @@
+---
+id: GBT173051998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 一般商品和机电产品进口管理证明格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 一般商品和机电产品进口管理证明格式
+  type: main
+- language: en
+  script: Latn
+  content: Import management certificate form for general goods and mechanical and
+    electronic products
+  type: title-main
+- language: en
+  script: Latn
+  content: Import management certificate form for general goods and mechanical and
+    electronic products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=73BD57FE5173F6821E9CF372AADD2930
+docidentifier:
+- content: GB/T 17305-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-04-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17305-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A13
+    text: 文件格式
+  plannumber: GB/T 17305

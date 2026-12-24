@@ -1,0 +1,69 @@
+---
+id: GBT203922023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 棉纤维物理性能试验方法 大容量纤维测试仪法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 棉纤维物理性能试验方法 大容量纤维测试仪法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for physical properties of cotton fibers
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for physical properties of cotton fibers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A34A361B6290AC1B5A14BB619573D8F4
+docidentifier:
+- content: GB/T 20392-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.060.10
+    text: Natural fibres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 20392-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W 04
+  plannumber: GB/T 20392

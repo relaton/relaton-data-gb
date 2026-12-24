@@ -1,0 +1,59 @@
+---
+id: GBT151391994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工设备结构总技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工设备结构总技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General technical standard for electrical equipment structure
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical standard for electrical equipment structure
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=382AB215D4BE6333E1A25154EDB8299C
+docidentifier:
+- content: GB/T 15139-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15139-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K05
+    text: 电工产品机械结构
+  plannumber: GB/T 15139

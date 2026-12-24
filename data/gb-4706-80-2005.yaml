@@ -1,0 +1,59 @@
+---
+id: GB4706802005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  暖脚器和热脚垫的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  暖脚器和热脚垫的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances Particular requirements
+    for foot warmers and heating mats
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances Particular requirements
+    for foot warmers and heating mats
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD4EDBCEDABE06C8910C10D38160585B
+docidentifier:
+- content: GB 4706.80-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 80
+      origyr: '2005'
+      content: GB 4706.80-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y63
+    text: 家用电热器具
+  plannumber: GB 4706

@@ -1,0 +1,71 @@
+---
+id: GBT3235512015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品可再生利用率评价值  第1部分：房间空气调节器、家用电冰箱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品可再生利用率评价值  第1部分：房间空气调节器、家用电冰箱
+  type: main
+- language: en
+  script: Latn
+  content: Assessment values of recyclability rate for electrical and electronic products
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment values of recyclability rate for electrical and electronic products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CEB5CA8B5EE41753AF09E9C11387E54B
+docidentifier:
+- content: GB/T 32355.1-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.020.01
+    text: Environment and environmental protection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2015'
+      content: GB/T 32355.1-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z00
+    text: 标准化、质量管理
+  plannumber: GB/T 32355

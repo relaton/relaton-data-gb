@@ -1,0 +1,71 @@
+---
+id: GBT4850212026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气和电子设备机械结构 IT机柜用封闭通道 第1部分：尺寸和机械要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气和电子设备机械结构 IT机柜用封闭通道 第1部分：尺寸和机械要求
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical structures for electrical and electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical structures for electrical and electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC0F4A7E7C6648378F496FA6190EF267
+docidentifier:
+- content: GB/T 48502.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 48502.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K05
+    text: 电工产品机械结构
+  plannumber: GB/T 48502

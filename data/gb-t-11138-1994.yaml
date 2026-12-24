@@ -1,0 +1,59 @@
+---
+id: GBT111381994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业芳烃铜片腐蚀试验法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业芳烃铜片腐蚀试验法
+  type: main
+- language: en
+  script: Latn
+  content: Industrial aromatic hydrocarbons
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial aromatic hydrocarbons
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F6057786F232D193435F17F5C94E7025
+docidentifier:
+- content: GB/T 11138-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-08-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.15
+    text: Aromatic hydrocarbons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 11138-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 11138

@@ -1,0 +1,60 @@
+---
+id: GBT114972010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内燃机  活塞环  第7部分：矩形铸铁环
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内燃机  活塞环  第7部分：矩形铸铁环
+  type: main
+- language: en
+  script: Latn
+  content: 'Internal combustion engines '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Internal combustion engines '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=767D1196406FC30A8DA6D4FF50D1641C
+docidentifier:
+- content: GB/T 1149.7-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2010'
+      content: GB/T 1149.7-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J92
+    text: 机体与运动件
+  plannumber: GB/T 1149

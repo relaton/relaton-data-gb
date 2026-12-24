@@ -1,0 +1,59 @@
+---
+id: GBT95752003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业通用橡胶和塑料软管内径尺寸及公差和长度公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业通用橡胶和塑料软管内径尺寸及公差和长度公差
+  type: main
+- language: en
+  script: Latn
+  content: Rubber and plastics hoses for general
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber and plastics hoses for general
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=012AF8241BF3EF0ACBBDEE4E581E0072
+docidentifier:
+- content: GB/T 9575-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.70
+    text: Hoses and hose assemblies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 9575-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/T 9575

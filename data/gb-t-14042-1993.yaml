@@ -1,0 +1,59 @@
+---
+id: GBT140421993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压缸活塞杆端柱销式耳环安装尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压缸活塞杆端柱销式耳环安装尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A258D98195FC14B6A7B589659C69138
+docidentifier:
+- content: GB/T 14042-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.20
+    text: Cylinders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14042-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 14042

@@ -1,0 +1,59 @@
+---
+id: GB27202003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 味精卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 味精卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for weijing
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for weijing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E2FFB695760D87CE6374CF7E6318BA9E
+docidentifier:
+- content: GB 2720-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 2720-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 2720

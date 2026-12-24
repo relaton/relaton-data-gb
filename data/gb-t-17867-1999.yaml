@@ -1,0 +1,59 @@
+---
+id: GBT178671999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轿车手操纵件、指示器及信号装置的位置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轿车手操纵件、指示器及信号装置的位置
+  type: main
+- language: en
+  script: Latn
+  content: Passenger cars
+  type: title-main
+- language: en
+  script: Latn
+  content: Passenger cars
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8FEA65F2CB224688752B43B004D26489
+docidentifier:
+- content: GB/T 17867-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.30
+    text: Indicating and control devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17867-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T23
+    text: 转向与操纵系统
+  plannumber: GB/T 17867

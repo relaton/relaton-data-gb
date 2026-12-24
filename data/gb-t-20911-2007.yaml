@@ -1,0 +1,70 @@
+---
+id: GBT209112007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锻造用半成品尺寸、形状和质量公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锻造用半成品尺寸、形状和质量公差
+  type: main
+- language: en
+  script: Latn
+  content: 'Semi finished products for forging '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Semi finished products for forging '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=740ED3BC180A8DE092C6AC43E026430B
+docidentifier:
+- content: GB/T 20911-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.85
+    text: Iron and steel forgings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 20911-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J32
+    text: 锻压
+  plannumber: GB/T 20911

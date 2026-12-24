@@ -1,0 +1,59 @@
+---
+id: GBT138501998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流电量转换为模拟量或数字信号的电测量变送器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流电量转换为模拟量或数字信号的电测量变送器
+  type: main
+- language: en
+  script: Latn
+  content: Electrical measuring transducers for converting a
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical measuring transducers for converting a
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=56C4D0CC8B2BA318B1B310DCD9BAEFF2
+docidentifier:
+- content: GB/T 13850-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-07-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 13850-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 13850

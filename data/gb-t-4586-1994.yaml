@@ -1,0 +1,59 @@
+---
+id: GBT45861994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件  第8部分:场效应晶体管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件  第8部分:场效应晶体管
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B5314B4211E491DCC29C310096C5B41
+docidentifier:
+- content: GB/T 4586-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.080'
+    text: Semiconductor devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 4586-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L42
+    text: 半导体三极管
+  plannumber: GB/T 4586

@@ -1,0 +1,59 @@
+---
+id: GBT154301995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 红外探测器环境试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 红外探测器环境试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Environmental testing methods for infrared detectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental testing methods for infrared detectors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DAFC24DA70D0EB4BE74C12354BFC4F0B
+docidentifier:
+- content: GB/T 15430-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15430-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L15
+    text: 敏感元器件及传感器
+  plannumber: GB/T 15430

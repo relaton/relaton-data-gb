@@ -1,0 +1,70 @@
+---
+id: GBT312992014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用储热式室内加热器  性能测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用储热式室内加热器  性能测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Household electric thermal storage room heaters
+  type: title-main
+- language: en
+  script: Latn
+  content: Household electric thermal storage room heaters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3815871FE61F466AA81655B4BDF3E6F3
+docidentifier:
+- content: GB/T 31299-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.100'
+    text: Domestic, commercial and industrial heating appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31299-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y63
+    text: 家用电热器具
+  plannumber: GB/T 31299

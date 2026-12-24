@@ -1,0 +1,70 @@
+---
+id: GBT62842006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化工产品中水分测定的通用方法  干燥减量法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化工产品中水分测定的通用方法  干燥减量法
+  type: main
+- language: en
+  script: Latn
+  content: 'Chemical products for industrial use '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Chemical products for industrial use '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3C65FD7D2020C9CCACFF6056526AB9B
+docidentifier:
+- content: GB/T 6284-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 6284-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G10
+    text: 无机化工原料综合
+  plannumber: GB/T 6284

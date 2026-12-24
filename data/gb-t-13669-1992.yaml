@@ -1,0 +1,59 @@
+---
+id: GBT136691992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁道机车辐射噪声限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁道机车辐射噪声限值
+  type: main
+- language: en
+  script: Latn
+  content: The limite of noise emitted by railbound locomotives
+  type: title-main
+- language: en
+  script: Latn
+  content: The limite of noise emitted by railbound locomotives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=51CA56CE27361E21A3CD98658E0E8A17
+docidentifier:
+- content: GB/T 13669-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-09-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13669-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S09
+    text: 安全、卫生、劳动保护
+  plannumber: GB/T 13669

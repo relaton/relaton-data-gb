@@ -1,0 +1,71 @@
+---
+id: GBT2458322009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钒氮合金  氮含量的测定  惰性气体熔融热导法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钒氮合金  氮含量的测定  惰性气体熔融热导法
+  type: main
+- language: en
+  script: Latn
+  content: Vanadium
+  type: title-main
+- language: en
+  script: Latn
+  content: Vanadium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=615C44685EA2BA27D994F2D406B655EC
+docidentifier:
+- content: GB/T 24583.2-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2009'
+      content: GB/T 24583.2-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 24583

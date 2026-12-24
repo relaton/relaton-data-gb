@@ -1,0 +1,60 @@
+---
+id: GBT1829032000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无焊连接  第3部分:可接触无焊绝缘位移连接  一般要求、试验方法和使用导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无焊连接  第3部分:可接触无焊绝缘位移连接  一般要求、试验方法和使用导则
+  type: main
+- language: en
+  script: Latn
+  content: Solderless connections
+  type: title-main
+- language: en
+  script: Latn
+  content: Solderless connections
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5A14CB5E2283A69AF3B80EF8A633651E
+docidentifier:
+- content: GB/T 18290.3-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.20
+    text: Connecting devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2000'
+      content: GB/T 18290.3-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L24
+    text: 安装、接线连接件
+  plannumber: GB/T 18290

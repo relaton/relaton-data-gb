@@ -1,0 +1,71 @@
+---
+id: GBT1878422005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: CAD/CAM 数据质量保证方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: CAD/CAM 数据质量保证方法
+  type: main
+- language: en
+  script: Latn
+  content: Assurance method of CAD
+  type: title-main
+- language: en
+  script: Latn
+  content: Assurance method of CAD
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F63DD3FA45D27979D4295618A603A4C
+docidentifier:
+- content: GB/T 18784.2-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2005'
+      content: GB/T 18784.2-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 18784

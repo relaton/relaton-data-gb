@@ -1,0 +1,71 @@
+---
+id: GBT1852262007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水文仪器通则 第6部分：检验规则及标志、包装、运输、贮存、使用说明书
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水文仪器通则 第6部分：检验规则及标志、包装、运输、贮存、使用说明书
+  type: main
+- language: en
+  script: Latn
+  content: 'General specification for hydrometric instrument '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'General specification for hydrometric instrument '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=97737C7B53F4CC1B37F0F935F5E9E336
+docidentifier:
+- content: GB/T 18522.6-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-12-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2007'
+      content: GB/T 18522.6-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N93
+    text: 水文与水利仪器
+  plannumber: GB/T 18522

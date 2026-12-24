@@ -1,0 +1,59 @@
+---
+id: GBT43921995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 敲击呆扳手和敲击梅花扳手
+  type: title-main
+- language: zh
+  script: Hans
+  content: 敲击呆扳手和敲击梅花扳手
+  type: main
+- language: en
+  script: Latn
+  content: Slugging open
+  type: title-main
+- language: en
+  script: Latn
+  content: Slugging open
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DA5196E1DA7AA02262C69067EF97E77E
+docidentifier:
+- content: GB/T 4392-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-10-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.140'
+    text: Hand-held tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 4392-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J47
+    text: 手工工具
+  plannumber: GB/T 4392

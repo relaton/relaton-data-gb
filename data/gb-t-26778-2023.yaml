@@ -1,0 +1,67 @@
+---
+id: GBT267782023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车列车性能要求及试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车列车性能要求及试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Combination of vehicle performance requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Combination of vehicle performance requirements and test methods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=37ED8094B7B608CFE642A196AE9A130C
+docidentifier:
+- content: GB/T 26778-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.01
+    text: Commercial vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 26778-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 26778

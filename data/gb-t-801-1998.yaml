@@ -1,0 +1,59 @@
+---
+id: GBT8011998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小半圆头低方颈螺栓  B级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小半圆头低方颈螺栓  B级
+  type: main
+- language: en
+  script: Latn
+  content: Cup head square neck bolts with small head andshort neck
+  type: title-main
+- language: en
+  script: Latn
+  content: Cup head square neck bolts with small head andshort neck
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=316159CC63B59221D3981A90293612A4
+docidentifier:
+- content: GB/T 801-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 801-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 801

@@ -1,0 +1,59 @@
+---
+id: GB14062001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 螺口式灯头的型式和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 螺口式灯头的型式和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Types and dimensions of Edison screw lamp caps
+  type: title-main
+- language: en
+  script: Latn
+  content: Types and dimensions of Edison screw lamp caps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FFE0D8F7BD4EB280A48995CE898C71AF
+docidentifier:
+- content: GB 1406-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.10
+    text: Lamp caps and holders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 1406-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K74
+    text: 灯具附件
+  plannumber: GB 1406

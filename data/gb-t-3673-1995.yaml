@@ -1,0 +1,59 @@
+---
+id: GBT36731995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 酞菁绿G
+  type: title-main
+- language: zh
+  script: Hans
+  content: 酞菁绿G
+  type: main
+- language: en
+  script: Latn
+  content: Phthalocyanine green G
+  type: title-main
+- language: en
+  script: Latn
+  content: Phthalocyanine green G
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33C093151B0482DFE1CF07FB027710FB
+docidentifier:
+- content: GB/T 3673-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87.060.10
+    text: Pigments and extenders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 3673-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G54
+    text: 颜料
+  plannumber: GB/T 3673

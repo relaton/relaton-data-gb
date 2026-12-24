@@ -1,0 +1,57 @@
+---
+id: GBT2900111988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蓄电池名词术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蓄电池名词术语
+  type: main
+- language: en
+  script: Latn
+  content: 'Terminology of '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Terminology of '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=93DECBDD1A201F352E0D7FD9A6A41C74
+docidentifier:
+- content: GB/T 2900.11-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '1988'
+      content: GB/T 2900.11-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K84
+    text: 蓄电能装置
+  plannumber: GB/T 2900

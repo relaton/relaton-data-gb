@@ -1,0 +1,59 @@
+---
+id: GBT7091988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热轧钢板和钢带的尺寸、外形、重量及允许偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热轧钢板和钢带的尺寸、外形、重量及允许偏差
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E7CADFE6A09EBB32A582BAE254276AA
+docidentifier:
+- content: GB/T 709-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.140'
+    text: Iron and steel products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 709-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 709

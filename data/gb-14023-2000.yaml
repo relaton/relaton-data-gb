@@ -1,0 +1,59 @@
+---
+id: GB140232000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车辆、机动船和由火花点火发动机驱动的装置的无线电骚扰特性的限值和测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车辆、机动船和由火花点火发动机驱动的装置的无线电骚扰特性的限值和测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3AF2DF3A758710FC962049B20FC40E0B
+docidentifier:
+- content: GB 14023-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 14023-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB 14023

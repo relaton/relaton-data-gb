@@ -1,0 +1,71 @@
+---
+id: GBT3884122010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铜精矿化学分析方法  第12部分：氟和氯含量的测定 离子色谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铜精矿化学分析方法  第12部分：氟和氯含量的测定 离子色谱法
+  type: main
+- language: en
+  script: Latn
+  content: 'Methods for chemical analysis of copper concentrates '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Methods for chemical analysis of copper concentrates '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FA46AE79FDF7FDA2F29EA0C41314FD0A
+docidentifier:
+- content: GB/T 3884.12-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.060'
+    text: Metalliferous minerals and their concentrates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2010'
+      content: GB/T 3884.12-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D42
+    text: 重金属矿
+  plannumber: GB/T 3884

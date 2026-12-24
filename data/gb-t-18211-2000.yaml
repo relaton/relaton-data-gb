@@ -1,0 +1,59 @@
+---
+id: GBT182112000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微电机安全通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微电机安全通用要求
+  type: main
+- language: en
+  script: Latn
+  content: General requirements for safety of electrical micromachines
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements for safety of electrical micromachines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C13609A6A6ABC5B879EA7F8D99922591
+docidentifier:
+- content: GB/T 18211-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.20
+    text: Generators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18211-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K24
+    text: 微型电机
+  plannumber: GB/T 18211

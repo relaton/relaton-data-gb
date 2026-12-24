@@ -1,0 +1,71 @@
+---
+id: GBT38834012023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手持式、可移式电动工具和园林工具的安全 第401部分：链锯的专用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手持式、可移式电动工具和园林工具的安全 第401部分：链锯的专用要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of motor
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of motor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2FF6546DF88F41BB1AA34318C4AD0AFA
+docidentifier:
+- content: GB/T 3883.401-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.20
+    text: Electric tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 401
+      origyr: '2023'
+      content: GB/T 3883.401-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K64
+    text: 电动工具
+  plannumber: GB/T 3883

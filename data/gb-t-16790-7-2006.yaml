@@ -1,0 +1,60 @@
+---
+id: GBT1679072006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金融交易卡 使用集成电路卡的金融交易系统的安全体系 第7部分：密钥管理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金融交易卡 使用集成电路卡的金融交易系统的安全体系 第7部分：密钥管理
+  type: main
+- language: en
+  script: Latn
+  content: 'Financial transaction cards '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Financial transaction cards '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54BE6E7405F424BE9119A6B1CBFA7B83
+docidentifier:
+- content: GB/T 16790.7-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-09-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2006'
+      content: GB/T 16790.7-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A11
+    text: 金融、保险
+  plannumber: GB/T 16790

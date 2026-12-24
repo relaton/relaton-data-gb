@@ -1,0 +1,70 @@
+---
+id: GBT358192018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然橡胶生产良好操作规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然橡胶生产良好操作规范
+  type: main
+- language: en
+  script: Latn
+  content: Good agricultural practice for natural rubber
+  type: title-main
+- language: en
+  script: Latn
+  content: Good agricultural practice for natural rubber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=667DABA31ABF418AF3A490C5C5894EEA
+docidentifier:
+- content: GB/T 35819-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.020'
+    text: Farming and forestry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 35819-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B05
+    text: 农林技术
+  plannumber: GB/T 35819

@@ -1,0 +1,59 @@
+---
+id: GBT132701991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大气  试验粉尘标准样品  模拟大气尘
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大气  试验粉尘标准样品  模拟大气尘
+  type: main
+- language: en
+  script: Latn
+  content: Atmospheric air
+  type: title-main
+- language: en
+  script: Latn
+  content: Atmospheric air
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D12EEB203DC3CDDFD53EF262FD18E0A9
+docidentifier:
+- content: GB/T 13270-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-11-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.20
+    text: Drinking water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13270-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A67
+    text: 物理特性标准物质
+  plannumber: GB/T 13270

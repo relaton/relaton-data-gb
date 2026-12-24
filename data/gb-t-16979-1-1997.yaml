@@ -1,0 +1,60 @@
+---
+id: GBT1697911997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '工业自动化系统  制造报文规范  第1部分: 服务定义  补充件1:  数据交换'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '工业自动化系统  制造报文规范  第1部分: 服务定义  补充件1:  数据交换'
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=22FD606729870AC24BE7608AACEFEACB
+docidentifier:
+- content: GB/T 16979.1-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1997'
+      content: GB/T 16979.1-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 16979

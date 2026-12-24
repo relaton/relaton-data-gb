@@ -1,0 +1,61 @@
+---
+id: GBT141321993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 对称电缆数字线路系统进网要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 对称电缆数字线路系统进网要求
+  type: main
+- language: en
+  script: Latn
+  content: Performance requirements for digital linesystems on symmetric pair cables
+    used in telecommunication network
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance requirements for digital linesystems on symmetric pair cables
+    used in telecommunication network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1731DB5F0089940CE59950F30CAD496C
+docidentifier:
+- content: GB/T 14132-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-02-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14132-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M38
+    text: 数字通信设备
+  plannumber: GB/T 14132

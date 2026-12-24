@@ -1,0 +1,70 @@
+---
+id: GBT297962013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 激光修复通用技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 激光修复通用技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Laser repairing general specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Laser repairing general specification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0E553B3F22982F77B14B84CC82BE3B36
+docidentifier:
+- content: GB/T 29796-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.020'
+    text: Manufacturing forming processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29796-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J30
+    text: 加工工艺综合
+  plannumber: GB/T 29796

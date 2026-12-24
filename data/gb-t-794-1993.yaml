@@ -1,0 +1,59 @@
+---
+id: GBT7941993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 加强半圆头方颈螺栓
+  type: title-main
+- language: zh
+  script: Hans
+  content: 加强半圆头方颈螺栓
+  type: main
+- language: en
+  script: Latn
+  content: Strengthened cap head square neck bolts
+  type: title-main
+- language: en
+  script: Latn
+  content: Strengthened cap head square neck bolts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C6DF8F7880979B5EC34C6990559C882C
+docidentifier:
+- content: GB/T 794-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 794-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 794

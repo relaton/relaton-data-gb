@@ -1,0 +1,60 @@
+---
+id: GBT4588101995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制板  第10部分:有贯穿连接的刚挠双面印制板规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制板  第10部分:有贯穿连接的刚挠双面印制板规范
+  type: main
+- language: en
+  script: Latn
+  content: Printed boards
+  type: title-main
+- language: en
+  script: Latn
+  content: Printed boards
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1C708CB1AECD3245F0054A18BED79AE8
+docidentifier:
+- content: GB/T 4588.10-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '1995'
+      content: GB/T 4588.10-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 4588

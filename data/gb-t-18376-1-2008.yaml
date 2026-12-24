@@ -1,0 +1,71 @@
+---
+id: GBT1837612008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金牌号  第1部分：切削工具用硬质合金牌号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金牌号  第1部分：切削工具用硬质合金牌号
+  type: main
+- language: en
+  script: Latn
+  content: 'Grades of cemented carbide '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Grades of cemented carbide '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=672332E26BC3152FA31A18D35FB96FF5
+docidentifier:
+- content: GB/T 18376.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 18376.1-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H70
+    text: 粉末冶金综合
+  plannumber: GB/T 18376

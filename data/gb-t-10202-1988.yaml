@@ -1,0 +1,61 @@
+---
+id: GBT102021988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海岸带综合地质勘查规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海岸带综合地质勘查规范
+  type: main
+- language: en
+  script: Latn
+  content: Code of comprehensive geological exploration and survey in the coastal
+    zone
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of comprehensive geological exploration and survey in the coastal
+    zone
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=49B2E70F464B29835A7CCC9FF3C1E4ED
+docidentifier:
+- content: GB/T 10202-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.020'
+    text: Mining and quarrying
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10202-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D14
+    text: 水文地质勘察
+  plannumber: GB/T 10202

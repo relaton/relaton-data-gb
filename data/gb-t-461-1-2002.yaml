@@ -1,0 +1,60 @@
+---
+id: GBT46112002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸和纸板毛细吸液高度的测定(克列姆法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸和纸板毛细吸液高度的测定(克列姆法)
+  type: main
+- language: en
+  script: Latn
+  content: Paper and board
+  type: title-main
+- language: en
+  script: Latn
+  content: Paper and board
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5479A288B4B9CBA400BB10F07534A177
+docidentifier:
+- content: GB/T 461.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 461.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y30
+    text: 造纸综合
+  plannumber: GB/T 461

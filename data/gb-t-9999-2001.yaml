@@ -1,0 +1,59 @@
+---
+id: GBT99992001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国标准连续出版物号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国标准连续出版物号
+  type: main
+- language: en
+  script: Latn
+  content: China standard serial numbering
+  type: title-main
+- language: en
+  script: Latn
+  content: China standard serial numbering
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D11BBA404DE306FC1230BB822401375B
+docidentifier:
+- content: GB/T 9999-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 9999-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A19
+    text: 编辑、出版
+  plannumber: GB/T 9999

@@ -1,0 +1,70 @@
+---
+id: GBT457232025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制电路板测试方法 温度循环状态下镀覆孔单孔电阻的变化
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制电路板测试方法 温度循环状态下镀覆孔单孔电阻的变化
+  type: main
+- language: en
+  script: Latn
+  content: Test method for printed board
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for printed board
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=04949D7D155A8E46487524CAC99A1053
+docidentifier:
+- content: GB/T 45723-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-05-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45723-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 45723

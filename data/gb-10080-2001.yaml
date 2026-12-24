@@ -1,0 +1,59 @@
+---
+id: GB100802001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空调用通风机安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空调用通风机安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements of fan for air conditioning
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements of fan for air conditioning
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CC36A23B07F0D4EEBABD038A35AF0C7D
+docidentifier:
+- content: GB 10080-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 10080-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB 10080

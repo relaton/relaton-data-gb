@@ -1,0 +1,59 @@
+---
+id: GBT117112002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用自动雷达标绘仪(ARPA)性能要求、测试方法和要求的测试结果
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用自动雷达标绘仪(ARPA)性能要求、测试方法和要求的测试结果
+  type: main
+- language: en
+  script: Latn
+  content: Marine automatic radar plotting aids
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine automatic radar plotting aids
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=57EA567EE8B62BA1639962CC073504D1
+docidentifier:
+- content: GB/T 11711-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-05-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 11711-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M50
+    text: 雷达、导航、遥控、遥测、天线综合
+  plannumber: GB/T 11711

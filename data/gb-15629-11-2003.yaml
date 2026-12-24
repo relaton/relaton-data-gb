@@ -1,0 +1,60 @@
+---
+id: GB15629112003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  系统间远程通信和信息交换  局域网和城域网  特定要求  第11部分:无线局域网媒体访问控制和物理层规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  系统间远程通信和信息交换  局域网和城域网  特定要求  第11部分:无线局域网媒体访问控制和物理层规范
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=74B9DD11287E72408C19C4D3A360D1BD
+docidentifier:
+- content: GB 15629.11-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '2003'
+      content: GB 15629.11-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB 15629

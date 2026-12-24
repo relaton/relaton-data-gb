@@ -1,0 +1,59 @@
+---
+id: GBT62852003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气体中微量氧的测定  电化学法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气体中微量氧的测定  电化学法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of trace oxygen in gases
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of trace oxygen in gases
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8D5667BE674E76F5329500DBFB5D432E
+docidentifier:
+- content: GB/T 6285-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.20
+    text: Gases for industrial application
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 6285-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G86
+    text: 工业气体与化学气体
+  plannumber: GB/T 6285

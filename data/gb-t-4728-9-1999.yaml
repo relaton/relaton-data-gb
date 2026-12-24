@@ -1,0 +1,60 @@
+---
+id: GBT472891999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气简图用图形符号  第9部分:电信:交换和外围设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气简图用图形符号  第9部分:电信:交换和外围设备
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BB430827BF05D48651445BAFC5DF70F6
+docidentifier:
+- content: GB/T 4728.9-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '1999'
+      content: GB/T 4728.9-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 4728

@@ -1,0 +1,70 @@
+---
+id: GB183822021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 肥料标识    内容和要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 肥料标识    内容和要求
+  type: main
+- language: en
+  script: Latn
+  content: Fertilizer marking
+  type: title-main
+- language: en
+  script: Latn
+  content: Fertilizer marking
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A56EA988D46AF4575B36E0585E44D220
+docidentifier:
+- content: GB 18382-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB 18382-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G20
+    text: 化肥基础标准与通用方法
+  plannumber: GB 18382

@@ -1,0 +1,70 @@
+---
+id: GBT427032023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自行车  鸣号装置  技术规范和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自行车  鸣号装置  技术规范和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Cycles
+  type: title-main
+- language: en
+  script: Latn
+  content: Cycles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=61CEE56402DA14DC600C5C9672B2DA85
+docidentifier:
+- content: GB/T 42703-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.150'
+    text: Cycles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 42703-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y14
+    text: 自行车
+  plannumber: GB/T 42703

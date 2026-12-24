@@ -1,0 +1,70 @@
+---
+id: GB179452010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防应急照明和疏散指示系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防应急照明和疏散指示系统
+  type: main
+- language: en
+  script: Latn
+  content: Fire emergency lighting and evacuate indicating system
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire emergency lighting and evacuate indicating system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=241A3A436947E37CECD33763A8C83C94
+docidentifier:
+- content: GB 17945-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB 17945-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q77
+    text: 建筑电器与防火器材设备
+  plannumber: GB 17945

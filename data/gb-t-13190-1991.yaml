@@ -1,0 +1,59 @@
+---
+id: GBT131901991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汉语叙词表编制规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汉语叙词表编制规则
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for establishment and development of Chinese thesauri
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for establishment and development of Chinese thesauri
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1CE593A997E7522398B466FCFF358249
+docidentifier:
+- content: GB/T 13190-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-09-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13190-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/T 13190

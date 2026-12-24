@@ -1,0 +1,59 @@
+---
+id: GBT157701995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 广播数据系统(RDS)技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 广播数据系统(RDS)技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification of the radio data system
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of the radio data system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B53BA03800E734EA22808A7CE5C95339
+docidentifier:
+- content: GB/T 15770-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15770-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M61
+    text: 广播、电视系统
+  plannumber: GB/T 15770

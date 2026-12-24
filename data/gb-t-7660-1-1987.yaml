@@ -1,0 +1,60 @@
+---
+id: GBT766011987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 反射棱镜  光轴、光轴长度、光轴截面与光学平行度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 反射棱镜  光轴、光轴长度、光轴截面与光学平行度
+  type: main
+- language: en
+  script: Latn
+  content: Reflecting prisms
+  type: title-main
+- language: en
+  script: Latn
+  content: Reflecting prisms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BEB37501F452A6807CF11F1A8A577BCF
+docidentifier:
+- content: GB/T 7660.1-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-04-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1987'
+      content: GB/T 7660.1-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N30
+    text: 光学仪器综合
+  plannumber: GB/T 7660

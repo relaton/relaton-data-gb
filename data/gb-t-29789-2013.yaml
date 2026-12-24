@@ -1,0 +1,59 @@
+---
+id: GBT297892013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 辐射防护仪器  放射性惰性气体取样和监测设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 辐射防护仪器  放射性惰性气体取样和监测设备
+  type: main
+- language: en
+  script: Latn
+  content: 'Radiation protection instrumentation '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Radiation protection instrumentation '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1A306120C3142092EB5009B0E0E6CC83
+docidentifier:
+- content: GB/T 29789-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29789-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F84
+    text: 幅射防护仪器
+  plannumber: GB/T 29789

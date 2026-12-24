@@ -1,0 +1,70 @@
+---
+id: GBT310232026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 移动实验室 设备工况测试通用技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 移动实验室 设备工况测试通用技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Mobile laboratory
+  type: title-main
+- language: en
+  script: Latn
+  content: Mobile laboratory
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B321E8395A809DC3160E824D2C71768
+docidentifier:
+- content: GB/T 31023-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 31023-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A20
+    text: 综合技术
+  plannumber: GB/T 31023

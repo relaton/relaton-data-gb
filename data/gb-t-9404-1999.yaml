@@ -1,0 +1,59 @@
+---
+id: GBT94041999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微波接力通信馈线系统技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微波接力通信馈线系统技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications of feeder systems for microwave
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications of feeder systems for microwave
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DD167134E98EF89186BD3EE90FF2A0C1
+docidentifier:
+- content: GB/T 9404-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.01
+    text: Radiocommunications in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 9404-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M34
+    text: 微波通信设备
+  plannumber: GB/T 9404

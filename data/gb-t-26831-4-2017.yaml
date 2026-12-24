@@ -1,0 +1,71 @@
+---
+id: GBT2683142017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 社区能源计量抄收系统规范 第4部分：仪表的无线抄读
+  type: title-main
+- language: zh
+  script: Hans
+  content: 社区能源计量抄收系统规范 第4部分：仪表的无线抄读
+  type: main
+- language: en
+  script: Latn
+  content: Specification for reading system of energy metering in community
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for reading system of energy metering in community
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A98E766CA8C04711BF7DA7F46FD0772
+docidentifier:
+- content: GB/T 26831.4-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2017'
+      content: GB/T 26831.4-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 26831

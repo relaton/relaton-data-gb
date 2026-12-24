@@ -1,0 +1,59 @@
+---
+id: GBT7871974
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子管管基尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子管管基尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of electronic tube bases
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of electronic tube bases
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=423AC5548B61258CDA80E164680ECABA
+docidentifier:
+- content: GB/T 787-1974
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1974-10-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.100'
+    text: Electronic tubes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1974'
+      content: GB/T 787-1974
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L35
+    text: 电真空器件综合
+  plannumber: GB/T 787

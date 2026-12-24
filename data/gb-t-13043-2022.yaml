@@ -1,0 +1,70 @@
+---
+id: GBT130432022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 客车定型试验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 客车定型试验规程
+  type: main
+- language: en
+  script: Latn
+  content: Bus engineering approval evaluation program
+  type: title-main
+- language: en
+  script: Latn
+  content: Bus engineering approval evaluation program
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5BE4974DF55044501EBD0BDD30ADA6EA
+docidentifier:
+- content: GB/T 13043-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.20
+    text: Buses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 13043-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T42
+    text: 客车
+  plannumber: GB/T 13043

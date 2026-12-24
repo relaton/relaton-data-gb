@@ -1,0 +1,59 @@
+---
+id: GB48621984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国哈密瓜种子
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国哈密瓜种子
+  type: main
+- language: en
+  script: Latn
+  content: The seed of Chinese hami melon
+  type: title-main
+- language: en
+  script: Latn
+  content: The seed of Chinese hami melon
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=24612B038AB8CB39B7F1C475A5990E1F
+docidentifier:
+- content: GB 4862-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.020'
+    text: Farming and forestry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 4862-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B31
+    text: 爪果、蔬菜种植与产品
+  plannumber: GB 4862

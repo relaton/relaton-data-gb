@@ -1,0 +1,59 @@
+---
+id: GBT111071989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属及其化合物粉末  比表面积和粒度测定  空气透过法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属及其化合物粉末  比表面积和粒度测定  空气透过法
+  type: main
+- language: en
+  script: Latn
+  content: Metallic and its compound powder
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallic and its compound powder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7EAF71C254B9BDE2B51C31BAE4DEEB11
+docidentifier:
+- content: GB/T 11107-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11107-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H21
+    text: 金属物理性能试验方法
+  plannumber: GB/T 11107

@@ -1,0 +1,70 @@
+---
+id: GBT237782009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 酒类及其他食品包装用软木塞
+  type: title-main
+- language: zh
+  script: Hans
+  content: 酒类及其他食品包装用软木塞
+  type: main
+- language: en
+  script: Latn
+  content: Cylindrical cork stoppers for alcohol and food packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Cylindrical cork stoppers for alcohol and food packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C4C84CAC704B1E6667399B5F9D4BA87B
+docidentifier:
+- content: GB/T 23778-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.100'
+    text: Cork and cork products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23778-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 23778

@@ -1,0 +1,59 @@
+---
+id: GBT67891999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: M14×1.25锥座火花塞及其气缸盖安装孔
+  type: title-main
+- language: zh
+  script: Hans
+  content: M14×1.25锥座火花塞及其气缸盖安装孔
+  type: main
+- language: en
+  script: Latn
+  content: M14
+  type: title-main
+- language: en
+  script: Latn
+  content: M14
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0839CF8F83FDD92A252A2A1B9EA6E276
+docidentifier:
+- content: GB/T 6789-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.060.50
+    text: Electrical and electronic equipment. Control systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 6789-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T37
+    text: 点火装置
+  plannumber: GB/T 6789

@@ -1,0 +1,59 @@
+---
+id: GB180552000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 村镇规划卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 村镇规划卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standards for township
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standards for township
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FBED5C7297A2FCA3A8663884701148EC
+docidentifier:
+- content: GB 18055-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.020'
+    text: Environmental protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18055-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB 18055

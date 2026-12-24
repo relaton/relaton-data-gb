@@ -1,0 +1,59 @@
+---
+id: GBT203402006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业机械 农业挂车和被牵引设备 牵引杆千斤顶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业机械 农业挂车和被牵引设备 牵引杆千斤顶
+  type: main
+- language: en
+  script: Latn
+  content: 'Agricultural machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Agricultural machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C824A166ED20CAEE611FE0B032668035
+docidentifier:
+- content: GB/T 20340-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-07-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20340-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 20340

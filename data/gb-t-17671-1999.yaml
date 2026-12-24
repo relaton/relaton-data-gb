@@ -1,0 +1,59 @@
+---
+id: GBT176711999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水泥胶砂强度检验方法(ISO法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水泥胶砂强度检验方法(ISO法)
+  type: main
+- language: en
+  script: Latn
+  content: Method of testing cements
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of testing cements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7AD06455D640C969669ACAEEB4AB1762
+docidentifier:
+- content: GB/T 17671-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-02-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17671-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q11
+    text: 水泥
+  plannumber: GB/T 17671

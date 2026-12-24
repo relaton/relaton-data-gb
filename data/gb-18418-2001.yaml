@@ -1,0 +1,59 @@
+---
+id: GB184182001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用卫生杀虫用品  电热液体蚊香
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用卫生杀虫用品  电热液体蚊香
+  type: main
+- language: en
+  script: Latn
+  content: Domestic sanitary insecticide
+  type: title-main
+- language: en
+  script: Latn
+  content: Domestic sanitary insecticide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=80E2772578C59C2BFCBBF04688A20B4B
+docidentifier:
+- content: GB 18418-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.99
+    text: Other products of the chemical industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18418-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB 18418

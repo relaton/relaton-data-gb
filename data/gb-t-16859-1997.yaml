@@ -1,0 +1,61 @@
+---
+id: GBT168591997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 阀器件堆、装置和电力变流设备的端子标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 阀器件堆、装置和电力变流设备的端子标记
+  type: main
+- language: en
+  script: Latn
+  content: Terminal marking for valve device stacks and assemblies and for power convertor
+    equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminal marking for valve device stacks and assemblies and for power convertor
+    equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A10E2BCD098D268C77AB9DE2F1066ACE
+docidentifier:
+- content: GB/T 16859-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16859-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K46
+    text: 电力半导体器件、部件
+  plannumber: GB/T 16859

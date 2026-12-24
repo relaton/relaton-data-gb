@@ -1,0 +1,59 @@
+---
+id: GBT106682000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业乙酸酐
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业乙酸酐
+  type: main
+- language: en
+  script: Latn
+  content: Acetic anhydride for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Acetic anhydride for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B0205A7A72DF79B81FF76082252EFCA2
+docidentifier:
+- content: GB/T 10668-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.50
+    text: Anhydrides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 10668-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G17
+    text: 一般有机化工原料
+  plannumber: GB/T 10668

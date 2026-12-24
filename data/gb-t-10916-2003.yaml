@@ -1,0 +1,59 @@
+---
+id: GBT109162003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业轮式拖拉机  前置装置  第1部分:动力输出轴和三点悬挂装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业轮式拖拉机  前置装置  第1部分:动力输出轴和三点悬挂装置
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural wheeled tractors
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural wheeled tractors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C2A49667875F835E384FEF1224F60ADB
+docidentifier:
+- content: GB/T 10916-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 10916-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T67
+    text: 动力输出轴、牵引装置及附件
+  plannumber: GB/T 10916

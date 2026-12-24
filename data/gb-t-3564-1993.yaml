@@ -1,0 +1,59 @@
+---
+id: GBT35641993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自行车部件分类、名称和主要术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自行车部件分类、名称和主要术语
+  type: main
+- language: en
+  script: Latn
+  content: Classification and names of components of bicycles
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification and names of components of bicycles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E855D4A02800113702DD2E1FCE498BC9
+docidentifier:
+- content: GB/T 3564-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-07-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 3564-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y14
+    text: 自行车
+  plannumber: GB/T 3564

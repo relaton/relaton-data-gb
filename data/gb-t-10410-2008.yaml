@@ -1,0 +1,72 @@
+---
+id: GBT104102008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人工煤气和液化石油气常量组分气相色谱分析法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人工煤气和液化石油气常量组分气相色谱分析法
+  type: main
+- language: en
+  script: Latn
+  content: Analysis of manufactured gas and liquefied petroleum gas normal composition
+    by gas chromatography
+  type: title-main
+- language: en
+  script: Latn
+  content: Analysis of manufactured gas and liquefied petroleum gas normal composition
+    by gas chromatography
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86966E2ABE3E93B47E04EC6E66993E92
+docidentifier:
+- content: GB/T 10410-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 10410-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P45
+    text: 供热、供气、空调及制冷工程综合
+  plannumber: GB/T 10410

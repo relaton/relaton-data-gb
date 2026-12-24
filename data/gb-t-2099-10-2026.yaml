@@ -1,0 +1,70 @@
+---
+id: GBT2099102026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途插头插座 第10部分：适用于香港特别行政区的插头插座特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途插头插座 第10部分：适用于香港特别行政区的插头插座特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Plugs and socket
+  type: title-main
+- language: en
+  script: Latn
+  content: Plugs and socket
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2FF58095584460523EAA03D50C7E6518
+docidentifier:
+- content: GB/T 2099.10-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2026'
+      content: GB/T 2099.10-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K 30
+  plannumber: GB/T 2099

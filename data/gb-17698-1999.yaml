@@ -1,0 +1,59 @@
+---
+id: GB176981999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  通用多八位编码字符集(I区)  汉字16点阵字型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  通用多八位编码字符集(I区)  汉字16点阵字型
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BFA8909086FBB72A11AE898C773B3E44
+docidentifier:
+- content: GB 17698-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 17698-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB 17698

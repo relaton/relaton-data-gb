@@ -1,0 +1,59 @@
+---
+id: GBT190802003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品与饮料行业GB/T 19001-2000应用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品与饮料行业GB/T 19001-2000应用指南
+  type: main
+- language: en
+  script: Latn
+  content: Gudielines on the application of GB
+  type: title-main
+- language: en
+  script: Latn
+  content: Gudielines on the application of GB
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=470AC074D90A777AA3707EF2922E00BA
+docidentifier:
+- content: GB/T 19080-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19080-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X00
+    text: 标准化、质量管理
+  plannumber: GB/T 19080

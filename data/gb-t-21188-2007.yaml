@@ -1,0 +1,59 @@
+---
+id: GBT211882007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用临界流文丘里喷嘴测量气体流量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用临界流文丘里喷嘴测量气体流量
+  type: main
+- language: en
+  script: Latn
+  content: Measurement of gas flow by means of critical flow Venturi nozzles
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of gas flow by means of critical flow Venturi nozzles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=244A0D38A010955C6D9AC4786029EE6A
+docidentifier:
+- content: GB/T 21188-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21188-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N12
+    text: 流量与物位仪表
+  plannumber: GB/T 21188

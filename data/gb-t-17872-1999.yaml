@@ -1,0 +1,59 @@
+---
+id: GBT178721999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 江海直达货船船型系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 江海直达货船船型系列
+  type: main
+- language: en
+  script: Latn
+  content: Ship form series of river
+  type: title-main
+- language: en
+  script: Latn
+  content: Ship form series of river
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F819927C86C28D21C3B8205EF118DF7
+docidentifier:
+- content: GB/T 17872-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17872-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U10
+    text: 船舶总体综合
+  plannumber: GB/T 17872

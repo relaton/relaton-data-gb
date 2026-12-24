@@ -1,0 +1,59 @@
+---
+id: GBT142361993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电视中心视频系统和脉冲系统设备技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电视中心视频系统和脉冲系统设备技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Specifications of equipement for video and pulse system of TV centre
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications of equipement for video and pulse system of TV centre
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C3DD11F1EEF64D603CA8175CFCE0C3FD
+docidentifier:
+- content: GB/T 14236-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14236-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M73
+    text: 视频、脉冲系统设备
+  plannumber: GB/T 14236

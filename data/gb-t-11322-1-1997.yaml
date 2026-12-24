@@ -1,0 +1,57 @@
+---
+id: GBT1132211997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 射频电缆  第0部分:详细规范设计指南  第一篇  同轴电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 射频电缆  第0部分:详细规范设计指南  第一篇  同轴电缆
+  type: main
+- language: en
+  script: Latn
+  content: Radio
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1458B32EFC3D31DB0BA71A7C48B29025
+docidentifier:
+- content: GB/T 11322.1-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-10-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1997'
+      content: GB/T 11322.1-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L26
+    text: 波导同轴元件及附件
+  plannumber: GB/T 11322

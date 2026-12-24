@@ -1,0 +1,59 @@
+---
+id: GBT141701993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 载货汽车空气滤清器滤芯尺寸规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 载货汽车空气滤清器滤芯尺寸规范
+  type: main
+- language: en
+  script: Latn
+  content: Air filter elements for trucks
+  type: title-main
+- language: en
+  script: Latn
+  content: Air filter elements for trucks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8EEBEBE9AAC9C9AF4DB739AD2B170D4F
+docidentifier:
+- content: GB/T 14170-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.060.20
+    text: Pressure charging and air/exhaust gas ducting systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14170-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T13
+    text: 进排气与燃油供给系统
+  plannumber: GB/T 14170

@@ -1,0 +1,72 @@
+---
+id: GBT262732010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地面数字电视接收设备音视频同步性技术要求及测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地面数字电视接收设备音视频同步性技术要求及测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Technology requirements and measurement methods for audio and video synchronization
+    of terrestrial digital TV receiver equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Technology requirements and measurement methods for audio and video synchronization
+    of terrestrial digital TV receiver equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3485168BAF7099752E07A390CA5433F8
+docidentifier:
+- content: GB/T 26273-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.25
+    text: Television receivers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26273-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB/T 26273

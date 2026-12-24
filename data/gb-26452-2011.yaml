@@ -1,0 +1,59 @@
+---
+id: GB264522011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钒工业污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钒工业污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Discharge standard of pollutants for vanadium industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Discharge standard of pollutants for vanadium industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D48E2F4E12735EF9EEC247A79BE3C6B0
+docidentifier:
+- content: GB 26452-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.020.40
+    text: Pollution, pollution control and conservation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB 26452-2011
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 26452

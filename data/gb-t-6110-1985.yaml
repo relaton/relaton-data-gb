@@ -1,0 +1,59 @@
+---
+id: GBT61101985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金拉制模具  型式和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金拉制模具  型式和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Hardmetal dies for drawing wires and bars
+  type: title-main
+- language: en
+  script: Latn
+  content: Hardmetal dies for drawing wires and bars
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F2AB72216EC7B81FC8B5CEE7B893725B
+docidentifier:
+- content: GB/T 6110-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.20
+    text: Rolling, extruding and drawing equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 6110-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H72
+    text: 粉末冶金材料与制品
+  plannumber: GB/T 6110

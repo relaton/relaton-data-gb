@@ -1,0 +1,59 @@
+---
+id: GBT156961995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理系统  开放系统互连  面向连接的表示协议规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理系统  开放系统互连  面向连接的表示协议规范
+  type: main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C1FB50637264E886A4728CC41AB8AB50
+docidentifier:
+- content: GB/T 15696-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-08-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15696-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 15696

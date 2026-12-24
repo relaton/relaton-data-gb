@@ -1,0 +1,71 @@
+---
+id: GBT910932014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油和液体石油产品动态计量  第3部分：体积管安装技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油和液体石油产品动态计量  第3部分：体积管安装技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Dynamic measurement of petroleum and liquid petroleum products
+  type: title-main
+- language: en
+  script: Latn
+  content: Dynamic measurement of petroleum and liquid petroleum products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=153DCE01857FAA5EE15D84BC53A01A1F
+docidentifier:
+- content: GB/T 9109.3-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.30
+    text: Volumetric equipment and measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2014'
+      content: GB/T 9109.3-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E98
+    text: 油、气集输设备
+  plannumber: GB/T 9109

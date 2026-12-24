@@ -1,0 +1,60 @@
+---
+id: GBT354351995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农作物种子检验规程  真实性和品种纯度鉴定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农作物种子检验规程  真实性和品种纯度鉴定
+  type: main
+- language: en
+  script: Latn
+  content: Rules for agricultural seed testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules for agricultural seed testing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B53BB273FEEC6607C0E2A15E7F186FCC
+docidentifier:
+- content: GB/T 3543.5-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-08-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1995'
+      content: GB/T 3543.5-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B00
+    text: 标准化、质量管理
+  plannumber: GB/T 3543

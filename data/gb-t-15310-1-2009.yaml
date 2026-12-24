@@ -1,0 +1,60 @@
+---
+id: GBT1531012009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国际贸易出口单证格式  第1部分：商业发票
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国际贸易出口单证格式  第1部分：商业发票
+  type: main
+- language: en
+  script: Latn
+  content: 'Form for international trade export documents '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Form for international trade export documents '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D37FFF1438E89A734CE037E499F56C19
+docidentifier:
+- content: GB/T 15310.1-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.30
+    text: Documents in administration, commerce and industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2009'
+      content: GB/T 15310.1-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A13
+    text: 文件格式
+  plannumber: GB/T 15310

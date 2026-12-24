@@ -1,0 +1,59 @@
+---
+id: GBT168511997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 应急声系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 应急声系统
+  type: main
+- language: en
+  script: Latn
+  content: Sound systems for emergency purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Sound systems for emergency purposes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=358A65611B9F821BC2CDE832A5C3EB23
+docidentifier:
+- content: GB/T 16851-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16851-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M70
+    text: 广播、电视设备综合
+  plannumber: GB/T 16851

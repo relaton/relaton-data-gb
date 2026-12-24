@@ -1,0 +1,59 @@
+---
+id: GBT180962000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤矿许用电雷管可燃气安全度试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤矿许用电雷管可燃气安全度试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method of safety of permissible electric
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method of safety of permissible electric
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F8F776FCBC8848F45A883EF12BB80FF5
+docidentifier:
+- content: GB/T 18096-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-05-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18096-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G89
+    text: 火工产品
+  plannumber: GB/T 18096

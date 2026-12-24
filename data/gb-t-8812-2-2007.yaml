@@ -1,0 +1,71 @@
+---
+id: GBT881222007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '硬质泡沫塑料  弯曲性能的测定  第2部分: 弯曲强度和表观弯曲弹性模量的测定'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '硬质泡沫塑料  弯曲性能的测定  第2部分: 弯曲强度和表观弯曲弹性模量的测定'
+  type: main
+- language: en
+  script: Latn
+  content: 'Rigid cellular plastics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rigid cellular plastics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8345A41B29BA70B4F01E25754190B4BA
+docidentifier:
+- content: GB/T 8812.2-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.100'
+    text: Cellular materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2007'
+      content: GB/T 8812.2-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G32
+    text: 合成树脂、塑料
+  plannumber: GB/T 8812

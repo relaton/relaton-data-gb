@@ -1,0 +1,56 @@
+---
+id: GB1781977
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水泥强度试验用标准砂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水泥强度试验用标准砂
+  type: main
+- language: en
+  script: Latn
+  content: Standard sand for cement strength test
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard sand for cement strength test
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E480CA77870B611B0172DF43AAFD7CED
+docidentifier:
+- content: GB 178-1977
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1977-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1977'
+      content: GB 178-1977
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q11
+    text: 水泥
+  plannumber: GB 178

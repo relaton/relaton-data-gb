@@ -1,0 +1,71 @@
+---
+id: GBT3562022024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 养老保险精算数据指标体系规范 第2部分：城乡居民基本养老保险
+  type: title-main
+- language: zh
+  script: Hans
+  content: 养老保险精算数据指标体系规范 第2部分：城乡居民基本养老保险
+  type: main
+- language: en
+  script: Latn
+  content: Specification for the actuarial data index system of old
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for the actuarial data index system of old
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7666E1A1A06E88D3AA6E4723689B23B
+docidentifier:
+- content: GB/T 35620.2-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2024'
+      content: GB/T 35620.2-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A11
+    text: 金融、保险
+  plannumber: GB/T 35620

@@ -1,0 +1,59 @@
+---
+id: GB121301995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用高压氧舱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用高压氧舱
+  type: main
+- language: en
+  script: Latn
+  content: Medical hyperbaric oxygen chamber
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical hyperbaric oxygen chamber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B400A0FD1617B36A2E4C7F8CD81505A1
+docidentifier:
+- content: GB 12130-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.140'
+    text: Hospital equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 12130-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C42
+    text: 理疗与中医仪器设备
+  plannumber: GB 12130

@@ -1,0 +1,59 @@
+---
+id: GBT89952008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核反应堆中子注量率测量堆芯仪表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核反应堆中子注量率测量堆芯仪表
+  type: main
+- language: en
+  script: Latn
+  content: In
+  type: title-main
+- language: en
+  script: Latn
+  content: In
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BF65439920A956F4B2807ED110F4A736
+docidentifier:
+- content: GB/T 8995-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.120'
+    text: Nuclear energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 8995-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F81
+    text: 通用核仪器
+  plannumber: GB/T 8995

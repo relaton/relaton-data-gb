@@ -1,0 +1,59 @@
+---
+id: GBT155041995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  二硫化碳的测定  二乙胺乙酸铜分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  二硫化碳的测定  二乙胺乙酸铜分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CD2ACF1BA114FF6381051D23E6AE0709
+docidentifier:
+- content: GB/T 15504-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.01
+    text: Water quality in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15504-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z15
+    text: 大气环境有毒害物质分析方法
+  plannumber: GB/T 15504

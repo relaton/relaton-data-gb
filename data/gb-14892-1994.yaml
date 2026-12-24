@@ -1,0 +1,59 @@
+---
+id: GB148921994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地下铁道电动车组司机室、客室噪声限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地下铁道电动车组司机室、客室噪声限值
+  type: main
+- language: en
+  script: Latn
+  content: Noise limits inside driver
+  type: title-main
+- language: en
+  script: Latn
+  content: Noise limits inside driver
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F6B797D2C8F2A2B361C7671A2222DF3
+docidentifier:
+- content: GB 14892-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 14892-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q84
+    text: 城市交通设施
+  plannumber: GB 14892

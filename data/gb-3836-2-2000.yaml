@@ -1,0 +1,60 @@
+---
+id: GB383622000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 爆炸性气体环境用电气设备  第2部分:隔爆型“d”
+  type: title-main
+- language: zh
+  script: Hans
+  content: 爆炸性气体环境用电气设备  第2部分:隔爆型“d”
+  type: main
+- language: en
+  script: Latn
+  content: Electrical apparatus forexplosive gas atmospheres
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical apparatus forexplosive gas atmospheres
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D97D7965B4EB5A47B9A283CDF2F77B12
+docidentifier:
+- content: GB 3836.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB 3836.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K35
+    text: 防爆电器
+  plannumber: GB 3836

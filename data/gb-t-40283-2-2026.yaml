@@ -1,0 +1,71 @@
+---
+id: GBT4028322026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动化系统与集成 制造应用解决方案的能力单元互操作 第2部分：能力模板和软件单元编目
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动化系统与集成 制造应用解决方案的能力单元互操作 第2部分：能力模板和软件单元编目
+  type: main
+- language: en
+  script: Latn
+  content: Automation systems and integration
+  type: title-main
+- language: en
+  script: Latn
+  content: Automation systems and integration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95156F55D81F1A05EC1AB09C0C3A8A94
+docidentifier:
+- content: GB/T 40283.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/T 40283.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 40283

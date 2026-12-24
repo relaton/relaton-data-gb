@@ -1,0 +1,71 @@
+---
+id: GBT4486622025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 面向单栈IPv6网络的4over6技术要求 第2部分：基于IPv6接入网的IPv4网络互联
+  type: title-main
+- language: zh
+  script: Hans
+  content: 面向单栈IPv6网络的4over6技术要求 第2部分：基于IPv6接入网的IPv4网络互联
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements of 4over6 technology in IPv6
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements of 4over6 technology in IPv6
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=706DDD57EBBD210017E9921641DB4854
+docidentifier:
+- content: GB/T 44866.2-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2025'
+      content: GB/T 44866.2-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 44866

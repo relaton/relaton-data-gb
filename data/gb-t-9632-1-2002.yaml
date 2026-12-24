@@ -1,0 +1,60 @@
+---
+id: GBT963212002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通信用电感器和变压器磁心测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通信用电感器和变压器磁心测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Measuring methods of cores for inductors and transformers for telecommunications
+  type: title-main
+- language: en
+  script: Latn
+  content: Measuring methods of cores for inductors and transformers for telecommunications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B27095CE9147C678F9DA8F857D2129DB
+docidentifier:
+- content: GB/T 9632.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-07-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 9632.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L17
+    text: 电感器、变压器
+  plannumber: GB/T 9632

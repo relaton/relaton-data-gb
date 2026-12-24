@@ -1,0 +1,59 @@
+---
+id: GB150441994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  卡拉胶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  卡拉胶
+  type: main
+- language: en
+  script: Latn
+  content: Food additive
+  type: title-main
+- language: en
+  script: Latn
+  content: Food additive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A2B552ACA0566EEC1D92CB7381E02D6
+docidentifier:
+- content: GB 15044-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15044-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X41
+    text: 天然食品添加剂
+  plannumber: GB 15044

@@ -1,0 +1,60 @@
+---
+id: GBT649011986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水轮泵名词术语及定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水轮泵名词术语及定义
+  type: main
+- language: en
+  script: Latn
+  content: Terms and definitions of water
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms and definitions of water
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9FC16283FE4AED4D5C8300EF3A868F07
+docidentifier:
+- content: GB/T 6490.1-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-06-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.080'
+    text: Pumps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1986'
+      content: GB/T 6490.1-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J71
+    text: 泵
+  plannumber: GB/T 6490

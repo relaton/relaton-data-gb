@@ -1,0 +1,59 @@
+---
+id: GB26371995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 安瓿
+  type: title-main
+- language: zh
+  script: Hans
+  content: 安瓿
+  type: main
+- language: en
+  script: Latn
+  content: Ampoule
+  type: title-main
+- language: en
+  script: Latn
+  content: Ampoule
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9AC0FEC17D8DCC63327ECF2074257E9
+docidentifier:
+- content: GB 2637-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.120.20
+    text: Wound dressings and compresses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 2637-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C08
+    text: 标志、包装、运输、贮存
+  plannumber: GB 2637

@@ -1,0 +1,70 @@
+---
+id: GBT322262015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 果糖二磷酸钠（FDP）含量测定用固体复合酶（ALD、TIM、GDH）试剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 果糖二磷酸钠（FDP）含量测定用固体复合酶（ALD、TIM、GDH）试剂
+  type: main
+- language: en
+  script: Latn
+  content: 'Specific solid enzyme '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Specific solid enzyme '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD5C89168D4232132238D408DE96DFF0
+docidentifier:
+- content: GB/T 32226-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32226-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G66
+    text: 生化试剂、临床分析试剂
+  plannumber: GB/T 32226

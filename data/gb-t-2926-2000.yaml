@@ -1,0 +1,59 @@
+---
+id: GBT29262000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 35mm和16mm电影发行拷贝片头和片尾的技术规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 35mm和16mm电影发行拷贝片头和片尾的技术规格
+  type: main
+- language: en
+  script: Latn
+  content: Leaders and run
+  type: title-main
+- language: en
+  script: Latn
+  content: Leaders and run
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D61443434BFFB30D77BC6ABC247E643E
+docidentifier:
+- content: GB/T 2926-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 2926-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A15
+    text: 电影与摄影技术
+  plannumber: GB/T 2926

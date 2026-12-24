@@ -1,0 +1,59 @@
+---
+id: GBT74761987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  钙的测定  EDTA滴定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  钙的测定  EDTA滴定法
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BDEABAAE6A14DA9A65FBE0A4815325AC
+docidentifier:
+- content: GB/T 7476-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7476-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z16
+    text: 水环境有毒害物质分析方法
+  plannumber: GB/T 7476

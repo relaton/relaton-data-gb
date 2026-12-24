@@ -1,0 +1,59 @@
+---
+id: GBT11721999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 黑色金属硬度及强度换算值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 黑色金属硬度及强度换算值
+  type: main
+- language: en
+  script: Latn
+  content: Conversion of hardness and strength for ferrous metal
+  type: title-main
+- language: en
+  script: Latn
+  content: Conversion of hardness and strength for ferrous metal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8D7D640280C073495C0A08C9C570DB53
+docidentifier:
+- content: GB/T 1172-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.060'
+    text: Mechanical testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 1172-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H22
+    text: 金属力学性能试验方法
+  plannumber: GB/T 1172

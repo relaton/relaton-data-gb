@@ -1,0 +1,71 @@
+---
+id: GBT1278932025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核反应堆仪表准则  第3部分：高温气冷反应堆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核反应堆仪表准则  第3部分：高温气冷反应堆
+  type: main
+- language: en
+  script: Latn
+  content: Criteria for nuclear reactor instrumentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Criteria for nuclear reactor instrumentation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07E00681EF7C4C157BF0FF092C8662AC
+docidentifier:
+- content: GB/T 12789.3-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.10
+    text: Reactor engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2025'
+      content: GB/T 12789.3-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F69
+    text: 核反应堆与核电厂核岛设备
+  plannumber: GB/T 12789

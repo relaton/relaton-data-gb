@@ -1,0 +1,58 @@
+---
+id: GBT204702006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 临床实验室室间质量评价要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 临床实验室室间质量评价要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements of external quality assessment for clinical laboratories
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements of external quality assessment for clinical laboratories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D0964C2FF33A0787FFF611A5B3F597C
+docidentifier:
+- content: GB/T 20470-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.020;11.020
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20470-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C50
+    text: 卫生综合
+  plannumber: GB/T 20470

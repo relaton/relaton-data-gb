@@ -1,0 +1,59 @@
+---
+id: GBT24291988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航空燃料净热值计算法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航空燃料净热值计算法
+  type: main
+- language: en
+  script: Latn
+  content: Aviation fuels
+  type: title-main
+- language: en
+  script: Latn
+  content: Aviation fuels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=069C21A1E6032178796D323B25A30110
+docidentifier:
+- content: GB/T 2429-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-09-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 2429-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E31
+    text: 燃料油
+  plannumber: GB/T 2429

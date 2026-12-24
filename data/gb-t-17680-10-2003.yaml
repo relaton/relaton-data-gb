@@ -1,0 +1,60 @@
+---
+id: GBT17680102003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂应急计划与准备准则  核电厂营运单位应急野外辐射监测、取样与分析准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂应急计划与准备准则  核电厂营运单位应急野外辐射监测、取样与分析准则
+  type: main
+- language: en
+  script: Latn
+  content: Criteria for emergency planning and preparedness for nuclear power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Criteria for emergency planning and preparedness for nuclear power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A5B3BF1300DFFC52C1906F9753F69612
+docidentifier:
+- content: GB/T 17680.10-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2003'
+      content: GB/T 17680.10-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F74
+    text: 幅射防护监测与评价
+  plannumber: GB/T 17680

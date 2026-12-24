@@ -1,0 +1,70 @@
+---
+id: GBT315542015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属和非金属基体上非磁性金属覆盖层  覆盖层厚度测量  相敏涡流法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属和非金属基体上非磁性金属覆盖层  覆盖层厚度测量  相敏涡流法
+  type: main
+- language: en
+  script: Latn
+  content: Non
+  type: title-main
+- language: en
+  script: Latn
+  content: Non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8481C3ABC9F034700CED353BBC48E42E
+docidentifier:
+- content: GB/T 31554-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.40
+    text: Metallic coatings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31554-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A29
+    text: 材料防护
+  plannumber: GB/T 31554

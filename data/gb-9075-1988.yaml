@@ -1,0 +1,59 @@
+---
+id: GB90751988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 架空索道用钢丝绳检验和报废规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 架空索道用钢丝绳检验和报废规范
+  type: main
+- language: en
+  script: Latn
+  content: Wire rope for aerial ropeways
+  type: title-main
+- language: en
+  script: Latn
+  content: Wire rope for aerial ropeways
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82B997AD66A4F50D23EA6976A09BCC07
+docidentifier:
+- content: GB 9075-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-04-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.100'
+    text: Cableway equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 9075-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J81
+    text: 输送机械
+  plannumber: GB 9075

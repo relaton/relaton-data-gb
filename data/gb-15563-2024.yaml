@@ -1,0 +1,72 @@
+---
+id: GB155632024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业炸药制品通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业炸药制品通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General technical specifications for mixture of high explosives and industrial
+    explosives
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical specifications for mixture of high explosives and industrial
+    explosives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EF23DB59FA05B2BFD59DDBA9E3FCAF71
+docidentifier:
+- content: GB 15563-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB 15563-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G89
+    text: 火工产品
+  plannumber: GB 15563

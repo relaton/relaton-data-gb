@@ -1,0 +1,62 @@
+---
+id: GBT1314042008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途低压电路用的连接器件  第2部分：作为独立单元的带刺穿绝缘型夹紧件的连接器件的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途低压电路用的连接器件  第2部分：作为独立单元的带刺穿绝缘型夹紧件的连接器件的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Connecting devices for low voltage circuits for household and similar
+    purposes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connecting devices for low voltage circuits for household and similar
+    purposes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ECA8A882745ADBBE9C1748BB179B36A0
+docidentifier:
+- content: GB/T 13140.4-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.20
+    text: Connecting devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2008'
+      content: GB/T 13140.4-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/T 13140

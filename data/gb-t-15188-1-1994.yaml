@@ -1,0 +1,60 @@
+---
+id: GBT1518811994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 阀门的结构长度  对焊连接阀门
+  type: title-main
+- language: zh
+  script: Hans
+  content: 阀门的结构长度  对焊连接阀门
+  type: main
+- language: en
+  script: Latn
+  content: Face
+  type: title-main
+- language: en
+  script: Latn
+  content: Face
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B79A4F1E1A9BBD549439BA62D277256C
+docidentifier:
+- content: GB/T 15188.1-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.060'
+    text: Valves
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1994'
+      content: GB/T 15188.1-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J16
+    text: 阀门
+  plannumber: GB/T 15188

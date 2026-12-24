@@ -1,0 +1,59 @@
+---
+id: GB130941997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 客车结构安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 客车结构安全要求
+  type: main
+- language: en
+  script: Latn
+  content: The safety requirements for bus construction
+  type: title-main
+- language: en
+  script: Latn
+  content: The safety requirements for bus construction
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=572CA9519480AE90B021885BE12BAF1A
+docidentifier:
+- content: GB 13094-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.20
+    text: Buses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 13094-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 13094

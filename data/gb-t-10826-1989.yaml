@@ -1,0 +1,59 @@
+---
+id: GBT108261989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 柴油机燃油系统  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 柴油机燃油系统  术语
+  type: main
+- language: en
+  script: Latn
+  content: Fuel system for diesel engine
+  type: title-main
+- language: en
+  script: Latn
+  content: Fuel system for diesel engine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=51ACB176DBDAA51B10F1F5D4541EDAC0
+docidentifier:
+- content: GB/T 10826-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 10826-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J94
+    text: 燃油供给系统
+  plannumber: GB/T 10826

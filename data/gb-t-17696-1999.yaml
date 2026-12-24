@@ -1,0 +1,59 @@
+---
+id: GBT176961999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  测听方法  第3部分:语言测听
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  测听方法  第3部分:语言测听
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FE70E9EE447EAFE33221E056AED5DEB9
+docidentifier:
+- content: GB/T 17696-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17696-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A42
+    text: 物理学与力学
+  plannumber: GB/T 17696

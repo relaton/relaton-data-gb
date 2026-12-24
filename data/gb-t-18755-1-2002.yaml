@@ -1,0 +1,60 @@
+---
+id: GBT1875512002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化系统  制造自动化编程环境(MAPLE)  功能体系结构
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化系统  制造自动化编程环境(MAPLE)  功能体系结构
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6D18D335B9489ADE538FDBD9B63A1CF9
+docidentifier:
+- content: GB/T 18755.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 18755.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 18755

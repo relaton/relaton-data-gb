@@ -1,0 +1,70 @@
+---
+id: GBT296012013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 不锈钢器皿
+  type: title-main
+- language: zh
+  script: Hans
+  content: 不锈钢器皿
+  type: main
+- language: en
+  script: Latn
+  content: Stainless steel ware
+  type: title-main
+- language: en
+  script: Latn
+  content: Stainless steel ware
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DF14EEE36E1EF8557855201EFA53FA0D
+docidentifier:
+- content: GB/T 29601-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.040.60
+    text: Cookware, cutlery and flatware
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29601-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y73
+    text: 日用五金制品
+  plannumber: GB/T 29601

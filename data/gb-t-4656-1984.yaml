@@ -1,0 +1,59 @@
+---
+id: GBT46561984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属结构件表示法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属结构件表示法
+  type: main
+- language: en
+  script: Latn
+  content: Representation of structural metal work
+  type: title-main
+- language: en
+  script: Latn
+  content: Representation of structural metal work
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B59B1DA7140C98562F79E85FADC2E765
+docidentifier:
+- content: GB/T 4656-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-07-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.080.10
+    text: Metal structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4656-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q73
+    text: 金属构配件
+  plannumber: GB/T 4656

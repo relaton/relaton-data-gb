@@ -1,0 +1,59 @@
+---
+id: GBT87402013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸造轴承合金锭
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸造轴承合金锭
+  type: main
+- language: en
+  script: Latn
+  content: Casting bearing alloy ingots
+  type: title-main
+- language: en
+  script: Latn
+  content: Casting bearing alloy ingots
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=723533457EE5B5C05740856C78ACFD57
+docidentifier:
+- content: GB/T 8740-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.60
+    text: Lead, zinc and tin products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 8740-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 8740

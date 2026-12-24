@@ -1,0 +1,59 @@
+---
+id: GBT62181996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 开关用双极型晶体管空白详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 开关用双极型晶体管空白详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Blank detail specification for bipolar transistors for switching applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Blank detail specification for bipolar transistors for switching applications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F0CD174693678D0FDE3DCD3324E2EF6
+docidentifier:
+- content: GB/T 6218-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-07-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.30
+    text: Transistors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 6218-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L42
+    text: 半导体三极管
+  plannumber: GB/T 6218

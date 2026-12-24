@@ -1,0 +1,61 @@
+---
+id: GBT115971999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 在分组装拆(PAD)设施与分组式DTE或与另一个PAD之间交换控制信息和用户数据的规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 在分组装拆(PAD)设施与分组式DTE或与另一个PAD之间交换控制信息和用户数据的规程
+  type: main
+- language: en
+  script: Latn
+  content: Procedure for the exchange of control information and user data between
+    a packet assembly
+  type: title-main
+- language: en
+  script: Latn
+  content: Procedure for the exchange of control information and user data between
+    a packet assembly
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FFA075A92B23B0F3C4027C2D8CC1A70C
+docidentifier:
+- content: GB/T 11597-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.01
+    text: Telecommunication systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 11597-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 11597

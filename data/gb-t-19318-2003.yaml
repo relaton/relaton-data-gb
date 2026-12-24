@@ -1,0 +1,59 @@
+---
+id: GBT193182003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小艇  液压操舵系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小艇  液压操舵系统
+  type: main
+- language: en
+  script: Latn
+  content: Small craft
+  type: title-main
+- language: en
+  script: Latn
+  content: Small craft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C20A68A3BC519842D9954E3868B508EE
+docidentifier:
+- content: GB/T 19318-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19318-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U37
+    text: 小型船专用装备
+  plannumber: GB/T 19318

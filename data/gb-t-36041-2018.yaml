@@ -1,0 +1,72 @@
+---
+id: GBT360412018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压水堆核电厂安全重要变量监测准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压水堆核电厂安全重要变量监测准则
+  type: main
+- language: en
+  script: Latn
+  content: Monitoring criteria for variable important to safety in nuclear power plants
+    for pressurized water reactors
+  type: title-main
+- language: en
+  script: Latn
+  content: Monitoring criteria for variable important to safety in nuclear power plants
+    for pressurized water reactors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A26A8267CE007EC72E3B7786FC7656AD
+docidentifier:
+- content: GB/T 36041-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36041-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F83
+    text: 反应堆、核电厂安全配电设备
+  plannumber: GB/T 36041

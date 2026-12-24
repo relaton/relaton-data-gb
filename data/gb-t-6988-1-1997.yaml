@@ -1,0 +1,60 @@
+---
+id: GBT698811997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气技术用文件的编制  第1部分:一般要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气技术用文件的编制  第1部分:一般要求
+  type: main
+- language: en
+  script: Latn
+  content: Preparation of documents used in electrotechnology
+  type: title-main
+- language: en
+  script: Latn
+  content: Preparation of documents used in electrotechnology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4C6E3D98427EA8E17611C9E63004C192
+docidentifier:
+- content: GB/T 6988.1-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1997'
+      content: GB/T 6988.1-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 6988

@@ -1,0 +1,59 @@
+---
+id: GBT173851998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 造船  船舶主尺度  计算机应用的术语及定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 造船  船舶主尺度  计算机应用的术语及定义
+  type: main
+- language: en
+  script: Latn
+  content: Shipbuilding
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipbuilding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA03620FA59CE08B6F3777022B7ED4DF
+docidentifier:
+- content: GB/T 17385-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17385-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U04
+    text: 基础标准与通用方法
+  plannumber: GB/T 17385

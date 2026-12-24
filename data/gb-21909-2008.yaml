@@ -1,0 +1,59 @@
+---
+id: GB219092008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 制糖工业水污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 制糖工业水污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Discharge standard of water pollutants for sugar industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Discharge standard of water pollutants for sugar industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2B14C09619350E14029555F48EFE4241
+docidentifier:
+- content: GB 21909-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 21909-2008
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 21909

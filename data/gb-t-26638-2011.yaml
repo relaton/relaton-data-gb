@@ -1,0 +1,72 @@
+---
+id: GBT266382011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压机上钢质自由锻件  复杂程度分类及折合系数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压机上钢质自由锻件  复杂程度分类及折合系数
+  type: main
+- language: en
+  script: Latn
+  content: Classification of complexity and equivalent coefficient of open die forgings
+    on hydraulic press
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of complexity and equivalent coefficient of open die forgings
+    on hydraulic press
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8AD82092A35300A5853786DACD1C472D
+docidentifier:
+- content: GB/T 26638-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.85
+    text: Iron and steel forgings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26638-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J32
+    text: 锻压
+  plannumber: GB/T 26638

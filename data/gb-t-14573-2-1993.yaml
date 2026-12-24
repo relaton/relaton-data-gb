@@ -1,0 +1,60 @@
+---
+id: GBT1457321993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  确定和检验机器设备规定的噪声辐射值的统计学方法  第二部分:单台机器标牌值的确定和检验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  确定和检验机器设备规定的噪声辐射值的统计学方法  第二部分:单台机器标牌值的确定和检验方法
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9E4F57BEA5EB8929FF11482377E2096
+docidentifier:
+- content: GB/T 14573.2-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1993'
+      content: GB/T 14573.2-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/T 14573

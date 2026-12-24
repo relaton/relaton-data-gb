@@ -1,0 +1,60 @@
+---
+id: GBT1865712002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 远动设备及系统  第5部分:传输规约  第1篇:传输帧格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 远动设备及系统  第5部分:传输规约  第1篇:传输帧格式
+  type: main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B2552FFD8C32703E4109A8FB0B13F3C
+docidentifier:
+- content: GB/T 18657.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-02-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 18657.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 18657

@@ -1,0 +1,59 @@
+---
+id: GBT166302012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冷冻机油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冷冻机油
+  type: main
+- language: en
+  script: Latn
+  content: Lubricants for refrigeration compressors
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricants for refrigeration compressors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E6BDCBA8945579722510E1D069F7D60B
+docidentifier:
+- content: GB/T 16630-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 16630-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E34
+    text: 润滑油
+  plannumber: GB/T 16630

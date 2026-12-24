@@ -1,0 +1,60 @@
+---
+id: GBT1368122010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焊接六角法兰面螺母
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焊接六角法兰面螺母
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon weld nuts with flange
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon weld nuts with flange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1095870C147604528BFA88F8033F4EAC
+docidentifier:
+- content: GB/T 13681.2-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2010'
+      content: GB/T 13681.2-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 13681

@@ -1,0 +1,59 @@
+---
+id: GBT23411998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 设备线夹
+  type: title-main
+- language: zh
+  script: Hans
+  content: 设备线夹
+  type: main
+- language: en
+  script: Latn
+  content: Terminal clamp
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminal clamp
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8D161CD1DD9AC191F4865157D7755721
+docidentifier:
+- content: GB/T 2341-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 2341-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K47
+    text: 输电线路器材
+  plannumber: GB/T 2341

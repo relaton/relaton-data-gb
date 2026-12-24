@@ -1,0 +1,60 @@
+---
+id: GBT3098131996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件机械性能  螺栓与螺钉的扭矩试验和破坏扭矩公称直径1～10mm
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件机械性能  螺栓与螺钉的扭矩试验和破坏扭矩公称直径1～10mm
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical properties of fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical properties of fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EAFF2A9BCA9B022374A9930FF33FBFC7
+docidentifier:
+- content: GB/T 3098.13-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '1996'
+      content: GB/T 3098.13-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 3098

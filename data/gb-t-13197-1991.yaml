@@ -1,0 +1,59 @@
+---
+id: GBT131971991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  甲醛的测定  乙酰丙酮分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  甲醛的测定  乙酰丙酮分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=17ED391E496FB3BEDE1B8D24CA4887FE
+docidentifier:
+- content: GB/T 13197-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-08-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13197-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z16
+    text: 水环境有毒害物质分析方法
+  plannumber: GB/T 13197

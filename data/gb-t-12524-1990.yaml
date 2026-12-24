@@ -1,0 +1,56 @@
+---
+id: GBT125241990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑施工场界噪声测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑施工场界噪声测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement method for noise from construction site
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement method for noise from construction site
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D3CB11F4DEF21D86458F2C735E80679A
+docidentifier:
+- content: GB/T 12524-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-11-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12524-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z22
+    text: 其他环境要素质量的测定方法
+  plannumber: GB/T 12524

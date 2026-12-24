@@ -1,0 +1,70 @@
+---
+id: GBT238112009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品安全风险分析工作原则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品安全风险分析工作原则
+  type: main
+- language: en
+  script: Latn
+  content: Working principles for food safety risk analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Working principles for food safety risk analysis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4E8D5AAD1B123EC03F4FBCA0AF4B05F2
+docidentifier:
+- content: GB/T 23811-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23811-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X00
+    text: 标准化、质量管理
+  plannumber: GB/T 23811

@@ -1,0 +1,59 @@
+---
+id: GBT18011999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 极限与配合  公差带和配合的选择
+  type: title-main
+- language: zh
+  script: Hans
+  content: 极限与配合  公差带和配合的选择
+  type: main
+- language: en
+  script: Latn
+  content: Limits and fits
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and fits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=510E0A4BAE1A3AB59B35386C09746DFF
+docidentifier:
+- content: GB/T 1801-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 1801-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 1801

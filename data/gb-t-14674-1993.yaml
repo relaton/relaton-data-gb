@@ -1,0 +1,59 @@
+---
+id: GBT146741993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 牛奶中碘-131的分析方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 牛奶中碘-131的分析方法
+  type: main
+- language: en
+  script: Latn
+  content: Analytical method for 131I in milk
+  type: title-main
+- language: en
+  script: Latn
+  content: Analytical method for 131I in milk
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=981D43975C9AF4B3E9794DB616194A54
+docidentifier:
+- content: GB/T 14674-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-09-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14674-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z33
+    text: 放射性物质与放射强度分析测试方法
+  plannumber: GB/T 14674

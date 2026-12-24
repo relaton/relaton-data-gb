@@ -1,0 +1,59 @@
+---
+id: GBT169221997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 薄型楔键及其键槽
+  type: title-main
+- language: zh
+  script: Hans
+  content: 薄型楔键及其键槽
+  type: main
+- language: en
+  script: Latn
+  content: Thin taper keys and their corresponding keyways
+  type: title-main
+- language: en
+  script: Latn
+  content: Thin taper keys and their corresponding keyways
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=05A9EA006059759BAF6B33AC3BEB6EB5
+docidentifier:
+- content: GB/T 16922-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-07-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.30
+    text: Keys and keyways, splines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16922-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 16922

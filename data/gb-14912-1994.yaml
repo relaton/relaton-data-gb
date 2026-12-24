@@ -1,0 +1,59 @@
+---
+id: GB149121994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大比例尺地形图机助制图规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大比例尺地形图机助制图规范
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for computer
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for computer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=88788F50E5C9CE9D083F3D9D4E3A6F96
+docidentifier:
+- content: GB 14912-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 14912-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A79
+    text: 地图制印
+  plannumber: GB 14912

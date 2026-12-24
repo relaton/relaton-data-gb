@@ -1,0 +1,59 @@
+---
+id: GBT107402002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸浆尘埃和纤维束的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸浆尘埃和纤维束的测定
+  type: main
+- language: en
+  script: Latn
+  content: Pulp
+  type: title-main
+- language: en
+  script: Latn
+  content: Pulp
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2AED9849E7F59E65D076EB8F4BCA93C9
+docidentifier:
+- content: GB/T 10740-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-10-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 10740-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y30
+    text: 造纸综合
+  plannumber: GB/T 10740

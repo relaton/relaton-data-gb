@@ -1,0 +1,59 @@
+---
+id: GBT142561993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 计时学术语  第二部分:商业技术用定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 计时学术语  第二部分:商业技术用定义
+  type: main
+- language: en
+  script: Latn
+  content: Horological vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Horological vocabulary
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7508600CC938CF5BA76DB700F6889C1A
+docidentifier:
+- content: GB/T 14256-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14256-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N96
+    text: 时间计量仪器
+  plannumber: GB/T 14256

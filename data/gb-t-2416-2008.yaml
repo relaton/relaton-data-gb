@@ -1,0 +1,59 @@
+---
+id: GBT24162008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 东北细毛羊
+  type: title-main
+- language: zh
+  script: Hans
+  content: 东北细毛羊
+  type: main
+- language: en
+  script: Latn
+  content: Northeast  Merino
+  type: title-main
+- language: en
+  script: Latn
+  content: Northeast  Merino
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DB31F3E8B3C56798882BCAB93193A3DE
+docidentifier:
+- content: GB/T 2416-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 2416-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B43
+    text: 家畜、家禽
+  plannumber: GB/T 2416

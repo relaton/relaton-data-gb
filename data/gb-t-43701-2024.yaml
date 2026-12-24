@@ -1,0 +1,70 @@
+---
+id: GBT437012024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑雪场地 滑雪道安全防护规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑雪场地 滑雪道安全防护规范
+  type: main
+- language: en
+  script: Latn
+  content: Ski area
+  type: title-main
+- language: en
+  script: Latn
+  content: Ski area
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19A71DAA18A3C8B8F814750EE7EE770E
+docidentifier:
+- content: GB/T 43701-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.220.10
+    text: Sports facilities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 43701-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y55
+    text: 体育设施及器械
+  plannumber: GB/T 43701

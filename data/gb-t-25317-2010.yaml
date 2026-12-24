@@ -1,0 +1,59 @@
+---
+id: GBT253172010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 绝缘子串元件的槽型连接尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 绝缘子串元件的槽型连接尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of clevis and tongue couplings of string insulator units
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of clevis and tongue couplings of string insulator units
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=13BDC3F8F578EFB42B55127FB36CB2E9
+docidentifier:
+- content: GB/T 25317-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25317-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K48
+    text: 绝缘子
+  plannumber: GB/T 25317

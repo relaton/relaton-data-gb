@@ -1,0 +1,59 @@
+---
+id: GB48151984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 杉原条材积表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 杉原条材积表
+  type: main
+- language: en
+  script: Latn
+  content: Volume table of chinese firtree poles
+  type: title-main
+- language: en
+  script: Latn
+  content: Volume table of chinese firtree poles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=971FF3F29AC8FE5F206C02B461E42581
+docidentifier:
+- content: GB 4815-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 4815-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B68
+    text: 原条与原木
+  plannumber: GB 4815

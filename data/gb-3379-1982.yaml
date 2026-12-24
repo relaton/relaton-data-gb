@@ -1,0 +1,61 @@
+---
+id: GB33791982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电话自动交换网局间直流信号方式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电话自动交换网局间直流信号方式
+  type: main
+- language: en
+  script: Latn
+  content: Interoffice direct signalling system for telephone automatic switching
+    network
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoffice direct signalling system for telephone automatic switching
+    network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D4A1B6B3EF8F39F34F31C218BF3E30C
+docidentifier:
+- content: GB 3379-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-12-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.30
+    text: Switching and signalling systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB 3379-1982
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M12
+    text: 通信网编号、信号、接续
+  plannumber: GB 3379

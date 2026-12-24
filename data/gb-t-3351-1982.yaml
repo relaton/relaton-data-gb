@@ -1,0 +1,59 @@
+---
+id: GBT33511982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人造石英晶体的型号命名
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人造石英晶体的型号命名
+  type: main
+- language: en
+  script: Latn
+  content: Designations for synthetic quartz crystals
+  type: title-main
+- language: en
+  script: Latn
+  content: Designations for synthetic quartz crystals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8E9295ADC24519B4A134076ED076357E
+docidentifier:
+- content: GB/T 3351-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3351-1982
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L18
+    text: 滤波器、延迟线
+  plannumber: GB/T 3351

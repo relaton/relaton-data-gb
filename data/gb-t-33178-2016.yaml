@@ -1,0 +1,70 @@
+---
+id: GBT331782016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家基本比例尺地图 1:250 000 1:500 000 1:1000 000正射影像地图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家基本比例尺地图 1:250 000 1:500 000 1:1000 000正射影像地图
+  type: main
+- language: en
+  script: Latn
+  content: National fundamental scale maps 1
+  type: title-main
+- language: en
+  script: Latn
+  content: National fundamental scale maps 1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CD9C6E0ACD4862BE808F6C6F3FCB9C8E
+docidentifier:
+- content: GB/T 33178-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 33178-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A79
+    text: 地图制印
+  plannumber: GB/T 33178

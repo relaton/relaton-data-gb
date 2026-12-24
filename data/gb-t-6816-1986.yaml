@@ -1,0 +1,59 @@
+---
+id: GBT68161986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  词汇  第一部分和第二部分
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  词汇  第一部分和第二部分
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D5947D1753545DA16D4AF5A4437DE87B
+docidentifier:
+- content: GB/T 6816-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6816-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z50
+    text: 大气、水、土壤环境质量标准
+  plannumber: GB/T 6816

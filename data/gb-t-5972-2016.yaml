@@ -1,0 +1,59 @@
+---
+id: GBT59722016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机  钢丝绳  保养、维护、检验和报废
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机  钢丝绳  保养、维护、检验和报废
+  type: main
+- language: en
+  script: Latn
+  content: Cranes
+  type: title-main
+- language: en
+  script: Latn
+  content: Cranes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A976143D6F012C044B40970D01A00E02
+docidentifier:
+- content: GB/T 5972-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.30
+    text: Accessories for lifting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 5972-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 5972

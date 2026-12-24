@@ -1,0 +1,59 @@
+---
+id: GBT180071999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 咖啡及其制品  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 咖啡及其制品  术语
+  type: main
+- language: en
+  script: Latn
+  content: Coffee and its products
+  type: title-main
+- language: en
+  script: Latn
+  content: Coffee and its products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6988443C5E4870D65CB63929D64462AF
+docidentifier:
+- content: GB/T 18007-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.140.20
+    text: Coffee and coffee substitutes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 18007-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B30
+    text: 经济作物综合
+  plannumber: GB/T 18007

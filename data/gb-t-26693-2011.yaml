@@ -1,0 +1,70 @@
+---
+id: GBT266932011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 计时仪器  手表机心的形状、尺寸和名称
+  type: title-main
+- language: zh
+  script: Hans
+  content: 计时仪器  手表机心的形状、尺寸和名称
+  type: main
+- language: en
+  script: Latn
+  content: 'Timekeeping instruments '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Timekeeping instruments '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8BF387882B660D379E00FE3186FE13E1
+docidentifier:
+- content: GB/T 26693-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 39.040.10
+    text: Watches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26693-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y11
+    text: 钟表
+  plannumber: GB/T 26693

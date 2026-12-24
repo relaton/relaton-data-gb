@@ -1,0 +1,60 @@
+---
+id: GBT1672011996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化系统  制造报文规范  第一部分:服务定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化系统  制造报文规范  第一部分:服务定义
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F82089F859F0A73EC1A48293910F62D5
+docidentifier:
+- content: GB/T 16720.1-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1996'
+      content: GB/T 16720.1-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 16720

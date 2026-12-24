@@ -1,0 +1,59 @@
+---
+id: GB131721991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 裂变99Mo-99mTc色层发生器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 裂变99Mo-99mTc色层发生器
+  type: main
+- language: en
+  script: Latn
+  content: 99Mo
+  type: title-main
+- language: en
+  script: Latn
+  content: 99Mo
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C3FA2C751D8D361CA573FA64DCC0B9B
+docidentifier:
+- content: GB 13172-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.99
+    text: Other standards related to nuclear energy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 13172-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F54
+    text: 医用同位素
+  plannumber: GB 13172

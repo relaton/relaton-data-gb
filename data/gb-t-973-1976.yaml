@@ -1,0 +1,59 @@
+---
+id: GBT9731976
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 十字槽扁圆头螺钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 十字槽扁圆头螺钉
+  type: main
+- language: en
+  script: Latn
+  content: Screws
+  type: title-main
+- language: en
+  script: Latn
+  content: Screws
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5A5F066258155EB0341E4A48DD35EC7B
+docidentifier:
+- content: GB/T 973-1976
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1976-10-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1976'
+      content: GB/T 973-1976
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 973

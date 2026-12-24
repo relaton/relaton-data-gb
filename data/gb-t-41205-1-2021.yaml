@@ -1,0 +1,71 @@
+---
+id: GBT4120512021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 应急物资编码与属性描述 第1部分：个体防护装备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 应急物资编码与属性描述 第1部分：个体防护装备
+  type: main
+- language: en
+  script: Latn
+  content: Code and attribute description of emergency supplies
+  type: title-main
+- language: en
+  script: Latn
+  content: Code and attribute description of emergency supplies
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8DB927EF52C6E5A9DFC00DBD405258B
+docidentifier:
+- content: GB/T 41205.1-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2021'
+      content: GB/T 41205.1-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 41205

@@ -1,0 +1,59 @@
+---
+id: GBT165361996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工程陶瓷抗热震性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工程陶瓷抗热震性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for thermal shock resistance of high performance ceramics
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for thermal shock resistance of high performance ceramics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2CFD58AF3BB810E4AD7C25AE173DBF44
+docidentifier:
+- content: GB/T 16536-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.060.20
+    text: Ceramic products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16536-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q32
+    text: 特种陶瓷
+  plannumber: GB/T 16536

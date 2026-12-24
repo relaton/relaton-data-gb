@@ -1,0 +1,60 @@
+---
+id: GBT11912000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 圆柱销  不淬硬钢和奥氏体不锈钢
+  type: title-main
+- language: zh
+  script: Hans
+  content: 圆柱销  不淬硬钢和奥氏体不锈钢
+  type: main
+- language: en
+  script: Latn
+  content: Parallel pins
+  type: title-main
+- language: en
+  script: Latn
+  content: Parallel pins
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A232516C9A38BDB5380B71213BD276C5
+docidentifier:
+- content: GB/T 119.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.50
+    text: Pins, nails
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 119.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 119

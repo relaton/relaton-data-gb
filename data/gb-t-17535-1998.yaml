@@ -1,0 +1,59 @@
+---
+id: GBT175351998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  系统间远程通信和信息交换  在S和T参考点上定位的ISDN基本接入接口用的接口连接器和接触件分配
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  系统间远程通信和信息交换  在S和T参考点上定位的ISDN基本接入接口用的接口连接器和接触件分配
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=46A4183FDF6178D1D0F225C749808B95
+docidentifier:
+- content: GB/T 17535-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.10
+    text: Physical layer
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17535-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 17535

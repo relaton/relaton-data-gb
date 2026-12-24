@@ -1,0 +1,70 @@
+---
+id: GBT130302009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶电力推进系统技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶电力推进系统技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specification for electric propulsion plant of ship
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for electric propulsion plant of ship
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AB13B682994C021B191FBE4AA5B81D25
+docidentifier:
+- content: GB/T 13030-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 13030-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U60
+    text: 船舶电气、观通、导航设备综合
+  plannumber: GB/T 13030

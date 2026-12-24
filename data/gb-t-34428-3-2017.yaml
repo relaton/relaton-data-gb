@@ -1,0 +1,73 @@
+---
+id: GBT3442832017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高速公路监控设施通信规程 第3部分：LED可变信息标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高速公路监控设施通信规程 第3部分：LED可变信息标志
+  type: main
+- language: en
+  script: Latn
+  content: Communication rules of the devices of surveillance and control system for
+    expressway
+  type: title-main
+- language: en
+  script: Latn
+  content: Communication rules of the devices of surveillance and control system for
+    expressway
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=477259BE88C1F98C26E907327A3D38DA
+docidentifier:
+- content: GB/T 34428.3-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 93.080.30
+    text: Road equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2017'
+      content: GB/T 34428.3-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R87
+    text: 交通控制系统
+  plannumber: GB/T 34428

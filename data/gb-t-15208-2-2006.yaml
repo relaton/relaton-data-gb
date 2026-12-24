@@ -1,0 +1,71 @@
+---
+id: GBT1520822006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微剂量X射线安全检查设备 第2部分：测试体
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微剂量X射线安全检查设备 第2部分：测试体
+  type: main
+- language: en
+  script: Latn
+  content: Micro
+  type: title-main
+- language: en
+  script: Latn
+  content: Micro
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A3EC729B833AC66150819130A69D42D
+docidentifier:
+- content: GB/T 15208.2-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-03-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2006'
+      content: GB/T 15208.2-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB/T 15208

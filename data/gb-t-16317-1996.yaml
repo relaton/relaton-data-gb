@@ -1,0 +1,59 @@
+---
+id: GBT163171996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 多层印制电路用限定燃烧性的薄覆铜箔聚酰亚胺玻璃布层压板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 多层印制电路用限定燃烧性的薄覆铜箔聚酰亚胺玻璃布层压板
+  type: main
+- language: en
+  script: Latn
+  content: Thin polyimide woven glass fabric copper
+  type: title-main
+- language: en
+  script: Latn
+  content: Thin polyimide woven glass fabric copper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE297385A19AC4A8F84D645150448946
+docidentifier:
+- content: GB/T 16317-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-05-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16317-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 16317

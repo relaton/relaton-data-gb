@@ -1,0 +1,67 @@
+---
+id: GBT75831987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  纯音气导听阈测定  听力保护用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  纯音气导听阈测定  听力保护用
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D56EF93D63724C0C5A347DA64EC61E1
+docidentifier:
+- content: GB/T 7583-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7583-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A42
+    text: 物理学与力学
+  plannumber: GB/T 7583

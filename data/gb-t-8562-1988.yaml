@@ -1,0 +1,59 @@
+---
+id: GBT85621988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纪律处分代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纪律处分代码
+  type: main
+- language: en
+  script: Latn
+  content: Code of disciplinary punishment
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of disciplinary punishment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=510CB983DF0EEA2EC3BCC05BFA839B97
+docidentifier:
+- content: GB/T 8562-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-01-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 8562-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 8562

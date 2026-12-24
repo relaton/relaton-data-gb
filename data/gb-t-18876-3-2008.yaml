@@ -1,0 +1,73 @@
+---
+id: GBT1887632008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 应用自动图像分析测定钢和其它金属中金相组织、夹杂物含量和级别的标准试验方法 第3部分 钢中碳化物级别的图像分析与体视学测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 应用自动图像分析测定钢和其它金属中金相组织、夹杂物含量和级别的标准试验方法 第3部分 钢中碳化物级别的图像分析与体视学测定
+  type: main
+- language: en
+  script: Latn
+  content: 'Standard practice for determining the metallographical constituent and
+    inclusion content of steels and other metals by automatic image analysis '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Standard practice for determining the metallographical constituent and
+    inclusion content of steels and other metals by automatic image analysis '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC78FEFB09557C1F4F7EF7E7FF0383AA
+docidentifier:
+- content: GB/T 18876.3-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.01
+    text: Testing of metals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2008'
+      content: GB/T 18876.3-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H24
+    text: 金相检验方法
+  plannumber: GB/T 18876

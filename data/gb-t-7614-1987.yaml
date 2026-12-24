@@ -1,0 +1,61 @@
+---
+id: GBT76141987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 校准测耳机用的宽频带型仿真耳
+  type: title-main
+- language: zh
+  script: Hans
+  content: 校准测耳机用的宽频带型仿真耳
+  type: main
+- language: en
+  script: Latn
+  content: An artificial ear of wide band type for the calibration of earphones used
+    in audiometry
+  type: title-main
+- language: en
+  script: Latn
+  content: An artificial ear of wide band type for the calibration of earphones used
+    in audiometry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B5332817DAD23D5F3C6852601C855065
+docidentifier:
+- content: GB/T 7614-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-04-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.140'
+    text: Special measuring equipment for use in telecommunications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7614-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L31
+    text: 电声器件
+  plannumber: GB/T 7614

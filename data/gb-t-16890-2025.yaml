@@ -1,0 +1,70 @@
+---
+id: GBT168902025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水路旅客运输服务质量要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水路旅客运输服务质量要求
+  type: main
+- language: en
+  script: Latn
+  content: Service requirements of passenger transport by water
+  type: title-main
+- language: en
+  script: Latn
+  content: Service requirements of passenger transport by water
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=657360F83BF60053F76A2DEA1C739532
+docidentifier:
+- content: GB/T 16890-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 16890-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R24
+    text: 客运
+  plannumber: GB/T 16890

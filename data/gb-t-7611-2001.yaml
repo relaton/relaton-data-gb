@@ -1,0 +1,61 @@
+---
+id: GBT76112001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字网系列比特率电接口特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字网系列比特率电接口特性
+  type: main
+- language: en
+  script: Latn
+  content: Characteristics of the electrical interfaceat hierarchical bit rate for
+    digital network
+  type: title-main
+- language: en
+  script: Latn
+  content: Characteristics of the electrical interfaceat hierarchical bit rate for
+    digital network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=79A624F9694E68A7E7A53989B8745D11
+docidentifier:
+- content: GB/T 7611-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 7611-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 7611

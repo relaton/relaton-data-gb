@@ -1,0 +1,60 @@
+---
+id: GBT1441061993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 飞行力学  概念、量和符号  飞机几何形状
+  type: title-main
+- language: zh
+  script: Hans
+  content: 飞行力学  概念、量和符号  飞机几何形状
+  type: main
+- language: en
+  script: Latn
+  content: Flight mechanics
+  type: title-main
+- language: en
+  script: Latn
+  content: Flight mechanics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0434B4D49ED0C1D50B4B0740008B96F8
+docidentifier:
+- content: GB/T 14410.6-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-04-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '1993'
+      content: GB/T 14410.6-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V04
+    text: 基础标准与通用方法
+  plannumber: GB/T 14410

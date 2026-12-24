@@ -1,0 +1,61 @@
+---
+id: GBT24701995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用固定电阻器、固定电容器型号命名方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用固定电阻器、固定电容器型号命名方法
+  type: main
+- language: en
+  script: Latn
+  content: Type designation system for fixed resistors and fixed capacitors for use
+    in electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Type designation system for fixed resistors and fixed capacitors for use
+    in electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE77D65BB320F21F294617072CC5EE57
+docidentifier:
+- content: GB/T 2470-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 2470-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L11
+    text: 电容器
+  plannumber: GB/T 2470

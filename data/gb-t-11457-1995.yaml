@@ -1,0 +1,59 @@
+---
+id: GBT114571995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 软件工程术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 软件工程术语
+  type: main
+- language: en
+  script: Latn
+  content: Software engineering terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Software engineering terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3413F6ED7EBF81BFFABB0E5F4CC771E0
+docidentifier:
+- content: GB/T 11457-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-05-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 11457-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L77
+    text: 软件工程
+  plannumber: GB/T 11457

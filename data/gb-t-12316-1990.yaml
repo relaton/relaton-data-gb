@@ -1,0 +1,59 @@
+---
+id: GBT123161990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 感官分析方法“A”-“非A” 检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 感官分析方法“A”-“非A” 检验
+  type: main
+- language: en
+  script: Latn
+  content: Sensory analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Sensory analysis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A7E74E237B9AF174E6564A64A120CCD9
+docidentifier:
+- content: GB/T 12316-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-04-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.240'
+    text: Sensory analysis
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12316-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B04
+    text: 基础标准与通用方法
+  plannumber: GB/T 12316

@@ -1,0 +1,70 @@
+---
+id: GBT478732026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路运输车辆卫星定位系统 北斗定位数据传输安全技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路运输车辆卫星定位系统 北斗定位数据传输安全技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Global navigation satellite system for vehicles engaged in road transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Global navigation satellite system for vehicles engaged in road transport
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EEFE587B22BCABBD1BD784D0CB81CD52
+docidentifier:
+- content: GB/T 47873-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47873-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M35
+    text: 卫星通信设备
+  plannumber: GB/T 47873

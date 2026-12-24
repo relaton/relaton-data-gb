@@ -1,0 +1,67 @@
+---
+id: GB194572009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 危险货物涂料包装检验安全规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 危险货物涂料包装检验安全规范
+  type: main
+- language: en
+  script: Latn
+  content: Safety code for inspection of packaging of dangerous goods for paint
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety code for inspection of packaging of dangerous goods for paint
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D92F18712BFEA198AC8007B8B4D2F55B
+docidentifier:
+- content: GB 19457-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-06-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB 19457-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB 19457

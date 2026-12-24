@@ -1,0 +1,70 @@
+---
+id: GBT894412008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸浆 成批销售质量的测定  第1部分：浆板浆包及浆块（急骤干燥浆）浆包
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸浆 成批销售质量的测定  第1部分：浆板浆包及浆块（急骤干燥浆）浆包
+  type: main
+- language: en
+  script: Latn
+  content: 'Pulps '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Pulps '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=70C3D5D8FAD4C0B24942E7B91D127E54
+docidentifier:
+- content: GB/T 8944.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.010'
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 8944.1-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y30
+    text: 造纸综合
+  plannumber: GB/T 8944

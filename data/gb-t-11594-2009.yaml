@@ -1,0 +1,70 @@
+---
+id: GBT115942009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公用数据网上数据终端设备（DTE）与数据电路终接设备（DCE）间的互换电路定义表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公用数据网上数据终端设备（DTE）与数据电路终接设备（DCE）间的互换电路定义表
+  type: main
+- language: en
+  script: Latn
+  content: List of definitions for interchange circuits between data terminal equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: List of definitions for interchange circuits between data terminal equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D4B97AD5B06D73F5BF5CDFBFCEA19288
+docidentifier:
+- content: GB/T 11594-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 11594-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 11594

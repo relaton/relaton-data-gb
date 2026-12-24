@@ -1,0 +1,70 @@
+---
+id: GBT116052005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 湿度测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 湿度测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of humidity measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of humidity measurement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC8617DA62FED5133E26025F3EE08446
+docidentifier:
+- content: GB/T 11605-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 11605-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N50
+    text: 物质成份分析仪器与环境监测仪器综合
+  plannumber: GB/T 11605

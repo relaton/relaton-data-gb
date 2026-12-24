@@ -1,0 +1,71 @@
+---
+id: GBT2067112020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 非金属垫片材料分类体系及试验方法 第1部分:非金属垫片材料分类体系
+  type: title-main
+- language: zh
+  script: Hans
+  content: 非金属垫片材料分类体系及试验方法 第1部分:非金属垫片材料分类体系
+  type: main
+- language: en
+  script: Latn
+  content: Classification system and test methods for nonmetallic gasket materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification system and test methods for nonmetallic gasket materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3B0F8D605853EC369C2862F27899404C
+docidentifier:
+- content: GB/T 20671.1-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2020'
+      content: GB/T 20671.1-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q69
+    text: 其他非金属矿制品
+  plannumber: GB/T 20671

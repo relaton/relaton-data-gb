@@ -1,0 +1,59 @@
+---
+id: GBT48311984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电机产品型号编制方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电机产品型号编制方法
+  type: main
+- language: en
+  script: Latn
+  content: Specification for model of rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for model of rotating electrical machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA56954EF2517340C7D07E89F56DC8DD
+docidentifier:
+- content: GB/T 4831-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-12-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.160'
+    text: Rotating machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4831-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K20
+    text: 旋转电机综合
+  plannumber: GB/T 4831

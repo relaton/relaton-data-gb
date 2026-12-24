@@ -1,0 +1,59 @@
+---
+id: GBT150551994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冲压件未注公差尺寸极限偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冲压件未注公差尺寸极限偏差
+  type: main
+- language: en
+  script: Latn
+  content: Permissible stamping varitions in dimensions without tolerance indication
+  type: title-main
+- language: en
+  script: Latn
+  content: Permissible stamping varitions in dimensions without tolerance indication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D0CCA864EEEB14F633E9B7B0EE6909A5
+docidentifier:
+- content: GB/T 15055-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-05-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15055-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J32
+    text: 锻压
+  plannumber: GB/T 15055

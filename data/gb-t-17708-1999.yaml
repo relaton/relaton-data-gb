@@ -1,0 +1,59 @@
+---
+id: GBT177081999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 报价请求报文
+  type: title-main
+- language: zh
+  script: Hans
+  content: 报价请求报文
+  type: main
+- language: en
+  script: Latn
+  content: Request for quote message
+  type: title-main
+- language: en
+  script: Latn
+  content: Request for quote message
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7648261BD4C973282BA3AB8CB838C0E
+docidentifier:
+- content: GB/T 17708-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17708-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L73
+    text: 信息处理系统设计与文件编制
+  plannumber: GB/T 17708

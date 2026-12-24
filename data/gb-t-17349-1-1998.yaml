@@ -1,0 +1,60 @@
+---
+id: GBT1734911998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆  汽车诊断系统  词汇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆  汽车诊断系统  词汇
+  type: main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=32EBA34B767951B728F64A0F64169B2A
+docidentifier:
+- content: GB/T 17349.1-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.01
+    text: Road vehicle systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1998'
+      content: GB/T 17349.1-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T35
+    text: 车用电子、电气设备与仪表综合
+  plannumber: GB/T 17349

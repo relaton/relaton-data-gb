@@ -1,0 +1,71 @@
+---
+id: GB4706482009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  加湿器的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  加湿器的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=62F4D583DD3F61A5FAFFAACAC3C7EC11
+docidentifier:
+- content: GB 4706.48-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 48
+      origyr: '2009'
+      content: GB 4706.48-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 4706

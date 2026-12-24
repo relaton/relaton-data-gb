@@ -1,0 +1,59 @@
+---
+id: GB148611993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 应用电视设备安全要求及试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 应用电视设备安全要求及试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements and testing methodsfor equipments of applied TV
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements and testing methodsfor equipments of applied TV
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7E83F84AE443350C71331AAC1D97DDEE
+docidentifier:
+- content: GB 14861-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.20
+    text: Radio receivers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14861-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M76
+    text: 工业与教育电视
+  plannumber: GB 14861

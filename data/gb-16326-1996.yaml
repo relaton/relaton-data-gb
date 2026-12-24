@@ -1,0 +1,59 @@
+---
+id: GB163261996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 坚果食品卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 坚果食品卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard of nut
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard of nut
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9EFB6903AAAE962B53975C5E56279E4B
+docidentifier:
+- content: GB 16326-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-06-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.080'
+    text: Fruits. Vegetables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16326-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 16326

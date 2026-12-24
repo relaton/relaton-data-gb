@@ -1,0 +1,70 @@
+---
+id: GBT250452025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玄武岩纤维无捻粗纱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玄武岩纤维无捻粗纱
+  type: main
+- language: en
+  script: Latn
+  content: Basalt fiber roving
+  type: title-main
+- language: en
+  script: Latn
+  content: Basalt fiber roving
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A3975D54FE57158AA26B4AA51F3ECC35
+docidentifier:
+- content: GB/T 25045-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-01-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '59.100'
+    text: Materials for the reinforcement of composites
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 25045-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q36
+    text: 玻璃纤维
+  plannumber: GB/T 25045

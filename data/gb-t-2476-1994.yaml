@@ -1,0 +1,59 @@
+---
+id: GBT24761994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 普通磨料  代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 普通磨料  代号
+  type: main
+- language: en
+  script: Latn
+  content: Symbols of abrasive materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Symbols of abrasive materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A048A90A88490E5698F428B463A20674
+docidentifier:
+- content: GB/T 2476-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 2476-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J43
+    text: 磨料与磨具
+  plannumber: GB/T 2476

@@ -1,0 +1,72 @@
+---
+id: GBT459802025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 飞机供电特性数字式测试要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 飞机供电特性数字式测试要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements for digital testing equipment for aircraft electrical power
+    characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for digital testing equipment for aircraft electrical power
+    characteristics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8F4623A1B1860DAAAD98D289DE248F05
+docidentifier:
+- content: GB/T 45980-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45980-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V31
+    text: 发动机辅助系统及其附件
+  plannumber: GB/T 45980

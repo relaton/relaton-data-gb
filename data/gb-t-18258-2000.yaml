@@ -1,0 +1,59 @@
+---
+id: GBT182582000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 阻尼材料  阻尼性能测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 阻尼材料  阻尼性能测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Damping materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Damping materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=540FE13BFFD69D2E45677DEA3FC1C10F
+docidentifier:
+- content: GB/T 18258-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-11-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18258-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 18258

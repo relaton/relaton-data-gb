@@ -1,0 +1,59 @@
+---
+id: GBT39291983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准电池
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准电池
+  type: main
+- language: en
+  script: Latn
+  content: Standard cells
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard cells
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1D72FC1F3F42819AD13BABC40430C643
+docidentifier:
+- content: GB/T 3929-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-11-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 3929-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 3929

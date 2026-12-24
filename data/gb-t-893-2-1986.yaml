@@ -1,0 +1,60 @@
+---
+id: GBT89321986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 孔用弹性挡圈  B型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 孔用弹性挡圈  B型
+  type: main
+- language: en
+  script: Latn
+  content: Circlips for hole
+  type: title-main
+- language: en
+  script: Latn
+  content: Circlips for hole
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A53E0CC85D17E3AF472A0699BEC1B35E
+docidentifier:
+- content: GB/T 893.2-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1967-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.30
+    text: Washers, locking elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1986'
+      content: GB/T 893.2-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 893

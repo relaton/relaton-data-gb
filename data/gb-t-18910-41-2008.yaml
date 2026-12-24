@@ -1,0 +1,71 @@
+---
+id: GBT18910412008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液晶显示器件 第4-1部分：彩色矩阵液晶显示模块 基本额定值和特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液晶显示器件 第4-1部分：彩色矩阵液晶显示模块 基本额定值和特性
+  type: main
+- language: en
+  script: Latn
+  content: Liquid crystal display devices Part 4
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquid crystal display devices Part 4
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3B07600C0B2C8CEA1673FCE56AD123A5
+docidentifier:
+- content: GB/T 18910.41-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.120'
+    text: Electronic display devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 41
+      origyr: '2008'
+      content: GB/T 18910.41-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L40
+    text: 半导体分立器件综合
+  plannumber: GB/T 18910

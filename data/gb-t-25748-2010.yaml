@@ -1,0 +1,59 @@
+---
+id: GBT257482010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压铸镁合金
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压铸镁合金
+  type: main
+- language: en
+  script: Latn
+  content: Die casting magnesium alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Die casting magnesium alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01AF925CEA785475464A7E54E35D94F4
+docidentifier:
+- content: GB/T 25748-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.20
+    text: Magnesium and magnesium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25748-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 25748

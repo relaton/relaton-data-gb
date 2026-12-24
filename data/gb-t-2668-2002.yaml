@@ -1,0 +1,59 @@
+---
+id: GBT26682002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 男女单服套装规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 男女单服套装规格
+  type: main
+- language: en
+  script: Latn
+  content: Sizes for zhongshan coats
+  type: title-main
+- language: en
+  script: Latn
+  content: Sizes for zhongshan coats
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0CDAAC083FF8F572AD5D74BF6FF64CBD
+docidentifier:
+- content: GB/T 2668-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 2668-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y76
+    text: 服装、服饰品
+  plannumber: GB/T 2668

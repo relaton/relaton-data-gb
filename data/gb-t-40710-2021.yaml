@@ -1,0 +1,70 @@
+---
+id: GBT407102021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基于NFC的集装箱电子箱封及系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基于NFC的集装箱电子箱封及系统
+  type: main
+- language: en
+  script: Latn
+  content: Container electronics seal  and the system based on NFC
+  type: title-main
+- language: en
+  script: Latn
+  content: Container electronics seal  and the system based on NFC
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2BE669047B462507910F1D05BE2817E8
+docidentifier:
+- content: GB/T 40710-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 55.180.10
+    text: General purpose containers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40710-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A85
+    text: 集装箱、托盘、货架
+  plannumber: GB/T 40710

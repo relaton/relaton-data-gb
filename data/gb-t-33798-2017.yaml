@@ -1,0 +1,70 @@
+---
+id: GBT337982017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 生物聚酯连卷袋
+  type: title-main
+- language: zh
+  script: Hans
+  content: 生物聚酯连卷袋
+  type: main
+- language: en
+  script: Latn
+  content: Bio
+  type: title-main
+- language: en
+  script: Latn
+  content: Bio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3C8ECBBB4881350FFC39F8B0D5E14456
+docidentifier:
+- content: GB/T 33798-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.01
+    text: Rubber and plastics products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33798-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y28
+    text: 日用塑料制品
+  plannumber: GB/T 33798

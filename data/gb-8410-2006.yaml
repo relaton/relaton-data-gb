@@ -1,0 +1,70 @@
+---
+id: GB84102006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车内饰材料的燃烧特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车内饰材料的燃烧特性
+  type: main
+- language: en
+  script: Latn
+  content: Flammability of automotive interior materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Flammability of automotive interior materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3DE166F9BE090345EF2AF5034BB431E4
+docidentifier:
+- content: GB 8410-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB 8410-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 8410

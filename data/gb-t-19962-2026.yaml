@@ -1,0 +1,72 @@
+---
+id: GBT199622026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地热电站接入电力系统技术规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地热电站接入电力系统技术规定
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for connecting geothermal power station to power
+    system
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for connecting geothermal power station to power
+    system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=951A24F2D9766E47BF820A6430702194
+docidentifier:
+- content: GB/T 19962-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 19962-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F15
+    text: 地热能
+  plannumber: GB/T 19962

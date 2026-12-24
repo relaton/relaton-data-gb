@@ -1,0 +1,59 @@
+---
+id: GB141921993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木材采伐运输安全通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木材采伐运输安全通则
+  type: main
+- language: en
+  script: Latn
+  content: Safety code of practice for logging operations
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety code of practice for logging operations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5DE91775160474550CFF072A82C281E8
+docidentifier:
+- content: GB 14192-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-02-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.020'
+    text: Wood technology processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14192-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C72
+    text: 生产环境安全卫生设施
+  plannumber: GB 14192

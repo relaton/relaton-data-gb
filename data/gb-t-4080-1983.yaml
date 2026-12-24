@@ -1,0 +1,56 @@
+---
+id: GBT40801983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于放射性测量的试管尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于放射性测量的试管尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of test tubes for radioactivity measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of test tubes for radioactivity measurements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A12A218E7264D8BFAB296CE8C8561DAC
+docidentifier:
+- content: GB/T 4080-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-12-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 4080-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F81
+    text: 通用核仪器
+  plannumber: GB/T 4080

@@ -1,0 +1,58 @@
+---
+id: GBT297902013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 即时检测  质量和能力的要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 即时检测  质量和能力的要求
+  type: main
+- language: en
+  script: Latn
+  content: Point
+  type: title-main
+- language: en
+  script: Latn
+  content: Point
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2109BEDC97F0AF8B677D121BD7B1F579
+docidentifier:
+- content: GB/T 29790-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.10;11.100
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29790-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 29790

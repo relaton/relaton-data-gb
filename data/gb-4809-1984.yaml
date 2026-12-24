@@ -1,0 +1,59 @@
+---
+id: GB48091984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品中氟允许量标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品中氟允许量标准
+  type: main
+- language: en
+  script: Latn
+  content: Permitted level of fluorine in foods
+  type: title-main
+- language: en
+  script: Latn
+  content: Permitted level of fluorine in foods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81A96E4008DB152CA4A35E4CDEC9E3ED
+docidentifier:
+- content: GB 4809-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 4809-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 4809

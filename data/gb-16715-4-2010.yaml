@@ -1,0 +1,71 @@
+---
+id: GB1671542010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 瓜菜作物种子  第4部分：甘蓝类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 瓜菜作物种子  第4部分：甘蓝类
+  type: main
+- language: en
+  script: Latn
+  content: 'Seeds of gourd and vegetable '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Seeds of gourd and vegetable '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=60B3C880AB437216EF858D777096538A
+docidentifier:
+- content: GB 16715.4-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.01
+    text: Fruits, vegetables and derived products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2010'
+      content: GB 16715.4-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B31
+    text: 爪果、蔬菜种植与产品
+  plannumber: GB 16715

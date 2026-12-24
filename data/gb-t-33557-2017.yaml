@@ -1,0 +1,70 @@
+---
+id: GBT335572017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地面数字电视测试用码流规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地面数字电视测试用码流规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification of testing TS for terrestrial digital television
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of testing TS for terrestrial digital television
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DD2FB4ED60FB0D6B747B7A1393AC32C9
+docidentifier:
+- content: GB/T 33557-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33557-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L85
+    text: 电子测量与仪器综合
+  plannumber: GB/T 33557

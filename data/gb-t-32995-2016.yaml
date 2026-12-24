@@ -1,0 +1,70 @@
+---
+id: GBT329952016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁屏蔽玻璃
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁屏蔽玻璃
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic shielding glass
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic shielding glass
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8042D2EF12A064A27983F64709A893B4
+docidentifier:
+- content: GB/T 32995-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.040'
+    text: Glass
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32995-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q34
+    text: 工业技术玻璃
+  plannumber: GB/T 32995

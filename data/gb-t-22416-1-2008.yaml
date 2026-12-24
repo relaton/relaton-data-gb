@@ -1,0 +1,60 @@
+---
+id: GBT2241612008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机  维护  第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机  维护  第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C7F321A933B7F71B9199BE645FB48B6D
+docidentifier:
+- content: GB/T 22416.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-10-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 22416.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 22416

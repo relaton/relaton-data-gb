@@ -1,0 +1,59 @@
+---
+id: GBT86851988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织品和服装使用说明的图形符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织品和服装使用说明的图形符号
+  type: main
+- language: en
+  script: Latn
+  content: Care labelling code of textiles and apparel
+  type: title-main
+- language: en
+  script: Latn
+  content: Care labelling code of textiles and apparel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E1C3F0B3E378137179EB8EBE0FDCA106
+docidentifier:
+- content: GB/T 8685-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 8685-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W04
+    text: 基础标准与通用方法
+  plannumber: GB/T 8685

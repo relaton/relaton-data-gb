@@ -1,0 +1,60 @@
+---
+id: GBT7920162004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路施工与养护设备  石屑撒布机  术语和商业规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路施工与养护设备  石屑撒布机  术语和商业规格
+  type: main
+- language: en
+  script: Latn
+  content: Road construction and maintenance equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Road construction and maintenance equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81C08C20547B5C5D6499764C04DE9CBC
+docidentifier:
+- content: GB/T 7920.16-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-01-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 16
+      origyr: '2004'
+      content: GB/T 7920.16-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 7920

@@ -1,0 +1,70 @@
+---
+id: GBT453732025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油和液体石油产品  罐内密度直接测量  谐振筒密度计法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油和液体石油产品  罐内密度直接测量  谐振筒密度计法
+  type: main
+- language: en
+  script: Latn
+  content: Petroleum and liquid petroleum products
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and liquid petroleum products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19DD4BD4370BFBF4B1B013AC02A3FA75
+docidentifier:
+- content: GB/T 45373-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.30
+    text: Volumetric equipment and measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45373-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 45373

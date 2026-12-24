@@ -1,0 +1,60 @@
+---
+id: GBT1678421998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业产品售后服务  第2部分  维修
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业产品售后服务  第2部分  维修
+  type: main
+- language: en
+  script: Latn
+  content: After
+  type: title-main
+- language: en
+  script: Latn
+  content: After
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E44C1FAD6BFB69A9504E4F4B4728A70B
+docidentifier:
+- content: GB/T 16784.2-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.080.01
+    text: Services in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1998'
+      content: GB/T 16784.2-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A12
+    text: 供应与使用关系
+  plannumber: GB/T 16784

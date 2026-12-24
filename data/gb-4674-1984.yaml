@@ -1,0 +1,56 @@
+---
+id: GB46741984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磨削机械安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磨削机械安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety code for grinding machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety code for grinding machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B7DA99C4F85E2DFADCAE9BFB3BF78446
+docidentifier:
+- content: GB 4674-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-07-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 4674-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J55
+    text: 磨床
+  plannumber: GB 4674

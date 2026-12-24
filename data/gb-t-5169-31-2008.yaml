@@ -1,0 +1,71 @@
+---
+id: GBT5169312008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品着火危险试验  第31部分：火焰表面蔓延  总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品着火危险试验  第31部分：火焰表面蔓延  总则
+  type: main
+- language: en
+  script: Latn
+  content: 'Fire hazard testing for electric and eletronic products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fire hazard testing for electric and eletronic products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C89BFE062AFFA8BD9FE091DE17A793F2
+docidentifier:
+- content: GB/T 5169.31-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 31
+      origyr: '2008'
+      content: GB/T 5169.31-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 5169

@@ -1,0 +1,59 @@
+---
+id: GB189852003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 潜水员供气量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 潜水员供气量
+  type: main
+- language: en
+  script: Latn
+  content: Amount of supply gases for divers
+  type: title-main
+- language: en
+  script: Latn
+  content: Amount of supply gases for divers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=25CE197E4142D4B71CC77FAE5A9C8343
+docidentifier:
+- content: GB 18985-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 18985-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R53
+    text: 潜水与潜水生理条件
+  plannumber: GB 18985

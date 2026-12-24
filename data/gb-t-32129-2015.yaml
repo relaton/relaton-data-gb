@@ -1,0 +1,70 @@
+---
+id: GBT321292015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电线电缆用无卤低烟阻燃电缆料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电线电缆用无卤低烟阻燃电缆料
+  type: main
+- language: en
+  script: Latn
+  content: Halogen free low smoke and flame
+  type: title-main
+- language: en
+  script: Latn
+  content: Halogen free low smoke and flame
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=108483F61AEA92EEDBF6C502B667FB5E
+docidentifier:
+- content: GB/T 32129-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32129-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 32129

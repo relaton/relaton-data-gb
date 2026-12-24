@@ -1,0 +1,60 @@
+---
+id: GBT770311987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁道车辆标记  一般规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁道车辆标记  一般规则
+  type: main
+- language: en
+  script: Latn
+  content: Lettering and marking of railway cars
+  type: title-main
+- language: en
+  script: Latn
+  content: Lettering and marking of railway cars
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4E8FF818C25D7F78A6F7AAE11C6966A8
+docidentifier:
+- content: GB/T 7703.1-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-05-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1987'
+      content: GB/T 7703.1-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S50
+    text: 铁路车辆综合
+  plannumber: GB/T 7703

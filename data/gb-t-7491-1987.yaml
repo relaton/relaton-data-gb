@@ -1,0 +1,59 @@
+---
+id: GBT74911987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  挥发酚的测定  蒸馏后溴化容量法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  挥发酚的测定  蒸馏后溴化容量法
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=504505E94C027B3051819A6ADC6755E7
+docidentifier:
+- content: GB/T 7491-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7491-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z16
+    text: 水环境有毒害物质分析方法
+  plannumber: GB/T 7491

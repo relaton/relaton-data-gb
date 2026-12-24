@@ -1,0 +1,59 @@
+---
+id: GBT76742008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压72.5kV及以上气体绝缘金属封闭开关设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压72.5kV及以上气体绝缘金属封闭开关设备
+  type: main
+- language: en
+  script: Latn
+  content: Gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1AE15B27C556DAA07F5A5A916074996A
+docidentifier:
+- content: GB/T 7674-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 7674-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB/T 7674

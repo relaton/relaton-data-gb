@@ -1,0 +1,60 @@
+---
+id: GBT832172002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药合理使用准则(七)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药合理使用准则(七)
+  type: main
+- language: en
+  script: Latn
+  content: Guideline for safety application of pesticides
+  type: title-main
+- language: en
+  script: Latn
+  content: Guideline for safety application of pesticides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B6AA0D73ED12B9D9DFE65F7C017AEE62
+docidentifier:
+- content: GB/T 8321.7-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2002'
+      content: GB/T 8321.7-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B17
+    text: 农药管理与使用方法
+  plannumber: GB/T 8321

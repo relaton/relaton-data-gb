@@ -1,0 +1,60 @@
+---
+id: GBT680982000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 往复式内燃机  零部件和系统术语  第8部分:起动系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 往复式内燃机  零部件和系统术语  第8部分:起动系统
+  type: main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F99EC584ED11F69DC41B08AEBFF9AF44
+docidentifier:
+- content: GB/T 6809.8-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2000'
+      content: GB/T 6809.8-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J90
+    text: 活塞式内燃机与其它动力设备综合
+  plannumber: GB/T 6809

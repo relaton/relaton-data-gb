@@ -1,0 +1,59 @@
+---
+id: GB48242004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业、科学和医疗(ISM)射频设备  电磁骚扰特性  限值和测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业、科学和医疗(ISM)射频设备  电磁骚扰特性  限值和测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Industrial
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE9C45BCF33C20FEF93CC7E108AFA990
+docidentifier:
+- content: GB 4824-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 4824-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB 4824

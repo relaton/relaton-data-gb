@@ -1,0 +1,72 @@
+---
+id: GBT411392021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息分类编码及元数据标准符合性测试要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息分类编码及元数据标准符合性测试要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements of standard conformance testing for information classification
+    coding and metadata
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements of standard conformance testing for information classification
+    coding and metadata
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9CF14AAC3C8E1C67AF844E67244CD408
+docidentifier:
+- content: GB/T 41139-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.240'
+    text: Applications of information technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 41139-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L07
+    text: 电子计算机应用
+  plannumber: GB/T 41139

@@ -1,0 +1,70 @@
+---
+id: GBT268982011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大花惠兰盆花质量等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大花惠兰盆花质量等级
+  type: main
+- language: en
+  script: Latn
+  content: Product grade for potted cymbidium
+  type: title-main
+- language: en
+  script: Latn
+  content: Product grade for potted cymbidium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8FD1D15F5204284B22BF5A624EB8B2B1
+docidentifier:
+- content: GB/T 26898-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26898-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B62
+    text: 观赏植物
+  plannumber: GB/T 26898

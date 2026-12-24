@@ -1,0 +1,61 @@
+---
+id: GBT167251997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 全球海上遇险和安全系统(GMDSS)  船用单边带收、发信机技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 全球海上遇险和安全系统(GMDSS)  船用单边带收、发信机技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for transmitter and receiver for globle marine distress  safty
+    system
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for transmitter and receiver for globle marine distress  safty
+    system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E6C5C840E3E198FB6E8819917EADAC82
+docidentifier:
+- content: GB/T 16725-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-01-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16725-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R28
+    text: 船舶通信、导航设备的管理、使用及维修
+  plannumber: GB/T 16725

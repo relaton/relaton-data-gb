@@ -1,0 +1,59 @@
+---
+id: GB184552001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装回收标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装回收标志
+  type: main
+- language: en
+  script: Latn
+  content: Packaging recycle mark
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging recycle mark
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5D3EC1DE66A967B1E03BA9C0B3CC5311
+docidentifier:
+- content: GB 18455-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18455-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB 18455

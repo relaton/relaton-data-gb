@@ -1,0 +1,59 @@
+---
+id: GBT145811993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  湖泊和水库采样技术指导
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  湖泊和水库采样技术指导
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=04E5B825A58EC4C5713FB5EE5D444199
+docidentifier:
+- content: GB/T 14581-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.10
+    text: Water of natural resources
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14581-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z12
+    text: 液体介质与植物、动物、人体器官采样方法
+  plannumber: GB/T 14581

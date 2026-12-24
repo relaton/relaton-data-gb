@@ -1,0 +1,70 @@
+---
+id: GBT213622008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 商业或工业用及类似用途的热泵热水机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 商业或工业用及类似用途的热泵热水机
+  type: main
+- language: en
+  script: Latn
+  content: 'Heat pump water heater for commercial '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Heat pump water heater for commercial '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E9DE0C33D7157F729706C75CEA7E906
+docidentifier:
+- content: GB/T 21362-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.200'
+    text: Refrigerating technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21362-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB/T 21362

@@ -1,0 +1,60 @@
+---
+id: GBT1904212003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用成像部门的评价及例行试验  第3-1部分:X射线摄影和透视系统用X射线设备成像性能验收试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用成像部门的评价及例行试验  第3-1部分:X射线摄影和透视系统用X射线设备成像性能验收试验
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F039CDA31259D57A323D4BFB94044D9
+docidentifier:
+- content: GB/T 19042.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-01-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 19042.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C43
+    text: 医用射线设备
+  plannumber: GB/T 19042

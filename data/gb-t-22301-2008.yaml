@@ -1,0 +1,59 @@
+---
+id: GBT223012008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 干迷迭香
+  type: title-main
+- language: zh
+  script: Hans
+  content: 干迷迭香
+  type: main
+- language: en
+  script: Latn
+  content: Dried rosemary
+  type: title-main
+- language: en
+  script: Latn
+  content: Dried rosemary
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1D846FC8535C83B4D0C2633C3626A715
+docidentifier:
+- content: GB/T 22301-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22301-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X66
+    text: 调味品
+  plannumber: GB/T 22301

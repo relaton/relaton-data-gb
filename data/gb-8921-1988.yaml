@@ -1,0 +1,59 @@
+---
+id: GB89211988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磷肥放射性镭-226限量卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磷肥放射性镭-226限量卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Limit standard of radioactive Ra
+  type: title-main
+- language: en
+  script: Latn
+  content: Limit standard of radioactive Ra
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F6712BA027336D30F045944AEA878464
+docidentifier:
+- content: GB 8921-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-03-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 8921-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C57
+    text: 放射卫生防护
+  plannumber: GB 8921

@@ -1,0 +1,59 @@
+---
+id: GBT155371995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理  SGML 支持设施  公用文本拥有者标识符登记规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理  SGML 支持设施  公用文本拥有者标识符登记规程
+  type: main
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E139CAFEADACD342F88148FEBDA0C83
+docidentifier:
+- content: GB/T 15537-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-04-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15537-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L76
+    text: 文本准备与交换
+  plannumber: GB/T 15537

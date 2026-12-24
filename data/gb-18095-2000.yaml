@@ -1,0 +1,59 @@
+---
+id: GB180952000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 乳化炸药
+  type: title-main
+- language: zh
+  script: Hans
+  content: 乳化炸药
+  type: main
+- language: en
+  script: Latn
+  content: Emulsion explosive
+  type: title-main
+- language: en
+  script: Latn
+  content: Emulsion explosive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5C6DB567D8756EBE495C5C6243981293
+docidentifier:
+- content: GB 18095-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-05-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18095-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G89
+    text: 火工产品
+  plannumber: GB 18095

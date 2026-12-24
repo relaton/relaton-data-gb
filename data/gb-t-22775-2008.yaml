@@ -1,0 +1,70 @@
+---
+id: GBT227752008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 计时仪器用齿轮  端面齿轮
+  type: title-main
+- language: zh
+  script: Hans
+  content: 计时仪器用齿轮  端面齿轮
+  type: main
+- language: en
+  script: Latn
+  content: 'Gears for timekeeping instruments '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Gears for timekeeping instruments '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=51588CD27F1C1C74DE07D982F98F6BE4
+docidentifier:
+- content: GB/T 22775-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 39.040.01
+    text: Horology in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22775-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y11
+    text: 钟表
+  plannumber: GB/T 22775

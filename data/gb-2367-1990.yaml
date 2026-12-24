@@ -1,0 +1,59 @@
+---
+id: GB23671990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业亚硝酸钠
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业亚硝酸钠
+  type: main
+- language: en
+  script: Latn
+  content: Sodium nitrite for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Sodium nitrite for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=23BC397E493B71370C5BF20B0A123509
+docidentifier:
+- content: GB 2367-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 2367-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB 2367

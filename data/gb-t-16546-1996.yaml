@@ -1,0 +1,59 @@
+---
+id: GBT165461996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 定形耐火制品包装、标志、运输和储存
+  type: title-main
+- language: zh
+  script: Hans
+  content: 定形耐火制品包装、标志、运输和储存
+  type: main
+- language: en
+  script: Latn
+  content: Shaped refractory products
+  type: title-main
+- language: en
+  script: Latn
+  content: Shaped refractory products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=727A89084B5829A7D53BC2673E9C6E88
+docidentifier:
+- content: GB/T 16546-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.01
+    text: Construction materials in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16546-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q40
+    text: 耐火材料综合
+  plannumber: GB/T 16546

@@ -1,0 +1,59 @@
+---
+id: GBT113341989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 圆锥公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 圆锥公差
+  type: main
+- language: en
+  script: Latn
+  content: Cone tolerance
+  type: title-main
+- language: en
+  script: Latn
+  content: Cone tolerance
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2EC1030D137B054C60D09AB02D27A043
+docidentifier:
+- content: GB/T 11334-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-04-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11334-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 11334

@@ -1,0 +1,71 @@
+---
+id: GBT445972017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械制图 滚动轴承表示法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械制图 滚动轴承表示法
+  type: main
+- language: en
+  script: Latn
+  content: Technical drawings
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical drawings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43E31287F183E9E15FEA56C31BFF1B6B
+docidentifier:
+- content: GB/T 4459.7-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2017'
+      content: GB/T 4459.7-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 4459

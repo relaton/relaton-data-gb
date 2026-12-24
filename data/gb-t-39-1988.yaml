@@ -1,0 +1,59 @@
+---
+id: GBT391988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 方螺母  C级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 方螺母  C级
+  type: main
+- language: en
+  script: Latn
+  content: Square nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Square nuts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3C6EA314BE792E8C1D3EA5A2CCA757E7
+docidentifier:
+- content: GB/T 39-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 39-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 39

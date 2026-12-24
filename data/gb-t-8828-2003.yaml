@@ -1,0 +1,59 @@
+---
+id: GBT88282003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 防老剂 4010NA
+  type: title-main
+- language: zh
+  script: Hans
+  content: 防老剂 4010NA
+  type: main
+- language: en
+  script: Latn
+  content: Antioxidant 4010NA
+  type: title-main
+- language: en
+  script: Latn
+  content: Antioxidant 4010NA
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=866F9BA1BC21B6EAED758722F4401F68
+docidentifier:
+- content: GB/T 8828-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.40
+    text: Surface active agents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 8828-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G71
+    text: 化学助剂
+  plannumber: GB/T 8828

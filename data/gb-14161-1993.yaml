@@ -1,0 +1,59 @@
+---
+id: GB141611993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 矿山安全标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 矿山安全标志
+  type: main
+- language: en
+  script: Latn
+  content: Mine safety signs
+  type: title-main
+- language: en
+  script: Latn
+  content: Mine safety signs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A2B2DD6B83D47A110292CE58DA29BEEE
+docidentifier:
+- content: GB 14161-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.020'
+    text: Mining and quarrying
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14161-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB 14161

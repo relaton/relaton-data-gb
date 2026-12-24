@@ -1,0 +1,70 @@
+---
+id: GBT29402025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 柴油机用喷油泵、调速器、喷油器弹簧 技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 柴油机用喷油泵、调速器、喷油器弹簧 技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Springs for fuel pump
+  type: title-main
+- language: en
+  script: Latn
+  content: Springs for fuel pump
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE1232468EC990D5A8A8C1288AAB1A99
+docidentifier:
+- content: GB/T 2940-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.160'
+    text: Springs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 2940-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J26
+    text: 弹簧
+  plannumber: GB/T 2940

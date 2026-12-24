@@ -1,0 +1,59 @@
+---
+id: GBT172041998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饮料酒分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饮料酒分类
+  type: main
+- language: en
+  script: Latn
+  content: Classification of alcoholic beverages
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of alcoholic beverages
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2EB8FEC17899DC4B96EF8264E1D2647F
+docidentifier:
+- content: GB/T 17204-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-01-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.160.10
+    text: Alcoholic beverages
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17204-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X60
+    text: 食品发酵、酿造综合
+  plannumber: GB/T 17204

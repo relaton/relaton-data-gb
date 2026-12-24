@@ -1,0 +1,70 @@
+---
+id: GBT158372008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字同步网接口要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字同步网接口要求
+  type: main
+- language: en
+  script: Latn
+  content: Interface requirements for digital synchronization network
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface requirements for digital synchronization network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D8D4B0BF061F864A80C894A6FCDEE6C
+docidentifier:
+- content: GB/T 15837-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-10-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 15837-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 15837

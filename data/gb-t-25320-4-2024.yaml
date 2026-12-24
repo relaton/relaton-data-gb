@@ -1,0 +1,71 @@
+---
+id: GBT2532042024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力系统管理及其信息交换 数据和通信安全 第4部分：包含MMS的协议集及其附件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力系统管理及其信息交换 数据和通信安全 第4部分：包含MMS的协议集及其附件
+  type: main
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF17CF006D8D11F306655287B28E2558
+docidentifier:
+- content: GB/T 25320.4-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.30
+    text: Control equipment for electric power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2024'
+      content: GB/T 25320.4-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 25320

@@ -1,0 +1,59 @@
+---
+id: GBT187692003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大宗商品电子交易规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大宗商品电子交易规范
+  type: main
+- language: en
+  script: Latn
+  content: Bulk stock electronic transaction specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Bulk stock electronic transaction specification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=768DA6A71FF165B01A212635D53EB7B5
+docidentifier:
+- content: GB/T 18769-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 18769-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A10
+    text: 商业、贸易、合同
+  plannumber: GB/T 18769

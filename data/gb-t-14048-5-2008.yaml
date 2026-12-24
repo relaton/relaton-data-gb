@@ -1,0 +1,71 @@
+---
+id: GBT1404852008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  第5-1部分：控制电路电器和开关元件  机电式控制电路电器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  第5-1部分：控制电路电器和开关元件  机电式控制电路电器
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4CD8E7A7DBE963AF5799D3A561668B82
+docidentifier:
+- content: GB/T 14048.5-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2008'
+      content: GB/T 14048.5-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 14048

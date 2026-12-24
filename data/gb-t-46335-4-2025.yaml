@@ -1,0 +1,71 @@
+---
+id: GBT4633542025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: IPv6支持度评测指标与评测方法 第4部分：数据中心
+  type: title-main
+- language: zh
+  script: Hans
+  content: IPv6支持度评测指标与评测方法 第4部分：数据中心
+  type: main
+- language: en
+  script: Latn
+  content: IPv6 adoption rate evaluation indicators and evaluation methods
+  type: title-main
+- language: en
+  script: Latn
+  content: IPv6 adoption rate evaluation indicators and evaluation methods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E240EB8169032DFA8CE634F1FF82A4C4
+docidentifier:
+- content: GB/T 46335.4-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2025'
+      content: GB/T 46335.4-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M04
+    text: 基础标准和通用方法
+  plannumber: GB/T 46335

@@ -1,0 +1,59 @@
+---
+id: GBT15652003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钩头型  楔键
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钩头型  楔键
+  type: main
+- language: en
+  script: Latn
+  content: Gib head taper keys
+  type: title-main
+- language: en
+  script: Latn
+  content: Gib head taper keys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E16044B4947F1BC9A480E87908F047E2
+docidentifier:
+- content: GB/T 1565-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.30
+    text: Keys and keyways, splines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 1565-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 1565

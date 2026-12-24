@@ -1,0 +1,60 @@
+---
+id: GBT4857181992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装  运输包装件  编制性能试验大纲的定量数据
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装  运输包装件  编制性能试验大纲的定量数据
+  type: main
+- language: en
+  script: Latn
+  content: Packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7FB602D19FA091F02D1C7378A59BA388
+docidentifier:
+- content: GB/T 4857.18-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 18
+      origyr: '1992'
+      content: GB/T 4857.18-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB/T 4857

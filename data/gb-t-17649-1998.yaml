@@ -1,0 +1,59 @@
+---
+id: GBT176491998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 复印机械-图像印位精度及测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 复印机械-图像印位精度及测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Duplicating machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Duplicating machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A6417EB59B99CCA335D305401C0E00E2
+docidentifier:
+- content: GB/T 17649-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17649-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N47
+    text: 缩微复印机械
+  plannumber: GB/T 17649

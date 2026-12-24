@@ -1,0 +1,60 @@
+---
+id: GBT9364102013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小型熔断器  第10部分：用户指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小型熔断器  第10部分：用户指南
+  type: main
+- language: en
+  script: Latn
+  content: Miniature fuses
+  type: title-main
+- language: en
+  script: Latn
+  content: Miniature fuses
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A2FE5AFA5D30C8F28397767C5B320C39
+docidentifier:
+- content: GB/T 9364.10-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2013'
+      content: GB/T 9364.10-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 9364

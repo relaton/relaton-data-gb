@@ -1,0 +1,59 @@
+---
+id: GBT152702001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烟草和烟草制品  聚丙烯丝束滤棒
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烟草和烟草制品  聚丙烯丝束滤棒
+  type: main
+- language: en
+  script: Latn
+  content: Tobacco and tobacco products polypropylene fiber tow filter rod
+  type: title-main
+- language: en
+  script: Latn
+  content: Tobacco and tobacco products polypropylene fiber tow filter rod
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FAD4ABB636DD8C109679AF6CF93A9263
+docidentifier:
+- content: GB/T 15270-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.160'
+    text: Tobacco, tobacco products and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 15270-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X87
+    text: 烟草制品
+  plannumber: GB/T 15270

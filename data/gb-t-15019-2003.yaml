@@ -1,0 +1,59 @@
+---
+id: GBT150192003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 快淬金属分类和牌号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 快淬金属分类和牌号
+  type: main
+- language: en
+  script: Latn
+  content: Designation and classification of rapidly quenched metals
+  type: title-main
+- language: en
+  script: Latn
+  content: Designation and classification of rapidly quenched metals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=588B4BC7EB4923CAF3BE5A92DAD70077
+docidentifier:
+- content: GB/T 15019-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.01
+    text: Iron and steel products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 15019-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H58
+    text: 精密合金
+  plannumber: GB/T 15019

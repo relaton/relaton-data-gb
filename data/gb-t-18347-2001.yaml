@@ -1,0 +1,59 @@
+---
+id: GBT183472001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 128条码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 128条码
+  type: main
+- language: en
+  script: Latn
+  content: Code 128
+  type: title-main
+- language: en
+  script: Latn
+  content: Code 128
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0BCD55B8A55B2922C0FFD40FEE3CDD79
+docidentifier:
+- content: GB/T 18347-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-04-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18347-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 18347

@@ -1,0 +1,72 @@
+---
+id: GBT436392024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 视觉功能障碍法医临床鉴定技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 视觉功能障碍法医临床鉴定技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for forensic clinical identification of visual
+    dysfunction
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for forensic clinical identification of visual
+    dysfunction
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=31E72036D2391C0DD906DC25213032FF
+docidentifier:
+- content: GB/T 43639-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.140'
+    text: Forensic science
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 43639-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C06
+    text: 法医
+  plannumber: GB/T 43639

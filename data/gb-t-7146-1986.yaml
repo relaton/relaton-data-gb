@@ -1,0 +1,70 @@
+---
+id: GBT71461986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 袋装锑矿石取样、制样方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 袋装锑矿石取样、制样方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of sampling and sample preparation ofantimony ores in bags
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of sampling and sample preparation ofantimony ores in bags
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E314C05BBB9514461D50739A00F05CF2
+docidentifier:
+- content: GB/T 7146-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.060'
+    text: Metalliferous minerals and their concentrates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 7146-1986
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D42
+    text: 重金属矿
+  plannumber: GB/T 7146

@@ -1,0 +1,59 @@
+---
+id: GBT131531991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 5A以上环境或管壳额定可关断晶闸管空白详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 5A以上环境或管壳额定可关断晶闸管空白详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Blank detail specification for gate turn
+  type: title-main
+- language: en
+  script: Latn
+  content: Blank detail specification for gate turn
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D73DD5C367E28D88ABE78D93787611E
+docidentifier:
+- content: GB/T 13153-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.20
+    text: Thyristors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13153-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K46
+    text: 电力半导体器件、部件
+  plannumber: GB/T 13153

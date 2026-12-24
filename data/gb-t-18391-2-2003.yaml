@@ -1,0 +1,60 @@
+---
+id: GBT1839122003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '信息技术  数据元的规范与标准化  第2部分: 数据元的分类'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '信息技术  数据元的规范与标准化  第2部分: 数据元的分类'
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AFECE5D6D9ACA969FF013F6D157B1510
+docidentifier:
+- content: GB/T 18391.2-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2003'
+      content: GB/T 18391.2-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 18391

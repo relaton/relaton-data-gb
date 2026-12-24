@@ -1,0 +1,59 @@
+---
+id: GBT96421988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 聚乙烯(PE)管材和管件  根据聚乙烯公称密度和熔体流动速率命名的方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 聚乙烯(PE)管材和管件  根据聚乙烯公称密度和熔体流动速率命名的方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Polyethylene '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Polyethylene '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5CFB9361BDB4A6FB748AAFDD3F7B8A54
+docidentifier:
+- content: GB/T 9642-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-07-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9642-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 9642

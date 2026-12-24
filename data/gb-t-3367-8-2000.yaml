@@ -1,0 +1,60 @@
+---
+id: GBT336782000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁道机车名词术语  液力传动术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁道机车名词术语  液力传动术语
+  type: main
+- language: en
+  script: Latn
+  content: Glossary of terms for railway locomotive
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of terms for railway locomotive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6251AC203D5D2866841C63E13B1B96B8
+docidentifier:
+- content: GB/T 3367.8-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.45
+    text: Railway engineering (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2000'
+      content: GB/T 3367.8-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S40
+    text: 机车综合
+  plannumber: GB/T 3367

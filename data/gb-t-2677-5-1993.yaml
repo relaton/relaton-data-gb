@@ -1,0 +1,57 @@
+---
+id: GBT267751993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 造纸原料1%氢氧化钠抽出物含量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 造纸原料1%氢氧化钠抽出物含量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Fibrous raw material
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibrous raw material
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0364FDAE5822FFAE7CE22AE1E7227648
+docidentifier:
+- content: GB/T 2677.5-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1993'
+      content: GB/T 2677.5-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y30
+    text: 造纸综合
+  plannumber: GB/T 2677

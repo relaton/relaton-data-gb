@@ -1,0 +1,59 @@
+---
+id: GBT128062011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 实验室玻璃仪器  单标线容量瓶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 实验室玻璃仪器  单标线容量瓶
+  type: main
+- language: en
+  script: Latn
+  content: 'Laboratory glassware '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Laboratory glassware '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D49B566EDA8B240671473878439116FD
+docidentifier:
+- content: GB/T 12806-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.01
+    text: Glass in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 12806-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N64
+    text: 实验室用玻璃、陶瓷、塑料器皿
+  plannumber: GB/T 12806

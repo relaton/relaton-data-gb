@@ -1,0 +1,70 @@
+---
+id: GBT478102026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 导航卫星电性能测试要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 导航卫星电性能测试要求
+  type: main
+- language: en
+  script: Latn
+  content: Test requirements for electrical performance of navigation satellite
+  type: title-main
+- language: en
+  script: Latn
+  content: Test requirements for electrical performance of navigation satellite
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D12EF9543F0C30DFC94AE3C1512F366
+docidentifier:
+- content: GB/T 47810-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47810-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V70
+    text: 航天器综合
+  plannumber: GB/T 47810

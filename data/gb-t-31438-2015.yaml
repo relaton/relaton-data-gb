@@ -1,0 +1,70 @@
+---
+id: GBT314382015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 混凝土灌注桩用钢薄壁声测管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 混凝土灌注桩用钢薄壁声测管
+  type: main
+- language: en
+  script: Latn
+  content: Steel thin
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel thin
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A1C5EF4B46C7C080A7AD4BD4DC0B03E
+docidentifier:
+- content: GB/T 31438-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '93.040'
+    text: Bridge construction
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31438-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P28
+    text: 桥涵工程
+  plannumber: GB/T 31438

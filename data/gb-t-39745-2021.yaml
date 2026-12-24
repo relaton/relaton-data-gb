@@ -1,0 +1,70 @@
+---
+id: GBT397452021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数控冲压激光切割复合机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数控冲压激光切割复合机
+  type: main
+- language: en
+  script: Latn
+  content: CNC punching and laser cutting composite machines
+  type: title-main
+- language: en
+  script: Latn
+  content: CNC punching and laser cutting composite machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FABDE45C26683F9C80CE6FA5872E1068
+docidentifier:
+- content: GB/T 39745-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.10
+    text: Forging equipment. Presses. Shears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 39745-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J62
+    text: 锻压机械
+  plannumber: GB/T 39745

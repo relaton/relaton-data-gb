@@ -1,0 +1,60 @@
+---
+id: GB15193162003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 代谢试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 代谢试验
+  type: main
+- language: en
+  script: Latn
+  content: Metabolic study
+  type: title-main
+- language: en
+  script: Latn
+  content: Metabolic study
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F886385D21B44AD5359C7862EADBF080
+docidentifier:
+- content: GB 15193.16-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 16
+      origyr: '2003'
+      content: GB 15193.16-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 15193

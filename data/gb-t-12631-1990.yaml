@@ -1,0 +1,59 @@
+---
+id: GBT126311990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制导线电阻测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制导线电阻测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for resistance of conductor of printed boards
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for resistance of conductor of printed boards
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=827B12CE88BE9D330AAE2113604D0C08
+docidentifier:
+- content: GB/T 12631-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12631-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 12631

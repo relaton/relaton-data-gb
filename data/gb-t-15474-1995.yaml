@@ -1,0 +1,61 @@
+---
+id: GBT154741995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂仪表和控制系统及其供电设备安全分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂仪表和控制系统及其供电设备安全分级
+  type: main
+- language: en
+  script: Latn
+  content: Safety classification of instrumentation and control systems and their
+    electrical equipment of nuclear power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety classification of instrumentation and control systems and their
+    electrical equipment of nuclear power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B19AAE45742372C0F6F7E2FA78ED561
+docidentifier:
+- content: GB/T 15474-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.120'
+    text: Nuclear energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15474-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F82
+    text: 堆用核仪器
+  plannumber: GB/T 15474

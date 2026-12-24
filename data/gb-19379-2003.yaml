@@ -1,0 +1,59 @@
+---
+id: GB193792003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农村户厕卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农村户厕卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for rural household latrine
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for rural household latrine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5B907C5E1230E5BB0A1B5AE9CFE771F5
+docidentifier:
+- content: GB 19379-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.020'
+    text: Environmental protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19379-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB 19379

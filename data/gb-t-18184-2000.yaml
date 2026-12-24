@@ -1,0 +1,59 @@
+---
+id: GBT181842000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 商业自动化术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 商业自动化术语
+  type: main
+- language: en
+  script: Latn
+  content: Terms used in commerce automation
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms used in commerce automation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=73F447A213C0BC72A65D9C388C4418CD
+docidentifier:
+- content: GB/T 18184-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-08-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.040'
+    text: Vocabularies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18184-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 18184

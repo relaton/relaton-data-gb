@@ -1,0 +1,70 @@
+---
+id: GBT10482005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 管道元件--PN(公称压力)的定义和选用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 管道元件--PN(公称压力)的定义和选用
+  type: main
+- language: en
+  script: Latn
+  content: Pipework components
+  type: title-main
+- language: en
+  script: Latn
+  content: Pipework components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5AB09234DF40E678FB47E325F731CA23
+docidentifier:
+- content: GB/T 1048-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.60
+    text: Flanges, couplings and joints
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 1048-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J15
+    text: 管路附件
+  plannumber: GB/T 1048

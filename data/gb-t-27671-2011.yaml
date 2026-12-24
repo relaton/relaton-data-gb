@@ -1,0 +1,59 @@
+---
+id: GBT276712011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 导电用铜型材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 导电用铜型材
+  type: main
+- language: en
+  script: Latn
+  content: Copper profiles for electrical purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper profiles for electrical purposes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF649AC96F16D97F01DD5135B886259E
+docidentifier:
+- content: GB/T 27671-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 27671-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 27671

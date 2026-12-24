@@ -1,0 +1,60 @@
+---
+id: GBT610822003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '绕组线基本尺寸  第2部分: 漆包圆绕组线最大外径'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '绕组线基本尺寸  第2部分: 漆包圆绕组线最大外径'
+  type: main
+- language: en
+  script: Latn
+  content: Basic dimensions of winding wires
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic dimensions of winding wires
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DCD4CBDB54ED6A373BD74B1F63D1655B
+docidentifier:
+- content: GB/T 6108.2-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2003'
+      content: GB/T 6108.2-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K12
+    text: 带绝缘层电线
+  plannumber: GB/T 6108

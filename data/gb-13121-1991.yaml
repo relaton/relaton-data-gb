@@ -1,0 +1,59 @@
+---
+id: GB131211991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 陶瓷食具容器卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 陶瓷食具容器卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard of ceramics for food containers
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard of ceramics for food containers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A047FC200F972B30D70A72CE475F7BD5
+docidentifier:
+- content: GB 13121-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-06-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 13121-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 13121

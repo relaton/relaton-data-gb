@@ -1,0 +1,59 @@
+---
+id: GBT263392010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 眼科光学与设备  电子助视器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 眼科光学与设备  电子助视器
+  type: main
+- language: en
+  script: Latn
+  content: 'Ophthalmic optics and instruments '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ophthalmic optics and instruments '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8732F4CD960685DF19C70692E3A97390
+docidentifier:
+- content: GB/T 26339-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26339-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C32
+    text: 眼科与耳鼻咽喉科手术器械
+  plannumber: GB/T 26339

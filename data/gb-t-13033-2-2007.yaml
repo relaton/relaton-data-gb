@@ -1,0 +1,62 @@
+---
+id: GBT1303322007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压750V及以下矿物绝缘电缆及终端  第2部分：终端
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压750V及以下矿物绝缘电缆及终端  第2部分：终端
+  type: main
+- language: en
+  script: Latn
+  content: 'Mineral insulated cables and their terminations with a rated voltage not
+    exceeding 750V '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Mineral insulated cables and their terminations with a rated voltage not
+    exceeding 750V '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5F2733713E89A9AE0F9D052C6E63EC88
+docidentifier:
+- content: GB/T 13033.2-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-01-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2007'
+      content: GB/T 13033.2-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 13033

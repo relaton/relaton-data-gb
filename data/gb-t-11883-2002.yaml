@@ -1,0 +1,59 @@
+---
+id: GBT118832002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子吊秤
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子吊秤
+  type: main
+- language: en
+  script: Latn
+  content: Electronic hanging scale
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic hanging scale
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B48B0A58DA1DDC73BE5161C99140F83C
+docidentifier:
+- content: GB/T 11883-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 11883-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N13
+    text: 机械量仪表、自动秤重装置与其他检测仪表
+  plannumber: GB/T 11883

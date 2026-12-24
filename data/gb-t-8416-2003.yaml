@@ -1,0 +1,59 @@
+---
+id: GBT84162003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 视觉信号表面色
+  type: title-main
+- language: zh
+  script: Hans
+  content: 视觉信号表面色
+  type: main
+- language: en
+  script: Latn
+  content: Surface colors for visual signalling
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface colors for visual signalling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8FCD50D20291CD7C6FA53F4A3B00CA10
+docidentifier:
+- content: GB/T 8416-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 8416-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A26
+    text: 颜色
+  plannumber: GB/T 8416

@@ -1,0 +1,59 @@
+---
+id: GBT35001998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粉末冶金  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粉末冶金  术语
+  type: main
+- language: en
+  script: Latn
+  content: Powder metallurgy
+  type: title-main
+- language: en
+  script: Latn
+  content: Powder metallurgy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63A6009BC6EAE5FEF8A1CD27F361354D
+docidentifier:
+- content: GB/T 3500-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-07-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 3500-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H70
+    text: 粉末冶金综合
+  plannumber: GB/T 3500

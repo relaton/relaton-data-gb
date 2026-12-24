@@ -1,0 +1,71 @@
+---
+id: GBT71382025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 承压设备用钢板和钢带  第8部分：同质和异质轧制复合钢板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 承压设备用钢板和钢带  第8部分：同质和异质轧制复合钢板
+  type: main
+- language: en
+  script: Latn
+  content: Steel plate
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel plate
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7313DBD93DEC5646A8386C553251EB9A
+docidentifier:
+- content: GB/T 713.8-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2025'
+      content: GB/T 713.8-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 713

@@ -1,0 +1,71 @@
+---
+id: GBT2591022010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  维吾尔文、哈萨克文、柯尔克孜文编码字符集  48点阵字型  第2部分：正文黑体
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  维吾尔文、哈萨克文、柯尔克孜文编码字符集  48点阵字型  第2部分：正文黑体
+  type: main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6CBBF4FB7A604959491C464F67E22309
+docidentifier:
+- content: GB/T 25910.2-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2010'
+      content: GB/T 25910.2-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 25910

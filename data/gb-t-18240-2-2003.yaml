@@ -1,0 +1,60 @@
+---
+id: GBT1824022003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '税控收款机  第2部分: 税控IC卡规范'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '税控收款机  第2部分: 税控IC卡规范'
+  type: main
+- language: en
+  script: Latn
+  content: Fiscal cash register
+  type: title-main
+- language: en
+  script: Latn
+  content: Fiscal cash register
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=952891D54679996AE9811BACB9A266AF
+docidentifier:
+- content: GB/T 18240.2-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2003'
+      content: GB/T 18240.2-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 18240

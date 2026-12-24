@@ -1,0 +1,59 @@
+---
+id: GBT98081988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水文水井钻探管材系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水文水井钻探管材系列
+  type: main
+- language: en
+  script: Latn
+  content: Series of hydrogeologic and water well drilling tubings
+  type: title-main
+- language: en
+  script: Latn
+  content: Series of hydrogeologic and water well drilling tubings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=612738D0BD70EA4FF7C6A16B8C3DA527
+docidentifier:
+- content: GB/T 9808-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-09-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9808-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D81
+    text: 地质勘探设备
+  plannumber: GB/T 9808

@@ -1,0 +1,59 @@
+---
+id: GBT67702000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机车司机室特殊安全规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机车司机室特殊安全规则
+  type: main
+- language: en
+  script: Latn
+  content: Special safety regulations for driver
+  type: title-main
+- language: en
+  script: Latn
+  content: Special safety regulations for driver
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A525651734857F7375149A631B4B63A9
+docidentifier:
+- content: GB/T 6770-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 6770-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S41
+    text: 电力机车
+  plannumber: GB/T 6770

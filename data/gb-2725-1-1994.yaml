@@ -1,0 +1,57 @@
+---
+id: GB272511994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 肉灌肠卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 肉灌肠卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygicnic standard for the sausages
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygicnic standard for the sausages
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=80B7EBF71AA1F9CCE42E1E156182A78F
+docidentifier:
+- content: GB 2725.1-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-09-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1994'
+      content: GB 2725.1-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 2725

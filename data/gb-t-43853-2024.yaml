@@ -1,0 +1,72 @@
+---
+id: GBT438532024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 激光修复层高温摩擦磨损性能试验  球-盘法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 激光修复层高温摩擦磨损性能试验  球-盘法
+  type: main
+- language: en
+  script: Latn
+  content: Test of high temperature friction and wear properties of laser repairing
+    coatings
+  type: title-main
+- language: en
+  script: Latn
+  content: Test of high temperature friction and wear properties of laser repairing
+    coatings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14A23D048F47B976F2974A6FE20C2768
+docidentifier:
+- content: GB/T 43853-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 43853-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H22
+    text: 金属力学性能试验方法
+  plannumber: GB/T 43853

@@ -1,0 +1,59 @@
+---
+id: GBT63262005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轮胎术语及其定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轮胎术语及其定义
+  type: main
+- language: en
+  script: Latn
+  content: Tyre terms and definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Tyre terms and definitions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0F27220EBFDE9CA0C132CA5E1D0D2DF9
+docidentifier:
+- content: GB/T 6326-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 6326-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB/T 6326

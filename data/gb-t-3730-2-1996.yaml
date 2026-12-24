@@ -1,0 +1,60 @@
+---
+id: GBT373021996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆  质量  词汇和代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆  质量  词汇和代码
+  type: main
+- language: en
+  script: Latn
+  content: Road vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59CA30B66A7F4927FCD0E2D2148CECAF
+docidentifier:
+- content: GB/T 3730.2-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1996'
+      content: GB/T 3730.2-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T04
+    text: 基础标准与通用方法
+  plannumber: GB/T 3730

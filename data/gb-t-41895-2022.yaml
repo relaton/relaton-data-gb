@@ -1,0 +1,70 @@
+---
+id: GBT418952022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 细胞中DNA病毒测定  MNP标记法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 细胞中DNA病毒测定  MNP标记法
+  type: main
+- language: en
+  script: Latn
+  content: Determination for DNA viruses of cell
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination for DNA viruses of cell
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AC1D35CCFB132D7D96AA1FDBA6F21899
+docidentifier:
+- content: GB/T 41895-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.080'
+    text: Biology. Botany. Zoology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41895-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A40
+    text: 基础学科综合
+  plannumber: GB/T 41895

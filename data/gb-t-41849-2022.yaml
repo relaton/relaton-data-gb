@@ -1,0 +1,70 @@
+---
+id: GBT418492022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 智能消费品质量安全管理指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 智能消费品质量安全管理指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for quality safety management of intelligent consumer product
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for quality safety management of intelligent consumer product
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1B7721E79C061AE3FC045CE7E69208D4
+docidentifier:
+- content: GB/T 41849-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.99
+    text: Other standards related to quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41849-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 41849

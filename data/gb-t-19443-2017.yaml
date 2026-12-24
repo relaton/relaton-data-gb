@@ -1,0 +1,70 @@
+---
+id: GBT194432017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标称电压高于1500V的架空线路用绝缘子 直流系统用瓷或玻璃绝缘子串元件 定义、试验方法及接收准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标称电压高于1500V的架空线路用绝缘子 直流系统用瓷或玻璃绝缘子串元件 定义、试验方法及接收准则
+  type: main
+- language: en
+  script: Latn
+  content: Insulators for overhead lines with a nominal voltage above 1500V
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulators for overhead lines with a nominal voltage above 1500V
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED4DB0613712C0F32E4DFF1E7CE55146
+docidentifier:
+- content: GB/T 19443-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 19443-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K48
+    text: 绝缘子
+  plannumber: GB/T 19443

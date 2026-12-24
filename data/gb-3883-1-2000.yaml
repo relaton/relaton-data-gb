@@ -1,0 +1,60 @@
+---
+id: GB388312000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '手持式电动工具的安全  第一部分: 通用要求'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '手持式电动工具的安全  第一部分: 通用要求'
+  type: main
+- language: en
+  script: Latn
+  content: Safety of hand
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of hand
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=005733C0A2EBF9E57404E60D641E656B
+docidentifier:
+- content: GB 3883.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-10-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.20
+    text: Electric tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB 3883.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K64
+    text: 电动工具
+  plannumber: GB 3883

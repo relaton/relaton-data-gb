@@ -1,0 +1,56 @@
+---
+id: GBT238202009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全  偶然与产品接触的润滑剂  卫生要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全  偶然与产品接触的润滑剂  卫生要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Safety of machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety of machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BF3C84D89D8589BA38FBB639F7A2682A
+docidentifier:
+- content: GB/T 23820-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23820-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 23820

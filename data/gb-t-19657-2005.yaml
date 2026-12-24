@@ -1,0 +1,59 @@
+---
+id: GBT196572005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灯具加热试验用热试验源灯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灯具加热试验用热试验源灯
+  type: main
+- language: en
+  script: Latn
+  content: Heat test source
+  type: title-main
+- language: en
+  script: Latn
+  content: Heat test source
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=588AA0DDAB50EDD8DDC33BE683A6C748
+docidentifier:
+- content: GB/T 19657-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.30
+    text: Fluorescent lamps. Discharge lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19657-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K71
+    text: 电光源产品
+  plannumber: GB/T 19657

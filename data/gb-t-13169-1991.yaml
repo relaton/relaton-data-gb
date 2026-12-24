@@ -1,0 +1,59 @@
+---
+id: GBT131691991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准1.2/4.4 mm同轴线对上4 MHz (960路)载波通信系统总技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准1.2/4.4 mm同轴线对上4 MHz (960路)载波通信系统总技术要求
+  type: main
+- language: en
+  script: Latn
+  content: 'General specification for 4MHz '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'General specification for 4MHz '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5EE003015118341D8AF5DE84005D5F53
+docidentifier:
+- content: GB/T 13169-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-09-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13169-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M31
+    text: 载波通信设备
+  plannumber: GB/T 13169

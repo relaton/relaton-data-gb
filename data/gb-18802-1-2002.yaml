@@ -1,0 +1,60 @@
+---
+id: GB1880212002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压配电系统的电涌保护器(SPD)  第1部分:性能要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压配电系统的电涌保护器(SPD)  第1部分:性能要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Surge protective devices connected to low
+  type: title-main
+- language: en
+  script: Latn
+  content: Surge protective devices connected to low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FEE12528BEAAEF77D955A35B61E08F8B
+docidentifier:
+- content: GB 18802.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB 18802.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB 18802

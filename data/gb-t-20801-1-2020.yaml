@@ -1,0 +1,60 @@
+---
+id: GBT2080112020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压力管道规范 工业管道 第1部分:总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压力管道规范 工业管道 第1部分:总则
+  type: main
+- language: en
+  script: Latn
+  content: Pressure piping code
+  type: title-main
+- language: en
+  script: Latn
+  content: Pressure piping code
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=35F4FB55AA79DE78C3EA4D83CB805EC5
+docidentifier:
+- content: GB/T 20801.1-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.040'
+    text: Pipeline components and pipelines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2020'
+      content: GB/T 20801.1-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J47
+    text: 手工工具
+  plannumber: GB/T 20801

@@ -1,0 +1,60 @@
+---
+id: GB1762512003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容  限值  谐波电流发射限值(设备每相输入电流≤16A)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容  限值  谐波电流发射限值(设备每相输入电流≤16A)
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2521671AE5CB73675FA7393D63FD0562
+docidentifier:
+- content: GB 17625.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-02-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB 17625.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB 17625

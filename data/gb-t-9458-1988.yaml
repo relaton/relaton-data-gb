@@ -1,0 +1,59 @@
+---
+id: GBT94581988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 2 型六角开槽螺母  细牙  A和B级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 2 型六角开槽螺母  细牙  A和B级
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon slotted and castle nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon slotted and castle nuts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1ADF11B61DD819C7ED197B0DB612E1CB
+docidentifier:
+- content: GB/T 9458-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9458-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 9458

@@ -1,0 +1,69 @@
+---
+id: GBT4352952023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 利用电子表格标准化产品本体的注册和传递  第5部分：活动描述接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 利用电子表格标准化产品本体的注册和传递  第5部分：活动描述接口
+  type: main
+- language: en
+  script: Latn
+  content: Standardized product ontology register and transfer by spreadsheets
+  type: title-main
+- language: en
+  script: Latn
+  content: Standardized product ontology register and transfer by spreadsheets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=50F4DF9ECD974CFE7AEA99E90B8A388E
+docidentifier:
+- content: GB/T 43529.5-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.01;01.110
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2023'
+      content: GB/T 43529.5-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00;A01
+  plannumber: GB/T 43529

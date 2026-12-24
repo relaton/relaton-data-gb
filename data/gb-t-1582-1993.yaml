@@ -1,0 +1,59 @@
+---
+id: GBT15821993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卧式车床  参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卧式车床  参数
+  type: main
+- language: en
+  script: Latn
+  content: General purpose parallel lathes
+  type: title-main
+- language: en
+  script: Latn
+  content: General purpose parallel lathes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F6AF5B2B39E71DBB065BE253157CA4CD
+docidentifier:
+- content: GB/T 1582-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-05-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.10
+    text: Lathes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 1582-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J53
+    text: 车床
+  plannumber: GB/T 1582

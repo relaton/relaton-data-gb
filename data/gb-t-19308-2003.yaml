@@ -1,0 +1,59 @@
+---
+id: GBT193082003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 百草枯水剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 百草枯水剂
+  type: main
+- language: en
+  script: Latn
+  content: Paraquat aqueous solution
+  type: title-main
+- language: en
+  script: Latn
+  content: Paraquat aqueous solution
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D9E740B19D800579DC6458387F6F4661
+docidentifier:
+- content: GB/T 19308-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.100.20
+    text: Herbicides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19308-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 19308

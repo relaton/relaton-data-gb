@@ -1,0 +1,61 @@
+---
+id: GBT93821988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 彩色电视广播接收机可靠性验证试验  贝叶斯方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 彩色电视广播接收机可靠性验证试验  贝叶斯方法
+  type: main
+- language: en
+  script: Latn
+  content: Bayes method of reliability demonstration testing for colour broadcasting
+    TV receiver
+  type: title-main
+- language: en
+  script: Latn
+  content: Bayes method of reliability demonstration testing for colour broadcasting
+    TV receiver
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33C734404F9120F0984E3DC2DD80CE06
+docidentifier:
+- content: GB/T 9382-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.20
+    text: Radio receivers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9382-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L05
+    text: 可靠性和可维护性
+  plannumber: GB/T 9382

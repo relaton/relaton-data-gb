@@ -1,0 +1,70 @@
+---
+id: GB1422013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 坑木
+  type: title-main
+- language: zh
+  script: Hans
+  content: 坑木
+  type: main
+- language: en
+  script: Latn
+  content: Logs for pit
+  type: title-main
+- language: en
+  script: Latn
+  content: Logs for pit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EE3786EF298167CD0ABEFAFFCF89660C
+docidentifier:
+- content: GB 142-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-11-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB 142-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B68
+    text: 原条与原木
+  plannumber: GB 142

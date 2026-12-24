@@ -1,0 +1,59 @@
+---
+id: GBT165201996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消息处理  电子数据交换消息处理业务
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消息处理  电子数据交换消息处理业务
+  type: main
+- language: en
+  script: Latn
+  content: Message handling
+  type: title-main
+- language: en
+  script: Latn
+  content: Message handling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5EE88D8AC34D98A911169315230E1C49
+docidentifier:
+- content: GB/T 16520-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16520-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 16520

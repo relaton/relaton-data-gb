@@ -1,0 +1,60 @@
+---
+id: GBT472831998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气简图用图形符号  第3部分  导体和连接件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气简图用图形符号  第3部分  导体和连接件
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams Part 3 Conductors and connecting devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams Part 3 Conductors and connecting devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2D37E2D02E26EDA031257727AA6C48A5
+docidentifier:
+- content: GB/T 4728.3-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-10-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1998'
+      content: GB/T 4728.3-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 4728

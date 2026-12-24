@@ -1,0 +1,71 @@
+---
+id: GBT95468012015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用固定电阻器  第8-1部分：空白详细规范  G等级的表面安装固定电阻器  评定水平EZ
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用固定电阻器  第8-1部分：空白详细规范  G等级的表面安装固定电阻器  评定水平EZ
+  type: main
+- language: en
+  script: Latn
+  content: Fixed resistors for use in electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed resistors for use in electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1BBE180377A1DA5DF800F6A41007A171
+docidentifier:
+- content: GB/T 9546.801-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-07-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.040.10
+    text: Fixed resistors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 801
+      origyr: '2015'
+      content: GB/T 9546.801-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L13
+    text: 电阻器
+  plannumber: GB/T 9546

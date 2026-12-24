@@ -1,0 +1,59 @@
+---
+id: GB64501986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 干式电力变压器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 干式电力变压器
+  type: main
+- language: en
+  script: Latn
+  content: Dry
+  type: title-main
+- language: en
+  script: Latn
+  content: Dry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=024B7F5FFCEFBCBFBA69AD17CF9E92BC
+docidentifier:
+- content: GB 6450-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-05-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 6450-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB 6450

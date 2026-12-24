@@ -1,0 +1,59 @@
+---
+id: GBT267142011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 油墨圆珠笔和笔芯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 油墨圆珠笔和笔芯
+  type: main
+- language: en
+  script: Latn
+  content: Ball point pens and refills
+  type: title-main
+- language: en
+  script: Latn
+  content: Ball point pens and refills
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F79D9CA870BF8681E14324AE26CFFC4B
+docidentifier:
+- content: GB/T 26714-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-06-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.180'
+    text: Miscellaneous domestic and commercial equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26714-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y50
+    text: 文具、绘图仪器、簿册、卡片
+  plannumber: GB/T 26714

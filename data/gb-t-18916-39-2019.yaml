@@ -1,0 +1,71 @@
+---
+id: GBT18916392019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 取水定额 第39部分:煤制合成天然气
+  type: title-main
+- language: zh
+  script: Hans
+  content: 取水定额 第39部分:煤制合成天然气
+  type: main
+- language: en
+  script: Latn
+  content: Norm of water intake
+  type: title-main
+- language: en
+  script: Latn
+  content: Norm of water intake
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E35966A43C9E41BD8050686112D625C5
+docidentifier:
+- content: GB/T 18916.39-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.25
+    text: Water for industrial use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 39
+      origyr: '2019'
+      content: GB/T 18916.39-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P41
+    text: 室外给水、排水工程
+  plannumber: GB/T 18916

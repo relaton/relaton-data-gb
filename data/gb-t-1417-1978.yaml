@@ -1,0 +1,59 @@
+---
+id: GBT14171978
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 常用电信设备名词术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 常用电信设备名词术语
+  type: main
+- language: en
+  script: Latn
+  content: General terminology for telecommunications equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: General terminology for telecommunications equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=516BFE26520B4D117E47D2DA67E1092E
+docidentifier:
+- content: GB/T 1417-1978
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1978-08-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1978'
+      content: GB/T 1417-1978
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M30
+    text: 通信设备综合
+  plannumber: GB/T 1417

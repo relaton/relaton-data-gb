@@ -1,0 +1,59 @@
+---
+id: GB198212005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 啤酒工业污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 啤酒工业污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Discharge Standard of Pollutants for beer industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Discharge Standard of Pollutants for beer industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3ABA3CB27CB0CFC03F16D5086FCA0DAF
+docidentifier:
+- content: GB 19821-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 19821-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 19821

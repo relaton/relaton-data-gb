@@ -1,0 +1,59 @@
+---
+id: GBT227052008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 童装绳索和拉带安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 童装绳索和拉带安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety specifications for cords and drawstrings on children
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety specifications for cords and drawstrings on children
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=822E9AFE41A37A04F4C67E1148FE016A
+docidentifier:
+- content: GB/T 22705-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22705-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y75
+    text: 服装、鞋、帽综合
+  plannumber: GB/T 22705

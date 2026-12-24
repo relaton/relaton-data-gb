@@ -1,0 +1,59 @@
+---
+id: GBT174642012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 连接器件  电气铜导线  螺纹型和无螺纹型夹紧件的安全要求　适用于0.2 mm2以上至35 mm2（包括）导线的夹紧件的通用要求和特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 连接器件  电气铜导线  螺纹型和无螺纹型夹紧件的安全要求　适用于0.2 mm2以上至35 mm2（包括）导线的夹紧件的通用要求和特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Connecting devices '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connecting devices '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=03CA38DFEB73097D8C6448EC500EFFA6
+docidentifier:
+- content: GB/T 17464-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 17464-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/T 17464

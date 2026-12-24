@@ -1,0 +1,59 @@
+---
+id: GB27582005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 发酵酒卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 发酵酒卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for fermented alcoholic beverages
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for fermented alcoholic beverages
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07513A0FB46D22F3A4D0223918DDFA55
+docidentifier:
+- content: GB 2758-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.160.10
+    text: Alcoholic beverages
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 2758-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 2758

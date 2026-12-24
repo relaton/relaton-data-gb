@@ -1,0 +1,59 @@
+---
+id: GBT152931994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 晶闸管测试方法  可关断晶闸管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 晶闸管测试方法  可关断晶闸管
+  type: main
+- language: en
+  script: Latn
+  content: Measuring methods for thyristor
+  type: title-main
+- language: en
+  script: Latn
+  content: Measuring methods for thyristor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C1A17DBDFCEEB12EED2F966C01DE7E59
+docidentifier:
+- content: GB/T 15293-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.20
+    text: Thyristors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15293-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K46
+    text: 电力半导体器件、部件
+  plannumber: GB/T 15293

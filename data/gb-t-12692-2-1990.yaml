@@ -1,0 +1,60 @@
+---
+id: GBT1269221990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油产品  燃料(F类) 分类  第二部分:船用燃料油品种
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油产品  燃料(F类) 分类  第二部分:船用燃料油品种
+  type: main
+- language: en
+  script: Latn
+  content: Petroleum products
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3136D03CF9AC88BCE9FA3F0F8F3647AF
+docidentifier:
+- content: GB/T 12692.2-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.160'
+    text: Fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1990'
+      content: GB/T 12692.2-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 12692

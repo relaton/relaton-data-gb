@@ -1,0 +1,70 @@
+---
+id: GBT312282014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 仪器化纳米压入试验  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 仪器化纳米压入试验  术语
+  type: main
+- language: en
+  script: Latn
+  content: Instrumented nanoindentation test
+  type: title-main
+- language: en
+  script: Latn
+  content: Instrumented nanoindentation test
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A60F153B690F3D84D0D0D97CB5D2695
+docidentifier:
+- content: GB/T 31228-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.060'
+    text: Mechanical testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31228-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A42
+    text: 物理学与力学
+  plannumber: GB/T 31228

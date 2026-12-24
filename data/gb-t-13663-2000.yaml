@@ -1,0 +1,59 @@
+---
+id: GBT136632000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 给水用聚乙烯(PE)管材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 给水用聚乙烯(PE)管材
+  type: main
+- language: en
+  script: Latn
+  content: Polyethylene pipes for water supply
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyethylene pipes for water supply
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=744C384893F6C9AD84AA3A54125BE3FA
+docidentifier:
+- content: GB/T 13663-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-11-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 13663-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 13663

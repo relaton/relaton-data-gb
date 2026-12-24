@@ -1,0 +1,60 @@
+---
+id: GBT767952003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 矿山机械术语  第5部分:破碎粉磨设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 矿山机械术语  第5部分:破碎粉磨设备
+  type: main
+- language: en
+  script: Latn
+  content: Mining machinery terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Mining machinery terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E82F42696ABD50AF51651109EA6DB929
+docidentifier:
+- content: GB/T 7679.5-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.100'
+    text: Mining equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2003'
+      content: GB/T 7679.5-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D90
+    text: 矿山机械设备综合
+  plannumber: GB/T 7679

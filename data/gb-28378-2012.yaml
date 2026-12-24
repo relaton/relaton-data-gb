@@ -1,0 +1,72 @@
+---
+id: GB283782012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 淋浴器用水效率限定值及用水效率等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 淋浴器用水效率限定值及用水效率等级
+  type: main
+- language: en
+  script: Latn
+  content: Minimum allowable values of water efficiency and water efficiency grades
+    for showers
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum allowable values of water efficiency and water efficiency grades
+    for showers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A1953CA50FD62665CA4D9440F27575B4
+docidentifier:
+- content: GB 28378-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-05-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.060'
+    text: Elements of buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB 28378-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y71
+    text: 建筑五金
+  plannumber: GB 28378

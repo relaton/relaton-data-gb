@@ -1,0 +1,70 @@
+---
+id: GBT254362023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 茶叶滤纸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 茶叶滤纸
+  type: main
+- language: en
+  script: Latn
+  content: Filter paper for teabags
+  type: title-main
+- language: en
+  script: Latn
+  content: Filter paper for teabags
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FAE509B307DEFCB120DB652F35D865E6
+docidentifier:
+- content: GB/T 25436-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 25436-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y32
+    text: 纸
+  plannumber: GB/T 25436

@@ -1,0 +1,70 @@
+---
+id: GBT487102026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集成电路封装设备远程运维 故障诊断与预测性维护
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集成电路封装设备远程运维 故障诊断与预测性维护
+  type: main
+- language: en
+  script: Latn
+  content: Remote maintenance of integrated circuit packaging equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Remote maintenance of integrated circuit packaging equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A8F0E98C40AF4C5EE0DEAE8020F0E210
+docidentifier:
+- content: GB/T 48710-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 48710-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L97
+    text: 加工专用设备
+  plannumber: GB/T 48710

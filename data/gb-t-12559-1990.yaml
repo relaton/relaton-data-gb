@@ -1,0 +1,59 @@
+---
+id: GBT125591990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制电路用照相底图图形系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制电路用照相底图图形系列
+  type: main
+- language: en
+  script: Latn
+  content: The patternes series for artwork master of printed circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: The patternes series for artwork master of printed circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B0495FC3767260E230E94B62493AD3C7
+docidentifier:
+- content: GB/T 12559-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12559-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L39
+    text: 其他电真空器件
+  plannumber: GB/T 12559

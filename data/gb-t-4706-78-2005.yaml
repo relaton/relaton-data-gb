@@ -1,0 +1,60 @@
+---
+id: GBT4706782005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  第二部分:步行控制的电动割草机的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  第二部分:步行控制的电动割草机的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances Part2
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances Part2
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EDB50C6819D7BF6CEE4D6EC0E7EFB923
+docidentifier:
+- content: GB/T 4706.78-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.20
+    text: Electric tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 78
+      origyr: '2005'
+      content: GB/T 4706.78-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K64
+    text: 电动工具
+  plannumber: GB/T 4706

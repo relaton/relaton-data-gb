@@ -1,0 +1,56 @@
+---
+id: GBT33601982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据的统计处理和解释  均值的估计和置信区间
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据的统计处理和解释  均值的估计和置信区间
+  type: main
+- language: en
+  script: Latn
+  content: Statistical interpretation of data
+  type: title-main
+- language: en
+  script: Latn
+  content: Statistical interpretation of data
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=103226E72BBBA6A5743779110268C3BD
+docidentifier:
+- content: GB/T 3360-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3360-1982
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 3360

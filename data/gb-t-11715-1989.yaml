@@ -1,0 +1,59 @@
+---
+id: GBT117151989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原油洗舱机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原油洗舱机
+  type: main
+- language: en
+  script: Latn
+  content: Crude oil tank washing machine
+  type: title-main
+- language: en
+  script: Latn
+  content: Crude oil tank washing machine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CC90A9F9767A27AB6D6D53B60C4F896B
+docidentifier:
+- content: GB/T 11715-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-11-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11715-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U47
+    text: 舱室辅机
+  plannumber: GB/T 11715

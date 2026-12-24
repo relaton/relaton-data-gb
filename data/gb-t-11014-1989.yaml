@@ -1,0 +1,59 @@
+---
+id: GBT110141989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 平衡电压数字接口电路的电气特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 平衡电压数字接口电路的电气特性
+  type: main
+- language: en
+  script: Latn
+  content: Electrical characteristics of balanced voltage digital interface circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical characteristics of balanced voltage digital interface circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=559134AA750B5F84B329EF12A60DC7FC
+docidentifier:
+- content: GB/T 11014-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11014-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 11014

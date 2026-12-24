@@ -1,0 +1,59 @@
+---
+id: GBT13562001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通用机械和重型机械用圆柱齿轮  标准基本齿条齿廓
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通用机械和重型机械用圆柱齿轮  标准基本齿条齿廓
+  type: main
+- language: en
+  script: Latn
+  content: Cylindrical gears for general and heavy engineering
+  type: title-main
+- language: en
+  script: Latn
+  content: Cylindrical gears for general and heavy engineering
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D44A15888B2E686063491408AB63CC8
+docidentifier:
+- content: GB/T 1356-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 1356-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/T 1356

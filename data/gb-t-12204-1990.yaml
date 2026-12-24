@@ -1,0 +1,59 @@
+---
+id: GBT122041990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属切削  基本术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属切削  基本术语
+  type: main
+- language: en
+  script: Latn
+  content: Glossary of general terms in metal cutting
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of general terms in metal cutting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=09DFFADD98CA3AA8800386519026368E
+docidentifier:
+- content: GB/T 12204-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-03-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.21
+    text: Mechanical systems and components for general use (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12204-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 12204

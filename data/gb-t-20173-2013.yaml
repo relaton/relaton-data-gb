@@ -1,0 +1,59 @@
+---
+id: GBT201732013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气工业  管道输送系统  管道阀门
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气工业  管道输送系统  管道阀门
+  type: main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72C444D92E52183B5ADAB779D6720F02
+docidentifier:
+- content: GB/T 20173-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.180'
+    text: Equipment for petroleum and natural gas industries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 20173-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E98
+    text: 油、气集输设备
+  plannumber: GB/T 20173

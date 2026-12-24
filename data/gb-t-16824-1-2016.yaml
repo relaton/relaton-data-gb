@@ -1,0 +1,60 @@
+---
+id: GBT1682412016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 六角凸缘自攻螺钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 六角凸缘自攻螺钉
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon washer head tapping screws
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon washer head tapping screws
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=183169C26E9874E3E6259ED4875990C2
+docidentifier:
+- content: GB/T 16824.1-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2016'
+      content: GB/T 16824.1-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 16824

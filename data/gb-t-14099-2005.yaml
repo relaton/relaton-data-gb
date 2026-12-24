@@ -1,0 +1,59 @@
+---
+id: GBT140992005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 燃气轮机  采购
+  type: title-main
+- language: zh
+  script: Hans
+  content: 燃气轮机  采购
+  type: main
+- language: en
+  script: Latn
+  content: Gas turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas turbines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B7E7B1AFA017060E814A20BFC71371DC
+docidentifier:
+- content: GB/T 14099-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-08-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.040'
+    text: Gas and steam turbines. Steam engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 14099-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K56
+    text: 燃汽轮机及其辅助设备
+  plannumber: GB/T 14099

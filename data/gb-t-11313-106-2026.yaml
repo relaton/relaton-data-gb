@@ -1,0 +1,71 @@
+---
+id: GBT113131062026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 射频连接器 第106部分：电气试验方法 射频功率
+  type: title-main
+- language: zh
+  script: Hans
+  content: 射频连接器 第106部分：电气试验方法 射频功率
+  type: main
+- language: en
+  script: Latn
+  content: Radio
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=57E7A08EFD1C888D198503AC0D1B4156
+docidentifier:
+- content: GB/T 11313.106-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 106
+      origyr: '2026'
+      content: GB/T 11313.106-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 11313

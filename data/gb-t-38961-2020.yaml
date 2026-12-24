@@ -1,0 +1,70 @@
+---
+id: GBT389612020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 个人健康信息码 参考模型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 个人健康信息码 参考模型
+  type: main
+- language: en
+  script: Latn
+  content: Personal health information code
+  type: title-main
+- language: en
+  script: Latn
+  content: Personal health information code
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED391A20971F017E8DBC265ECD66CCCE
+docidentifier:
+- content: GB/T 38961-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-04-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38961-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 38961

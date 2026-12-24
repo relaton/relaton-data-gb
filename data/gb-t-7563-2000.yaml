@@ -1,0 +1,59 @@
+---
+id: GBT75632000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水泥回转窑用煤技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水泥回转窑用煤技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Technical condition of coal for cement rotary kiln
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical condition of coal for cement rotary kiln
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=856AB7DFE4A5204F2F299D7F5FD5EA93
+docidentifier:
+- content: GB/T 7563-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 7563-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D24
+    text: 炼焦、化工、建材用煤
+  plannumber: GB/T 7563

@@ -1,0 +1,59 @@
+---
+id: GBT264502010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 环境管理  环境信息交流  指南和示例
+  type: title-main
+- language: zh
+  script: Hans
+  content: 环境管理  环境信息交流  指南和示例
+  type: main
+- language: en
+  script: Latn
+  content: 'Environmental management '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Environmental management '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=02D53013B3106DDE4DC28DC9EFD10BA6
+docidentifier:
+- content: GB/T 26450-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.020.10
+    text: Environmental management
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26450-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z00
+    text: 标准化、质量管理
+  plannumber: GB/T 26450

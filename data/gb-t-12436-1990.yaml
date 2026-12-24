@@ -1,0 +1,59 @@
+---
+id: GBT124361990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 炸药作功能力试验  铅铸法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 炸药作功能力试验  铅铸法
+  type: main
+- language: en
+  script: Latn
+  content: Explosive
+  type: title-main
+- language: en
+  script: Latn
+  content: Explosive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=64D7F7C22F3E883EAE2BD4B7CE1C55E8
+docidentifier:
+- content: GB/T 12436-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-07-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12436-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G89
+    text: 火工产品
+  plannumber: GB/T 12436

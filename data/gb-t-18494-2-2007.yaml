@@ -1,0 +1,60 @@
+---
+id: GBT1849422007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 变流变压器  第2部分：高压直流输电用换流变压器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 变流变压器  第2部分：高压直流输电用换流变压器
+  type: main
+- language: en
+  script: Latn
+  content: 'Convertor transformers '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Convertor transformers '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=48715F2CA3989E1717EA878D4A0912D7
+docidentifier:
+- content: GB/T 18494.2-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-01-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2007'
+      content: GB/T 18494.2-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 18494

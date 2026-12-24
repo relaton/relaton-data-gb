@@ -1,0 +1,60 @@
+---
+id: GBT791851987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化妆品微生物标准检验方法  金黄色葡萄球菌
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化妆品微生物标准检验方法  金黄色葡萄球菌
+  type: main
+- language: en
+  script: Latn
+  content: Standard methods of microbiological examination for cosmetics
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard methods of microbiological examination for cosmetics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F9FA1E6BBA01553961001E6DAFF3BB6
+docidentifier:
+- content: GB/T 7918.5-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.70
+    text: Cosmetics. Toiletries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1987'
+      content: GB/T 7918.5-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB/T 7918

@@ -1,0 +1,59 @@
+---
+id: GB126851990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 三环唑原药
+  type: title-main
+- language: zh
+  script: Hans
+  content: 三环唑原药
+  type: main
+- language: en
+  script: Latn
+  content: Tricyclazole technical
+  type: title-main
+- language: en
+  script: Latn
+  content: Tricyclazole technical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DFEF1EDED917A9D04AB7F77EA565AF70
+docidentifier:
+- content: GB 12685-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12685-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB 12685

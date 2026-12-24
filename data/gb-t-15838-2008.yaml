@@ -1,0 +1,72 @@
+---
+id: GBT158382008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字网中交换设备时钟性能测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字网中交换设备时钟性能测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Test methods for the performances of switching equipment clocks in digital
+    network
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for the performances of switching equipment clocks in digital
+    network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A099B5594FEA0FFE7B0BCE6F17F57A4C
+docidentifier:
+- content: GB/T 15838-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.30
+    text: Switching and signalling systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 15838-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M15
+    text: 通信网性能指标及测试
+  plannumber: GB/T 15838

@@ -1,0 +1,60 @@
+---
+id: GBT365372020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硼铁 硫含量的测定 红外线吸收法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硼铁 硫含量的测定 红外线吸收法
+  type: main
+- language: en
+  script: Latn
+  content: Ferroboron
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferroboron
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=995574018E3A7F03A4FFDAD4CA3EA0D8
+docidentifier:
+- content: GB/T 3653.7-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2020'
+      content: GB/T 3653.7-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 3653

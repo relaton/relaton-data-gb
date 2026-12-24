@@ -1,0 +1,59 @@
+---
+id: GBT14711988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铅阳极板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铅阳极板
+  type: main
+- language: en
+  script: Latn
+  content: Lead plate for anode
+  type: title-main
+- language: en
+  script: Latn
+  content: Lead plate for anode
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BFE083C0C42506D65BA4D4B535CEBCD7
+docidentifier:
+- content: GB/T 1471-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 1471-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 1471

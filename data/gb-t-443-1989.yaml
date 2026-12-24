@@ -1,0 +1,59 @@
+---
+id: GBT4431989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: L-AN全损耗系统用油
+  type: title-main
+- language: zh
+  script: Hans
+  content: L-AN全损耗系统用油
+  type: main
+- language: en
+  script: Latn
+  content: Lubricating oils for total loss systems L
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricating oils for total loss systems L
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0ECC668B1C89903EC8A35875ED104A02
+docidentifier:
+- content: GB/T 443-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 443-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E34
+    text: 润滑油
+  plannumber: GB/T 443

@@ -1,0 +1,59 @@
+---
+id: GBT201442016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带灯罩环的灯座用筒形螺纹
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带灯罩环的灯座用筒形螺纹
+  type: main
+- language: en
+  script: Latn
+  content: Barrel thread for lampholders with shade holder ring
+  type: title-main
+- language: en
+  script: Latn
+  content: Barrel thread for lampholders with shade holder ring
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=31290A75BD91B7B6C1A3E822BA91AEFC
+docidentifier:
+- content: GB/T 20144-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.10
+    text: Lamp caps and holders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 20144-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K74
+    text: 灯具附件
+  plannumber: GB/T 20144

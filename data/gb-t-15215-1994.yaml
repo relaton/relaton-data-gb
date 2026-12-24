@@ -1,0 +1,59 @@
+---
+id: GBT152151994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 全球海上遇险安全系统(GMDSS)  数字选择呼叫(DSC)设备性能要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 全球海上遇险安全系统(GMDSS)  数字选择呼叫(DSC)设备性能要求
+  type: main
+- language: en
+  script: Latn
+  content: Global maritime distress and safety system
+  type: title-main
+- language: en
+  script: Latn
+  content: Global maritime distress and safety system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BB55FEB105FD4B0537BDE7A16482DBB4
+docidentifier:
+- content: GB/T 15215-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-08-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15215-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R28
+    text: 船舶通信、导航设备的管理、使用及维修
+  plannumber: GB/T 15215

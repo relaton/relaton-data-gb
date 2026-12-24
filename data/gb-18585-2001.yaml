@@ -1,0 +1,59 @@
+---
+id: GB185852001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 室内装饰装修材料  壁纸中有害物质限量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 室内装饰装修材料  壁纸中有害物质限量
+  type: main
+- language: en
+  script: Latn
+  content: Indoor decorating and refurbishing materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Indoor decorating and refurbishing materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3380E622A6969431C6E94F54EFBFB709
+docidentifier:
+- content: GB 18585-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.080'
+    text: Paper products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18585-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y33
+    text: 纸制品
+  plannumber: GB 18585

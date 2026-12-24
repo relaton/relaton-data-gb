@@ -1,0 +1,59 @@
+---
+id: GBT42022001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玻璃纤维产品代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玻璃纤维产品代号
+  type: main
+- language: en
+  script: Latn
+  content: Designation for glass fibres
+  type: title-main
+- language: en
+  script: Latn
+  content: Designation for glass fibres
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9E2BF013522C84B34DA8690F03228411
+docidentifier:
+- content: GB/T 4202-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-05-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.100.10
+    text: Textile glass materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 4202-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q36
+    text: 玻璃纤维
+  plannumber: GB/T 4202

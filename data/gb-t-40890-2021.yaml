@@ -1,0 +1,72 @@
+---
+id: GBT408902021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 教学用玻璃仪器一般质量要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 教学用玻璃仪器一般质量要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: General quality requirements and test methods for the teaching vitreous
+    equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: General quality requirements and test methods for the teaching vitreous
+    equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F92861A8E0A55AFF2262DB8EC1EBC631
+docidentifier:
+- content: GB/T 40890-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-11-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.180'
+    text: Education
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40890-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y51
+    text: 教学专用仪器
+  plannumber: GB/T 40890

@@ -1,0 +1,59 @@
+---
+id: GBT19211988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业蒸汽锅炉  参数系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业蒸汽锅炉  参数系列
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for industrial steam boiler
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for industrial steam boiler
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C45052B6A85E85DF4F3D418C19177BC
+docidentifier:
+- content: GB/T 1921-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1980-04-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 1921-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J98
+    text: 锅炉及其辅助设备
+  plannumber: GB/T 1921

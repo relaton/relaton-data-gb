@@ -1,0 +1,60 @@
+---
+id: GBT458841996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 多层印制板  分规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 多层印制板  分规范
+  type: main
+- language: en
+  script: Latn
+  content: Sectional specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Sectional specification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E17C258A9030CA2A6224B6F68022B0DA
+docidentifier:
+- content: GB/T 4588.4-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1996'
+      content: GB/T 4588.4-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 4588

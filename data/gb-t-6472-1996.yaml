@@ -1,0 +1,59 @@
+---
+id: GBT64721996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 立式内拉床  精度检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 立式内拉床  精度检验
+  type: main
+- language: en
+  script: Latn
+  content: Vertical internal broaching machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Vertical internal broaching machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=083D0371CE32A82C66277D0040264EE9
+docidentifier:
+- content: GB/T 6472-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-07-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.30
+    text: Broaching machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 6472-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J57
+    text: 插、拉、刨、锯床
+  plannumber: GB/T 6472

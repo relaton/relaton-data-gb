@@ -1,0 +1,60 @@
+---
+id: GB1921262006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力变压器、电源装置和类似产品的安全  第6部分：剃须刀用变压器和剃须刀用电源装置的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力变压器、电源装置和类似产品的安全  第6部分：剃须刀用变压器和剃须刀用电源装置的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of power transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of power transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD9B436AD9537D4C585ACB5F0E8B3209
+docidentifier:
+- content: GB 19212.6-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2006'
+      content: GB 19212.6-2006
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB 19212

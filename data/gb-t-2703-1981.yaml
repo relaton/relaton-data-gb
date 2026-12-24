@@ -1,0 +1,59 @@
+---
+id: GBT27031981
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 皮鞋工业术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 皮鞋工业术语
+  type: main
+- language: en
+  script: Latn
+  content: Technical terms for leather shoe industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical terms for leather shoe industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3918ED699DEB85E3BC1BA43D4DF22713
+docidentifier:
+- content: GB/T 2703-1981
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-08-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.060'
+    text: Footwear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1981'
+      content: GB/T 2703-1981
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y78
+    text: 鞋、靴
+  plannumber: GB/T 2703

@@ -1,0 +1,60 @@
+---
+id: GBT1144311989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国内卫星通信地球站总技术要求  第一部分:通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国内卫星通信地球站总技术要求  第一部分:通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Domestic satellite communication earth stations
+  type: title-main
+- language: en
+  script: Latn
+  content: Domestic satellite communication earth stations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3A8C8C4D43E3CD150B1517AB6530EA34
+docidentifier:
+- content: GB/T 11443.1-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-06-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1989'
+      content: GB/T 11443.1-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M35
+    text: 卫星通信设备
+  plannumber: GB/T 11443

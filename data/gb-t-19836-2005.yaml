@@ -1,0 +1,59 @@
+---
+id: GBT198362005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车用仪表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车用仪表
+  type: main
+- language: en
+  script: Latn
+  content: Instrumentation for electric vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Instrumentation for electric vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CA133AC2695ECBF30021A3AAB649A98F
+docidentifier:
+- content: GB/T 19836-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.30
+    text: Indicating and control devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19836-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T39
+    text: 车用仪表及测试设备
+  plannumber: GB/T 19836

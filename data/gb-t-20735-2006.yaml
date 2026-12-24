@@ -1,0 +1,70 @@
+---
+id: GBT207352006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车用压缩天然气减压调节器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车用压缩天然气减压调节器
+  type: main
+- language: en
+  script: Latn
+  content: pressure regulator of CNG vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: pressure regulator of CNG vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D3E868903D1B5B130CF595919F8E555
+docidentifier:
+- content: GB/T 20735-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.080'
+    text: Commercial vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20735-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T47
+    text: 新能源汽车及其他类型汽车
+  plannumber: GB/T 20735

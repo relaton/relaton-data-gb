@@ -1,0 +1,60 @@
+---
+id: GBT1129811997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卫星电视地球接收站测量方法  系统测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卫星电视地球接收站测量方法  系统测量
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measurement for satellite television earth receive
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement for satellite television earth receive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F2FF33701986D3EC2007F03C0E11E93A
+docidentifier:
+- content: GB/T 11298.1-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-08-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1997'
+      content: GB/T 11298.1-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M75
+    text: 卫星广播设备
+  plannumber: GB/T 11298

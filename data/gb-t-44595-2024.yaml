@@ -1,0 +1,70 @@
+---
+id: GBT445952024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: IPv4/IPv6网络视频会议业务系统技术要求与测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: IPv4/IPv6网络视频会议业务系统技术要求与测试方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Technical requirements and test methods of IPv4 '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Technical requirements and test methods of IPv4 '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95F0B178394DBF46EDB2212F46C09701
+docidentifier:
+- content: GB/T 44595-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44595-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 44595

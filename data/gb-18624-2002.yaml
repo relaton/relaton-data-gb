@@ -1,0 +1,59 @@
+---
+id: GB186242002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水井坊酒
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水井坊酒
+  type: main
+- language: en
+  script: Latn
+  content: Shui jing fang liquor
+  type: title-main
+- language: en
+  script: Latn
+  content: Shui jing fang liquor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C946228BF521CDFE70451AEA755CB992
+docidentifier:
+- content: GB 18624-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-01-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.160.10
+    text: Alcoholic beverages
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB 18624-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X61
+    text: 蒸馏酒
+  plannumber: GB 18624

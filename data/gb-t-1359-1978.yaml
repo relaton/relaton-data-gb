@@ -1,0 +1,59 @@
+---
+id: GBT13591978
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车与挂车气制动接头型式与尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车与挂车气制动接头型式与尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Pneumatic brakes for motor vehicls and their trailers
+  type: title-main
+- language: en
+  script: Latn
+  content: Pneumatic brakes for motor vehicls and their trailers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F7C3F8F6815FBDBEFEE690851217D2E4
+docidentifier:
+- content: GB/T 1359-1978
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1978-02-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1978'
+      content: GB/T 1359-1978
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T32
+    text: 螺塞、管件
+  plannumber: GB/T 1359

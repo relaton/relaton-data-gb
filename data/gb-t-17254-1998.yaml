@@ -1,0 +1,59 @@
+---
+id: GBT172541998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轮椅车  依据外观特征的分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轮椅车  依据外观特征的分类
+  type: main
+- language: en
+  script: Latn
+  content: Wheelchair
+  type: title-main
+- language: en
+  script: Latn
+  content: Wheelchair
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F3DAD64F3A4824A50273F3308F36DC03
+docidentifier:
+- content: GB/T 17254-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.180'
+    text: Aids for disabled or handicapped persons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17254-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y14
+    text: 自行车
+  plannumber: GB/T 17254

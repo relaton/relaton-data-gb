@@ -1,0 +1,59 @@
+---
+id: GBT136971992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 二氧化铀芯块中碳的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 二氧化铀芯块中碳的测定
+  type: main
+- language: en
+  script: Latn
+  content: Uranium dioxide pellet
+  type: title-main
+- language: en
+  script: Latn
+  content: Uranium dioxide pellet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D3F49D314B7091E3A2BC9ADAD486ED2
+docidentifier:
+- content: GB/T 13697-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-09-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13697-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F46
+    text: 核材料、核燃料及其分析试验方法
+  plannumber: GB/T 13697

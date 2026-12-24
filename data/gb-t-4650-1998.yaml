@@ -1,0 +1,59 @@
+---
+id: GBT46501998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用化学产品采样词汇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用化学产品采样词汇
+  type: main
+- language: en
+  script: Latn
+  content: Chemical products for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical products for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5F60765DC05D805837ACB53B58D905B3
+docidentifier:
+- content: GB/T 4650-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.71
+    text: Chemical technology (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 4650-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G04
+    text: 基础标准与通用方法
+  plannumber: GB/T 4650

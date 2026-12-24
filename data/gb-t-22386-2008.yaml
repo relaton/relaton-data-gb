@@ -1,0 +1,70 @@
+---
+id: GBT223862008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力系统暂态数据交换通用格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力系统暂态数据交换通用格式
+  type: main
+- language: en
+  script: Latn
+  content: Common format for transient data exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Common format for transient data exchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8CCA5AC0D78EC78A45F30506C231156
+docidentifier:
+- content: GB/T 22386-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22386-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 22386

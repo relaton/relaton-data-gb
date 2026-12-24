@@ -1,0 +1,59 @@
+---
+id: GBT106231989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属力学性能试验术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属力学性能试验术语
+  type: main
+- language: en
+  script: Latn
+  content: Metallic materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallic materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C947C3B7A782211F13F01432F3332478
+docidentifier:
+- content: GB/T 10623-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 10623-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H22
+    text: 金属力学性能试验方法
+  plannumber: GB/T 10623

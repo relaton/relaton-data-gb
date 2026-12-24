@@ -1,0 +1,60 @@
+---
+id: GB595931988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电热设备的安全  第三部分:对感应和导电加热设备以及感应熔炼设备的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电热设备的安全  第三部分:对感应和导电加热设备以及感应熔炼设备的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety in electroheat installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety in electroheat installations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=059EE53E74A401F96E545823682E4528
+docidentifier:
+- content: GB 5959.3-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.180.10
+    text: Electric furnaces
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1988'
+      content: GB 5959.3-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K61
+    text: 工业电热设备
+  plannumber: GB 5959

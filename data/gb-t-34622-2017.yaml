@@ -1,0 +1,70 @@
+---
+id: GBT346222017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 全地形车防盗装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 全地形车防盗装置
+  type: main
+- language: en
+  script: Latn
+  content: Protective devices against unauthorized use for all
+  type: title-main
+- language: en
+  script: Latn
+  content: Protective devices against unauthorized use for all
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9E4824B89D209ECE042A73DD388EBA0
+docidentifier:
+- content: GB/T 34622-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34622-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T20
+    text: 汽车底盘与车身综合
+  plannumber: GB/T 34622

@@ -1,0 +1,59 @@
+---
+id: GB184282001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动灭火系统用玻璃球
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动灭火系统用玻璃球
+  type: main
+- language: en
+  script: Latn
+  content: Glass bulbs used for automatic fire extinguishingsystems
+  type: title-main
+- language: en
+  script: Latn
+  content: Glass bulbs used for automatic fire extinguishingsystems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6EA8CB3A3A35FA3BF0EAC2D76BA669A0
+docidentifier:
+- content: GB 18428-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18428-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 18428

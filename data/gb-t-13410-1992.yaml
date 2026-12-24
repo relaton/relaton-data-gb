@@ -1,0 +1,56 @@
+---
+id: GBT134101992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用柴油机涡轮增压器技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用柴油机涡轮增压器技术条件
+  type: main
+- language: en
+  script: Latn
+  content: The technical specifications of turbochargers used for marine diesel engines
+  type: title-main
+- language: en
+  script: Latn
+  content: The technical specifications of turbochargers used for marine diesel engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=366BCAC280D55C39AC5169684B184488
+docidentifier:
+- content: GB/T 13410-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-03-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13410-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 13410

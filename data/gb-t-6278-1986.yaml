@@ -1,0 +1,59 @@
+---
+id: GBT62781986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 模拟节目信号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 模拟节目信号
+  type: main
+- language: en
+  script: Latn
+  content: Simulated programme signal
+  type: title-main
+- language: en
+  script: Latn
+  content: Simulated programme signal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07A370DF5CCBA8327AFC9C232F8ED2DC
+docidentifier:
+- content: GB/T 6278-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6278-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M70
+    text: 广播、电视设备综合
+  plannumber: GB/T 6278

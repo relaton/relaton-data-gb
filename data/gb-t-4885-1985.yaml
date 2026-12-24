@@ -1,0 +1,56 @@
+---
+id: GBT48851985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 正态分布完全样本可靠度单侧置信下限
+  type: title-main
+- language: zh
+  script: Hans
+  content: 正态分布完全样本可靠度单侧置信下限
+  type: main
+- language: en
+  script: Latn
+  content: One
+  type: title-main
+- language: en
+  script: Latn
+  content: One
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4DDAE7471ED031E1645627A7CD361C94
+docidentifier:
+- content: GB/T 4885-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-01-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 4885-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 4885

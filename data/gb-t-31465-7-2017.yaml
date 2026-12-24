@@ -1,0 +1,71 @@
+---
+id: GBT3146572017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆 熔断器 第7部分：短引脚式熔断器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆 熔断器 第7部分：短引脚式熔断器
+  type: main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=214C2C2CB5798C5624F25C8BCCA1CA7A
+docidentifier:
+- content: GB/T 31465.7-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2017'
+      content: GB/T 31465.7-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T36
+    text: 电子、电气设备
+  plannumber: GB/T 31465

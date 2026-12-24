@@ -1,0 +1,59 @@
+---
+id: GB200442005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气附件  家用和类似用途的不带过电流保护的移动式剩余电流装置(PRCD)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气附件  家用和类似用途的不带过电流保护的移动式剩余电流装置(PRCD)
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical accessories '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical accessories '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=05FB871B627E45740A612F532DE54CF2
+docidentifier:
+- content: GB 20044-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 20044-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB 20044

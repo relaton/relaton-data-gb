@@ -1,0 +1,59 @@
+---
+id: GB185962001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 畜禽养殖业污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 畜禽养殖业污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Discharge standard of pollutants for livestock and poultry breeding
+  type: title-main
+- language: en
+  script: Latn
+  content: Discharge standard of pollutants for livestock and poultry breeding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F23EEAB784BD7B38E4DE681BB21F7ED
+docidentifier:
+- content: GB 18596-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.20
+    text: Liquid wastes. Sludge
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18596-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z68
+    text: 城市生活污染源控制标准
+  plannumber: GB 18596

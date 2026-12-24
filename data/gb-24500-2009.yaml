@@ -1,0 +1,72 @@
+---
+id: GB245002009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业锅炉能效限定值及能效等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业锅炉能效限定值及能效等级
+  type: main
+- language: en
+  script: Latn
+  content: The minimum allowable values of energy efficiency and energy efficiency
+    grades of industrial boilers
+  type: title-main
+- language: en
+  script: Latn
+  content: The minimum allowable values of energy efficiency and energy efficiency
+    grades of industrial boilers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9C0C088E809479E048045355B04A62A
+docidentifier:
+- content: GB 24500-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.060'
+    text: Burners. Boilers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB 24500-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F04
+    text: 基础标准与通用方法
+  plannumber: GB 24500

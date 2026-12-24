@@ -1,0 +1,59 @@
+---
+id: GBT119171989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 制材工艺术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 制材工艺术语
+  type: main
+- language: en
+  script: Latn
+  content: Terms in lumber technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms in lumber technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82F8A4F73A01B42497F639D3CAD2B91E
+docidentifier:
+- content: GB/T 11917-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.020'
+    text: Wood technology processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11917-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B60
+    text: 林业基础标准与通用方法
+  plannumber: GB/T 11917

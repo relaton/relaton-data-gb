@@ -1,0 +1,60 @@
+---
+id: GBT1212821999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于校准表面污染监测仪的参考源  第2部分:能量低于0.15MeV的电子和能量低于1.5MeV的光子
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于校准表面污染监测仪的参考源  第2部分:能量低于0.15MeV的电子和能量低于1.5MeV的光子
+  type: main
+- language: en
+  script: Latn
+  content: Reference sources for the calibration of surface contamination monitors
+  type: title-main
+- language: en
+  script: Latn
+  content: Reference sources for the calibration of surface contamination monitors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF1F1BBB1D12A0678C8A0ADAAA7140DF
+docidentifier:
+- content: GB/T 12128.2-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1999'
+      content: GB/T 12128.2-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F74
+    text: 幅射防护监测与评价
+  plannumber: GB/T 12128

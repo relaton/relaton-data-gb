@@ -1,0 +1,69 @@
+---
+id: GB452482025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车辆驾驶人员体内毒品含量阈值与检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车辆驾驶人员体内毒品含量阈值与检验
+  type: main
+- language: en
+  script: Latn
+  content: Drug concentration cutoff values and examination for vehicle drivers
+  type: title-main
+- language: en
+  script: Latn
+  content: Drug concentration cutoff values and examination for vehicle drivers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C18E78852C41024BEE241077E545BEED
+docidentifier:
+- content: GB 45248-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.160'
+    text: Law. Administration
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB 45248-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R 80
+  plannumber: GB 45248

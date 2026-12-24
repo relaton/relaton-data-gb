@@ -1,0 +1,59 @@
+---
+id: GBT235802009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 连续搬运设备  安全规范  专用规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 连续搬运设备  安全规范  专用规则
+  type: main
+- language: en
+  script: Latn
+  content: 'Continuous handling equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Continuous handling equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1AE429281284184B9FBA8D086B586BEB
+docidentifier:
+- content: GB/T 23580-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.040'
+    text: Continuous handling equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23580-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J81
+    text: 输送机械
+  plannumber: GB/T 23580

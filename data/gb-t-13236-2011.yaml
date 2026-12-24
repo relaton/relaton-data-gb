@@ -1,0 +1,59 @@
+---
+id: GBT132362011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油和液体石油产品  储罐液位手工测量设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油和液体石油产品  储罐液位手工测量设备
+  type: main
+- language: en
+  script: Latn
+  content: 'Petroleum and liquid petroleum products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Petroleum and liquid petroleum products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6FE75868D9CD7FCAAE67A9A54844A33D
+docidentifier:
+- content: GB/T 13236-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.30
+    text: Volumetric equipment and measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 13236-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 13236

@@ -1,0 +1,70 @@
+---
+id: GBT481052026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 含碱性或其他非酸性电解质的蓄电池和电池组 工业设备用锂蓄电池和电池组 安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 含碱性或其他非酸性电解质的蓄电池和电池组 工业设备用锂蓄电池和电池组 安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non
+  type: title-main
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8ADFA16C55946AA708D85A52F23161A3
+docidentifier:
+- content: GB/T 48105-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.99
+    text: Other cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 48105-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K82
+    text: 化学电源
+  plannumber: GB/T 48105

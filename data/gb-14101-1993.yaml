@@ -1,0 +1,59 @@
+---
+id: GB141011993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木质防火门通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木质防火门通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Wood fire door
+  type: title-main
+- language: en
+  script: Latn
+  content: Wood fire door
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A2E931E86E10D6728842B3A0DB76BF3
+docidentifier:
+- content: GB 14101-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.060.50
+    text: Doors and windows
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14101-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: P16
+    text: 工程防火
+  plannumber: GB 14101

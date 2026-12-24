@@ -1,0 +1,70 @@
+---
+id: GBT2397912009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 荧光增白剂  增白强度和色光的测定  棉织物染色法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 荧光增白剂  增白强度和色光的测定  棉织物染色法
+  type: main
+- language: en
+  script: Latn
+  content: 'Fluorescent whitening agents '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fluorescent whitening agents '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4E05938B2842D7AD13CAD1AC7551B9CD
+docidentifier:
+- content: GB/T 23979.1-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.01;87.060.10
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2009'
+      content: GB/T 23979.1-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G55
+    text: 染料基础标准与通用方法
+  plannumber: GB/T 23979

@@ -1,0 +1,58 @@
+---
+id: GBT14261978
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 炭素材料分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 炭素材料分类
+  type: main
+- language: en
+  script: Latn
+  content: Carbon materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbon materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=24F51748916AD9E80E68F092C1167D9A
+docidentifier:
+- content: GB/T 1426-1978
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1978-09-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1978'
+      content: GB/T 1426-1978
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q50
+    text: 炭素材料综合
+  plannumber: GB/T 1426

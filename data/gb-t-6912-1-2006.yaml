@@ -1,0 +1,70 @@
+---
+id: GBT691212006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锅炉用水和冷却水分析方法  硝酸盐和亚硝酸盐的测定  第1部分：硝酸盐紫外光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锅炉用水和冷却水分析方法  硝酸盐和亚硝酸盐的测定  第1部分：硝酸盐紫外光度法
+  type: main
+- language: en
+  script: Latn
+  content: 'Methods for analysis of water for boiler and for cooling determination
+    of nitrates and nitrites '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Methods for analysis of water for boiler and for cooling determination
+    of nitrates and nitrites '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=80044AB3448BC8242FC47C59D7AF3809
+docidentifier:
+- content: GB/T 6912.1-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2006'
+      content: GB/T 6912.1-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J98
+    text: 锅炉及其辅助设备
+  plannumber: GB/T 6912

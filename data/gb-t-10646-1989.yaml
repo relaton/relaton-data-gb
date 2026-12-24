@@ -1,0 +1,59 @@
+---
+id: GBT106461989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电热食品烤炉型式与主要参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电热食品烤炉型式与主要参数
+  type: main
+- language: en
+  script: Latn
+  content: Electric heating food ovens
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric heating food ovens
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=83C67E47E66C7B57480066CCA62A6CA7
+docidentifier:
+- content: GB/T 10646-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.260'
+    text: Plants and equipment for the food industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 10646-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X99
+    text: 其他食品加工机械
+  plannumber: GB/T 10646

@@ -1,0 +1,59 @@
+---
+id: GBT55782007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固定式发电用汽轮机规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固定式发电用汽轮机规范
+  type: main
+- language: en
+  script: Latn
+  content: Fixed power plant turbine specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed power plant turbine specifications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4ECEDD0B6C6B786FF8C9835F2D8E5961
+docidentifier:
+- content: GB/T 5578-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-12-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.040'
+    text: Gas and steam turbines. Steam engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 5578-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K54
+    text: 汽轮机及其辅助设备
+  plannumber: GB/T 5578

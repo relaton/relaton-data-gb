@@ -1,0 +1,70 @@
+---
+id: GBT214062008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内燃机  发动机的重量（质量）标定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内燃机  发动机的重量（质量）标定
+  type: main
+- language: en
+  script: Latn
+  content: 'Internal combustion engines '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Internal combustion engines '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A96038C634ABEE441A2390F26D74B98F
+docidentifier:
+- content: GB/T 21406-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21406-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J91
+    text: 内燃机与附属装置
+  plannumber: GB/T 21406

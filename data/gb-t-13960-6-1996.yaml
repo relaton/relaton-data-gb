@@ -1,0 +1,60 @@
+---
+id: GBT1396061996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可移式电动工具的安全  带锯的专用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可移式电动工具的安全  带锯的专用要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of transportable motor
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of transportable motor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=521DA730DD9534A46345DEE7C2205BF9
+docidentifier:
+- content: GB/T 13960.6-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.20
+    text: Electric tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '1996'
+      content: GB/T 13960.6-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K64
+    text: 电动工具
+  plannumber: GB/T 13960

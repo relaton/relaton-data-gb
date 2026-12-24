@@ -1,0 +1,60 @@
+---
+id: GBT1870082005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 远动设备和系统  第6-601部分:与ISO标准和ITU-T建议  兼容的远动协议  在通过永久接入分组交换数据网连接的端系统中提供基于连接传输服务的功能协议集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 远动设备和系统  第6-601部分:与ISO标准和ITU-T建议  兼容的远动协议  在通过永久接入分组交换数据网连接的端系统中提供基于连接传输服务的功能协议集
+  type: main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=70E2B415C8F3A20D8F68E5DE0F558C03
+docidentifier:
+- content: GB/T 18700.8-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-02-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2005'
+      content: GB/T 18700.8-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 18700

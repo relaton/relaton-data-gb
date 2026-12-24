@@ -1,0 +1,71 @@
+---
+id: GBT40006102025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料 再生塑料 第10部分：聚对苯二甲酸丁二醇酯（PBT）材料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料 再生塑料 第10部分：聚对苯二甲酸丁二醇酯（PBT）材料
+  type: main
+- language: en
+  script: Latn
+  content: Plastics
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9F1F543EC3F8060E196239E53BC3700
+docidentifier:
+- content: GB/T 40006.10-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2025'
+      content: GB/T 40006.10-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G32
+    text: 合成树脂、塑料
+  plannumber: GB/T 40006

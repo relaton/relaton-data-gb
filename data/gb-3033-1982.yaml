@@ -1,0 +1,59 @@
+---
+id: GB30331982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶管路和识别符号的油漆的颜色
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶管路和识别符号的油漆的颜色
+  type: main
+- language: en
+  script: Latn
+  content: Paint colours for marine pipes and their identification symbols
+  type: title-main
+- language: en
+  script: Latn
+  content: Paint colours for marine pipes and their identification symbols
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C686657D458D2F65B4E8EB428E303A93
+docidentifier:
+- content: GB 3033-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.30
+    text: Piping systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB 3033-1982
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U50
+    text: 船舶管路附件综合
+  plannumber: GB 3033

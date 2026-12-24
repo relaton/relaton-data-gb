@@ -1,0 +1,59 @@
+---
+id: GB127432003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大豆种子产地检疫规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大豆种子产地检疫规程
+  type: main
+- language: en
+  script: Latn
+  content: Plant quarantine rules for soybean seeds in producing areas
+  type: title-main
+- language: en
+  script: Latn
+  content: Plant quarantine rules for soybean seeds in producing areas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1451E54F19109C68325E93E1C546417C
+docidentifier:
+- content: GB 12743-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.40
+    text: Landscaping and silviculture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 12743-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B21
+    text: 种籽与育种
+  plannumber: GB 12743

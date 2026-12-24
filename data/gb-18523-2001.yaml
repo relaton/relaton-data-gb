@@ -1,0 +1,59 @@
+---
+id: GB185232001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水文仪器安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水文仪器安全要求
+  type: main
+- language: en
+  script: Latn
+  content: General specification for hydrologic instrument safety requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for hydrologic instrument safety requirements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0148A5C9AE9D43D9991379F8C4920B73
+docidentifier:
+- content: GB 18523-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18523-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: N93
+    text: 水文与水利仪器
+  plannumber: GB 18523

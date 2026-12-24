@@ -1,0 +1,70 @@
+---
+id: GBT188552014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 燃料水煤浆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 燃料水煤浆
+  type: main
+- language: en
+  script: Latn
+  content: Coal water slurry for fuel
+  type: title-main
+- language: en
+  script: Latn
+  content: Coal water slurry for fuel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F6A863C08766DC344FD315B6C6DF9BF
+docidentifier:
+- content: GB/T 18855-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.160'
+    text: Fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 18855-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D20
+    text: 固体燃料矿综合
+  plannumber: GB/T 18855

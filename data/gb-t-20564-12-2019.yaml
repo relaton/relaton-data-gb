@@ -1,0 +1,71 @@
+---
+id: GBT20564122019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车用高强度冷连轧钢板及钢带 第12部分：增强成形性双相钢
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车用高强度冷连轧钢板及钢带 第12部分：增强成形性双相钢
+  type: main
+- language: en
+  script: Latn
+  content: Continuously cold rolled high strength steel sheet and strip for automobile
+  type: title-main
+- language: en
+  script: Latn
+  content: Continuously cold rolled high strength steel sheet and strip for automobile
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DEA3BA6012ADF430A0CD70278F01003B
+docidentifier:
+- content: GB/T 20564.12-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2019'
+      content: GB/T 20564.12-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 20564

@@ -1,0 +1,59 @@
+---
+id: GB57631998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车用制动器衬片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车用制动器衬片
+  type: main
+- language: en
+  script: Latn
+  content: Brake linings for automobiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Brake linings for automobiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D43E77254AA8183CA2A9ADE6B6C21FF6
+docidentifier:
+- content: GB 5763-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 5763-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q61
+    text: 石棉材料
+  plannumber: GB 5763

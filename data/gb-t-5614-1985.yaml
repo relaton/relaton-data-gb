@@ -1,0 +1,59 @@
+---
+id: GBT56141985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸铁件热处理状态的名称、定义及代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸铁件热处理状态的名称、定义及代号
+  type: main
+- language: en
+  script: Latn
+  content: The designations
+  type: title-main
+- language: en
+  script: Latn
+  content: The designations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9BCFEE37F3A4DECC117F171D0A56E5C5
+docidentifier:
+- content: GB/T 5614-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-11-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5614-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 5614

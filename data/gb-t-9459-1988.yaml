@@ -1,0 +1,59 @@
+---
+id: GBT94591988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 六角开槽薄螺母  细牙  A和B级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 六角开槽薄螺母  细牙  A和B级
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon thin slotted nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon thin slotted nuts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=38A96F1CCE2CCA1B4756997E30549D24
+docidentifier:
+- content: GB/T 9459-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9459-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 9459

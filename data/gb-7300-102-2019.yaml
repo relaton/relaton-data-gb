@@ -1,0 +1,71 @@
+---
+id: GB73001022019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饲料添加剂 第1部分：氨基酸、氨基酸盐及其类似物 甘氨酸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饲料添加剂 第1部分：氨基酸、氨基酸盐及其类似物 甘氨酸
+  type: main
+- language: en
+  script: Latn
+  content: Feed additives
+  type: title-main
+- language: en
+  script: Latn
+  content: Feed additives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9906E6E9E4440158BDF66EA76A05CCAE
+docidentifier:
+- content: GB 7300.102-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 102
+      origyr: '2019'
+      content: GB 7300.102-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B46
+    text: 畜禽饲料与添加剂
+  plannumber: GB 7300

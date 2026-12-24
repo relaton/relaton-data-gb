@@ -1,0 +1,71 @@
+---
+id: GBT408632025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据分析与决策 统计分布数值表 第3部分：t分布
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据分析与决策 统计分布数值表 第3部分：t分布
+  type: main
+- language: en
+  script: Latn
+  content: Data analysis and decision
+  type: title-main
+- language: en
+  script: Latn
+  content: Data analysis and decision
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F28BD6D5F214926C0923330D40235EA0
+docidentifier:
+- content: GB/T 4086.3-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2025'
+      content: GB/T 4086.3-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 4086

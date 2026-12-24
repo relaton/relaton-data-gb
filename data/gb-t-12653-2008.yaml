@@ -1,0 +1,59 @@
+---
+id: GBT126532008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国薰衣草(精)油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国薰衣草(精)油
+  type: main
+- language: en
+  script: Latn
+  content: Oil of lavender
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil of lavender
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F420C0222E130F5D2EF25A56AA6C402A
+docidentifier:
+- content: GB/T 12653-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 12653-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y41
+    text: 香精、香料
+  plannumber: GB/T 12653

@@ -1,0 +1,60 @@
+---
+id: GB1489141997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 辐照香辛料类卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 辐照香辛料类卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for irradiated dried spice
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for irradiated dried spice
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5DA4B5C71AF9D1E4A7D3D0153CA8EE87
+docidentifier:
+- content: GB 14891.4-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1997'
+      content: GB 14891.4-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 14891

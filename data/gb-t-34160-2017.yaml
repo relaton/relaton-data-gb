@@ -1,0 +1,70 @@
+---
+id: GBT341602017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地面用光伏组件光电转换效率检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地面用光伏组件光电转换效率检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method of conversion efficiency of terrestrial photovoltaic
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method of conversion efficiency of terrestrial photovoltaic
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=372FFA2C1A1FC1F0CADA8A6334A7A0D3
+docidentifier:
+- content: GB/T 34160-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34160-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F12
+    text: 太阳能
+  plannumber: GB/T 34160

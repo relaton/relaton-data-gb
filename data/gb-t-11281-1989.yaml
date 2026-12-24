@@ -1,0 +1,59 @@
+---
+id: GBT112811989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 控制微电机用齿轮减速器系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 控制微电机用齿轮减速器系列
+  type: main
+- language: en
+  script: Latn
+  content: Reduction gearhead series of electrical micro
+  type: title-main
+- language: en
+  script: Latn
+  content: Reduction gearhead series of electrical micro
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D85D907FF4DFBB6F1F11F92E7D3BCD97
+docidentifier:
+- content: GB/T 11281-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.160'
+    text: Rotating machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11281-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 11281

@@ -1,0 +1,70 @@
+---
+id: GBT437112024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子采购交易规范 非招标方式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子采购交易规范 非招标方式
+  type: main
+- language: en
+  script: Latn
+  content: Specification for e
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for e
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=41C2D6C5D99D8A54D8C71555982A891C
+docidentifier:
+- content: GB/T 43711-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.080.01
+    text: Services in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 43711-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A16
+    text: 服务标准
+  plannumber: GB/T 43711

@@ -1,0 +1,71 @@
+---
+id: GBT2087512007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气绝缘材料水解稳定性的试验方法  第1部分：塑料薄膜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气绝缘材料水解稳定性的试验方法  第1部分：塑料薄膜
+  type: main
+- language: en
+  script: Latn
+  content: 'Method of test the hydrolytic stability of electrical insulating materials '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Method of test the hydrolytic stability of electrical insulating materials '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1ABF92BF569A58A2EDB47C11B27D8BB4
+docidentifier:
+- content: GB/T 20875.1-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-01-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.035.20
+    text: Plastics and rubber insulating materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2007'
+      content: GB/T 20875.1-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 20875

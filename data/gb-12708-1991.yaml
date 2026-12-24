@@ -1,0 +1,59 @@
+---
+id: GB127081991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航标灯光信号颜色
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航标灯光信号颜色
+  type: main
+- language: en
+  script: Latn
+  content: The colours of light signals on aids to navigation
+  type: title-main
+- language: en
+  script: Latn
+  content: The colours of light signals on aids to navigation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=133E1CBFB4A2685CF32E61CA771BA8F0
+docidentifier:
+- content: GB 12708-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-01-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 12708-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R63
+    text: 航标设置与操作
+  plannumber: GB 12708

@@ -1,0 +1,59 @@
+---
+id: GBT56031985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 负荷传感器名词术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 负荷传感器名词术语
+  type: main
+- language: en
+  script: Latn
+  content: Load cell terminology and definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Load cell terminology and definitions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=359FAEE1662793677DD04B99B4206B61
+docidentifier:
+- content: GB/T 5603-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-11-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5603-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N11
+    text: 温度与压力仪表
+  plannumber: GB/T 5603

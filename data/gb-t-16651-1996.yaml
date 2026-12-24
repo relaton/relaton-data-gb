@@ -1,0 +1,59 @@
+---
+id: GBT166511996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消息处理系统  电子数据交换消息处理系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消息处理系统  电子数据交换消息处理系统
+  type: main
+- language: en
+  script: Latn
+  content: Message handling systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Message handling systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7AE6BC991ED5259CB539D368F0D51708
+docidentifier:
+- content: GB/T 16651-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.080'
+    text: Integrated Services Digital Network (ISDN)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16651-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M11
+    text: 通信网技术体制
+  plannumber: GB/T 16651

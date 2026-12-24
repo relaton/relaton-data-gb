@@ -1,0 +1,58 @@
+---
+id: GBT204692006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 临床实验室设计总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 临床实验室设计总则
+  type: main
+- language: en
+  script: Latn
+  content: General guideline of the clinical laboratory design
+  type: title-main
+- language: en
+  script: Latn
+  content: General guideline of the clinical laboratory design
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B92891F20DA5E0BDFDC4C5292D9E7756
+docidentifier:
+- content: GB/T 20469-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.020;13.020
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20469-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C50
+    text: 卫生综合
+  plannumber: GB/T 20469

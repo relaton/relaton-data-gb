@@ -1,0 +1,69 @@
+---
+id: GBT351742017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城市公共汽电车车载终端数据总线接口通信规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城市公共汽电车车载终端数据总线接口通信规范
+  type: main
+- language: en
+  script: Latn
+  content: Data bus interface communication specification for on
+  type: title-main
+- language: en
+  script: Latn
+  content: Data bus interface communication specification for on
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F2042571D110A5D6090B552903938C89
+docidentifier:
+- content: GB/T 35174-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40;03.220.20;35.240.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 35174-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 35174

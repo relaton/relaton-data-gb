@@ -1,0 +1,58 @@
+---
+id: GBT119451999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蒸压灰砂砖
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蒸压灰砂砖
+  type: main
+- language: en
+  script: Latn
+  content: Autoclaved lime
+  type: title-main
+- language: en
+  script: Latn
+  content: Autoclaved lime
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=25A323EE45DD3727269B6F82454DF369
+docidentifier:
+- content: GB/T 11945-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-07-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 11945-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q15
+    text: 墙体材料
+  plannumber: GB/T 11945

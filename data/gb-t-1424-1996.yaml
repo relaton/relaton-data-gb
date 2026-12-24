@@ -1,0 +1,59 @@
+---
+id: GBT14241996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 贵金属及其合金材料电阻系数测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 贵金属及其合金材料电阻系数测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Method of measurement of resistivity of precious metals and their alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of measurement of resistivity of precious metals and their alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F708D75C38DFB8E282621EE64262D25
+docidentifier:
+- content: GB/T 1424-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-11-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.99
+    text: Other methods of testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 1424-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H21
+    text: 金属物理性能试验方法
+  plannumber: GB/T 1424

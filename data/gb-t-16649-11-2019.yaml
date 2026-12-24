@@ -1,0 +1,71 @@
+---
+id: GBT16649112019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 识别卡 集成电路卡 第11部分：通过生物特征识别方法的身份验证
+  type: title-main
+- language: zh
+  script: Hans
+  content: 识别卡 集成电路卡 第11部分：通过生物特征识别方法的身份验证
+  type: main
+- language: en
+  script: Latn
+  content: Identification cards
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification cards
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C0E045EEECF6E01B9D623A1D35E6A5A8
+docidentifier:
+- content: GB/T 16649.11-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '2019'
+      content: GB/T 16649.11-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 16649

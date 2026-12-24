@@ -1,0 +1,60 @@
+---
+id: GB159341987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农用轮式拖拉机三点悬挂装置  第四部分:0类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农用轮式拖拉机三点悬挂装置  第四部分:0类
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural wheeled tractors
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural wheeled tractors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=491480ECF181B55DA6C3A5BE2F058470
+docidentifier:
+- content: GB 1593.4-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-01-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1987'
+      content: GB 1593.4-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T64
+    text: 行走系统
+  plannumber: GB 1593

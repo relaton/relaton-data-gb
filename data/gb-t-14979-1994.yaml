@@ -1,0 +1,59 @@
+---
+id: GBT149791994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢的共晶碳化物不均匀度评定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢的共晶碳化物不均匀度评定法
+  type: main
+- language: en
+  script: Latn
+  content: Eutectic carbide of steel
+  type: title-main
+- language: en
+  script: Latn
+  content: Eutectic carbide of steel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6D325FB48F13A66E47F28FC69BEF5521
+docidentifier:
+- content: GB/T 14979-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 14979-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H24
+    text: 金相检验方法
+  plannumber: GB/T 14979

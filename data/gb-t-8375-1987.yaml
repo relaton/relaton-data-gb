@@ -1,0 +1,59 @@
+---
+id: GBT83751987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水嘴分类、型号命名方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水嘴分类、型号命名方法
+  type: main
+- language: en
+  script: Latn
+  content: Classification and type nomenclature for taps
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification and type nomenclature for taps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8FE89CEB4E6BC160856B5662EA19479F
+docidentifier:
+- content: GB/T 8375-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.060'
+    text: Valves
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 8375-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y71
+    text: 建筑五金
+  plannumber: GB/T 8375

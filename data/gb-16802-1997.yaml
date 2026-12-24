@@ -1,0 +1,59 @@
+---
+id: GB168021997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城镇燃气调压器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城镇燃气调压器
+  type: main
+- language: en
+  script: Latn
+  content: Town gas pressure regulators
+  type: title-main
+- language: en
+  script: Latn
+  content: Town gas pressure regulators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9859D1D4CA142141794F6E9ACEACA2DA
+docidentifier:
+- content: GB 16802-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.40
+    text: Gas supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 16802-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q82
+    text: 供气器材设备
+  plannumber: GB 16802

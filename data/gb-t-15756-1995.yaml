@@ -1,0 +1,59 @@
+---
+id: GBT157561995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 普通螺纹  极限尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 普通螺纹  极限尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Limits of size for general purpose screw threads
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits of size for general purpose screw threads
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0F89B45C2BBF774852592C8A8AC421D2
+docidentifier:
+- content: GB/T 15756-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-11-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.040'
+    text: Screw threads
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15756-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 15756

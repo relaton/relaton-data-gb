@@ -1,0 +1,59 @@
+---
+id: GBT52432020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金制品的标志、包装、运输和贮存
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金制品的标志、包装、运输和贮存
+  type: main
+- language: en
+  script: Latn
+  content: Marking
+  type: title-main
+- language: en
+  script: Latn
+  content: Marking
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7554741257BA239949BD5FDD105F3D9D
+docidentifier:
+- content: GB/T 5243-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 5243-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H70
+    text: 粉末冶金综合
+  plannumber: GB/T 5243

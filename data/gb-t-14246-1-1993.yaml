@@ -1,0 +1,60 @@
+---
+id: GBT1424611993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  可移植操作系统界面  第一部分:系统应用程序界面(POSIX.1)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  可移植操作系统界面  第一部分:系统应用程序界面(POSIX.1)
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2592F39F230B6919AEC97A570D6A0089
+docidentifier:
+- content: GB/T 14246.1-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1993'
+      content: GB/T 14246.1-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L74
+    text: 程序语言
+  plannumber: GB/T 14246

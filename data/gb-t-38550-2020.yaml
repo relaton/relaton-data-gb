@@ -1,0 +1,59 @@
+---
+id: GBT385502020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城市综合管廊运营服务规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城市综合管廊运营服务规范
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for operation service of urban utility tunnel
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for operation service of urban utility tunnel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA5494CE3C03C754178DD38EB5FA7ED9
+docidentifier:
+- content: GB/T 38550-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.080.99
+    text: Other services
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38550-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A16
+    text: 服务标准
+  plannumber: GB/T 38550

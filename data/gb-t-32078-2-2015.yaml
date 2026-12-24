@@ -1,0 +1,59 @@
+---
+id: GBT3207822015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  船用呼吸器  第2部分：船上消防员用自给式呼吸器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  船用呼吸器  第2部分：船上消防员用自给式呼吸器
+  type: main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C249FB20844736BE5711D46353AFAAA
+docidentifier:
+- content: GB/T 32078.2-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.30;47.020.99
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2015'
+      content: GB/T 32078.2-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U27
+    text: 救生设备
+  plannumber: GB/T 32078

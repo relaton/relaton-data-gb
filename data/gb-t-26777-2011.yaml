@@ -1,0 +1,70 @@
+---
+id: GBT267772011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 挂车支撑装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 挂车支撑装置
+  type: main
+- language: en
+  script: Latn
+  content: Semitrailer landing gears
+  type: title-main
+- language: en
+  script: Latn
+  content: Semitrailer landing gears
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DE36EF96071C88BFD7584017AEECDB9
+docidentifier:
+- content: GB/T 26777-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.10
+    text: Trucks and trailers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26777-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T73
+    text: 承载系统
+  plannumber: GB/T 26777

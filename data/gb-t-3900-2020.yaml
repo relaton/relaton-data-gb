@@ -1,0 +1,59 @@
+---
+id: GBT39002020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轮胎气门嘴系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轮胎气门嘴系列
+  type: main
+- language: en
+  script: Latn
+  content: Tyre valve series
+  type: title-main
+- language: en
+  script: Latn
+  content: Tyre valve series
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=93F7DD576C01C2FBC8520454578B451D
+docidentifier:
+- content: GB/T 3900-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.01
+    text: Tyres in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 3900-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB/T 3900

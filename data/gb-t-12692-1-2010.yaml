@@ -1,0 +1,71 @@
+---
+id: GBT1269212010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油产品  燃料（F类）分类  第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油产品  燃料（F类）分类  第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: 'Petroleum products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Petroleum products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=78E83CFBC68512DA0E76CB90A5867CA0
+docidentifier:
+- content: GB/T 12692.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 12692.1-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E31
+    text: 燃料油
+  plannumber: GB/T 12692

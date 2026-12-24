@@ -1,0 +1,59 @@
+---
+id: GB2481964
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 装配式钢筋混凝土煤矿巷道支架
+  type: title-main
+- language: zh
+  script: Hans
+  content: 装配式钢筋混凝土煤矿巷道支架
+  type: main
+- language: en
+  script: Latn
+  content: Assembled reinforced
+  type: title-main
+- language: en
+  script: Latn
+  content: Assembled reinforced
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=69D2B73EB6E7F5C950BD4860A3E65ABD
+docidentifier:
+- content: GB 248-1964
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1964-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.100.10
+    text: Tunnelling and tubing equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1964'
+      content: GB 248-1964
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: D97
+    text: 矿山支护设备
+  plannumber: GB 248

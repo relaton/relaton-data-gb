@@ -1,0 +1,67 @@
+---
+id: GBT76361987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农村家用沼气管路设计规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农村家用沼气管路设计规范
+  type: main
+- language: en
+  script: Latn
+  content: Standard on design of biogas pipelines for peasant household
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard on design of biogas pipelines for peasant household
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=75CC609F9A4D8DBF74E9EC76CB4B95F1
+docidentifier:
+- content: GB/T 7636-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-04-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.40
+    text: Gas supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7636-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 7636

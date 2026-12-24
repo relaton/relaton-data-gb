@@ -1,0 +1,70 @@
+---
+id: GBT181082019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 鲜海水鱼通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 鲜海水鱼通则
+  type: main
+- language: en
+  script: Latn
+  content: General rules of fresh marine fish
+  type: title-main
+- language: en
+  script: Latn
+  content: General rules of fresh marine fish
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8F9F2DB5F1BACEAE871DBE9FBF6C4529
+docidentifier:
+- content: GB/T 18108-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.30
+    text: Fish and fishery products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 18108-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X20
+    text: 水产加工与制品
+  plannumber: GB/T 18108

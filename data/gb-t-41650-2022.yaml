@@ -1,0 +1,70 @@
+---
+id: GBT416502022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家具  床  稳定性、强度和耐久性测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家具  床  稳定性、强度和耐久性测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Furniture
+  type: title-main
+- language: en
+  script: Latn
+  content: Furniture
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D12B549F54E5AD33A8768A028704515E
+docidentifier:
+- content: GB/T 41650-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41650-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y80
+    text: 家具综合
+  plannumber: GB/T 41650

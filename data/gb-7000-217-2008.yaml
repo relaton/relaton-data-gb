@@ -1,0 +1,71 @@
+---
+id: GB70002172008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灯具  第2-17部分：特殊要求  舞台灯光、电视、电影及摄影场所（室内外）用灯具
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灯具  第2-17部分：特殊要求  舞台灯光、电视、电影及摄影场所（室内外）用灯具
+  type: main
+- language: en
+  script: Latn
+  content: 'Luminaires '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Luminaires '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F77C0CDE4C2F80D86320550DBB925B8B
+docidentifier:
+- content: GB 7000.217-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.40
+    text: Luminaires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 217
+      origyr: '2008'
+      content: GB 7000.217-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K72
+    text: 一般灯具
+  plannumber: GB 7000

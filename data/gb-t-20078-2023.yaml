@@ -1,0 +1,70 @@
+---
+id: GBT200782023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铜和铜合金 锻件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铜和铜合金 锻件
+  type: main
+- language: en
+  script: Latn
+  content: Copper and copper alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper and copper alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01C2A1805F0E06B8E80434EF1BEBBC74
+docidentifier:
+- content: GB/T 20078-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.30
+    text: Copper and copper alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 20078-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J32
+    text: 锻压
+  plannumber: GB/T 20078

@@ -1,0 +1,58 @@
+---
+id: GBT300312013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业车辆  电磁兼容性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业车辆  电磁兼容性
+  type: main
+- language: en
+  script: Latn
+  content: 'Industrial trucks '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial trucks '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC1C887825B3D217CE5F17A48133D90F
+docidentifier:
+- content: GB/T 30031-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.100.20;53.060
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30031-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J83
+    text: 仓储设备、装卸机械
+  plannumber: GB/T 30031

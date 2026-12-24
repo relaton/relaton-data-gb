@@ -1,0 +1,70 @@
+---
+id: GBT329802016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业社会化服务  农作物病虫害防治服务质量要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业社会化服务  农作物病虫害防治服务质量要求
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural service
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural service
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A552593510BC36906A527B1E972001D7
+docidentifier:
+- content: GB/T 32980-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.080.01
+    text: Services in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32980-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B16
+    text: 植物检疫、病虫害防治
+  plannumber: GB/T 32980

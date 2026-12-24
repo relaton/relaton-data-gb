@@ -1,0 +1,71 @@
+---
+id: GBT5170102017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 环境试验设备检验方法 第10部分：高低温低气压试验设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 环境试验设备检验方法 第10部分：高低温低气压试验设备
+  type: main
+- language: en
+  script: Latn
+  content: Inspection methods for environmental testing equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection methods for environmental testing equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=369CB2C323C121F003BD0C4A8FE0E9C5
+docidentifier:
+- content: GB/T 5170.10-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2017'
+      content: GB/T 5170.10-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 5170

@@ -1,0 +1,59 @@
+---
+id: GBT29271994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电影影片画幅放大或缩小光学印片比率技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电影影片画幅放大或缩小光学印片比率技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Optical printing ratios forenlargement and reduction of motion
+  type: title-main
+- language: en
+  script: Latn
+  content: Optical printing ratios forenlargement and reduction of motion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5DB403707A8A9596D3AAFF659A808F37
+docidentifier:
+- content: GB/T 2927-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.060'
+    text: Cinematography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 2927-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A15
+    text: 电影与摄影技术
+  plannumber: GB/T 2927

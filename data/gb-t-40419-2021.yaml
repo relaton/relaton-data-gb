@@ -1,0 +1,70 @@
+---
+id: GBT404192021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 健康信息学  基因组序列变异置标语言（GSVML）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 健康信息学  基因组序列变异置标语言（GSVML）
+  type: main
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4D9E90BB1A8EBB771AC3C0DD83E01854
+docidentifier:
+- content: GB/T 40419-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40419-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C07
+    text: 电子计算机应用
+  plannumber: GB/T 40419

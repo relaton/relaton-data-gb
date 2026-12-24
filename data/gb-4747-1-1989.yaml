@@ -1,0 +1,60 @@
+---
+id: GB474711989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用镊通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用镊通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specifications for medical forceps
+  type: title-main
+- language: en
+  script: Latn
+  content: General specifications for medical forceps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4DDB7CD19B4D2BB0EA0C4EBBB8504940
+docidentifier:
+- content: GB 4747.1-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.30
+    text: Surgical instruments and materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1989'
+      content: GB 4747.1-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C31
+    text: 一般与显微外科器械
+  plannumber: GB 4747

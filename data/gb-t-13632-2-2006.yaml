@@ -1,0 +1,62 @@
+---
+id: GBT1363222006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 监督压水堆堆芯充分冷却的测量要求  第2部分：冷停堆期间监测仪表的要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 监督压水堆堆芯充分冷却的测量要求  第2部分：冷停堆期间监测仪表的要求
+  type: main
+- language: en
+  script: Latn
+  content: Measurements for monitoring adequate cooling within the core of pressurized
+    light water reactors Part 2
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurements for monitoring adequate cooling within the core of pressurized
+    light water reactors Part 2
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A53A70DC7FC54BD4CBE1E5B5DE8D2424
+docidentifier:
+- content: GB/T 13632.2-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-03-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.120'
+    text: Nuclear energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2006'
+      content: GB/T 13632.2-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F82
+    text: 堆用核仪器
+  plannumber: GB/T 13632

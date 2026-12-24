@@ -1,0 +1,59 @@
+---
+id: GBT112211989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 生物样品灰中铯-137的放射化学分析方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 生物样品灰中铯-137的放射化学分析方法
+  type: main
+- language: en
+  script: Latn
+  content: Radiochemical analysis of caesium
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiochemical analysis of caesium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=09A3B210E40A8789197F3A1C5FE55B29
+docidentifier:
+- content: GB/T 11221-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.020'
+    text: Environmental protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11221-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z33
+    text: 放射性物质与放射强度分析测试方法
+  plannumber: GB/T 11221

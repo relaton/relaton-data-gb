@@ -1,0 +1,59 @@
+---
+id: GBT189202002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城市污水再生利用  城市杂用水水质
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城市污水再生利用  城市杂用水水质
+  type: main
+- language: en
+  script: Latn
+  content: The reuse of urban recycling water
+  type: title-main
+- language: en
+  script: Latn
+  content: The reuse of urban recycling water
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1C87905A249883982EF99D2F7705AAA7
+docidentifier:
+- content: GB/T 18920-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18920-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P40
+    text: 给水、排水工程综合
+  plannumber: GB/T 18920

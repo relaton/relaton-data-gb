@@ -1,0 +1,60 @@
+---
+id: GB9706192000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用电气设备  第2部分:内窥镜设备安全专用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用电气设备  第2部分:内窥镜设备安全专用要求
+  type: main
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=627D77033B6EA3D8D3C20E4EBE9CB0DF
+docidentifier:
+- content: GB 9706.19-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 19
+      origyr: '2000'
+      content: GB 9706.19-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C40
+    text: 医用光学仪器设备与内窥镜
+  plannumber: GB 9706

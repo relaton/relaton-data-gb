@@ -1,0 +1,70 @@
+---
+id: GBT132192018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 氧化钪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 氧化钪
+  type: main
+- language: en
+  script: Latn
+  content: Scandium oxide
+  type: title-main
+- language: en
+  script: Latn
+  content: Scandium oxide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2A172D513B15904B0F7DDEE4A07C636F
+docidentifier:
+- content: GB/T 13219-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-07-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.99
+    text: Other non-ferrous metals and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 13219-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H65
+    text: 稀土金属及其合金
+  plannumber: GB/T 13219

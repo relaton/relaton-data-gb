@@ -1,0 +1,72 @@
+---
+id: GBT428542023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用飞机客户培训飞行模拟机通用技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用飞机客户培训飞行模拟机通用技术规范
+  type: main
+- language: en
+  script: Latn
+  content: General technical specification for customer training flight simulator
+    of civil aircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical specification for customer training flight simulator
+    of civil aircraft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=897B32CE7BC686A9E0C01339B5778B4A
+docidentifier:
+- content: GB/T 42854-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 42854-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V58
+    text: 飞行训练与设备
+  plannumber: GB/T 42854

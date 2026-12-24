@@ -1,0 +1,59 @@
+---
+id: GBT270402010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 合格评定  合格评定机构和认可机构同行评审的通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 合格评定  合格评定机构和认可机构同行评审的通用要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Conformity assessment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Conformity assessment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6052D871F88ED57168A57996795FD5AE
+docidentifier:
+- content: GB/T 27040-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 27040-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 27040

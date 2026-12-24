@@ -1,0 +1,70 @@
+---
+id: GBT141642026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气输送管用热轧宽钢带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气输送管用热轧宽钢带
+  type: main
+- language: en
+  script: Latn
+  content: Hot rolled wide strip for line pipe of petroleum and natural gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot rolled wide strip for line pipe of petroleum and natural gas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=143CE9E7B9408660BF7561D09F5CE2C0
+docidentifier:
+- content: GB/T 14164-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 14164-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 14164

@@ -1,0 +1,59 @@
+---
+id: GBT156461995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: VHS录像机运带机构总技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: VHS录像机运带机构总技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Generic specification for the transport mechanism of VHS video tape recorders
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification for the transport mechanism of VHS video tape recorders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65759CF9EDFA68C9EE69DB41E975E041
+docidentifier:
+- content: GB/T 15646-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-07-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15646-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M71
+    text: 录制设备
+  plannumber: GB/T 15646

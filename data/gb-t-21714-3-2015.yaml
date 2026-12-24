@@ -1,0 +1,71 @@
+---
+id: GBT2171432015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 雷电防护  第3部分：建筑物的物理损坏和生命危险
+  type: title-main
+- language: zh
+  script: Hans
+  content: 雷电防护  第3部分：建筑物的物理损坏和生命危险
+  type: main
+- language: en
+  script: Latn
+  content: Protection against lightning
+  type: title-main
+- language: en
+  script: Latn
+  content: Protection against lightning
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED9FC78BD5E85263268F67F9738EDF09
+docidentifier:
+- content: GB/T 21714.3-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2015'
+      content: GB/T 21714.3-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 21714

@@ -1,0 +1,70 @@
+---
+id: GBT178872026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业环境用机器人 末端执行器自动更换系统 词汇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业环境用机器人 末端执行器自动更换系统 词汇
+  type: main
+- language: en
+  script: Latn
+  content: Robots for industrial environments
+  type: title-main
+- language: en
+  script: Latn
+  content: Robots for industrial environments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9E4D25CCEF040C700BFC3FB85C29E33
+docidentifier:
+- content: GB/T 17887-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 17887-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J66
+    text: 热处理设备
+  plannumber: GB/T 17887

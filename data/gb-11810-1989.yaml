@@ -1,0 +1,59 @@
+---
+id: GB118101989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用铟-113m 放射性核素发生器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用铟-113m 放射性核素发生器
+  type: main
+- language: en
+  script: Latn
+  content: Medical indium
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical indium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E7ADB75105079947B7F28EA1A8F02FF5
+docidentifier:
+- content: GB 11810-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-11-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11810-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F54
+    text: 医用同位素
+  plannumber: GB 11810

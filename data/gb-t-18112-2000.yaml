@@ -1,0 +1,59 @@
+---
+id: GBT181122000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 房屋建筑CAD制图统一规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 房屋建筑CAD制图统一规则
+  type: main
+- language: en
+  script: Latn
+  content: General rules of drawings in building engineering CAD
+  type: title-main
+- language: en
+  script: Latn
+  content: General rules of drawings in building engineering CAD
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5F137F7434CA3F528D02CB80D25CF585
+docidentifier:
+- content: GB/T 18112-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.100.30
+    text: Construction drawings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18112-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P04
+    text: 基础标准与通用方法
+  plannumber: GB/T 18112

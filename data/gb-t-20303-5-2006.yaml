@@ -1,0 +1,60 @@
+---
+id: GBT2030352006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机 司机室 第5部分：桥式和门式起重机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机 司机室 第5部分：桥式和门式起重机
+  type: main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D21E00A9AC4F3551FC2778C454B1A230
+docidentifier:
+- content: GB/T 20303.5-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-07-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2006'
+      content: GB/T 20303.5-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 20303

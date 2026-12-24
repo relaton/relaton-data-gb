@@ -1,0 +1,70 @@
+---
+id: GBT235722009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属切削机床  液压系统通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属切削机床  液压系统通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Hydraulic system general specifications for metel
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic system general specifications for metel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BA511B53E1B630B060BD5309132F4D2E
+docidentifier:
+- content: GB/T 23572-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.060.99
+    text: Other machine tool systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23572-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J50
+    text: 机床综合
+  plannumber: GB/T 23572

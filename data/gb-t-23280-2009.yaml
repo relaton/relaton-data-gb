@@ -1,0 +1,59 @@
+---
+id: GBT232802009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 开式压力机  精度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 开式压力机  精度
+  type: main
+- language: en
+  script: Latn
+  content: 'Open front mechanical power presses '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Open front mechanical power presses '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E855B080FB048DB04F5194D88E500EDC
+docidentifier:
+- content: GB/T 23280-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.10
+    text: Forging equipment. Presses. Shears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23280-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J62
+    text: 锻压机械
+  plannumber: GB/T 23280

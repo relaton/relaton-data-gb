@@ -1,0 +1,60 @@
+---
+id: GBT1879432003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  开放系统安全框架  第3部分:访问控制框架
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  开放系统安全框架  第3部分:访问控制框架
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=11197EA9C658630D4CBDD234F65F6BAA
+docidentifier:
+- content: GB/T 18794.3-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2003'
+      content: GB/T 18794.3-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 18794

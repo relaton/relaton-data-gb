@@ -1,0 +1,59 @@
+---
+id: GBT152881994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 抑制射频干扰整件滤波器  第二部分:分规范  试验方法的选择和一般要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 抑制射频干扰整件滤波器  第二部分:分规范  试验方法的选择和一般要求
+  type: main
+- language: en
+  script: Latn
+  content: Complete filter units for radio interference suppression
+  type: title-main
+- language: en
+  script: Latn
+  content: Complete filter units for radio interference suppression
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=17563F1A9E66BE177C6DB7F8987092D2
+docidentifier:
+- content: GB/T 15288-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15288-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L18
+    text: 滤波器、延迟线
+  plannumber: GB/T 15288

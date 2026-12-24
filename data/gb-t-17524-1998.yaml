@@ -1,0 +1,59 @@
+---
+id: GBT175241998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微型水力发电设备质量检验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微型水力发电设备质量检验规程
+  type: main
+- language: en
+  script: Latn
+  content: Inspection regulation for micro
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection regulation for micro
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=47DBBDA0D1640A58648410E88360403D
+docidentifier:
+- content: GB/T 17524-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17524-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P59
+    text: 水电工程
+  plannumber: GB/T 17524

@@ -1,0 +1,59 @@
+---
+id: GB104941989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路区间道口信号设备技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路区间道口信号设备技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for crossing signal equipment in wayside
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for crossing signal equipment in wayside
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95A86BB85102A699701EF0553BDDCBB3
+docidentifier:
+- content: GB 10494-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.30
+    text: Transport by rail
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 10494-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: S61
+    text: 信号器材
+  plannumber: GB 10494

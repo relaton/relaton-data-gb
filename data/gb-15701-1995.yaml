@@ -1,0 +1,59 @@
+---
+id: GB157011995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焊接防护服
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焊接防护服
+  type: main
+- language: en
+  script: Latn
+  content: Protective clothing for welders
+  type: title-main
+- language: en
+  script: Latn
+  content: Protective clothing for welders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=690C87B5B61AA4296FA3F1ADB502273D
+docidentifier:
+- content: GB 15701-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 15701-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 15701

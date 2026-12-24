@@ -1,0 +1,59 @@
+---
+id: GBT25251996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属铈
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属铈
+  type: main
+- language: en
+  script: Latn
+  content: Cerium metal
+  type: title-main
+- language: en
+  script: Latn
+  content: Cerium metal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C395B1E8945C95DE5A523AB803A173E0
+docidentifier:
+- content: GB/T 2525-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-07-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.99
+    text: Other non-ferrous metals and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 2525-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H65
+    text: 稀土金属及其合金
+  plannumber: GB/T 2525

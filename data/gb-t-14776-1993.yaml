@@ -1,0 +1,59 @@
+---
+id: GBT147761993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人类工效学  工作岗位尺寸  设计原则及其数值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人类工效学  工作岗位尺寸  设计原则及其数值
+  type: main
+- language: en
+  script: Latn
+  content: Ergonomics
+  type: title-main
+- language: en
+  script: Latn
+  content: Ergonomics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=96D4BF2825D671A98F60EA31522F3070
+docidentifier:
+- content: GB/T 14776-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14776-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 14776

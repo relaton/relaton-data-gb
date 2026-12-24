@@ -1,0 +1,59 @@
+---
+id: GBT40951995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 载货汽车辐板式车轮在轮毂上的安装尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 载货汽车辐板式车轮在轮毂上的安装尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Disc wheels for trucks
+  type: title-main
+- language: en
+  script: Latn
+  content: Disc wheels for trucks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CD64A56E91667ACDA3397FAE2D64D9DE
+docidentifier:
+- content: GB/T 4095-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-09-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 4095-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T22
+    text: 承载系统
+  plannumber: GB/T 4095

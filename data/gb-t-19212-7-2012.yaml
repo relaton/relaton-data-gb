@@ -1,0 +1,60 @@
+---
+id: GBT1921272012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电源电压为1 100V及以下的变压器、电抗器、电源装置和类似产品的安全  第7部分：安全隔离变压器和内装安全隔离变压器的电源装置的特殊要求和试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电源电压为1 100V及以下的变压器、电抗器、电源装置和类似产品的安全  第7部分：安全隔离变压器和内装安全隔离变压器的电源装置的特殊要求和试验
+  type: main
+- language: en
+  script: Latn
+  content: Safety of transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=820E50A9A67916926F3C3DC1F9046CCB
+docidentifier:
+- content: GB/T 19212.7-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2012'
+      content: GB/T 19212.7-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 19212

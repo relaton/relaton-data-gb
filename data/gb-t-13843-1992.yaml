@@ -1,0 +1,56 @@
+---
+id: GBT138431992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蓝宝石单晶抛光衬底片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蓝宝石单晶抛光衬底片
+  type: main
+- language: en
+  script: Latn
+  content: Polished monocrystalline sapphire substrates
+  type: title-main
+- language: en
+  script: Latn
+  content: Polished monocrystalline sapphire substrates
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=10ABA9B94B631B311E6E4CBB1E63A8A1
+docidentifier:
+- content: GB/T 13843-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13843-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L90
+    text: 电子技术专用材料
+  plannumber: GB/T 13843

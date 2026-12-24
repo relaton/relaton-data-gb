@@ -1,0 +1,59 @@
+---
+id: GBT175721998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  集成电路  第2部分:数字集成电路  第四篇  CMOS数字集成电路  4000B和4000UB系列族规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  集成电路  第2部分:数字集成电路  第四篇  CMOS数字集成电路  4000B和4000UB系列族规范
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=17064920D9770117F476841DB27A3A96
+docidentifier:
+- content: GB/T 17572-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17572-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 17572

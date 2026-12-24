@@ -1,0 +1,59 @@
+---
+id: GBT280172011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 耐压式计量给煤机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 耐压式计量给煤机
+  type: main
+- language: en
+  script: Latn
+  content: Pressure mode weighing coal feeder
+  type: title-main
+- language: en
+  script: Latn
+  content: Pressure mode weighing coal feeder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=18B16366DBB6D56B67C422946A582CE2
+docidentifier:
+- content: GB/T 28017-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-10-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 28017-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N13
+    text: 机械量仪表、自动秤重装置与其他检测仪表
+  plannumber: GB/T 28017

@@ -1,0 +1,59 @@
+---
+id: GBT63521998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件  第6部分:闸流晶体管  第一篇  100A以下环境或管壳额定反向阻断三极闸流晶体管空白详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件  第6部分:闸流晶体管  第一篇  100A以下环境或管壳额定反向阻断三极闸流晶体管空白详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9203DE0376536EE1E0E1D4720651B0CF
+docidentifier:
+- content: GB/T 6352-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.20
+    text: Thyristors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 6352-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L43
+    text: 半导体整流器件
+  plannumber: GB/T 6352

@@ -1,0 +1,72 @@
+---
+id: GBT392032020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铜冶炼烟灰提取有价金属技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铜冶炼烟灰提取有价金属技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications for extraction of valuable metals from copper
+    smelting dust
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications for extraction of valuable metals from copper
+    smelting dust
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B10A2BEDE5970F294A4BFDA89AAFA5C
+docidentifier:
+- content: GB/T 39203-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.50
+    text: Recycling
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39203-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 39203

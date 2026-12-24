@@ -1,0 +1,59 @@
+---
+id: GBT298122013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业过程控制 分析小屋的安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业过程控制 分析小屋的安全
+  type: main
+- language: en
+  script: Latn
+  content: Industrial
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F20FB898E270C13124B2DF2EEAC46CCB
+docidentifier:
+- content: GB/T 29812-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.01
+    text: Analytical chemistry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29812-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N53
+    text: 电化学、热化学、光学式分析仪器
+  plannumber: GB/T 29812

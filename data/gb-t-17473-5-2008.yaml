@@ -1,0 +1,71 @@
+---
+id: GBT1747352008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微电子技术用贵金属浆料测试方法  粘度测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微电子技术用贵金属浆料测试方法  粘度测定
+  type: main
+- language: en
+  script: Latn
+  content: 'Test methods of pastes used for microelectronics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test methods of pastes used for microelectronics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4FCDAB9C41F7B78A2FB10239D5A8FD97
+docidentifier:
+- content: GB/T 17473.5-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.99
+    text: Other non-ferrous metals and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2008'
+      content: GB/T 17473.5-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H68
+    text: 贵金属及其合金
+  plannumber: GB/T 17473

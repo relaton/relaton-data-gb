@@ -1,0 +1,71 @@
+---
+id: GBT4079512021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镧铈金属及其化合物化学分析方法 第1部分：铈量的测定 硫酸亚铁铵滴定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镧铈金属及其化合物化学分析方法 第1部分：铈量的测定 硫酸亚铁铵滴定法
+  type: main
+- language: en
+  script: Latn
+  content: Chemical analysis method of lanthanum
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical analysis method of lanthanum
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1C32C197EDAC4C8A01116192B7E57463
+docidentifier:
+- content: GB/T 40795.1-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.99
+    text: Other non-ferrous metals and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2021'
+      content: GB/T 40795.1-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H14
+    text: 稀有金属及其合金分析方法
+  plannumber: GB/T 40795

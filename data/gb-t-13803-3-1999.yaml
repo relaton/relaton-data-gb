@@ -1,0 +1,59 @@
+---
+id: GBT1380331999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 糖液脱色用活性炭
+  type: title-main
+- language: zh
+  script: Hans
+  content: 糖液脱色用活性炭
+  type: main
+- language: en
+  script: Latn
+  content: Activated carbon for refining of sugar
+  type: title-main
+- language: en
+  script: Latn
+  content: Activated carbon for refining of sugar
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D945ABF73FEEE80FE1C6CE6D8A4A7D30
+docidentifier:
+- content: GB/T 13803.3-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65-050
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1999'
+      content: GB/T 13803.3-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B72
+    text: 林产化工原料
+  plannumber: GB/T 13803

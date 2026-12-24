@@ -1,0 +1,59 @@
+---
+id: GBT66861986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 染料分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 染料分类
+  type: main
+- language: en
+  script: Latn
+  content: Classification of colours
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of colours
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EA289B36960355A7EF9335B954EA3AE4
+docidentifier:
+- content: GB/T 6686-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-08-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87.060.10
+    text: Pigments and extenders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6686-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G55
+    text: 染料基础标准与通用方法
+  plannumber: GB/T 6686

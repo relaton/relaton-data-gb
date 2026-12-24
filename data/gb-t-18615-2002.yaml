@@ -1,0 +1,59 @@
+---
+id: GBT186152002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 波纹金属软管用非合金钢和不锈钢接头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 波纹金属软管用非合金钢和不锈钢接头
+  type: main
+- language: en
+  script: Latn
+  content: Non
+  type: title-main
+- language: en
+  script: Latn
+  content: Non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DCE2FD4BDBC299E36B787AD608F394CE
+docidentifier:
+- content: GB/T 18615-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.70
+    text: Hoses and hose assemblies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18615-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J15
+    text: 管路附件
+  plannumber: GB/T 18615

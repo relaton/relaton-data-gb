@@ -1,0 +1,70 @@
+---
+id: GBT37972016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气控制设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气控制设备
+  type: main
+- language: en
+  script: Latn
+  content: Electrical control assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical control assemblies
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8C4168EFBE08BB724590BDD8304FC142
+docidentifier:
+- content: GB/T 3797-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.30
+    text: Control equipment for electric power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 3797-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K62
+    text: 电气传动控制装置
+  plannumber: GB/T 3797

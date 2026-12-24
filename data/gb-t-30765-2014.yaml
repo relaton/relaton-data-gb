@@ -1,0 +1,70 @@
+---
+id: GBT307652014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粮油名词术语  原粮油料形态学和结构学
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粮油名词术语  原粮油料形态学和结构学
+  type: main
+- language: en
+  script: Latn
+  content: Morphological and structural terminology of grain and oil seed
+  type: title-main
+- language: en
+  script: Latn
+  content: Morphological and structural terminology of grain and oil seed
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6AAAF5E49FA410A5249EEC2A10CF153D
+docidentifier:
+- content: GB/T 30765-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30765-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B20
+    text: 粮食、饲料作物综合
+  plannumber: GB/T 30765

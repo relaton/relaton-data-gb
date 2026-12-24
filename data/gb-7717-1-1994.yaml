@@ -1,0 +1,60 @@
+---
+id: GB771711994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用丙烯腈
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用丙烯腈
+  type: main
+- language: en
+  script: Latn
+  content: Acrylonitrile for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Acrylonitrile for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D46DA2FB1B33F5EA19E337B7940C6AB4
+docidentifier:
+- content: GB 7717.1-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.080'
+    text: Organic chemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1994'
+      content: GB 7717.1-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G17
+    text: 一般有机化工原料
+  plannumber: GB 7717

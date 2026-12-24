@@ -1,0 +1,70 @@
+---
+id: GBT244312009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 假肢、矫形器装配机构设施设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 假肢、矫形器装配机构设施设备
+  type: main
+- language: en
+  script: Latn
+  content: Equipment and facilities in the prostheses and orthoses fitting units
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment and facilities in the prostheses and orthoses fitting units
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9F238B81F944D2B96825AC191489405
+docidentifier:
+- content: GB/T 24431-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24431-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C45
+    text: 体外循环、人工脏器、假体装置
+  plannumber: GB/T 24431

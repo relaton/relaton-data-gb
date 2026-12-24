@@ -1,0 +1,59 @@
+---
+id: GBT101832005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 桥式和门式起重机  制造及轨道安装公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 桥式和门式起重机  制造及轨道安装公差
+  type: main
+- language: en
+  script: Latn
+  content: Cranes
+  type: title-main
+- language: en
+  script: Latn
+  content: Cranes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1DF51B007A770C056DB0FCA10438387B
+docidentifier:
+- content: GB/T 10183-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 10183-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 10183

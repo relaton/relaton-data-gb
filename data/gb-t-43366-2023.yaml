@@ -1,0 +1,69 @@
+---
+id: GBT433662023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 宇航用半导体分立器件通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 宇航用半导体分立器件通用规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for discrete semiconductor devices  of space application
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for discrete semiconductor devices  of space application
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A383BE3AC8813F95C46D17E9D505EDFB
+docidentifier:
+- content: GB/T 43366-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 43366-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: 31.080.01
+  plannumber: GB/T 43366

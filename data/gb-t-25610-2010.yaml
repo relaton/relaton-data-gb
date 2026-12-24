@@ -1,0 +1,59 @@
+---
+id: GBT256102010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土方机械  自卸车车厢支承装置和司机室倾斜支承装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土方机械  自卸车车厢支承装置和司机室倾斜支承装置
+  type: main
+- language: en
+  script: Latn
+  content: 'Earth '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Earth '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E94412A77C108D72DA5A91C6A03AD112
+docidentifier:
+- content: GB/T 25610-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25610-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 25610

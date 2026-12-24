@@ -1,0 +1,60 @@
+---
+id: GBT1788051999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 平头六角铆螺母
+  type: title-main
+- language: zh
+  script: Hans
+  content: 平头六角铆螺母
+  type: main
+- language: en
+  script: Latn
+  content: Flat head hexagon riveted nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Flat head hexagon riveted nuts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FBB8BAC06ECA9473DCA71BB2424CAFC6
+docidentifier:
+- content: GB/T 17880.5-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-10-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1999'
+      content: GB/T 17880.5-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 17880

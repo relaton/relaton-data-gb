@@ -1,0 +1,59 @@
+---
+id: GBT54522001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 56%磷化铝片剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 56%磷化铝片剂
+  type: main
+- language: en
+  script: Latn
+  content: '56'
+  type: title-main
+- language: en
+  script: Latn
+  content: '56'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27D28AF51433C86D18C7347F6B3873F9
+docidentifier:
+- content: GB/T 5452-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 5452-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 5452

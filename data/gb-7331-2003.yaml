@@ -1,0 +1,59 @@
+---
+id: GB73312003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 马铃薯种薯产地检疫规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 马铃薯种薯产地检疫规程
+  type: main
+- language: en
+  script: Latn
+  content: Plant quarantine rules for potato seed tubers producing areas
+  type: title-main
+- language: en
+  script: Latn
+  content: Plant quarantine rules for potato seed tubers producing areas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1908170153BF6B3A9F3D6C6541037400
+docidentifier:
+- content: GB 7331-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.40
+    text: Landscaping and silviculture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 7331-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B21
+    text: 种籽与育种
+  plannumber: GB 7331

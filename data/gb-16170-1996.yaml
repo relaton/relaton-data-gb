@@ -1,0 +1,59 @@
+---
+id: GB161701996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车定置噪声限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车定置噪声限值
+  type: main
+- language: en
+  script: Latn
+  content: Limits of noise emitted by stationary road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits of noise emitted by stationary road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FFB3C43D36C2056077CB92C325E24EE6
+docidentifier:
+- content: GB 16170-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-03-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16170-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z67
+    text: 物理污染控制标准
+  plannumber: GB 16170

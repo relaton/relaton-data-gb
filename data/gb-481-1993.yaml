@@ -1,0 +1,59 @@
+---
+id: GB4811993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 生产煤样采取方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 生产煤样采取方法
+  type: main
+- language: en
+  script: Latn
+  content: Sampling method of coal sample for production
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling method of coal sample for production
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6FD42DB7560DB41685B0C24B5A6BF914
+docidentifier:
+- content: GB 481-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-02-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 481-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: D20
+    text: 固体燃料矿综合
+  plannumber: GB 481

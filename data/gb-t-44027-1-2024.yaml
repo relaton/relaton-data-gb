@@ -1,0 +1,71 @@
+---
+id: GBT4402712024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 炭材料测定方法 第1部分：首次放电比容量、首次库仑效率、不同倍率放电容量保持率的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 炭材料测定方法 第1部分：首次放电比容量、首次库仑效率、不同倍率放电容量保持率的测定
+  type: main
+- language: en
+  script: Latn
+  content: Determination method of carbon material
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination method of carbon material
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=453296A28F3C27341EF6283391452A6F
+docidentifier:
+- content: GB/T 44027.1-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.050'
+    text: Superconductivity and conducting materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2024'
+      content: GB/T 44027.1-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q52
+    text: 炭素材料
+  plannumber: GB/T 44027

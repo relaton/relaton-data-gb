@@ -1,0 +1,59 @@
+---
+id: GBT155021995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空气质量  苯胺类的测定  盐酸萘乙二胺分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空气质量  苯胺类的测定  盐酸萘乙二胺分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Air quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Air quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B3B798643243F348689C5A22D7C5B64A
+docidentifier:
+- content: GB/T 15502-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15502-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z15
+    text: 大气环境有毒害物质分析方法
+  plannumber: GB/T 15502

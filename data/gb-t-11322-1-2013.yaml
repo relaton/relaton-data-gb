@@ -1,0 +1,60 @@
+---
+id: GBT1132212013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 射频电缆  第0部分：详细规范设计指南  第1篇  同轴电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 射频电缆  第0部分：详细规范设计指南  第1篇  同轴电缆
+  type: main
+- language: en
+  script: Latn
+  content: Radio frequency cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio frequency cables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19F92B4F02159D3249262ED64249DC21
+docidentifier:
+- content: GB/T 11322.1-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2013'
+      content: GB/T 11322.1-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L26
+    text: 波导同轴元件及附件
+  plannumber: GB/T 11322

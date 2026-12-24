@@ -1,0 +1,59 @@
+---
+id: GBT193372003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 阿维菌素乳油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 阿维菌素乳油
+  type: main
+- language: en
+  script: Latn
+  content: Abamectin emulsifiable concentrates
+  type: title-main
+- language: en
+  script: Latn
+  content: Abamectin emulsifiable concentrates
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6841C1B872D0D3BFEA2322149312A0FE
+docidentifier:
+- content: GB/T 19337-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19337-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 19337

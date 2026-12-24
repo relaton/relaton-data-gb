@@ -1,0 +1,70 @@
+---
+id: GBT1843712009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 燃气汽车改装技术要求  第1部分：压缩天然气汽车
+  type: title-main
+- language: zh
+  script: Hans
+  content: 燃气汽车改装技术要求  第1部分：压缩天然气汽车
+  type: main
+- language: en
+  script: Latn
+  content: 'The technical criterion of refitting for vehicle by using gas '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'The technical criterion of refitting for vehicle by using gas '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CFCEC12A5263A370411CE662A40925CF
+docidentifier:
+- content: GB/T 18437.1-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.060.40;03.220.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2009'
+      content: GB/T 18437.1-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T13
+    text: 进排气与燃油供给系统
+  plannumber: GB/T 18437

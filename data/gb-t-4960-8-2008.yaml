@@ -1,0 +1,71 @@
+---
+id: GBT496082008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核科学技术术语  第8部分：放射性废物管理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核科学技术术语  第8部分：放射性废物管理
+  type: main
+- language: en
+  script: Latn
+  content: Glossary of term
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of term
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2EA609BDD3A74C4FE22FFF74275C9BAC
+docidentifier:
+- content: GB/T 4960.8-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.01
+    text: Nuclear energy in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2008'
+      content: GB/T 4960.8-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F04
+    text: 基础标准与通用方法
+  plannumber: GB/T 4960

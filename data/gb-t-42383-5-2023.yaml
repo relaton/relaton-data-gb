@@ -1,0 +1,71 @@
+---
+id: GBT4238352023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 智能制造 网络协同设计 第5部分：多学科协同仿真
+  type: title-main
+- language: zh
+  script: Hans
+  content: 智能制造 网络协同设计 第5部分：多学科协同仿真
+  type: main
+- language: en
+  script: Latn
+  content: Intelligent manufacturing
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent manufacturing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EC8B81163255F410150669331CB7F1DB
+docidentifier:
+- content: GB/T 42383.5-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.240'
+    text: Applications of information technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2023'
+      content: GB/T 42383.5-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 42383

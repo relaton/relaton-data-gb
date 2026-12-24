@@ -1,0 +1,61 @@
+---
+id: GBT152951994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电缆分配系统用混合集成电路高频宽带放大器系列和品种
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电缆分配系统用混合集成电路高频宽带放大器系列和品种
+  type: main
+- language: en
+  script: Latn
+  content: Series and productsof high frequency wideband amplifiers for hybrid integrated
+    circuits used in cabled distribution systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Series and productsof high frequency wideband amplifiers for hybrid integrated
+    circuits used in cabled distribution systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6BC4F1787C12425CC2BB9EC8DA8454D2
+docidentifier:
+- content: GB/T 15295-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.10
+    text: Amplifiers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15295-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 15295

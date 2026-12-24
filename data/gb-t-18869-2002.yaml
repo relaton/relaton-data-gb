@@ -1,0 +1,59 @@
+---
+id: GBT188692002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饲料中大肠菌群的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饲料中大肠菌群的测定
+  type: main
+- language: en
+  script: Latn
+  content: Determination of coliform bacteria in feeds
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of coliform bacteria in feeds
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ACD6FD4073CEF3285B64E3F88D1DD2D8
+docidentifier:
+- content: GB/T 18869-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18869-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B46
+    text: 畜禽饲料与添加剂
+  plannumber: GB/T 18869

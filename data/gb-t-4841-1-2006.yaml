@@ -1,0 +1,70 @@
+---
+id: GBT484112006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 染料染色标准深度色卡  1/1
+  type: title-main
+- language: zh
+  script: Hans
+  content: 染料染色标准深度色卡  1/1
+  type: main
+- language: en
+  script: Latn
+  content: Colour cards of standard depths for dyeing with dyestuffs  1
+  type: title-main
+- language: en
+  script: Latn
+  content: Colour cards of standard depths for dyeing with dyestuffs  1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A5884EAF139B65A6C3E3CE5981C97328
+docidentifier:
+- content: GB/T 4841.1-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-08-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.01;87.060.10
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2006'
+      content: GB/T 4841.1-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G55
+    text: 染料基础标准与通用方法
+  plannumber: GB/T 4841

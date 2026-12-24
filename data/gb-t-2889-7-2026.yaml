@@ -1,0 +1,71 @@
+---
+id: GBT288972026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑动轴承 术语、定义、分类和符号 第7部分：液体和气体静压轴承
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑动轴承 术语、定义、分类和符号 第7部分：液体和气体静压轴承
+  type: main
+- language: en
+  script: Latn
+  content: Plain Bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Plain Bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7D89E18789FCF754FCA311E16B07106
+docidentifier:
+- content: GB/T 2889.7-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2026'
+      content: GB/T 2889.7-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 2889

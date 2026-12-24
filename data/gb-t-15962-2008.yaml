@@ -1,0 +1,70 @@
+---
+id: GBT159622008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 油墨术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 油墨术语
+  type: main
+- language: en
+  script: Latn
+  content: Glossary of printing ink terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of printing ink terms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D1F8B2EDFE0D0730FBB58E126D20F632
+docidentifier:
+- content: GB/T 15962-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '87.080'
+    text: Inks. Printing inks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 15962-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y44
+    text: 其他日用化工品
+  plannumber: GB/T 15962

@@ -1,0 +1,70 @@
+---
+id: GBT12432024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 传动用短节距精密滚子链、套筒链、附件和链轮
+  type: title-main
+- language: zh
+  script: Hans
+  content: 传动用短节距精密滚子链、套筒链、附件和链轮
+  type: main
+- language: en
+  script: Latn
+  content: Short
+  type: title-main
+- language: en
+  script: Latn
+  content: Short
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=840F6F7405A9CC5D8968B2E2F04DF0E2
+docidentifier:
+- content: GB/T 1243-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.30
+    text: Chain drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 1243-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 1243

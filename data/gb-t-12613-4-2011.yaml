@@ -1,0 +1,60 @@
+---
+id: GBT1261342011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑动轴承  卷制轴套  第4部分：材料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑动轴承  卷制轴套  第4部分：材料
+  type: main
+- language: en
+  script: Latn
+  content: 'Plain bearings '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plain bearings '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7B2FF43A07761095379CBCBA71BFD6C
+docidentifier:
+- content: GB/T 12613.4-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2011'
+      content: GB/T 12613.4-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 12613

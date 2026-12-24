@@ -1,0 +1,59 @@
+---
+id: GBT258212010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 不锈钢钢绞线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 不锈钢钢绞线
+  type: main
+- language: en
+  script: Latn
+  content: Stainless steel wire strand
+  type: title-main
+- language: en
+  script: Latn
+  content: Stainless steel wire strand
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EF6DA7908862464D43319067E55E3FDE
+docidentifier:
+- content: GB/T 25821-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.65
+    text: Steel wire, wire ropes and link chains
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25821-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB/T 25821

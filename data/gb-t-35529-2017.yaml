@@ -1,0 +1,69 @@
+---
+id: GBT355292017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城镇燃气调压器用橡胶膜片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城镇燃气调压器用橡胶膜片
+  type: main
+- language: en
+  script: Latn
+  content: Rubber diaphragm for city gas pressure regulators
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber diaphragm for city gas pressure regulators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14E6D8294158A82D77147BCCC6C3A231
+docidentifier:
+- content: GB/T 35529-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.40;91.140
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 35529-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/T 35529

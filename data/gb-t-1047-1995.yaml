@@ -1,0 +1,56 @@
+---
+id: GBT10471995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 管道元件的公称通径
+  type: title-main
+- language: zh
+  script: Hans
+  content: 管道元件的公称通径
+  type: main
+- language: en
+  script: Latn
+  content: Nominal size for pipe components
+  type: title-main
+- language: en
+  script: Latn
+  content: Nominal size for pipe components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B06B6E9A276674D809D1820B78D2F93
+docidentifier:
+- content: GB/T 1047-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1970-11-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 1047-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J15
+    text: 管路附件
+  plannumber: GB/T 1047

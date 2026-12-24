@@ -1,0 +1,71 @@
+---
+id: GB1039572025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业机械 安全 第7部分：联合收割机、饲料收获机、棉花收获机和甘蔗收获机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业机械 安全 第7部分：联合收割机、饲料收获机、棉花收获机和甘蔗收获机
+  type: main
+- language: en
+  script: Latn
+  content: 'Agricultural machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Agricultural machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E271E3E80083E0C61B201FA81B717C40
+docidentifier:
+- content: GB 10395.7-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.50
+    text: Harvesting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2025'
+      content: GB 10395.7-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB 10395

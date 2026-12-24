@@ -1,0 +1,71 @@
+---
+id: GBT4220752022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用连接器 产品要求 矩形连接器 第5部分：额定电压直流250 V额定电流30 A卡扣锁紧可重复接线电源连接器详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用连接器 产品要求 矩形连接器 第5部分：额定电压直流250 V额定电流30 A卡扣锁紧可重复接线电源连接器详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8379C3C82D902AA7C5265A56D6173744
+docidentifier:
+- content: GB/T 42207.5-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.220'
+    text: Electromechanical components for electronic and telecommunications equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2022'
+      content: GB/T 42207.5-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 42207

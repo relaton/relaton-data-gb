@@ -1,0 +1,59 @@
+---
+id: GBT134261992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字通信设备的可靠性要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字通信设备的可靠性要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Reliability requirements and test methods for digital communication equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability requirements and test methods for digital communication equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C337DFCEC3A501D402A9455360B38EEA
+docidentifier:
+- content: GB/T 13426-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-03-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13426-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M30
+    text: 通信设备综合
+  plannumber: GB/T 13426

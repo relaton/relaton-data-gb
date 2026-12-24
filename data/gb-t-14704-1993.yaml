@@ -1,0 +1,59 @@
+---
+id: GBT147041993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 结球甘蓝贮藏技术
+  type: title-main
+- language: zh
+  script: Hans
+  content: 结球甘蓝贮藏技术
+  type: main
+- language: en
+  script: Latn
+  content: Round
+  type: title-main
+- language: en
+  script: Latn
+  content: Round
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F3A233C454F1EAA73579B069DE49C65E
+docidentifier:
+- content: GB/T 14704-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-11-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.20
+    text: Vegetables and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14704-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 14704

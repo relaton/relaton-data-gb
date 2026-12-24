@@ -1,0 +1,70 @@
+---
+id: GBT1760012026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢的伸长率换算 第1部分：碳素钢和低合金钢
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢的伸长率换算 第1部分：碳素钢和低合金钢
+  type: main
+- language: en
+  script: Latn
+  content: Conversion of elongation values for steels
+  type: title-main
+- language: en
+  script: Latn
+  content: Conversion of elongation values for steels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0592FE97965AB55E3417D4C767854A6D
+docidentifier:
+- content: GB/T 17600.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 17600.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H  40
+  plannumber: GB/T 17600

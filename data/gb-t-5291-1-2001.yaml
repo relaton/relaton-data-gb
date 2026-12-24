@@ -1,0 +1,60 @@
+---
+id: GBT529112001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电火花成形机  精度检验  第1部分:单立柱机床(十字工作台型和固定工作台型)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电火花成形机  精度检验  第1部分:单立柱机床(十字工作台型和固定工作台型)
+  type: main
+- language: en
+  script: Latn
+  content: Die sinking electro
+  type: title-main
+- language: en
+  script: Latn
+  content: Die sinking electro
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95A440CA195D1D77CFD84A8FC81E9510
+docidentifier:
+- content: GB/T 5291.1-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.40
+    text: Electrochemical machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2001'
+      content: GB/T 5291.1-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J59
+    text: 特种加工机床
+  plannumber: GB/T 5291

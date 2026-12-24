@@ -1,0 +1,59 @@
+---
+id: GBT10301988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内球面垫圈
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内球面垫圈
+  type: main
+- language: en
+  script: Latn
+  content: Inner sphere washers
+  type: title-main
+- language: en
+  script: Latn
+  content: Inner sphere washers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C6FE73259A7D89E2A968A0357C93715
+docidentifier:
+- content: GB/T 1030-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.30
+    text: Washers, locking elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 1030-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 1030

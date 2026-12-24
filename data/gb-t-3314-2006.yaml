@@ -1,0 +1,56 @@
+---
+id: GBT33142006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内燃机车通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内燃机车通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General technical specifications for diesel locomotives
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical specifications for diesel locomotives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4C2D242F4811F533CAB61C1A940A4924
+docidentifier:
+- content: GB/T 3314-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-08-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 3314-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S42
+    text: 内燃机车
+  plannumber: GB/T 3314

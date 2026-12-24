@@ -1,0 +1,73 @@
+---
+id: GBT1765012021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 取自电缆或光缆的材料燃烧时释出气体的试验方法 第1部分：卤酸气体总量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 取自电缆或光缆的材料燃烧时释出气体的试验方法 第1部分：卤酸气体总量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Test on gases evolved during combustion of materials from cables or optical
+    fiber cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Test on gases evolved during combustion of materials from cables or optical
+    fiber cables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=46C51C57B22B2ED7922AF062D6739CC0
+docidentifier:
+- content: GB/T 17650.1-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2021'
+      content: GB/T 17650.1-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 17650

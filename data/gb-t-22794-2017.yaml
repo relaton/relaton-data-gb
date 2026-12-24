@@ -1,0 +1,69 @@
+---
+id: GBT227942017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途的不带和带过电流保护的F型和B型剩余电流动作断路器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途的不带和带过电流保护的F型和B型剩余电流动作断路器
+  type: main
+- language: en
+  script: Latn
+  content: Type F and type B residual current operated circuit
+  type: title-main
+- language: en
+  script: Latn
+  content: Type F and type B residual current operated circuit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=574440C09B3B77741AD9BF7C4CF44573
+docidentifier:
+- content: GB/T 22794-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120;29.120.50
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 22794-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 22794

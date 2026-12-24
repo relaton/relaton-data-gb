@@ -1,0 +1,70 @@
+---
+id: GBT79852005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 输送带  织物芯输送带抗撕裂扩大性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 输送带  织物芯输送带抗撕裂扩大性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Conveyor belts '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Conveyor belts '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65E7F3BB4B347A46BC75E4EE24249C32
+docidentifier:
+- content: GB/T 7985-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.01
+    text: Rubber and plastics products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 7985-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/T 7985

@@ -1,0 +1,59 @@
+---
+id: GBT210132007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机床  紧固平砂轮用砂轮卡盘
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机床  紧固平砂轮用砂轮卡盘
+  type: main
+- language: en
+  script: Latn
+  content: 'Machine tools '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Machine tools '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=49782A93BB239EA8494639CE49B81DEB
+docidentifier:
+- content: GB/T 21013-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-07-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.50
+    text: Grinding and polishing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21013-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J55
+    text: 磨床
+  plannumber: GB/T 21013

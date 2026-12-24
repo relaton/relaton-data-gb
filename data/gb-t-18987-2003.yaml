@@ -1,0 +1,59 @@
+---
+id: GBT189872003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 放射治疗设备  坐标系、运动与刻度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 放射治疗设备  坐标系、运动与刻度
+  type: main
+- language: en
+  script: Latn
+  content: Radiotherapy equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiotherapy equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=345511C666A14760C23680EBC6A99799
+docidentifier:
+- content: GB/T 18987-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 18987-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 18987

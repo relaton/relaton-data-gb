@@ -1,0 +1,60 @@
+---
+id: GB1493021994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品工具、设备用洗涤消毒剂卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品工具、设备用洗涤消毒剂卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standards for detergent and disinfection for food tools and installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standards for detergent and disinfection for food tools and installations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1E167B0140BF504F93BD684283F86C06
+docidentifier:
+- content: GB 14930.2-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1994'
+      content: GB 14930.2-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 14930

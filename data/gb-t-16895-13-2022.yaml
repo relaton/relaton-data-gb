@@ -1,0 +1,70 @@
+---
+id: GBT16895132022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压电气装置 第7-701部分：特殊装置或场所的要求  装有浴盆或淋浴的场所
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压电气装置 第7-701部分：特殊装置或场所的要求  装有浴盆或淋浴的场所
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82A49810CEB877B5FA9D067A9A164C3A
+docidentifier:
+- content: GB/T 16895.13-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.020;91.140.50
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '2022'
+      content: GB/T 16895.13-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P63
+    text: 供、配电工程
+  plannumber: GB/T 16895

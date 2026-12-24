@@ -1,0 +1,59 @@
+---
+id: GBT79642020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烧结金属材料(不包括硬质合金) 室温拉伸试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烧结金属材料(不包括硬质合金) 室温拉伸试验
+  type: main
+- language: en
+  script: Latn
+  content: Sintered metal materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Sintered metal materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=998750CD6BD3E3E33905E51D8998A279
+docidentifier:
+- content: GB/T 7964-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 7964-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H22
+    text: 金属力学性能试验方法
+  plannumber: GB/T 7964

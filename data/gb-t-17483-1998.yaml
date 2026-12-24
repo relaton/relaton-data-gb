@@ -1,0 +1,59 @@
+---
+id: GBT174831998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压泵空气传声噪声级测定规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压泵空气传声噪声级测定规范
+  type: main
+- language: en
+  script: Latn
+  content: Test code for the determination of airborne noise level of hydraulic pumps
+  type: title-main
+- language: en
+  script: Latn
+  content: Test code for the determination of airborne noise level of hydraulic pumps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=178AED89ED94F170EF6B6C6C2511ACAD
+docidentifier:
+- content: GB/T 17483-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.10
+    text: Pumps and motors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17483-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 17483

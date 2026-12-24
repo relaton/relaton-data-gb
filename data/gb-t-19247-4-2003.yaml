@@ -1,0 +1,60 @@
+---
+id: GBT1924742003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制板组装  第4部分:分规范  引出端焊接组装的要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制板组装  第4部分:分规范  引出端焊接组装的要求
+  type: main
+- language: en
+  script: Latn
+  content: Printed board assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: Printed board assemblies
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=008C00CC9FFB87BCF018CBCCA8078753
+docidentifier:
+- content: GB/T 19247.4-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2003'
+      content: GB/T 19247.4-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L94
+    text: 电子设备机械结构件
+  plannumber: GB/T 19247

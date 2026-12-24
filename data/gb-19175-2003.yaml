@@ -1,0 +1,59 @@
+---
+id: GB191752003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 桃苗木
+  type: title-main
+- language: zh
+  script: Hans
+  content: 桃苗木
+  type: main
+- language: en
+  script: Latn
+  content: Peach nursery plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Peach nursery plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ACFEFBFC7291F021ADDC780EE59AE75E
+docidentifier:
+- content: GB 19175-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19175-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B61
+    text: 种子、苗木、苗圃
+  plannumber: GB 19175

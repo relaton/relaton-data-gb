@@ -1,0 +1,59 @@
+---
+id: GBT158471995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核临界事故剂量测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核临界事故剂量测定
+  type: main
+- language: en
+  script: Latn
+  content: Dosimetry for criticality accidents
+  type: title-main
+- language: en
+  script: Latn
+  content: Dosimetry for criticality accidents
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1336D1144CB96EC003AFE98926B99440
+docidentifier:
+- content: GB/T 15847-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15847-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F74
+    text: 幅射防护监测与评价
+  plannumber: GB/T 15847

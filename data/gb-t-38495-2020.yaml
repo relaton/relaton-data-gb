@@ -1,0 +1,59 @@
+---
+id: GBT384952020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 感官分析 花椒麻度评价 斯科维尔指数法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 感官分析 花椒麻度评价 斯科维尔指数法
+  type: main
+- language: en
+  script: Latn
+  content: Sensory analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Sensory analysis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9D141550C5DAEE741FF1185684815F22
+docidentifier:
+- content: GB/T 38495-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.240'
+    text: Sensory analysis
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38495-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B04
+    text: 基础标准与通用方法
+  plannumber: GB/T 38495

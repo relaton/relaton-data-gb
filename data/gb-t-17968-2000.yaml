@@ -1,0 +1,59 @@
+---
+id: GBT179682000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  系统间的远程通信和信息交换  与OSI数据链路层标准相关的管理信息元素
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  系统间的远程通信和信息交换  与OSI数据链路层标准相关的管理信息元素
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EDEA76EDA9074EEF8DD4F03EACBC23E1
+docidentifier:
+- content: GB/T 17968-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 17968-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 17968

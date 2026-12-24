@@ -1,0 +1,69 @@
+---
+id: GBT472142026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药自发分散性测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药自发分散性测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Determination method of spontaneity of dispersion for pesticides
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination method of spontaneity of dispersion for pesticides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=35B5066D51E6B82B67DBF0D62DFEC420
+docidentifier:
+- content: GB/T 47214-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47214-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G 23
+  plannumber: GB/T 47214

@@ -1,0 +1,71 @@
+---
+id: GBT469982025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路交通管理车路协同系统信息交互接口规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路交通管理车路协同系统信息交互接口规范
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for information exchange interface of road traffic management
+    based on vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for information exchange interface of road traffic management
+    based on vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8AC19B84E9030BC51753C4674AF07ED1
+docidentifier:
+- content: GB/T 46998-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 93.080.30
+    text: Road equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 46998-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R 85
+  plannumber: GB/T 46998

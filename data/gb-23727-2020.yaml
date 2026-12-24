@@ -1,0 +1,61 @@
+---
+id: GB237272020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铀矿冶辐射防护和辐射环境保护规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铀矿冶辐射防护和辐射环境保护规定
+  type: main
+- language: en
+  script: Latn
+  content: Regulations for radiation protection and radiation environment protection
+    in uranium mining and milling
+  type: title-main
+- language: en
+  script: Latn
+  content: Regulations for radiation protection and radiation environment protection
+    in uranium mining and milling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=51A98327B0441EE027F27E60A6E9039E
+docidentifier:
+- content: GB 23727-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-10-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB 23727-2020
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F73
+    text: 环境幅射防护与核医学防护
+  plannumber: GB 23727

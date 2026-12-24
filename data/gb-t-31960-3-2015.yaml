@@ -1,0 +1,71 @@
+---
+id: GBT3196032015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力能效监测系统技术规范  第3部分：通信协议
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力能效监测系统技术规范  第3部分：通信协议
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification of power energy efficiency monitoring system
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification of power energy efficiency monitoring system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA4E415C963924FBFC2A29E1694B1E27
+docidentifier:
+- content: GB/T 31960.3-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2015'
+      content: GB/T 31960.3-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K07
+    text: 电子计算机应用
+  plannumber: GB/T 31960

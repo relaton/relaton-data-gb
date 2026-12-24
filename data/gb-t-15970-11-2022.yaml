@@ -1,0 +1,71 @@
+---
+id: GBT15970112022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  应力腐蚀试验  第11部分:金属和合金氢脆和氢致开裂试验指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  应力腐蚀试验  第11部分:金属和合金氢脆和氢致开裂试验指南
+  type: main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3290F2A0309CCD6303411B71549C1D33
+docidentifier:
+- content: GB/T 15970.11-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '2022'
+      content: GB/T 15970.11-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H25
+    text: 金属化学性能试验方法
+  plannumber: GB/T 15970

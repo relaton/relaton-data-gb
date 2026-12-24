@@ -1,0 +1,59 @@
+---
+id: GBT139401992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 聚丙烯酰胺
+  type: title-main
+- language: zh
+  script: Hans
+  content: 聚丙烯酰胺
+  type: main
+- language: en
+  script: Latn
+  content: Polyacrylamide
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyacrylamide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8C8B26E3F7812E2ECF99A7B321938271
+docidentifier:
+- content: GB/T 13940-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.080'
+    text: Plastics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13940-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G32
+    text: 合成树脂、塑料
+  plannumber: GB/T 13940

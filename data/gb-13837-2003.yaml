@@ -1,0 +1,59 @@
+---
+id: GB138372003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声音和电视广播接收机及有关设备无线电骚扰特性限值和测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声音和电视广播接收机及有关设备无线电骚扰特性限值和测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Sound and television broadcast receivers and associated equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Sound and television broadcast receivers and associated equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2447FDCD6DE4402E088B653D0C853038
+docidentifier:
+- content: GB 13837-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.20
+    text: Radio receivers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 13837-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB 13837

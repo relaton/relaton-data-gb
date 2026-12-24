@@ -1,0 +1,59 @@
+---
+id: GBT210732007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 环氧涂层七丝预应力钢绞线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 环氧涂层七丝预应力钢绞线
+  type: main
+- language: en
+  script: Latn
+  content: Epoxy
+  type: title-main
+- language: en
+  script: Latn
+  content: Epoxy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3E1E8FC32366C2AA72F0338E4AE60432
+docidentifier:
+- content: GB/T 21073-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-08-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.65
+    text: Steel wire, wire ropes and link chains
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21073-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB/T 21073

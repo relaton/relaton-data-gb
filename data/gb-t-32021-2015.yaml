@@ -1,0 +1,70 @@
+---
+id: GBT320212015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 双向拉伸聚丙烯消光薄膜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 双向拉伸聚丙烯消光薄膜
+  type: main
+- language: en
+  script: Latn
+  content: Biaxially oriented polypropylene matt film
+  type: title-main
+- language: en
+  script: Latn
+  content: Biaxially oriented polypropylene matt film
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8E5B0BD1BA05CD0CEF5512084DA4F73F
+docidentifier:
+- content: GB/T 32021-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32021-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 32021

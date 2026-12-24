@@ -1,0 +1,60 @@
+---
+id: GB1509241999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 器具开关  第2部分:独立安装开关的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 器具开关  第2部分:独立安装开关的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Switches for appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Switches for appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19B033524B53987FA2F211C89A4E2EAB
+docidentifier:
+- content: GB 15092.4-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1999'
+      content: GB 15092.4-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K65
+    text: 其它电气器具
+  plannumber: GB 15092

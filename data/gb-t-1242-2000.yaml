@@ -1,0 +1,61 @@
+---
+id: GBT12422000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 安装式指示和记录电测量仪表的尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 安装式指示和记录电测量仪表的尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions for panel mounted indicating and recording electrical measuring
+    instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions for panel mounted indicating and recording electrical measuring
+    instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=77F885119EA28614019923847DB1296C
+docidentifier:
+- content: GB/T 1242-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 1242-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N21
+    text: 电测模拟指示仪表
+  plannumber: GB/T 1242

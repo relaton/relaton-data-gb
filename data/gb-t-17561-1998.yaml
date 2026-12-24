@@ -1,0 +1,59 @@
+---
+id: GBT175611998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声强测量仪  用声压传声器对测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声强测量仪  用声压传声器对测量
+  type: main
+- language: en
+  script: Latn
+  content: Instruments for the measurement of sound intensity
+  type: title-main
+- language: en
+  script: Latn
+  content: Instruments for the measurement of sound intensity
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C842866D4ADC48136AB82625F7236421
+docidentifier:
+- content: GB/T 17561-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17561-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M72
+    text: 音响、电声设备
+  plannumber: GB/T 17561

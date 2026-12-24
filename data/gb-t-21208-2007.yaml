@@ -1,0 +1,59 @@
+---
+id: GBT212082007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  固定式消防泵驱动器的控制器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  固定式消防泵驱动器的控制器
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B0C56395DF8D40F22698DD279E238956
+docidentifier:
+- content: GB/T 21208-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-12-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21208-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/T 21208

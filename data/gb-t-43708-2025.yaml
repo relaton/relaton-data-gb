@@ -1,0 +1,70 @@
+---
+id: GBT437082025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 科学数据安全要求通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 科学数据安全要求通则
+  type: main
+- language: en
+  script: Latn
+  content: General rules for scientific data security requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: General rules for scientific data security requirements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EB32BCB2D0D3A1B0F6BFEB1B1B64E277
+docidentifier:
+- content: GB/T 43708-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-01-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 43708-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A40
+    text: 基础学科综合
+  plannumber: GB/T 43708

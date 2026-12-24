@@ -1,0 +1,59 @@
+---
+id: GBT31631993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 真空技术术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 真空技术术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for vacuum technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for vacuum technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F854CFB0510F1C17C2A7CD7F47E2CDE2
+docidentifier:
+- content: GB/T 3163-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.160'
+    text: Vacuum technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 3163-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J78
+    text: 真空技术与设备
+  plannumber: GB/T 3163

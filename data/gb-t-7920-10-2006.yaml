@@ -1,0 +1,70 @@
+---
+id: GBT7920102006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路施工与养护设备 稳定土拌和机 术语和商业规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路施工与养护设备 稳定土拌和机 术语和商业规格
+  type: main
+- language: en
+  script: Latn
+  content: 'Road construction and maintenance equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Road construction and maintenance equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5FD913785EDBA25382520FC95919F00C
+docidentifier:
+- content: GB/T 7920.10-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.220;01.040.91
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2006'
+      content: GB/T 7920.10-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 7920

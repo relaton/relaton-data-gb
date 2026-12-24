@@ -1,0 +1,71 @@
+---
+id: GBT4270632025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子元器件 半导体器件长期贮存 第3部分：数据
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子元器件 半导体器件长期贮存 第3部分：数据
+  type: main
+- language: en
+  script: Latn
+  content: Electronic components
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A4990429393FA5D9304BD396B501E15
+docidentifier:
+- content: GB/T 42706.3-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2025'
+      content: GB/T 42706.3-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L55
+    text: 微电路综合
+  plannumber: GB/T 42706

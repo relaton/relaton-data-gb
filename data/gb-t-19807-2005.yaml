@@ -1,0 +1,72 @@
+---
+id: GBT198072005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料管材和管件  聚乙烯管材和电熔管件  组合试件的制备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料管材和管件  聚乙烯管材和电熔管件  组合试件的制备
+  type: main
+- language: en
+  script: Latn
+  content: Plastics pipes and fittings Preparation of test piece assemblies between
+    a polyethylene
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics pipes and fittings Preparation of test piece assemblies between
+    a polyethylene
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63CEE752C203B595F2EE66F93E1CE953
+docidentifier:
+- content: GB/T 19807-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-03-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19807-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 19807

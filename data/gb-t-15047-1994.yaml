@@ -1,0 +1,59 @@
+---
+id: GBT150471994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料扭转刚性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料扭转刚性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for stiffness proporties in torsion of plastics
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for stiffness proporties in torsion of plastics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5D6BD114D89BD54D301B4FDA8D535E40
+docidentifier:
+- content: GB/T 15047-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.080'
+    text: Plastics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15047-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G32
+    text: 合成树脂、塑料
+  plannumber: GB/T 15047

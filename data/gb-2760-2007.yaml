@@ -1,0 +1,59 @@
+---
+id: GB27602007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂使用卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂使用卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic Standards for uses of food additives
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic Standards for uses of food additives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C7F3D7DB10EDB1584680669764B10398
+docidentifier:
+- content: GB 2760-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-08-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB 2760-2007
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C54
+    text: 食品添加剂、营养强化剂卫生
+  plannumber: GB 2760

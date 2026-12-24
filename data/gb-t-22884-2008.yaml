@@ -1,0 +1,59 @@
+---
+id: GBT228842008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 皮革  牛蓝湿革  规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 皮革  牛蓝湿革  规范
+  type: main
+- language: en
+  script: Latn
+  content: 'Leather '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Leather '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2261782102200646BA4FB88E30C8FF92
+docidentifier:
+- content: GB/T 22884-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.140.30
+    text: Leather and furs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22884-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y46
+    text: 毛皮、皮革
+  plannumber: GB/T 22884

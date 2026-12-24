@@ -1,0 +1,72 @@
+---
+id: GBT84232008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油钻采设备及专用管材词汇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油钻采设备及专用管材词汇
+  type: main
+- language: en
+  script: Latn
+  content: Glossary of oil field drilling and production equipment and oil country
+    tubular goods terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of oil field drilling and production equipment and oil country
+    tubular goods terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=00A4C99751CD7BE51B9A64280F8C9B10
+docidentifier:
+- content: GB/T 8423-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.01
+    text: Equipment for petroleum and natural gas industries in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 8423-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E90
+    text: 石油勘探、开发、集输设备综合
+  plannumber: GB/T 8423

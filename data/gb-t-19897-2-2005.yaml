@@ -1,0 +1,62 @@
+---
+id: GBT1989722005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动抄表系统低层通信协议  第2部分：基于双绞线载波信号的局域网使用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动抄表系统低层通信协议  第2部分：基于双绞线载波信号的局域网使用
+  type: main
+- language: en
+  script: Latn
+  content: Automatic Meter Reading System Lower Layer Communication Protocol Part
+    2
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic Meter Reading System Lower Layer Communication Protocol Part
+    2
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C4E241370EB237F2224BE5FC468208FA
+docidentifier:
+- content: GB/T 19897.2-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2005'
+      content: GB/T 19897.2-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 19897

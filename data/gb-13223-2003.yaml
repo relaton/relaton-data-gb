@@ -1,0 +1,59 @@
+---
+id: GB132232003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 火电厂大气污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 火电厂大气污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutants for thermal power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutants for thermal power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F01CFB421701852EEE296EA45A8C389
+docidentifier:
+- content: GB 13223-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 13223-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z62
+    text: 机电工业污染物排放标准
+  plannumber: GB 13223

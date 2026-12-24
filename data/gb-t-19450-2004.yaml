@@ -1,0 +1,59 @@
+---
+id: GBT194502004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸基平托盘
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸基平托盘
+  type: main
+- language: en
+  script: Latn
+  content: Paper flat pallets
+  type: title-main
+- language: en
+  script: Latn
+  content: Paper flat pallets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F87CEE7225DAA92417BC7D27AA05EE92
+docidentifier:
+- content: GB/T 19450-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-03-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 55.180.20
+    text: General purpose pallets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 19450-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A85
+    text: 集装箱、托盘、货架
+  plannumber: GB/T 19450

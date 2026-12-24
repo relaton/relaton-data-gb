@@ -1,0 +1,59 @@
+---
+id: GB96902009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品容器、包装材料用三聚氰胺－甲醛成型品卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品容器、包装材料用三聚氰胺－甲醛成型品卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: 'Hygienic standard for melamine '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Hygienic standard for melamine '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3EC1F1E2D32C61B04E9C8A5009BF0AB9
+docidentifier:
+- content: GB 9690-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB 9690-2009
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 9690

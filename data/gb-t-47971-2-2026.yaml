@@ -1,0 +1,71 @@
+---
+id: GBT4797122026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车动力蓄电池安全评价指南 第2部分：电池包及系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车动力蓄电池安全评价指南 第2部分：电池包及系统
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for safety evaluation of electric vehicle traction batteries
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for safety evaluation of electric vehicle traction batteries
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D71DB287564E8B608F943AECB18F5512
+docidentifier:
+- content: GB/T 47971.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/T 47971.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T47
+    text: 新能源汽车及其他类型汽车
+  plannumber: GB/T 47971

@@ -1,0 +1,60 @@
+---
+id: GB700041996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 儿童感兴趣的可移式灯具安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 儿童感兴趣的可移式灯具安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements of portable child
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements of portable child
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9FC18E8E2C03541D9C50A4BF9F32C610
+docidentifier:
+- content: GB 7000.4-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.01
+    text: Lamps in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1996'
+      content: GB 7000.4-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K72
+    text: 一般灯具
+  plannumber: GB 7000

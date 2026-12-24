@@ -1,0 +1,60 @@
+---
+id: GB1751221998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  赤藓红铝色淀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  赤藓红铝色淀
+  type: main
+- language: en
+  script: Latn
+  content: Food additive
+  type: title-main
+- language: en
+  script: Latn
+  content: Food additive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F6B26C92FEC330CB3EC5897ADA4BE5B
+docidentifier:
+- content: GB 17512.2-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1998'
+      content: GB 17512.2-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X42
+    text: 合成食品添加剂
+  plannumber: GB 17512

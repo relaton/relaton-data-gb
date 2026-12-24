@@ -1,0 +1,70 @@
+---
+id: GBT485062026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车芯片环境及可靠性通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车芯片环境及可靠性通用规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for environment and reliability of automobile chips
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for environment and reliability of automobile chips
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DF5AF517F00B0BF696210FBCB679E8B
+docidentifier:
+- content: GB/T 48506-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 48506-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T35
+    text: 车用电子、电气设备与仪表综合
+  plannumber: GB/T 48506

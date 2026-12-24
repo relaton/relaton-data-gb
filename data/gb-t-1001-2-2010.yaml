@@ -1,0 +1,60 @@
+---
+id: GBT100122010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准电压高于1000V的架空线路绝缘子  第2部分：交流系统用绝缘子串及绝缘子串组  定义、试验方法和接收准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准电压高于1000V的架空线路绝缘子  第2部分：交流系统用绝缘子串及绝缘子串组  定义、试验方法和接收准则
+  type: main
+- language: en
+  script: Latn
+  content: 'Insulators for overhead lines with a nominal voltage above 1000V '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Insulators for overhead lines with a nominal voltage above 1000V '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7574E0723BE2E8E96A1DD945F147F546
+docidentifier:
+- content: GB/T 1001.2-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2010'
+      content: GB/T 1001.2-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K48
+    text: 绝缘子
+  plannumber: GB/T 1001

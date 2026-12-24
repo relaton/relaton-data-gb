@@ -1,0 +1,71 @@
+---
+id: GBT982012013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 计时学术语  第1部分：科学技术定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 计时学术语  第1部分：科学技术定义
+  type: main
+- language: en
+  script: Latn
+  content: Horological vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Horological vocabulary
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=31F3EA98B422BDAA6F15A6B95EAB0FCF
+docidentifier:
+- content: GB/T 9820.1-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 39.040.01
+    text: Horology in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2013'
+      content: GB/T 9820.1-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y11
+    text: 钟表
+  plannumber: GB/T 9820

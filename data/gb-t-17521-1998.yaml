@@ -1,0 +1,59 @@
+---
+id: GBT175211998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  N，N-二甲基甲酰胺
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  N，N-二甲基甲酰胺
+  type: main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical reagent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=282AA9BAEEA1C4B6E27F046107E5CC20
+docidentifier:
+- content: GB/T 17521-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17521-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G63
+    text: 一般有机试剂、有机溶剂
+  plannumber: GB/T 17521

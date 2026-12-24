@@ -1,0 +1,70 @@
+---
+id: GBT188922024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 复印机械环境保护要求  复印机及多功能一体机节能要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 复印机械环境保护要求  复印机及多功能一体机节能要求
+  type: main
+- language: en
+  script: Latn
+  content: Environmental protect requirements of copying machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental protect requirements of copying machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=28DDCBEE9235808420E4C39EA942AB43
+docidentifier:
+- content: GB/T 18892-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.100.01
+    text: Graphic technology in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 18892-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N47
+    text: 缩微复印机械
+  plannumber: GB/T 18892

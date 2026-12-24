@@ -1,0 +1,59 @@
+---
+id: GBT135341992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气颜色标志的代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气颜色标志的代号
+  type: main
+- language: en
+  script: Latn
+  content: Code for designation of colours for electricity
+  type: title-main
+- language: en
+  script: Latn
+  content: Code for designation of colours for electricity
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=137BA07D280819AB1D50688F54530F7E
+docidentifier:
+- content: GB/T 13534-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13534-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 13534

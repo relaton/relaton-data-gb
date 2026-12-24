@@ -1,0 +1,60 @@
+---
+id: GBT144011993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公用陆地移动通信网(450 MHz频段)中移动台-基站-移动电话交换局之间的信令
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公用陆地移动通信网(450 MHz频段)中移动台-基站-移动电话交换局之间的信令
+  type: main
+- language: en
+  script: Latn
+  content: Signalling between mobile station and base station and mobile services
+    switching centre in public land mobile communication network at 450MHz band
+  type: title-main
+- language: en
+  script: Latn
+  content: Signalling between mobile station and base station and mobile services
+    switching centre in public land mobile communication network at 450MHz band
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5FE8BC5883BBCF01BB76B25366B1BCF
+docidentifier:
+- content: GB/T 14401-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-05-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.50
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14401-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M12
+    text: 通信网编号、信号、接续
+  plannumber: GB/T 14401

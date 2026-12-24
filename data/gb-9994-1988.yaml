@@ -1,0 +1,59 @@
+---
+id: GB99941988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织材料公定回潮率
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织材料公定回潮率
+  type: main
+- language: en
+  script: Latn
+  content: Commercial misture regains of textiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Commercial misture regains of textiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D76EE85F47AB146F37375451573D2C3E
+docidentifier:
+- content: GB 9994-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '59.060'
+    text: Textile fibres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 9994-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: W04
+    text: 基础标准与通用方法
+  plannumber: GB 9994

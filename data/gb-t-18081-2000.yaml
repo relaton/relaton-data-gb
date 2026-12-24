@@ -1,0 +1,59 @@
+---
+id: GBT180812000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 火葬场卫生防护距离标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 火葬场卫生防护距离标准
+  type: main
+- language: en
+  script: Latn
+  content: Health protection zone standard for crematorium
+  type: title-main
+- language: en
+  script: Latn
+  content: Health protection zone standard for crematorium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD9FAA8DB49BA35C7E5BDC7374246B9B
+docidentifier:
+- content: GB/T 18081-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18081-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB/T 18081

@@ -1,0 +1,70 @@
+---
+id: GBT2220072025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压电器可靠性 第7部分：接触器可靠性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压电器可靠性 第7部分：接触器可靠性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Reliability for low
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability for low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=672BEE7547CB4EC709A831C08186BC69
+docidentifier:
+- content: GB/T 22200.7-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.99
+    text: Other electrical accessories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2025'
+      content: GB/T 22200.7-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K 32
+  plannumber: GB/T 22200

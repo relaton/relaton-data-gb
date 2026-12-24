@@ -1,0 +1,70 @@
+---
+id: GBT444662024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 牙科学 医师椅
+  type: title-main
+- language: zh
+  script: Hans
+  content: 牙科学 医师椅
+  type: main
+- language: en
+  script: Latn
+  content: Dentistry
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=39ABB1084814F5142A87FD76F40778CB
+docidentifier:
+- content: GB/T 44466-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.060.20
+    text: Dental equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44466-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C33
+    text: 口腔科器械、设备与材料
+  plannumber: GB/T 44466

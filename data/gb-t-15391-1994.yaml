@@ -1,0 +1,59 @@
+---
+id: GBT153911994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 宽度小于600 mm冷轧钢带的尺寸、外形及允许偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 宽度小于600 mm冷轧钢带的尺寸、外形及允许偏差
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=230A423A97BFD693BEBAF17D5F1F0321
+docidentifier:
+- content: GB/T 15391-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15391-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 15391

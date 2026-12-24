@@ -1,0 +1,71 @@
+---
+id: GB4706272008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全   第2部分：风扇的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全   第2部分：风扇的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7F84E8B3128AC34B0ADC6F84F5935F0
+docidentifier:
+- content: GB 4706.27-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 27
+      origyr: '2008'
+      content: GB 4706.27-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 4706

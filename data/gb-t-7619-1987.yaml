@@ -1,0 +1,59 @@
+---
+id: GBT76191987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 在数据通信领域中通常同集成电路设备一起使用的平衡双流接口电路的电气特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 在数据通信领域中通常同集成电路设备一起使用的平衡双流接口电路的电气特性
+  type: main
+- language: en
+  script: Latn
+  content: Electrical characteristics for balanced double
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical characteristics for balanced double
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=256F8DC3C6FF62BB5AD1FAFC88E3C7A0
+docidentifier:
+- content: GB/T 7619-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7619-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 7619

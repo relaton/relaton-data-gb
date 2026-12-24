@@ -1,0 +1,59 @@
+---
+id: GBT138311992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 骆驼原绒
+  type: title-main
+- language: zh
+  script: Hans
+  content: 骆驼原绒
+  type: main
+- language: en
+  script: Latn
+  content: Raw camel hair and underfleece
+  type: title-main
+- language: en
+  script: Latn
+  content: Raw camel hair and underfleece
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A8A9DF175057B74DA5505C75FB07951
+docidentifier:
+- content: GB/T 13831-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.060.10
+    text: Natural fibres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13831-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W21
+    text: 毛半制品
+  plannumber: GB/T 13831

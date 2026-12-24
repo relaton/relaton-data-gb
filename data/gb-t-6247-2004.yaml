@@ -1,0 +1,59 @@
+---
+id: GBT62472004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 凿岩机械与气动工具  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 凿岩机械与气动工具  术语
+  type: main
+- language: en
+  script: Latn
+  content: Rock drilling machines and pneumatic tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Rock drilling machines and pneumatic tools
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E485ADF4C909E26213351BD72E4A5B84
+docidentifier:
+- content: GB/T 6247-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.25
+    text: Manufacturing engineering (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 6247-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J84
+    text: 凿岩机械
+  plannumber: GB/T 6247

@@ -1,0 +1,56 @@
+---
+id: GBT49211985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业废气  耗氧值和氧化氮的测定  重铬酸钾氧化、萘乙二胺比色法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业废气  耗氧值和氧化氮的测定  重铬酸钾氧化、萘乙二胺比色法
+  type: main
+- language: en
+  script: Latn
+  content: Waste gasfrom manufacturing process
+  type: title-main
+- language: en
+  script: Latn
+  content: Waste gasfrom manufacturing process
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED1FE09153AE4A8AFCC037CC903F7F32
+docidentifier:
+- content: GB/T 4921-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-01-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 4921-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z23
+    text: 工业废水、污染物分析方法
+  plannumber: GB/T 4921

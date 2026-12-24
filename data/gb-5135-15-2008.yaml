@@ -1,0 +1,71 @@
+---
+id: GB5135152008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动喷水灭火系统  第15部分：家用喷头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动喷水灭火系统  第15部分：家用喷头
+  type: main
+- language: en
+  script: Latn
+  content: 'Automatic sprinkler system '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Automatic sprinkler system '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=962EE55665F40E902AFF2916919C8068
+docidentifier:
+- content: GB 5135.15-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 15
+      origyr: '2008'
+      content: GB 5135.15-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 5135

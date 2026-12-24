@@ -1,0 +1,59 @@
+---
+id: GB172591998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机动车用液化石油气钢瓶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机动车用液化石油气钢瓶
+  type: main
+- language: en
+  script: Latn
+  content: Steel cylinders for the liquefied petroleum gasfor vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel cylinders for the liquefied petroleum gasfor vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F424B3896101CE0A3AA4279A956FE848
+docidentifier:
+- content: GB 17259-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 17259-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J76
+    text: 气体分离与液化设备
+  plannumber: GB 17259

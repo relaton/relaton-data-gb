@@ -1,0 +1,60 @@
+---
+id: GBT1820712000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 防震减灾术语  第1部分:基本术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 防震减灾术语  第1部分:基本术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of protecting against and mitigating earthquake disasters
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of protecting against and mitigating earthquake disasters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=053EED23FA44268BEC6A0EFCD0D56485
+docidentifier:
+- content: GB/T 18207.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.120.25
+    text: Seismic and vibration protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 18207.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P15
+    text: 工程抗震
+  plannumber: GB/T 18207

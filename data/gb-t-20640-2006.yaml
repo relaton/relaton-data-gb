@@ -1,0 +1,59 @@
+---
+id: GBT206402006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气附件  家用断路器和类似设备  辅助触头组件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气附件  家用断路器和类似设备  辅助触头组件
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical accessories '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical accessories '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF837E4AD2F200209D0CECF11F541579
+docidentifier:
+- content: GB/T 20640-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-11-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20640-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 20640

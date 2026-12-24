@@ -1,0 +1,59 @@
+---
+id: GBT189772003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热环境人类工效学  使用主观判定量表评价热环境的影响
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热环境人类工效学  使用主观判定量表评价热环境的影响
+  type: main
+- language: en
+  script: Latn
+  content: Ergonomics of the thermal environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Ergonomics of the thermal environment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2189FCC4556A25938D77835D5FFE1A3F
+docidentifier:
+- content: GB/T 18977-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-02-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 18977-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 18977

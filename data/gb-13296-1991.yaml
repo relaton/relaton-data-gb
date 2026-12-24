@@ -1,0 +1,59 @@
+---
+id: GB132961991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锅炉、热交换器用不锈钢无缝钢管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锅炉、热交换器用不锈钢无缝钢管
+  type: main
+- language: en
+  script: Latn
+  content: Seamless stainless steel tubes for boiler and heat exchanger
+  type: title-main
+- language: en
+  script: Latn
+  content: Seamless stainless steel tubes for boiler and heat exchanger
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB8B7C70FC82E476638A7C5C61BCEB49
+docidentifier:
+- content: GB 13296-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 13296-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H48
+    text: 钢管、铸铁管
+  plannumber: GB 13296

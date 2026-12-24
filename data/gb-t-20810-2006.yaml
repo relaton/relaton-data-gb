@@ -1,0 +1,70 @@
+---
+id: GBT208102006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卫生纸（含卫生纸原纸）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卫生纸（含卫生纸原纸）
+  type: main
+- language: en
+  script: Latn
+  content: 'Bathroom tissue '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Bathroom tissue '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1CA4945040256DCD4AA80C4E8FC886B9
+docidentifier:
+- content: GB/T 20810-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20810-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y32
+    text: 纸
+  plannumber: GB/T 20810

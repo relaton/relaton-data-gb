@@ -1,0 +1,71 @@
+---
+id: GBT15076122008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钽铌化学分析方法  钽中磷量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钽铌化学分析方法  钽中磷量的测定
+  type: main
+- language: en
+  script: Latn
+  content: 'Methods for chemical analysis of tantalum and niobium '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Methods for chemical analysis of tantalum and niobium '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CF4A6E0E922BC388335981DA1CE3D7E8
+docidentifier:
+- content: GB/T 15076.12-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.99
+    text: Other non-ferrous metals and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2008'
+      content: GB/T 15076.12-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H14
+    text: 稀有金属及其合金分析方法
+  plannumber: GB/T 15076

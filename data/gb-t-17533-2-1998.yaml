@@ -1,0 +1,60 @@
+---
+id: GBT1753321998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  远程数据库访问  第2部分:SQL专门化
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  远程数据库访问  第2部分:SQL专门化
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=21509F4391EE33F154828B2BA8CE01F7
+docidentifier:
+- content: GB/T 17533.2-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1998'
+      content: GB/T 17533.2-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 17533

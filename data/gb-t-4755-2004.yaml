@@ -1,0 +1,59 @@
+---
+id: GBT47552004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 扭簧比较仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 扭簧比较仪
+  type: main
+- language: en
+  script: Latn
+  content: Microcator
+  type: title-main
+- language: en
+  script: Latn
+  content: Microcator
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=937EA6CAC338544DE982819966376929
+docidentifier:
+- content: GB/T 4755-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 4755-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J42
+    text: 量具与量仪
+  plannumber: GB/T 4755

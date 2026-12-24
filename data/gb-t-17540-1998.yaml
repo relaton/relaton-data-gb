@@ -1,0 +1,59 @@
+---
+id: GBT175401998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 台式激光打印机通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 台式激光打印机通用规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for desktop laser printer
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for desktop laser printer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D11A92F1E5E4E6932547CB98B5EFD0F
+docidentifier:
+- content: GB/T 17540-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17540-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 17540

@@ -1,0 +1,59 @@
+---
+id: GBT43091984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粉末冶金材料分类和牌号表示方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粉末冶金材料分类和牌号表示方法
+  type: main
+- language: en
+  script: Latn
+  content: Classification and designation for powder metallurgy materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification and designation for powder metallurgy materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F1D06271F78582DB1FBA2C3EAC6820A6
+docidentifier:
+- content: GB/T 4309-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-03-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4309-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H70
+    text: 粉末冶金综合
+  plannumber: GB/T 4309

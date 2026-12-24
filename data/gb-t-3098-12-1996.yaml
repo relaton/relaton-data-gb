@@ -1,0 +1,60 @@
+---
+id: GBT3098121996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件机械性能  螺母锥形保证载荷试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件机械性能  螺母锥形保证载荷试验
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical properties of fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical properties of fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E328489BE2F621F74B6E920B16681536
+docidentifier:
+- content: GB/T 3098.12-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '1996'
+      content: GB/T 3098.12-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 3098

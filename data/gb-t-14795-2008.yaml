@@ -1,0 +1,59 @@
+---
+id: GBT147952008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然橡胶  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然橡胶  术语
+  type: main
+- language: en
+  script: Latn
+  content: 'Natural rubber '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Natural rubber '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D27A37F3EA37614B1ED4759CF6295E88
+docidentifier:
+- content: GB/T 14795-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 14795-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B72
+    text: 林产化工原料
+  plannumber: GB/T 14795

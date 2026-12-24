@@ -1,0 +1,59 @@
+---
+id: GBT148102014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压72.5 kV及以上交流负荷开关
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压72.5 kV及以上交流负荷开关
+  type: main
+- language: en
+  script: Latn
+  content: Alternating current switches for rated voltages of 72
+  type: title-main
+- language: en
+  script: Latn
+  content: Alternating current switches for rated voltages of 72
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0C1CE54B4E476E6F35087B9474AEDB4A
+docidentifier:
+- content: GB/T 14810-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 14810-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB/T 14810

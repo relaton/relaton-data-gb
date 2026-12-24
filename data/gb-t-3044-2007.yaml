@@ -1,0 +1,70 @@
+---
+id: GBT30442007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 白刚玉、铬刚玉  化学分析方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 白刚玉、铬刚玉  化学分析方法
+  type: main
+- language: en
+  script: Latn
+  content: Chemical analysis methods for white fused alumina and pink fused alumina
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical analysis methods for white fused alumina and pink fused alumina
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B1D82148B0A44D2737F57CF1475A3D16
+docidentifier:
+- content: GB/T 3044-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 3044-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J43
+    text: 磨料与磨具
+  plannumber: GB/T 3044

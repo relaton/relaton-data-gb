@@ -1,0 +1,70 @@
+---
+id: GBT424012023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 激光熔覆修复 缺陷质量分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 激光熔覆修复 缺陷质量分级
+  type: main
+- language: en
+  script: Latn
+  content: Laser cladding repairing
+  type: title-main
+- language: en
+  script: Latn
+  content: Laser cladding repairing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE6C43F167C3B1E51D320FD1AD697F88
+docidentifier:
+- content: GB/T 42401-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.01
+    text: Surface treatment and coating in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 42401-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J39
+    text: 特种加工工艺
+  plannumber: GB/T 42401

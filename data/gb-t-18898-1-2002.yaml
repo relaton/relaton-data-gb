@@ -1,0 +1,60 @@
+---
+id: GBT1889812002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 掺铒光纤放大器  C波段掺铒光纤放大器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 掺铒光纤放大器  C波段掺铒光纤放大器
+  type: main
+- language: en
+  script: Latn
+  content: Erbium
+  type: title-main
+- language: en
+  script: Latn
+  content: Erbium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=464CD2B3DAC36FBE21B4D6F31CB8D785
+docidentifier:
+- content: GB/T 18898.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 18898.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 18898

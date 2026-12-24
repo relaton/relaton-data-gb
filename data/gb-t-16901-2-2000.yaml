@@ -1,0 +1,60 @@
+---
+id: GBT1690122000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图形符号表示规则  产品技术文件用图形符号  第2部分:图形符号(包括基准符号库中的图形符号)的计算机电子文件格式规范及其交换要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图形符号表示规则  产品技术文件用图形符号  第2部分:图形符号(包括基准符号库中的图形符号)的计算机电子文件格式规范及其交换要求
+  type: main
+- language: en
+  script: Latn
+  content: Rules for the presentation of graphical symbols
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules for the presentation of graphical symbols
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=148FA40ED8369BAF8FF57E9389CC6A6D
+docidentifier:
+- content: GB/T 16901.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.01
+    text: Graphical symbols in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 16901.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 16901

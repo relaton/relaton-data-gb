@@ -1,0 +1,60 @@
+---
+id: GBT1252951990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粮油工业用图形符号、代号  仓储工业
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粮油工业用图形符号、代号  仓储工业
+  type: main
+- language: en
+  script: Latn
+  content: Graphic symbols and codes for grainand oil industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphic symbols and codes for grainand oil industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C4528ED33ABA966A143548D535228680
+docidentifier:
+- content: GB/T 12529.5-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1990'
+      content: GB/T 12529.5-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X04
+    text: 基础标准与通用方法
+  plannumber: GB/T 12529

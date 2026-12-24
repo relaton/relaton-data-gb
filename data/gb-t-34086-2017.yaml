@@ -1,0 +1,70 @@
+---
+id: GBT340862017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 接入设备节能参数和测试方法 EPON系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 接入设备节能参数和测试方法 EPON系统
+  type: main
+- language: en
+  script: Latn
+  content: Energy efficiency metrologies and test methods for access equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy efficiency metrologies and test methods for access equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C05053E3F09BDA0965FA8F54B00309DF
+docidentifier:
+- content: GB/T 34086-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34086-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M42
+    text: 通信线路设备
+  plannumber: GB/T 34086

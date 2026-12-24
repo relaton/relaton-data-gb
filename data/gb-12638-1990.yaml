@@ -1,0 +1,61 @@
+---
+id: GB126381990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微波和超短波通信设备辐射安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微波和超短波通信设备辐射安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements of radiation for microwave and ultrashort wave communication
+    equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements of radiation for microwave and ultrashort wave communication
+    equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F3C215B182D1F3E26622FCA47931B727
+docidentifier:
+- content: GB 12638-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12638-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M34
+    text: 微波通信设备
+  plannumber: GB 12638

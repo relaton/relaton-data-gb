@@ -1,0 +1,59 @@
+---
+id: GB72481987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电光源的安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电光源的安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements of electrical light source
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements of electrical light source
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A86C42752EFED7216AEF0FF6E0271455
+docidentifier:
+- content: GB 7248-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-02-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.140'
+    text: Lamps and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 7248-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K70
+    text: 电气照明综合
+  plannumber: GB 7248

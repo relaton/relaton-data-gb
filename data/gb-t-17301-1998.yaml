@@ -1,0 +1,59 @@
+---
+id: GBT173011998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土方机械  操作和维修空间  棱角倒钝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土方机械  操作和维修空间  棱角倒钝
+  type: main
+- language: en
+  script: Latn
+  content: Earth
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FC805AAC1262601F3D63E19E5B2C2C3F
+docidentifier:
+- content: GB/T 17301-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17301-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 17301

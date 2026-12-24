@@ -1,0 +1,69 @@
+---
+id: GBT432712023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木材鉴定 DNA条形码方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木材鉴定 DNA条形码方法
+  type: main
+- language: en
+  script: Latn
+  content: Wood identification
+  type: title-main
+- language: en
+  script: Latn
+  content: Wood identification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FCAEC093BA5A288F2F67ED553C9D6237
+docidentifier:
+- content: GB/T 43271-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.010'
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 43271-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B60
+    text: 林业基础标准与通用方法
+  plannumber: GB/T 43271

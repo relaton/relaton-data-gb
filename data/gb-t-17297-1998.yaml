@@ -1,0 +1,59 @@
+---
+id: GBT172971998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国气候区划名称与代码  气候带和气候大区
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国气候区划名称与代码  气候带和气候大区
+  type: main
+- language: en
+  script: Latn
+  content: Names and codes for climate regionalization in China
+  type: title-main
+- language: en
+  script: Latn
+  content: Names and codes for climate regionalization in China
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8ACC47E62A19B8CAA6BC1102E13B3B3
+docidentifier:
+- content: GB/T 17297-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17297-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 17297

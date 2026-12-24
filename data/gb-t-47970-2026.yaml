@@ -1,0 +1,70 @@
+---
+id: GBT479702026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空间环境 航天材料空间环境效应仿真要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空间环境 航天材料空间环境效应仿真要求
+  type: main
+- language: en
+  script: Latn
+  content: Space environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Space environment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9E0D1E302FA6C9468DF28E4D2440D55E
+docidentifier:
+- content: GB/T 47970-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 49.025.01
+    text: Materials for aerospace construction in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47970-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V13
+    text: 航空与航天用非金属材料
+  plannumber: GB/T 47970

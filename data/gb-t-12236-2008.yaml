@@ -1,0 +1,59 @@
+---
+id: GBT122362008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油、化工及相关工业用的钢制旋启式止回阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油、化工及相关工业用的钢制旋启式止回阀
+  type: main
+- language: en
+  script: Latn
+  content: Steel swing check valve for petroleum
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel swing check valve for petroleum
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=973E45F82ABE2EA98572C3BA22B0729F
+docidentifier:
+- content: GB/T 12236-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-02-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.060.50
+    text: Check valves
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 12236-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J16
+    text: 阀门
+  plannumber: GB/T 12236

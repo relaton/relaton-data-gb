@@ -1,0 +1,59 @@
+---
+id: GBT68502003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电影  电影生胶片和涂磁胶片片盒标签  最低限度内容规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电影  电影生胶片和涂磁胶片片盒标签  最低限度内容规定
+  type: main
+- language: en
+  script: Latn
+  content: Cinematography
+  type: title-main
+- language: en
+  script: Latn
+  content: Cinematography
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3AF379EC851B114261BDE7B82A16EA08
+docidentifier:
+- content: GB/T 6850-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 6850-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G80
+    text: 感光材料基础标准与通用方法
+  plannumber: GB/T 6850

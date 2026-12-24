@@ -1,0 +1,59 @@
+---
+id: GBT62351997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业拖拉机驾驶座及主要操纵装置位置尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业拖拉机驾驶座及主要操纵装置位置尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural tractors
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural tractors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7CB5FF56CDBA3D2B2B1EB95F18907554
+docidentifier:
+- content: GB/T 6235-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 6235-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T69
+    text: 驾驶室与其他
+  plannumber: GB/T 6235

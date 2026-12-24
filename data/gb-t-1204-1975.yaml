@@ -1,0 +1,59 @@
+---
+id: GBT12041975
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光学零件的倒角
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光学零件的倒角
+  type: main
+- language: en
+  script: Latn
+  content: Chamfers for optical parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Chamfers for optical parts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6D0C9D09B65ACEC7FADED193C02DA073
+docidentifier:
+- content: GB/T 1204-1975
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1975-06-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1975'
+      content: GB/T 1204-1975
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N30
+    text: 光学仪器综合
+  plannumber: GB/T 1204

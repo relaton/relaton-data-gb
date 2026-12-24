@@ -1,0 +1,60 @@
+---
+id: GBT14048212013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  第5-9部分：控制电路电器和开关元件  流量开关
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  第5-9部分：控制电路电器和开关元件  流量开关
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3C07B5335F02811A0C9EFD0E85379BCF
+docidentifier:
+- content: GB/T 14048.21-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 21
+      origyr: '2013'
+      content: GB/T 14048.21-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K32
+    text: 控制电器
+  plannumber: GB/T 14048

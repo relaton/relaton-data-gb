@@ -1,0 +1,72 @@
+---
+id: GBT393982020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 全球连续监测评估系统（iGMAS）监测评估参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 全球连续监测评估系统（iGMAS）监测评估参数
+  type: main
+- language: en
+  script: Latn
+  content: 'Monitoring and assessment parameters of international GNSS monitoring
+    and assessment system '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Monitoring and assessment parameters of international GNSS monitoring
+    and assessment system '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81E33CA8015192EEE538B531B4250266
+docidentifier:
+- content: GB/T 39398-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39398-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V04
+    text: 基础标准与通用方法
+  plannumber: GB/T 39398

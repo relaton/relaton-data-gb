@@ -1,0 +1,71 @@
+---
+id: GBT433372019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硅铁 硫含量的测定 红外线吸收法和色层分离硫酸钡重量法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硅铁 硫含量的测定 红外线吸收法和色层分离硫酸钡重量法
+  type: main
+- language: en
+  script: Latn
+  content: Ferrosilicon
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferrosilicon
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=108A1065AB28F0C94308E0F6D7B5B46E
+docidentifier:
+- content: GB/T 4333.7-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2019'
+      content: GB/T 4333.7-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 4333

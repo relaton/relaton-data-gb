@@ -1,0 +1,59 @@
+---
+id: GBT40481983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手表表壳与表带联结部位的尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手表表壳与表带联结部位的尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Wristwatch cases
+  type: title-main
+- language: en
+  script: Latn
+  content: Wristwatch cases
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7CF2C04D1A532457FF3695F242BA353C
+docidentifier:
+- content: GB/T 4048-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 39.040.10
+    text: Watches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 4048-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y11
+    text: 钟表
+  plannumber: GB/T 4048

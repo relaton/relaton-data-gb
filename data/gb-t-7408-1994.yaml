@@ -1,0 +1,59 @@
+---
+id: GBT74081994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据元和交换格式  信息交换  日期和时间表示法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据元和交换格式  信息交换  日期和时间表示法
+  type: main
+- language: en
+  script: Latn
+  content: Data elements and interchance foemats
+  type: title-main
+- language: en
+  script: Latn
+  content: Data elements and interchance foemats
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=52DD936203144EEA358C7492C85D72DD
+docidentifier:
+- content: GB/T 7408-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.20
+    text: Generators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 7408-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A13
+    text: 文件格式
+  plannumber: GB/T 7408

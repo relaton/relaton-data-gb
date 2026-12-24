@@ -1,0 +1,71 @@
+---
+id: GBT4298332023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业机器人  运行维护 第3部分：健康评估
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业机器人  运行维护 第3部分：健康评估
+  type: main
+- language: en
+  script: Latn
+  content: Industrial robots
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial robots
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59C9BD1BE93D7D4D6213E1B8D5E5B709
+docidentifier:
+- content: GB/T 42983.3-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2023'
+      content: GB/T 42983.3-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 42983

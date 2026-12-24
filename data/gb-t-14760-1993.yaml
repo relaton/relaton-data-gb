@@ -1,0 +1,61 @@
+---
+id: GBT147601993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光缆通信系统传输性能测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光缆通信系统传输性能测试方法
+  type: main
+- language: en
+  script: Latn
+  content: The measurement methods of transmission performances on optical fiber cable
+    communication systems
+  type: title-main
+- language: en
+  script: Latn
+  content: The measurement methods of transmission performances on optical fiber cable
+    communication systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=389C754684AF528426A87211549C4748
+docidentifier:
+- content: GB/T 14760-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14760-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M15
+    text: 通信网性能指标及测试
+  plannumber: GB/T 14760

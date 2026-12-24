@@ -1,0 +1,70 @@
+---
+id: GBT362492018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基于模型的航空装备研制 技术数据包
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基于模型的航空装备研制 技术数据包
+  type: main
+- language: en
+  script: Latn
+  content: Model based aviation equipment research and development
+  type: title-main
+- language: en
+  script: Latn
+  content: Model based aviation equipment research and development
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=92195A0FDF2E4625A3868F5EDAB08FC0
+docidentifier:
+- content: GB/T 36249-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36249-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V07
+    text: 电子计算机应用
+  plannumber: GB/T 36249

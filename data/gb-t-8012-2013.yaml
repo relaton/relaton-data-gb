@@ -1,0 +1,59 @@
+---
+id: GBT80122013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸造锡铅焊料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸造锡铅焊料
+  type: main
+- language: en
+  script: Latn
+  content: Casting tin
+  type: title-main
+- language: en
+  script: Latn
+  content: Casting tin
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71D019ADC9E7149EBE3D0B893802F222
+docidentifier:
+- content: GB/T 8012-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.60
+    text: Lead, zinc and tin products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 8012-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 8012

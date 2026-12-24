@@ -1,0 +1,70 @@
+---
+id: GBT445572024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 制冷系统及热泵  挠性管道元件和非金属管件  要求和分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 制冷系统及热泵  挠性管道元件和非金属管件  要求和分类
+  type: main
+- language: en
+  script: Latn
+  content: Refrigeration systems and heat pumps
+  type: title-main
+- language: en
+  script: Latn
+  content: Refrigeration systems and heat pumps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AC9640C60BF5F7A53A51EAD97D5DC12A
+docidentifier:
+- content: GB/T 44557-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.200'
+    text: Refrigerating technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44557-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB/T 44557

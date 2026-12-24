@@ -1,0 +1,71 @@
+---
+id: GBT2972352019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤矿主要工序能耗等级和限值  第5部分:主提升系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤矿主要工序能耗等级和限值  第5部分:主提升系统
+  type: main
+- language: en
+  script: Latn
+  content: Grade and limit of major process energy consumption for coal mine
+  type: title-main
+- language: en
+  script: Latn
+  content: Grade and limit of major process energy consumption for coal mine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3B9F3955FE696218C27FC06E73A8C011
+docidentifier:
+- content: GB/T 29723.5-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2019'
+      content: GB/T 29723.5-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D98
+    text: 煤矿专用设备器材
+  plannumber: GB/T 29723

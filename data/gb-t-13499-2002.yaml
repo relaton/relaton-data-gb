@@ -1,0 +1,59 @@
+---
+id: GBT134992002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力变压器应用导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力变压器应用导则
+  type: main
+- language: en
+  script: Latn
+  content: Power transformer
+  type: title-main
+- language: en
+  script: Latn
+  content: Power transformer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DF96D5480CC01DCA7557D0F8D1D4A85E
+docidentifier:
+- content: GB/T 13499-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-02-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 13499-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 13499

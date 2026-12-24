@@ -1,0 +1,59 @@
+---
+id: GBT157511995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 技术产品文件  计算机辅助设计与制图  词汇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 技术产品文件  计算机辅助设计与制图  词汇
+  type: main
+- language: en
+  script: Latn
+  content: Technical product documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical product documentation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C88EBC669B58A5B37749C25B5591C7A7
+docidentifier:
+- content: GB/T 15751-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-11-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15751-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 15751

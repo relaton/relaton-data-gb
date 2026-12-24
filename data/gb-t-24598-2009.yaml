@@ -1,0 +1,59 @@
+---
+id: GBT245982009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铝及铝合金熔化焊焊工技能评定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铝及铝合金熔化焊焊工技能评定
+  type: main
+- language: en
+  script: Latn
+  content: 'Qualification test of welders '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Qualification test of welders '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6295839346A0012D41719032703EEC71
+docidentifier:
+- content: GB/T 24598-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.10
+    text: Welding processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24598-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 24598

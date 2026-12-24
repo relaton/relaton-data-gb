@@ -1,0 +1,70 @@
+---
+id: GBT161632012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 瓶装气体分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 瓶装气体分类
+  type: main
+- language: en
+  script: Latn
+  content: Classification of gases filled in cylinder
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of gases filled in cylinder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B27A7FF3BA91F75A865BF0060242D2F1
+docidentifier:
+- content: GB/T 16163-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-05-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 16163-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C68
+    text: 生产设备安全技术
+  plannumber: GB/T 16163

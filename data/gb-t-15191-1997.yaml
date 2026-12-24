@@ -1,0 +1,59 @@
+---
+id: GBT151911997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 贸易数据元目录  标准数据元
+  type: title-main
+- language: zh
+  script: Hans
+  content: 贸易数据元目录  标准数据元
+  type: main
+- language: en
+  script: Latn
+  content: Trade data elements directory
+  type: title-main
+- language: en
+  script: Latn
+  content: Trade data elements directory
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2FCC647667BED61400E20B4FF5469A94
+docidentifier:
+- content: GB/T 15191-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 15191-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 15191

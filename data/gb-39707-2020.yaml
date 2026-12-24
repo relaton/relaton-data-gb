@@ -1,0 +1,56 @@
+---
+id: GB397072020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗废物处理处置污染控制标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗废物处理处置污染控制标准
+  type: main
+- language: en
+  script: Latn
+  content: Standard for pollution control on medical waste treatment and disposal
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for pollution control on medical waste treatment and disposal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1ED05883692641D510C2283ABFBC74C9
+docidentifier:
+- content: GB 39707-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.30
+    text: Special wastes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB 39707-2020
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  plannumber: GB 39707

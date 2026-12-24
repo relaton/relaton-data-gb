@@ -1,0 +1,60 @@
+---
+id: GBT2466722009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业机械  使用工具打开的动力传动运动件防护装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业机械  使用工具打开的动力传动运动件防护装置
+  type: main
+- language: en
+  script: Latn
+  content: 'Agricultural machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Agricultural machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CB64FAA35DDA5E0C75AC3D6B67611836
+docidentifier:
+- content: GB/T 24667.2-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2009'
+      content: GB/T 24667.2-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 24667

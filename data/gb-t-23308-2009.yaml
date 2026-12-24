@@ -1,0 +1,59 @@
+---
+id: GBT233082009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 架空绞线用铝-镁-硅系合金圆线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 架空绞线用铝-镁-硅系合金圆线
+  type: main
+- language: en
+  script: Latn
+  content: Aluminium
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8383E841EA4D3BBD6B1E7E1AD0B0704D
+docidentifier:
+- content: GB/T 23308-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23308-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K11
+    text: 裸电线
+  plannumber: GB/T 23308

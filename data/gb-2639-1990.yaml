@@ -1,0 +1,59 @@
+---
+id: GB26391990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玻璃输液瓶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玻璃输液瓶
+  type: main
+- language: en
+  script: Latn
+  content: Glass infusion bottles
+  type: title-main
+- language: en
+  script: Latn
+  content: Glass infusion bottles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4DDB74ECB5354AF35B19799F72F31EDA
+docidentifier:
+- content: GB 2639-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.120.20
+    text: Wound dressings and compresses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 2639-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C08
+    text: 标志、包装、运输、贮存
+  plannumber: GB 2639

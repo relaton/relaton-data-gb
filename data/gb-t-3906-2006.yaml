@@ -1,0 +1,70 @@
+---
+id: GBT39062006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 3.6kV～40.5kV交流金属封闭开关设备和控制设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 3.6kV～40.5kV交流金属封闭开关设备和控制设备
+  type: main
+- language: en
+  script: Latn
+  content: Alternating
+  type: title-main
+- language: en
+  script: Latn
+  content: Alternating
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3BAFB2874AFEAFF22EFA3124AF618BD8
+docidentifier:
+- content: GB/T 3906-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-08-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 3906-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB/T 3906

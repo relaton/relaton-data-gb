@@ -1,0 +1,59 @@
+---
+id: GBT110851989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 散装液态石油产品损耗
+  type: title-main
+- language: zh
+  script: Hans
+  content: 散装液态石油产品损耗
+  type: main
+- language: en
+  script: Latn
+  content: Loss of bulk petroleum liquid products
+  type: title-main
+- language: en
+  script: Latn
+  content: Loss of bulk petroleum liquid products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EC964F000D561E147CF081727F2F8AE4
+docidentifier:
+- content: GB/T 11085-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11085-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 11085

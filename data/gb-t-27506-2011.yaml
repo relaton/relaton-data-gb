@@ -1,0 +1,67 @@
+---
+id: GBT275062011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械称量式烘干法水分测定仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械称量式烘干法水分测定仪
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical weighing moisture analyzer of oven drying
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical weighing moisture analyzer of oven drying
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE805678B87C6B292D53A029F2B30BA3
+docidentifier:
+- content: GB/T 27506-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 27506-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N61
+    text: 实验室基础设备
+  plannumber: GB/T 27506

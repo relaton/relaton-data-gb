@@ -1,0 +1,71 @@
+---
+id: GBT1356162006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 港口连续装卸设备安全规程 第6部分：连续装卸机械
+  type: title-main
+- language: zh
+  script: Hans
+  content: 港口连续装卸设备安全规程 第6部分：连续装卸机械
+  type: main
+- language: en
+  script: Latn
+  content: Safety rules for port
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety rules for port
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1515FB420A79C5643E35034B7C61BB50
+docidentifier:
+- content: GB/T 13561.6-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2006'
+      content: GB/T 13561.6-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R46
+    text: 港口装卸机械及属具
+  plannumber: GB/T 13561

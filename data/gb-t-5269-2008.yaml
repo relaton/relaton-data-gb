@@ -1,0 +1,59 @@
+---
+id: GBT52692008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 传动与输送用双节距精密滚子链、附件和链轮
+  type: title-main
+- language: zh
+  script: Hans
+  content: 传动与输送用双节距精密滚子链、附件和链轮
+  type: main
+- language: en
+  script: Latn
+  content: Double
+  type: title-main
+- language: en
+  script: Latn
+  content: Double
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C17B229CF85ED494F4BF1EAD675BC80
+docidentifier:
+- content: GB/T 5269-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.30
+    text: Chain drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 5269-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 5269

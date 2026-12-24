@@ -1,0 +1,71 @@
+---
+id: GBT637832024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 计量抽样检验程序 第3部分：按接收质量限（AQL）检索的逐批检验的二次抽样方案
+  type: title-main
+- language: zh
+  script: Hans
+  content: 计量抽样检验程序 第3部分：按接收质量限（AQL）检索的逐批检验的二次抽样方案
+  type: main
+- language: en
+  script: Latn
+  content: Sampling procedures for inspection by variables
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling procedures for inspection by variables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=972EF1A70AA81F13BC0DD1175B09A335
+docidentifier:
+- content: GB/T 6378.3-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2024'
+      content: GB/T 6378.3-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 6378

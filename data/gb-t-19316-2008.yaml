@@ -1,0 +1,59 @@
+---
+id: GBT193162008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小艇  小型舷内机喷水艇的遥控操舵系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小艇  小型舷内机喷水艇的遥控操舵系统
+  type: main
+- language: en
+  script: Latn
+  content: 'Small craft '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Small craft '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CB4075FC9FCC517BB78B3CAC4B25831B
+docidentifier:
+- content: GB/T 19316-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-02-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 19316-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U37
+    text: 小型船专用装备
+  plannumber: GB/T 19316

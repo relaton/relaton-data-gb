@@ -1,0 +1,60 @@
+---
+id: GBT2510212010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电声学  助听器  第1部分：具有感应拾音线圈输入的助听器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电声学  助听器  第1部分：具有感应拾音线圈输入的助听器
+  type: main
+- language: en
+  script: Latn
+  content: 'Electroacoustics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electroacoustics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95A5D7BACFC4E739FAF2BE67710255B7
+docidentifier:
+- content: GB/T 25102.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 25102.1-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M72
+    text: 音响、电声设备
+  plannumber: GB/T 25102

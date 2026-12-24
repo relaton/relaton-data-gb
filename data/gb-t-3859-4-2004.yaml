@@ -1,0 +1,60 @@
+---
+id: GBT385942004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体变流器  包括直接直流变流器的半导体自换相变流器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体变流器  包括直接直流变流器的半导体自换相变流器
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor converter
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor converter
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B8A8FA5F5094176DCF051AFA4B22896
+docidentifier:
+- content: GB/T 3859.4-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2004'
+      content: GB/T 3859.4-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K46
+    text: 电力半导体器件、部件
+  plannumber: GB/T 3859

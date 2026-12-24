@@ -1,0 +1,70 @@
+---
+id: GBT96302012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磁性氧化物制成的罐形磁心及其附件的尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磁性氧化物制成的罐形磁心及其附件的尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of pot
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of pot
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3C07961E9D910552CEA3D02703DF310
+docidentifier:
+- content: GB/T 9630-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 9630-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L19
+    text: 磁性元器件
+  plannumber: GB/T 9630

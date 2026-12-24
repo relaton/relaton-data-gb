@@ -1,0 +1,59 @@
+---
+id: GBT162531996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 承压钢铸件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 承压钢铸件
+  type: main
+- language: en
+  script: Latn
+  content: Steel castings for pressure purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel castings for pressure purposes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DA61D1DA496D391631B88B3C08F8BB09
+docidentifier:
+- content: GB/T 16253-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-03-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16253-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 16253

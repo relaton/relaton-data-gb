@@ -1,0 +1,61 @@
+---
+id: GBT152961994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可搬移式卫星通信地球站设备通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可搬移式卫星通信地球站设备通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification of equipments for transportable satellite communication
+    earth station
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification of equipments for transportable satellite communication
+    earth station
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7DA105CDC7277CF1EFD22B5A4BE2EE57
+docidentifier:
+- content: GB/T 15296-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15296-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M35
+    text: 卫星通信设备
+  plannumber: GB/T 15296

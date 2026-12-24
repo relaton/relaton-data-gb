@@ -1,0 +1,59 @@
+---
+id: GBT48352008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 辐射防护仪器  β、X和γ辐射周围和/或定向剂量当量（率）仪和/或监测仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 辐射防护仪器  β、X和γ辐射周围和/或定向剂量当量（率）仪和/或监测仪
+  type: main
+- language: en
+  script: Latn
+  content: 'Radiation protection instrumentation '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Radiation protection instrumentation '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B401CC54F34BBDAA8343F8F4ED812FA
+docidentifier:
+- content: GB/T 4835-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 4835-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F84
+    text: 幅射防护仪器
+  plannumber: GB/T 4835

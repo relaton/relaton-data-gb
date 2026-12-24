@@ -1,0 +1,70 @@
+---
+id: GBT276722011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焊割用铜及铜合金无缝管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焊割用铜及铜合金无缝管
+  type: main
+- language: en
+  script: Latn
+  content: Copper and copper alloy seamless tube for welding and cutting
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper and copper alloy seamless tube for welding and cutting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07D93FC816A297A0FFAC717BEAF4B40E
+docidentifier:
+- content: GB/T 27672-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 27672-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 27672

@@ -1,0 +1,59 @@
+---
+id: GB198552005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 月饼
+  type: title-main
+- language: zh
+  script: Hans
+  content: 月饼
+  type: main
+- language: en
+  script: Latn
+  content: Moon cake
+  type: title-main
+- language: en
+  script: Latn
+  content: Moon cake
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=720162AF20EAA439A2F5C4D5AD07C2B8
+docidentifier:
+- content: GB 19855-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 19855-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X28
+    text: 焙烤制品
+  plannumber: GB 19855

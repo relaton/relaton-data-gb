@@ -1,0 +1,61 @@
+---
+id: GBT2221984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢的化学分析用试样取样法及成品化学成分允许偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢的化学分析用试样取样法及成品化学成分允许偏差
+  type: main
+- language: en
+  script: Latn
+  content: Method of sampling steel for determination of chemical composition and
+    permissible variations for product analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of sampling steel for determination of chemical composition and
+    permissible variations for product analysis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63C206AF66698850CC2E7EB7E3135E7F
+docidentifier:
+- content: GB/T 222-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-08-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.080.20
+    text: Steels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 222-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 222

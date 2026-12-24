@@ -1,0 +1,59 @@
+---
+id: GBT114421995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卫星电视地球接收站通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卫星电视地球接收站通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification for satellite television earth receive
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for satellite television earth receive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=51D56B9D8158876F1CE21CC29EADC4EC
+docidentifier:
+- content: GB/T 11442-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 11442-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB/T 11442

@@ -1,0 +1,70 @@
+---
+id: GBT410942021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 客运索道使用管理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 客运索道使用管理
+  type: main
+- language: en
+  script: Latn
+  content: Operating management of passenger ropeway
+  type: title-main
+- language: en
+  script: Latn
+  content: Operating management of passenger ropeway
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1E5AF50746C69559D2B654D57AAF3086
+docidentifier:
+- content: GB/T 41094-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.100'
+    text: Cableway equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 41094-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J81
+    text: 输送机械
+  plannumber: GB/T 41094

@@ -1,0 +1,59 @@
+---
+id: GBT101921988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磁性氧化物制成的螺纹磁芯的尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磁性氧化物制成的螺纹磁芯的尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of screw cores made of ferromagnetic oxides
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of screw cores made of ferromagnetic oxides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D5399EEC7352D7B92EEBE332AF869151
+docidentifier:
+- content: GB/T 10192-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10192-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L19
+    text: 磁性元器件
+  plannumber: GB/T 10192

@@ -1,0 +1,71 @@
+---
+id: GBT3726012018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 箱型轻钢结构房屋 第1部分：可拆装式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 箱型轻钢结构房屋 第1部分：可拆装式
+  type: main
+- language: en
+  script: Latn
+  content: Light steel modular house
+  type: title-main
+- language: en
+  script: Latn
+  content: Light steel modular house
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DFF4162CF28051A87A79E0B647D89B4C
+docidentifier:
+- content: GB/T 37260.1-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.040.99
+    text: Other buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2018'
+      content: GB/T 37260.1-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q10
+    text: 建材产品综合
+  plannumber: GB/T 37260

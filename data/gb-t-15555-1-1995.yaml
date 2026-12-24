@@ -1,0 +1,60 @@
+---
+id: GBT1555511995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固体废物  总汞的测定  冷原子吸收分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固体废物  总汞的测定  冷原子吸收分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Solid waste
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid waste
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=752DE3E82C095FD6AB3FDC1FAAA00357
+docidentifier:
+- content: GB/T 15555.1-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-03-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.10
+    text: Solid wastes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1995'
+      content: GB/T 15555.1-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z27
+    text: 工业废渣污染物分析方法
+  plannumber: GB/T 15555

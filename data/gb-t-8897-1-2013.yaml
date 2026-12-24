@@ -1,0 +1,60 @@
+---
+id: GBT889712013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原电池  第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原电池  第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: 'Primary batteries  '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Primary batteries  '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CEE6E8D94EE47241B225CCE73B3B89C1
+docidentifier:
+- content: GB/T 8897.1-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.220'
+    text: Galvanic cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2013'
+      content: GB/T 8897.1-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K82
+    text: 化学电源
+  plannumber: GB/T 8897

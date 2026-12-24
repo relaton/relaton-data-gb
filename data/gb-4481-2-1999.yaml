@@ -1,0 +1,60 @@
+---
+id: GB448121999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  柠檬黄铝色淀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  柠檬黄铝色淀
+  type: main
+- language: en
+  script: Latn
+  content: Food additive
+  type: title-main
+- language: en
+  script: Latn
+  content: Food additive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D2D37951D7310FCFCDF568B33456922
+docidentifier:
+- content: GB 4481.2-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-07-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1999'
+      content: GB 4481.2-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X42
+    text: 合成食品添加剂
+  plannumber: GB 4481

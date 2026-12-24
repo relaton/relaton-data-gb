@@ -1,0 +1,59 @@
+---
+id: GBT102682008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铀矿石浓缩物
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铀矿石浓缩物
+  type: main
+- language: en
+  script: Latn
+  content: Uranium ore concetrate
+  type: title-main
+- language: en
+  script: Latn
+  content: Uranium ore concetrate
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=21C750151823062BEFB8CE7A38468FFC
+docidentifier:
+- content: GB/T 10268-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 10268-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F46
+    text: 核材料、核燃料及其分析试验方法
+  plannumber: GB/T 10268

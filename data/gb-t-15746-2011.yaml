@@ -1,0 +1,67 @@
+---
+id: GBT157462011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车修理质量检查评定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车修理质量检查评定方法
+  type: main
+- language: en
+  script: Latn
+  content: The method of qualitative assessment for vehicle repair
+  type: title-main
+- language: en
+  script: Latn
+  content: The method of qualitative assessment for vehicle repair
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=394854514183A470E37355ABA21592E6
+docidentifier:
+- content: GB/T 15746-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 15746-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R16
+    text: 公路车辆使用、维护与修理
+  plannumber: GB/T 15746

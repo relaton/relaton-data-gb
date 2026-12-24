@@ -1,0 +1,57 @@
+---
+id: GBT1795122014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半工艺冷轧无取向电工钢带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半工艺冷轧无取向电工钢带
+  type: main
+- language: en
+  script: Latn
+  content: Cold
+  type: title-main
+- language: en
+  script: Latn
+  content: Cold
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F4107E66BE14F088869B4F5C4ADC9AC
+docidentifier:
+- content: GB/T 17951.2-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2014'
+      content: GB/T 17951.2-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H53
+    text: 电工用钢
+  plannumber: GB/T 17951

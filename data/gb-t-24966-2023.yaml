@@ -1,0 +1,70 @@
+---
+id: GBT249662023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光栅车辆检测器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光栅车辆检测器
+  type: main
+- language: en
+  script: Latn
+  content: Grating vehicle detector
+  type: title-main
+- language: en
+  script: Latn
+  content: Grating vehicle detector
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA42A6F5EB17F668C03B37BC8AE9B573
+docidentifier:
+- content: GB/T 24966-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 24966-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R84
+    text: 交通秩序管理
+  plannumber: GB/T 24966

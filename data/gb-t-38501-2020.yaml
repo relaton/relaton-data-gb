@@ -1,0 +1,59 @@
+---
+id: GBT385012020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 给袋式自动包装机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 给袋式自动包装机
+  type: main
+- language: en
+  script: Latn
+  content: Automatic premade bag packaging machine
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic premade bag packaging machine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AB08DFA26B90EF1601A41CD669E9CD68
+docidentifier:
+- content: GB/T 38501-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.200'
+    text: Packaging machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38501-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J83
+    text: 仓储设备、装卸机械
+  plannumber: GB/T 38501

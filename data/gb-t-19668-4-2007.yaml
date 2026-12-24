@@ -1,0 +1,71 @@
+---
+id: GBT1966842007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息化工程监理规范  第4部分：计算机网络系统工程监理规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息化工程监理规范  第4部分：计算机网络系统工程监理规范
+  type: main
+- language: en
+  script: Latn
+  content: 'Information system project surveillance specification '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information system project surveillance specification '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CD6DEAEAC325E2B3C3C29345A4A4D0A7
+docidentifier:
+- content: GB/T 19668.4-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-08-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2007'
+      content: GB/T 19668.4-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L01
+    text: 技术管理
+  plannumber: GB/T 19668

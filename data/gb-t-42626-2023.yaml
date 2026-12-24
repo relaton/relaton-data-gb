@@ -1,0 +1,72 @@
+---
+id: GBT426262023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车用压缩氢气纤维全缠绕气瓶定期检验与评定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车用压缩氢气纤维全缠绕气瓶定期检验与评定
+  type: main
+- language: en
+  script: Latn
+  content: Periodic inspection and evaluation of fully wrapped fibre reinforced composite
+    gas cylinders of compressed hydrogen gas for automotive vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Periodic inspection and evaluation of fully wrapped fibre reinforced composite
+    gas cylinders of compressed hydrogen gas for automotive vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=583748C12F75C550F54911B0B5E45E38
+docidentifier:
+- content: GB/T 42626-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 42626-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB/T 42626

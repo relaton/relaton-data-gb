@@ -1,0 +1,70 @@
+---
+id: GBT191462026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 红外人体表面温度筛查仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 红外人体表面温度筛查仪
+  type: main
+- language: en
+  script: Latn
+  content: Infrared screening devices for body surfance temperature
+  type: title-main
+- language: en
+  script: Latn
+  content: Infrared screening devices for body surfance temperature
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A5B310FE4FC37A4CC226EDAA33F178BB
+docidentifier:
+- content: GB/T 19146-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 19146-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N11
+    text: 温度与压力仪表
+  plannumber: GB/T 19146

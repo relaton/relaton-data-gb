@@ -1,0 +1,69 @@
+---
+id: GB166362008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 潜水员水下用电安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 潜水员水下用电安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Code of safety for diver
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of safety for diver
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C10F9FE479CE116CDE5A08892671D2F9
+docidentifier:
+- content: GB 16636-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40;13.100
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 16636-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R54
+    text: 水下服务
+  plannumber: GB 16636

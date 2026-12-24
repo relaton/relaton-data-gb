@@ -1,0 +1,59 @@
+---
+id: GB19171994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  液体二氧化碳(发酵法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  液体二氧化碳(发酵法)
+  type: main
+- language: en
+  script: Latn
+  content: Food additive
+  type: title-main
+- language: en
+  script: Latn
+  content: Food additive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=79AE24101080B3515D03FC3D1C8D4087
+docidentifier:
+- content: GB 1917-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-03-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 1917-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X41
+    text: 天然食品添加剂
+  plannumber: GB 1917

@@ -1,0 +1,59 @@
+---
+id: GBT200922006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中文新闻信息置标语言
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中文新闻信息置标语言
+  type: main
+- language: en
+  script: Latn
+  content: Chinese news markup language
+  type: title-main
+- language: en
+  script: Latn
+  content: Chinese news markup language
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6328A71F44FF208438E6FD912A6D9C1E
+docidentifier:
+- content: GB/T 20092-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20092-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 20092

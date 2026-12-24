@@ -1,0 +1,60 @@
+---
+id: GBT1462941993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 裘皮  猾子皮
+  type: title-main
+- language: zh
+  script: Hans
+  content: 裘皮  猾子皮
+  type: main
+- language: en
+  script: Latn
+  content: Fur
+  type: title-main
+- language: en
+  script: Latn
+  content: Fur
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=74CE5EC25FF3950450358EBFD779541A
+docidentifier:
+- content: GB/T 14629.4-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.140.30
+    text: Leather and furs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1993'
+      content: GB/T 14629.4-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B45
+    text: 畜、禽产品
+  plannumber: GB/T 14629

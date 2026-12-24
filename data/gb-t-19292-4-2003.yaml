@@ -1,0 +1,60 @@
+---
+id: GBT1929242003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  大气腐蚀性  用于评估腐蚀性的标准试样的腐蚀速率的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  大气腐蚀性  用于评估腐蚀性的标准试样的腐蚀速率的测定
+  type: main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D5719D75DBD4CCE0D7CD775D0143EB6C
+docidentifier:
+- content: GB/T 19292.4-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2003'
+      content: GB/T 19292.4-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H25
+    text: 金属化学性能试验方法
+  plannumber: GB/T 19292

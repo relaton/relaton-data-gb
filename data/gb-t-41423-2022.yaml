@@ -1,0 +1,69 @@
+---
+id: GBT414232022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: LED封装 长期光通量和辐射通量维持率的推算
+  type: title-main
+- language: zh
+  script: Hans
+  content: LED封装 长期光通量和辐射通量维持率的推算
+  type: main
+- language: en
+  script: Latn
+  content: LED packages
+  type: title-main
+- language: en
+  script: Latn
+  content: LED packages
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72A35D30F559FE40E054F868F0E83852
+docidentifier:
+- content: GB/T 41423-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41423-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K 74
+  plannumber: GB/T 41423

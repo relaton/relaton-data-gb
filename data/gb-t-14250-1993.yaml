@@ -1,0 +1,59 @@
+---
+id: GBT142501993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 衡器术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 衡器术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of weighing instrument
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of weighing instrument
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D64C610EE03B7A4AF4D181B5063DE698
+docidentifier:
+- content: GB/T 14250-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14250-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N13
+    text: 机械量仪表、自动秤重装置与其他检测仪表
+  plannumber: GB/T 14250

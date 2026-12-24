@@ -1,0 +1,60 @@
+---
+id: GB699541986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电线电缆识别标志  第四部分:电气装备电线电缆绝缘线芯识别标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电线电缆识别标志  第四部分:电气装备电线电缆绝缘线芯识别标志
+  type: main
+- language: en
+  script: Latn
+  content: Markings for electric cables and wires
+  type: title-main
+- language: en
+  script: Latn
+  content: Markings for electric cables and wires
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C63A5D5F8C99130C15DB48E231F6EF7
+docidentifier:
+- content: GB 6995.4-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-11-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.060'
+    text: Electrical wires and cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1986'
+      content: GB 6995.4-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K10
+    text: 电工材料和通用零件综合
+  plannumber: GB 6995

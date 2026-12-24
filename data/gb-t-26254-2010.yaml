@@ -1,0 +1,70 @@
+---
+id: GBT262542010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途保健按摩垫
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途保健按摩垫
+  type: main
+- language: en
+  script: Latn
+  content: Household and similar healthful massage cushion
+  type: title-main
+- language: en
+  script: Latn
+  content: Household and similar healthful massage cushion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07F5BFCE6FCD9EA66672CEAB90470FFE
+docidentifier:
+- content: GB/T 26254-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.170'
+    text: Body care equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26254-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y64
+    text: 家用保健器具
+  plannumber: GB/T 26254

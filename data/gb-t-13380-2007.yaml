@@ -1,0 +1,59 @@
+---
+id: GBT133802007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流电风扇和调速器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流电风扇和调速器
+  type: main
+- language: en
+  script: Latn
+  content: A
+  type: title-main
+- language: en
+  script: Latn
+  content: A
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D825FEC453502AFADF080934E84F1F58
+docidentifier:
+- content: GB/T 13380-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-01-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 13380-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K65
+    text: 其它电气器具
+  plannumber: GB/T 13380

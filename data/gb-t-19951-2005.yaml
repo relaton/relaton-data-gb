@@ -1,0 +1,59 @@
+---
+id: GBT199512005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆-静电放电产生的电骚扰试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆-静电放电产生的电骚扰试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Roadvehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Roadvehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27B6634190E2F4CDFCD647AC0B986D10
+docidentifier:
+- content: GB/T 19951-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19951-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 19951

@@ -1,0 +1,59 @@
+---
+id: GB184852014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 生活垃圾焚烧污染控制标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 生活垃圾焚烧污染控制标准
+  type: main
+- language: en
+  script: Latn
+  content: Standard for pollution control on the municipal solid waste incineration
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for pollution control on the municipal solid waste incineration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9FB5FEAE9E7FA4678998D8045BFCB075
+docidentifier:
+- content: GB 18485-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-05-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB 18485-2014
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z64
+    text: 流动污染源排放标准
+  plannumber: GB 18485

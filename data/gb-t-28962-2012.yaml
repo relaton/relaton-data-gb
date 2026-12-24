@@ -1,0 +1,70 @@
+---
+id: GBT289622012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液化石油气汽车定型试验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液化石油气汽车定型试验规程
+  type: main
+- language: en
+  script: Latn
+  content: Approval evaluation test program for liquefied petroleum gas vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Approval evaluation test program for liquefied petroleum gas vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9BDAEC035DCEBC8FA4C0AA2B14F0ED11
+docidentifier:
+- content: GB/T 28962-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28962-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T80
+    text: 摩托车综合
+  plannumber: GB/T 28962

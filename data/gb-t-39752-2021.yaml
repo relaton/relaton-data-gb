@@ -1,0 +1,72 @@
+---
+id: GBT397522021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车供电设备安全要求及试验规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车供电设备安全要求及试验规范
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements and test specifications of electric vehicle conductive
+    supply equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements and test specifications of electric vehicle conductive
+    supply equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7A7B5C5C84E6B8B26CC06EE82D36329A
+docidentifier:
+- content: GB/T 39752-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.99
+    text: Other road vehicle systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 39752-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T35
+    text: 车用电子、电气设备与仪表综合
+  plannumber: GB/T 39752

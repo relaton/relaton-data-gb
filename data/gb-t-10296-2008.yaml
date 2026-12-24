@@ -1,0 +1,70 @@
+---
+id: GBT102962008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 绝热层稳态传热性质的测定  圆管法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 绝热层稳态传热性质的测定  圆管法
+  type: main
+- language: en
+  script: Latn
+  content: 'Thermal insulation '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Thermal insulation '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=449D17FA9B70E52A979E7DE1CD365C21
+docidentifier:
+- content: GB/T 10296-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 10296-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q25
+    text: 绝热、吸声、轻质与防火材料
+  plannumber: GB/T 10296

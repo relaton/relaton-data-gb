@@ -1,0 +1,60 @@
+---
+id: GBT1682321997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 螺纹紧固件紧固通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 螺纹紧固件紧固通则
+  type: main
+- language: en
+  script: Latn
+  content: General rules of tightening for threaded fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: General rules of tightening for threaded fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB3B5FA7650E0CB5D9B3E952C2D1DE7F
+docidentifier:
+- content: GB/T 16823.2-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-05-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.01
+    text: Fasteners in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1997'
+      content: GB/T 16823.2-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 16823

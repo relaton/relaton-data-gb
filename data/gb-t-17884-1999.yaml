@@ -1,0 +1,59 @@
+---
+id: GBT178841999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 费率和负荷控制用电子式纹波控制接收机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 费率和负荷控制用电子式纹波控制接收机
+  type: main
+- language: en
+  script: Latn
+  content: Electronic ripple control receiver for tariff and load control
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic ripple control receiver for tariff and load control
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A3777466233C25C40BDC418B8DB7F38
+docidentifier:
+- content: GB/T 17884-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17884-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 17884

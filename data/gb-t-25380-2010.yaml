@@ -1,0 +1,59 @@
+---
+id: GBT253802010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数控滚齿机  精度检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数控滚齿机  精度检验
+  type: main
+- language: en
+  script: Latn
+  content: 'Numerical control gear hobbing machine '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Numerical control gear hobbing machine '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E8C87154629C983D38E2953D1E38C6B
+docidentifier:
+- content: GB/T 25380-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25380-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J56
+    text: 齿轮与螺纹加工机床
+  plannumber: GB/T 25380

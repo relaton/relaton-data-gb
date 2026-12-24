@@ -1,0 +1,60 @@
+---
+id: GBT1700632000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用成像部门的评价及例行试验  第2-2部分:X射线摄影暗匣和换片器  屏-片接触和屏-匣组件相对灵敏度稳定性试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用成像部门的评价及例行试验  第2-2部分:X射线摄影暗匣和换片器  屏-片接触和屏-匣组件相对灵敏度稳定性试验
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=02DF9999C97A0D05E5A55D44DBF93F1E
+docidentifier:
+- content: GB/T 17006.3-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2000'
+      content: GB/T 17006.3-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C43
+    text: 医用射线设备
+  plannumber: GB/T 17006

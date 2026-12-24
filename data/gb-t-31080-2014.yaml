@@ -1,0 +1,69 @@
+---
+id: GBT310802014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水产品冷链物流服务规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水产品冷链物流服务规范
+  type: main
+- language: en
+  script: Latn
+  content: Service specification of cold chain logistics for aquatic products
+  type: title-main
+- language: en
+  script: Latn
+  content: Service specification of cold chain logistics for aquatic products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F05E9CB9A42E6C60D6E683B62B7DA26
+docidentifier:
+- content: GB/T 31080-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.040;03.080.99
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31080-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 31080

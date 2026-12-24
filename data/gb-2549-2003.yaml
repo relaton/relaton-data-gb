@@ -1,0 +1,59 @@
+---
+id: GB25492003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 敌敌畏原药
+  type: title-main
+- language: zh
+  script: Hans
+  content: 敌敌畏原药
+  type: main
+- language: en
+  script: Latn
+  content: Dichlorvos technical
+  type: title-main
+- language: en
+  script: Latn
+  content: Dichlorvos technical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63D6D2E8069B48BE8F59CBD283D503CE
+docidentifier:
+- content: GB 2549-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.100.10
+    text: Insecticides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 2549-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB 2549

@@ -1,0 +1,71 @@
+---
+id: GBT2329612009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品接触材料  塑料中受限物质  塑料中物质向食品及食品模拟物特定迁移试验和含量测定方法以及食品模拟物暴露条件选择的指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品接触材料  塑料中受限物质  塑料中物质向食品及食品模拟物特定迁移试验和含量测定方法以及食品模拟物暴露条件选择的指南
+  type: main
+- language: en
+  script: Latn
+  content: 'Materials and articles in contact with foodstuffs '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Materials and articles in contact with foodstuffs '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8B928C8F6DADD9402B75E578B5E92D43
+docidentifier:
+- content: GB/T 23296.1-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.250'
+    text: Materials and articles in contact with foodstuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2009'
+      content: GB/T 23296.1-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB/T 23296

@@ -1,0 +1,59 @@
+---
+id: GBT158881995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: UHF 型射频同轴连接器
+  type: title-main
+- language: zh
+  script: Hans
+  content: UHF 型射频同轴连接器
+  type: main
+- language: en
+  script: Latn
+  content: R
+  type: title-main
+- language: en
+  script: Latn
+  content: R
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C3324007BAB0844C9C27B34E273116E
+docidentifier:
+- content: GB/T 15888-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15888-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 15888

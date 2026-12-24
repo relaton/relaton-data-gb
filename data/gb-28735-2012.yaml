@@ -1,0 +1,70 @@
+---
+id: GB287352012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防用开门器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防用开门器
+  type: main
+- language: en
+  script: Latn
+  content: Door opener for fire fighting
+  type: title-main
+- language: en
+  script: Latn
+  content: Door opener for fire fighting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=04AA18D1B2C0CBBC99326F51173DFD2F
+docidentifier:
+- content: GB 28735-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB 28735-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C85
+    text: 消防救生、辅助工具
+  plannumber: GB 28735

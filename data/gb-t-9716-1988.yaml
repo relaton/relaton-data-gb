@@ -1,0 +1,59 @@
+---
+id: GBT97161988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理  信息交换用9磁道，12.7mm(0.5in)未记录磁带 32ftpmm(800ftpi)NRZ1制，126ftpmm(3200ftpi)调相制和356ftpmm(9042ftpi)NRZ1制
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理  信息交换用9磁道，12.7mm(0.5in)未记录磁带 32ftpmm(800ftpi)NRZ1制，126ftpmm(3200ftpi)调相制和356ftpmm(9042ftpi)NRZ1制
+  type: main
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ECD2B4FC77112FE97C9896DC26FACE93
+docidentifier:
+- content: GB/T 9716-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-09-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.220.20
+    text: Magnetic storage devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9716-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 9716

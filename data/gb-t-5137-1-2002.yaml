@@ -1,0 +1,60 @@
+---
+id: GBT513712002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车安全玻璃试验方法  第1部分:力学性能试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车安全玻璃试验方法  第1部分:力学性能试验
+  type: main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7DE8FA1E33D7FA158E10C67ED04543C0
+docidentifier:
+- content: GB/T 5137.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.30
+    text: Glass products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 5137.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q34
+    text: 工业技术玻璃
+  plannumber: GB/T 5137

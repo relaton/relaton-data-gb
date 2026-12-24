@@ -1,0 +1,59 @@
+---
+id: GBT7832013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机械  基本型的最大起重量系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机械  基本型的最大起重量系列
+  type: main
+- language: en
+  script: Latn
+  content: 'Lifting appliances '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Lifting appliances '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A8D6BED977193A5E7814B9F02480F6B9
+docidentifier:
+- content: GB/T 783-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 783-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 783

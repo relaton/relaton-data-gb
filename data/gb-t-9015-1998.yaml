@@ -1,0 +1,59 @@
+---
+id: GBT90151998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业六次甲基四胺
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业六次甲基四胺
+  type: main
+- language: en
+  script: Latn
+  content: Hexamethylene tetramine for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexamethylene tetramine for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=64AAB66636B27B87370CCC1FE520C21D
+docidentifier:
+- content: GB/T 9015-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.60
+    text: Alcohols. Ethers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 9015-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G17
+    text: 一般有机化工原料
+  plannumber: GB/T 9015

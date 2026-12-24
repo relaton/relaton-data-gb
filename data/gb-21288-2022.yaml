@@ -1,0 +1,72 @@
+---
+id: GB212882022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 移动通信终端电磁辐射暴露限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 移动通信终端电磁辐射暴露限值
+  type: main
+- language: en
+  script: Latn
+  content: Limits for human exposure to electromagnetic fields emitted by mobile communication
+    terminals
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits for human exposure to electromagnetic fields emitted by mobile communication
+    terminals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F0D06471A8BB0D8EEB3B791934D68556
+docidentifier:
+- content: GB 21288-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB 21288-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C71
+    text: 工业物理因素危害控制
+  plannumber: GB 21288

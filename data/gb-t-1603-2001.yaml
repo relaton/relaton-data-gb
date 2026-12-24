@@ -1,0 +1,59 @@
+---
+id: GBT16032001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药乳液稳定性测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药乳液稳定性测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Determination method of emulsion stability for pesticide
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination method of emulsion stability for pesticide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=64D1C7C9176266B4F215B8EB2DDC234A
+docidentifier:
+- content: GB/T 1603-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 1603-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G23
+    text: 农药基础标准与通用方法
+  plannumber: GB/T 1603

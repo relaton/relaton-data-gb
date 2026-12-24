@@ -1,0 +1,60 @@
+---
+id: GBT1262611990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质纤维板  术语和分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质纤维板  术语和分类
+  type: main
+- language: en
+  script: Latn
+  content: Hard fibreboard
+  type: title-main
+- language: en
+  script: Latn
+  content: Hard fibreboard
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EA900529FD065BBD9692E75E3327CA38
+docidentifier:
+- content: GB/T 12626.1-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.060.20
+    text: Fibre and particle boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1990'
+      content: GB/T 12626.1-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B70
+    text: 人造板
+  plannumber: GB/T 12626

@@ -1,0 +1,59 @@
+---
+id: GBT334862017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶与海上技术 大型游艇 FRP艇结构防火
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶与海上技术 大型游艇 FRP艇结构防火
+  type: main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1C88953B3B95D32C243A5DF3D67FA28D
+docidentifier:
+- content: GB/T 33486-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-02-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.10
+    text: Hulls and their structure elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33486-2017
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U18
+    text: 小型船总体
+  plannumber: GB/T 33486

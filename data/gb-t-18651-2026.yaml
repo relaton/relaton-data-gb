@@ -1,0 +1,70 @@
+---
+id: GBT186512026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 牛无浆体病诊断技术
+  type: title-main
+- language: zh
+  script: Hans
+  content: 牛无浆体病诊断技术
+  type: main
+- language: en
+  script: Latn
+  content: Diagnostic techniques for bovine anaplasmosis
+  type: title-main
+- language: en
+  script: Latn
+  content: Diagnostic techniques for bovine anaplasmosis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=04D8D05843A0A81BCDF1E77444DAAB30
+docidentifier:
+- content: GB/T 18651-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.220'
+    text: Veterinary medicine
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 18651-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B41
+    text: 动物检疫、兽医与疫病防治
+  plannumber: GB/T 18651

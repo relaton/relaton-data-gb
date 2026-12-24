@@ -1,0 +1,71 @@
+---
+id: GBT3285432020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动化系统与集成 制造系统先进控制与优化软件集成 第3部分：活动模型和工作流
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动化系统与集成 制造系统先进控制与优化软件集成 第3部分：活动模型和工作流
+  type: main
+- language: en
+  script: Latn
+  content: Automation systems and integration
+  type: title-main
+- language: en
+  script: Latn
+  content: Automation systems and integration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=000FACFE65D276010ABDBCAEE6AD69B5
+docidentifier:
+- content: GB/T 32854.3-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2020'
+      content: GB/T 32854.3-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 32854

@@ -1,0 +1,71 @@
+---
+id: GBT3701912018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卫星导航地基增强系统播发接口规范 第1部分：移动通信网
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卫星导航地基增强系统播发接口规范 第1部分：移动通信网
+  type: main
+- language: en
+  script: Latn
+  content: Specification for national BeiDou augmentation system dissemination interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for national BeiDou augmentation system dissemination interface
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D4C919BD6F844444FF58EEEB2220910B
+docidentifier:
+- content: GB/T 37019.1-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2018'
+      content: GB/T 37019.1-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U65
+    text: 导航设备
+  plannumber: GB/T 37019

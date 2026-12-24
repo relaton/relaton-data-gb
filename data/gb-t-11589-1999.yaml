@@ -1,0 +1,59 @@
+---
+id: GBT115891999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公用数据网和综合业务数字网(ISDN)的国际用户业务类别和接入种类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公用数据网和综合业务数字网(ISDN)的国际用户业务类别和接入种类
+  type: main
+- language: en
+  script: Latn
+  content: International user classes of service in
+  type: title-main
+- language: en
+  script: Latn
+  content: International user classes of service in
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=16DAFBC5616530DD14BF8F140C253AEB
+docidentifier:
+- content: GB/T 11589-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 11589-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 11589

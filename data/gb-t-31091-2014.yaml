@@ -1,0 +1,70 @@
+---
+id: GBT310912014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤场管理通用技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤场管理通用技术要求
+  type: main
+- language: en
+  script: Latn
+  content: General technical requirements for management of coal yard
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical requirements for management of coal yard
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90E702C8B2855FC4C565806308E607CB
+docidentifier:
+- content: GB/T 31091-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31091-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D01
+    text: 技术管理
+  plannumber: GB/T 31091

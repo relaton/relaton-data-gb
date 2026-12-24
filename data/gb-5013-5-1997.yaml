@@ -1,0 +1,60 @@
+---
+id: GB501351997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压450/750V及以下橡皮绝缘电缆  第5部分:电梯电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压450/750V及以下橡皮绝缘电缆  第5部分:电梯电缆
+  type: main
+- language: en
+  script: Latn
+  content: Rubber insulated cables of rated voltages up to and including 450
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber insulated cables of rated voltages up to and including 450
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2CE4789409DEBFB7143E37D24A98FEC1
+docidentifier:
+- content: GB 5013.5-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-10-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1997'
+      content: GB 5013.5-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB 5013

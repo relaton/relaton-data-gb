@@ -1,0 +1,70 @@
+---
+id: GBT34202008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灰口铸铁管件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灰口铸铁管件
+  type: main
+- language: en
+  script: Latn
+  content: Gray iron castigs for pipe fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Gray iron castigs for pipe fittings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0A0D99F88D693933F11DFD43C8F264BB
+docidentifier:
+- content: GB/T 3420-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.75
+    text: Steel pipes and tubes for specific use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 3420-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H48
+    text: 钢管、铸铁管
+  plannumber: GB/T 3420

@@ -1,0 +1,59 @@
+---
+id: GBT178421999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 造船及海上结构物计算机应用符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 造船及海上结构物计算机应用符号
+  type: main
+- language: en
+  script: Latn
+  content: Shipbuilding and marine structures
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipbuilding and marine structures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDE8AA93818DA639569391D96E083263
+docidentifier:
+- content: GB/T 17842-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17842-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U07
+    text: 电子计算机应用
+  plannumber: GB/T 17842

@@ -1,0 +1,59 @@
+---
+id: GBT134831992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装术语  印刷
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装术语  印刷
+  type: main
+- language: en
+  script: Latn
+  content: Package printing terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Package printing terms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=857D5BC204A1188D79554DD70DA94EAF
+docidentifier:
+- content: GB/T 13483-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-06-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13483-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A17
+    text: 印刷技术
+  plannumber: GB/T 13483

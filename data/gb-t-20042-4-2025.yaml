@@ -1,0 +1,71 @@
+---
+id: GBT2004242025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 质子交换膜燃料电池 第4部分：电催化剂测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 质子交换膜燃料电池 第4部分：电催化剂测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Proton exchange membrane fuel cell
+  type: title-main
+- language: en
+  script: Latn
+  content: Proton exchange membrane fuel cell
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=88DCCF91D5D50F3F3389FC12D1B33D93
+docidentifier:
+- content: GB/T 20042.4-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2025'
+      content: GB/T 20042.4-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K82
+    text: 化学电源
+  plannumber: GB/T 20042

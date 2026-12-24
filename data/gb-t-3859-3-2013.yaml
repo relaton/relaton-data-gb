@@ -1,0 +1,60 @@
+---
+id: GBT385932013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体变流器  通用要求和电网换相变流器  第1-3部分：变压器和电抗器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体变流器  通用要求和电网换相变流器  第1-3部分：变压器和电抗器
+  type: main
+- language: en
+  script: Latn
+  content: 'Semiconductor converters '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Semiconductor converters '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=157E87B048531ED5F87D6A58E8F5AA10
+docidentifier:
+- content: GB/T 3859.3-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-07-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2013'
+      content: GB/T 3859.3-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K46
+    text: 电力半导体器件、部件
+  plannumber: GB/T 3859

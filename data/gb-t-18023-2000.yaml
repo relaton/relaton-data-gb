@@ -1,0 +1,59 @@
+---
+id: GBT180232000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烟煤的宏观煤岩类型分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烟煤的宏观煤岩类型分类
+  type: main
+- language: en
+  script: Latn
+  content: Classification of macrolithotype for bituminouscoal
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of macrolithotype for bituminouscoal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=725873255A24E21A55C7C31051C4ABD7
+docidentifier:
+- content: GB/T 18023-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18023-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D26
+    text: 煤岩
+  plannumber: GB/T 18023

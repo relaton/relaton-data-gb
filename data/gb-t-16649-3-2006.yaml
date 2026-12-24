@@ -1,0 +1,71 @@
+---
+id: GBT1664932006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 识别卡 带触点的集成电路卡 第3部分:电信号和传输协议
+  type: title-main
+- language: zh
+  script: Hans
+  content: 识别卡 带触点的集成电路卡 第3部分:电信号和传输协议
+  type: main
+- language: en
+  script: Latn
+  content: 'Identification cards '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Identification cards '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F29248AF5A3741F688EDAAC5354D91F0
+docidentifier:
+- content: GB/T 16649.3-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-03-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2006'
+      content: GB/T 16649.3-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 16649

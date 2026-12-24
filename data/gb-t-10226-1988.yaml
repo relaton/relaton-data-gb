@@ -1,0 +1,59 @@
+---
+id: GBT102261988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小模数圆柱蜗杆基本齿廓
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小模数圆柱蜗杆基本齿廓
+  type: main
+- language: en
+  script: Latn
+  content: Basic rack tooth profile of fine
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic rack tooth profile of fine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F19CE22C2BEB6A66145333AB843FABD8
+docidentifier:
+- content: GB/T 10226-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10226-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/T 10226

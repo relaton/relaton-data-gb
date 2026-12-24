@@ -1,0 +1,60 @@
+---
+id: GBT1833222001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动道路车辆用金属氢化物镍蓄电池
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动道路车辆用金属氢化物镍蓄电池
+  type: main
+- language: en
+  script: Latn
+  content: Nickel
+  type: title-main
+- language: en
+  script: Latn
+  content: Nickel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7304EAD245F17B51BC5A8A501D1B8861
+docidentifier:
+- content: GB/T 18332.2-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-03-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.30
+    text: Alkaline secondary cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2001'
+      content: GB/T 18332.2-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K84
+    text: 蓄电能装置
+  plannumber: GB/T 18332

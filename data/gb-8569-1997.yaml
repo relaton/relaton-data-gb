@@ -1,0 +1,59 @@
+---
+id: GB85691997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固体化学肥料包装
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固体化学肥料包装
+  type: main
+- language: en
+  script: Latn
+  content: Packing of solid chemical fertilizers
+  type: title-main
+- language: en
+  script: Latn
+  content: Packing of solid chemical fertilizers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=308BBAE15F3A08C98D14CDFDC966B137
+docidentifier:
+- content: GB 8569-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 8569-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G20
+    text: 化肥基础标准与通用方法
+  plannumber: GB 8569

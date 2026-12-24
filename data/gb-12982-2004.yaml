@@ -1,0 +1,70 @@
+---
+id: GB129822004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国旗
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国旗
+  type: main
+- language: en
+  script: Latn
+  content: National flag
+  type: title-main
+- language: en
+  script: Latn
+  content: National flag
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EB0C64D782BFEE2F77AC6073074BD44E
+docidentifier:
+- content: GB 12982-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-01-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 12982-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB 12982

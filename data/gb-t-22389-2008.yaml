@@ -1,0 +1,72 @@
+---
+id: GBT223892008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压直流换流站无间隙金属氧化物避雷器导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压直流换流站无间隙金属氧化物避雷器导则
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines of metal oxide surge arresters without gaps for HVDC converter
+    stations
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines of metal oxide surge arresters without gaps for HVDC converter
+    stations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CDB16DC7C7F69F5CAFD0983664DF6B85
+docidentifier:
+- content: GB/T 22389-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.99
+    text: Other standards related to insulation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22389-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K49
+    text: 避雷器
+  plannumber: GB/T 22389

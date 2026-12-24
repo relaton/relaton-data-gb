@@ -1,0 +1,73 @@
+---
+id: GBT1391722009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药登记用卫生杀虫剂室内药效试验及评价  第2部分：气雾剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药登记用卫生杀虫剂室内药效试验及评价  第2部分：气雾剂
+  type: main
+- language: en
+  script: Latn
+  content: 'Laboratory efficacy test methods and criterions of public health insecticides
+    for pesticide registration '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Laboratory efficacy test methods and criterions of public health insecticides
+    for pesticide registration '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=00F84B0841500776CF5804596212DF06
+docidentifier:
+- content: GB/T 13917.2-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2009'
+      content: GB/T 13917.2-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B17
+    text: 农药管理与使用方法
+  plannumber: GB/T 13917

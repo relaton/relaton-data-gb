@@ -1,0 +1,71 @@
+---
+id: GBT3208512015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车  空调滤清器  第1部分：粉尘过滤测试
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车  空调滤清器  第1部分：粉尘过滤测试
+  type: main
+- language: en
+  script: Latn
+  content: Automobiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Automobiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6BF6F07E75DDC234A5BC02FECD83EE31
+docidentifier:
+- content: GB/T 32085.1-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2015'
+      content: GB/T 32085.1-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T26
+    text: 车身（驾驶室）及附件
+  plannumber: GB/T 32085

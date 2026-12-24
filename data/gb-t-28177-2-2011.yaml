@@ -1,0 +1,60 @@
+---
+id: GBT2817722011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 识别卡  柔性薄卡  第2部分：磁记录技术
+  type: title-main
+- language: zh
+  script: Hans
+  content: 识别卡  柔性薄卡  第2部分：磁记录技术
+  type: main
+- language: en
+  script: Latn
+  content: 'Identification cards '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Identification cards '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0F26552D167D3C5DD2A08B6FA1861059
+docidentifier:
+- content: GB/T 28177.2-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2011'
+      content: GB/T 28177.2-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 28177

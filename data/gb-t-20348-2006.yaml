@@ -1,0 +1,70 @@
+---
+id: GBT203482006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中医基础理论术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中医基础理论术语
+  type: main
+- language: en
+  script: Latn
+  content: Basic theory nomenclature of traditional Chinese medicine
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic theory nomenclature of traditional Chinese medicine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EFB5E3CEF5147682E9678C7F9DA2CBDE
+docidentifier:
+- content: GB/T 20348-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.11
+    text: Health care technology (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20348-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C05
+    text: 医学
+  plannumber: GB/T 20348

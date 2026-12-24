@@ -1,0 +1,59 @@
+---
+id: GBT125761997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液化石油气蒸气压和相对密度及辛烷值计算法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液化石油气蒸气压和相对密度及辛烷值计算法
+  type: main
+- language: en
+  script: Latn
+  content: Liquified petroleum gases
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquified petroleum gases
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E8777E92405D022A960ADD7B0F71472
+docidentifier:
+- content: GB/T 12576-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 12576-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 12576

@@ -1,0 +1,71 @@
+---
+id: GBT1498432010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁合金  术语  第3部分：筛分
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁合金  术语  第3部分：筛分
+  type: main
+- language: en
+  script: Latn
+  content: 'Ferroalloys '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ferroalloys '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=591A3CB9685090582987DE16FDB1A435
+docidentifier:
+- content: GB/T 14984.3-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2010'
+      content: GB/T 14984.3-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H42
+    text: 铁合金
+  plannumber: GB/T 14984

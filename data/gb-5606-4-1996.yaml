@@ -1,0 +1,60 @@
+---
+id: GB560641996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卷烟  感官技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卷烟  感官技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Cigarettes
+  type: title-main
+- language: en
+  script: Latn
+  content: Cigarettes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8CF28E8C5EB0814EEBB0AB6C7E3FAC3C
+docidentifier:
+- content: GB 5606.4-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-11-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.160'
+    text: Tobacco, tobacco products and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1996'
+      content: GB 5606.4-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X87
+    text: 烟草制品
+  plannumber: GB 5606

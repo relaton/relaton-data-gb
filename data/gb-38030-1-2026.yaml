@@ -1,0 +1,73 @@
+---
+id: GB3803012026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内河过闸运输船舶标准船型主尺度系列 第1部分：长江水系
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内河过闸运输船舶标准船型主尺度系列 第1部分：长江水系
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions series of standard transport ship types passing the locks of
+    inland rivers
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions series of standard transport ship types passing the locks of
+    inland rivers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EE5E5D400956C3F10DCC6276F6C9DA91
+docidentifier:
+- content: GB 38030.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-08-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.060'
+    text: Inland navigation vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB 38030.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U10
+    text: 船舶总体综合
+  plannumber: GB 38030

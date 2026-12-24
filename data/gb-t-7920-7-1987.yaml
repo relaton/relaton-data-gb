@@ -1,0 +1,60 @@
+---
+id: GBT792071987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 翻斗车术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 翻斗车术语
+  type: main
+- language: en
+  script: Latn
+  content: Small dumpers
+  type: title-main
+- language: en
+  script: Latn
+  content: Small dumpers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FCD300CF02A618FF0D237018A5D907E0
+docidentifier:
+- content: GB/T 7920.7-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-06-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1987'
+      content: GB/T 7920.7-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 7920

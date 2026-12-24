@@ -1,0 +1,59 @@
+---
+id: GBT154681995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水轮机基本技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水轮机基本技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Fundamental technical requirements for hydraulic turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: Fundamental technical requirements for hydraulic turbines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=57B640367370F20AEA5DB02CD3350C8B
+docidentifier:
+- content: GB/T 15468-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15468-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K55
+    text: 水轮机及其辅助设备
+  plannumber: GB/T 15468

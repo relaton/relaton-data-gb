@@ -1,0 +1,59 @@
+---
+id: GBT84451987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 有关电路和磁路的规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 有关电路和磁路的规定
+  type: main
+- language: en
+  script: Latn
+  content: Conventions concerning electric and magnetic circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Conventions concerning electric and magnetic circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0356B007BC1EAF22D44859F1DC2D7384
+docidentifier:
+- content: GB/T 8445-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 8445-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 8445

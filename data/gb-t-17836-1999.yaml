@@ -1,0 +1,59 @@
+---
+id: GBT178361999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通用航空机场设备设施
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通用航空机场设备设施
+  type: main
+- language: en
+  script: Latn
+  content: Ground equipments of general aviation aerodrome
+  type: title-main
+- language: en
+  script: Latn
+  content: Ground equipments of general aviation aerodrome
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A68F4DDDAA2D1E1F1297CDB0AED1C500
+docidentifier:
+- content: GB/T 17836-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.100'
+    text: Ground service and maintenance equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17836-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V56
+    text: 机场地面服务系统及设备
+  plannumber: GB/T 17836

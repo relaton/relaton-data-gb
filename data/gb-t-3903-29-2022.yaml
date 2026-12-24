@@ -1,0 +1,71 @@
+---
+id: GBT3903292022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 鞋类 外底试验方法 剖层撕裂强度和层间剥离强度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 鞋类 外底试验方法 剖层撕裂强度和层间剥离强度
+  type: main
+- language: en
+  script: Latn
+  content: Footwear
+  type: title-main
+- language: en
+  script: Latn
+  content: Footwear
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B2713975980775C814E8F76BB78EB32E
+docidentifier:
+- content: GB/T 3903.29-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.060'
+    text: Footwear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 29
+      origyr: '2022'
+      content: GB/T 3903.29-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y78
+    text: 鞋、靴
+  plannumber: GB/T 3903

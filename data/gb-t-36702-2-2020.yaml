@@ -1,0 +1,60 @@
+---
+id: GBT3670222020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灌溉设备  化学灌溉用安全装置  第2部分：DN 75（3〞）至 DN 350（14〞）的化学灌溉阀组件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灌溉设备  化学灌溉用安全装置  第2部分：DN 75（3〞）至 DN 350（14〞）的化学灌溉阀组件
+  type: main
+- language: en
+  script: Latn
+  content: Irrigation equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Irrigation equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC1ACBA8D8DE4B2CEC25BEE7C03E772D
+docidentifier:
+- content: GB/T 36702.2-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.35
+    text: Irrigation and drainage equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2020'
+      content: GB/T 36702.2-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 36702

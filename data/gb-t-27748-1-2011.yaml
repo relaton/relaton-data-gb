@@ -1,0 +1,57 @@
+---
+id: GBT2774812011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固定式燃料电池发电系统  第1部分：安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固定式燃料电池发电系统  第1部分：安全
+  type: main
+- language: en
+  script: Latn
+  content: 'Stationary fuel cell power system '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Stationary fuel cell power system '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=284274E7A1D1452898233B1B0A2F11C3
+docidentifier:
+- content: GB/T 27748.1-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2011'
+      content: GB/T 27748.1-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K82
+    text: 化学电源
+  plannumber: GB/T 27748

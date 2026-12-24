@@ -1,0 +1,71 @@
+---
+id: GBT2827912012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑动轴承  稳态条件下带回油槽流体静压径向滑动轴承  第1部分：带回油槽油润滑径向滑动轴承的计算
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑动轴承  稳态条件下带回油槽流体静压径向滑动轴承  第1部分：带回油槽油润滑径向滑动轴承的计算
+  type: main
+- language: en
+  script: Latn
+  content: 'Plain bearing '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plain bearing '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=034A64DAABC35D61C8C242BD95294379
+docidentifier:
+- content: GB/T 28279.1-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-05-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2012'
+      content: GB/T 28279.1-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 28279

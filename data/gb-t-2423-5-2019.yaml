@@ -1,0 +1,71 @@
+---
+id: GBT242352019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 环境试验 第2部分:试验方法 试验Ea和导则:冲击
+  type: title-main
+- language: zh
+  script: Hans
+  content: 环境试验 第2部分:试验方法 试验Ea和导则:冲击
+  type: main
+- language: en
+  script: Latn
+  content: Environmental testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental testing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8FB22EB67603CA59BD25A5CEA7D1AE9D
+docidentifier:
+- content: GB/T 2423.5-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-05-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2019'
+      content: GB/T 2423.5-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2423

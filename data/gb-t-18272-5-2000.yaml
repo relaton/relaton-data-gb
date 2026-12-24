@@ -1,0 +1,60 @@
+---
+id: GBT1827252000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业过程测量和控制  系统评估中系统特性的评定  第5部分:系统可信性评估
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业过程测量和控制  系统评估中系统特性的评定  第5部分:系统可信性评估
+  type: main
+- language: en
+  script: Latn
+  content: Industrial
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CD7D8EC876E7AE1F0C93A800F03EAAC6
+docidentifier:
+- content: GB/T 18272.5-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2000'
+      content: GB/T 18272.5-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 18272

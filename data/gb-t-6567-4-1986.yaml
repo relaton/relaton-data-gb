@@ -1,0 +1,57 @@
+---
+id: GBT656741986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 管路系统的图形符号  阀门和控制元件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 管路系统的图形符号  阀门和控制元件
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols for piping systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for piping systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=511B46683FDC133D70389D543826CEF3
+docidentifier:
+- content: GB/T 6567.4-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-06-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1986'
+      content: GB/T 6567.4-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 6567

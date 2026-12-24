@@ -1,0 +1,59 @@
+---
+id: GBT192352003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液化石油气加气机加气枪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液化石油气加气机加气枪
+  type: main
+- language: en
+  script: Latn
+  content: Fueling nozzle for LPG dispenser
+  type: title-main
+- language: en
+  script: Latn
+  content: Fueling nozzle for LPG dispenser
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=640E34255C056065E9A4F0274DC39996
+docidentifier:
+- content: GB/T 19235-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.080'
+    text: Commercial vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19235-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T47
+    text: 新能源汽车及其他类型汽车
+  plannumber: GB/T 19235

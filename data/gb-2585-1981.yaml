@@ -1,0 +1,56 @@
+---
+id: GB25851981
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路用每米38～50公斤钢轨技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路用每米38～50公斤钢轨技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for 38 kg
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for 38 kg
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5738B9FD3DE8D389FCFC68C41A5E0EDA
+docidentifier:
+- content: GB 2585-1981
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-12-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1981'
+      content: GB 2585-1981
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H52
+    text: 铁道用钢
+  plannumber: GB 2585

@@ -1,0 +1,59 @@
+---
+id: GBT181262000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国际贸易付款条款的缩略语----PAYTERMS
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国际贸易付款条款的缩略语----PAYTERMS
+  type: main
+- language: en
+  script: Latn
+  content: PAYTERMS
+  type: title-main
+- language: en
+  script: Latn
+  content: PAYTERMS
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90308017AEA99EA11A91F8BA26E98FCA
+docidentifier:
+- content: GB/T 18126-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.100.20
+    text: Trade. Commercial function. Marketing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18126-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A10
+    text: 商业、贸易、合同
+  plannumber: GB/T 18126

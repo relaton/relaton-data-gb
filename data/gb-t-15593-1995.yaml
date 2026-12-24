@@ -1,0 +1,59 @@
+---
+id: GBT155931995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 输血(液)器具用软聚氯乙烯塑料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 输血(液)器具用软聚氯乙烯塑料
+  type: main
+- language: en
+  script: Latn
+  content: 'Plasticized polyvinyl chloride '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plasticized polyvinyl chloride '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71CB5B9A286FF11477C225354DEDD77B
+docidentifier:
+- content: GB/T 15593-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-06-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15593-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G32
+    text: 合成树脂、塑料
+  plannumber: GB/T 15593

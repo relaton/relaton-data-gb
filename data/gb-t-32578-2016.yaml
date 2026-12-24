@@ -1,0 +1,59 @@
+---
+id: GBT325782016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通  地面装置  电力牵引架空接触网
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通  地面装置  电力牵引架空接触网
+  type: main
+- language: en
+  script: Latn
+  content: Railway application
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway application
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=782ECCB9D381CD4263F90CAF469E6C62
+docidentifier:
+- content: GB/T 32578-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32578-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S41
+    text: 电力机车
+  plannumber: GB/T 32578

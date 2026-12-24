@@ -1,0 +1,71 @@
+---
+id: GBT1873762004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  经轴  第6部分:织带机和钩编机用经轴
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  经轴  第6部分:织带机和钩编机用经轴
+  type: main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1D5BFF2226FADB9CF5D0435C4539F418
+docidentifier:
+- content: GB/T 18737.6-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.20
+    text: Winding machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2004'
+      content: GB/T 18737.6-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 18737

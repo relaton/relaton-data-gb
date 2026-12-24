@@ -1,0 +1,59 @@
+---
+id: GBT282062011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可堆肥塑料技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可堆肥塑料技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Specification for compostable plastic
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for compostable plastic
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0EEA7085DAEACBB2851C2FA3AAF4B59B
+docidentifier:
+- content: GB/T 28206-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 28206-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y28
+    text: 日用塑料制品
+  plannumber: GB/T 28206

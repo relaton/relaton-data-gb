@@ -1,0 +1,59 @@
+---
+id: GBT325172016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固定装置中永久性连接用安装式耦合器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固定装置中永久性连接用安装式耦合器
+  type: main
+- language: en
+  script: Latn
+  content: Installation couplers intended for permanent connection in fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Installation couplers intended for permanent connection in fixed installations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=26BF4131753219F4CF4E76E29CF5EFCE
+docidentifier:
+- content: GB/T 32517-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.99
+    text: Other electrical accessories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32517-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K65
+    text: 其它电气器具
+  plannumber: GB/T 32517

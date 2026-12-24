@@ -1,0 +1,59 @@
+---
+id: GBT146281993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 猪原鬃
+  type: title-main
+- language: zh
+  script: Hans
+  content: 猪原鬃
+  type: main
+- language: en
+  script: Latn
+  content: Unfailed bristles
+  type: title-main
+- language: en
+  script: Latn
+  content: Unfailed bristles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8FDA48E39408D293BC3F1B383F81E481
+docidentifier:
+- content: GB/T 14628-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.060.10
+    text: Natural fibres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14628-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B45
+    text: 畜、禽产品
+  plannumber: GB/T 14628

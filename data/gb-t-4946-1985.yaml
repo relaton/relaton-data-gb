@@ -1,0 +1,59 @@
+---
+id: GBT49461985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气相色谱法术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气相色谱法术语
+  type: main
+- language: en
+  script: Latn
+  content: Terms of gas chromatography
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms of gas chromatography
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=53B7F51E62988F0F608F86EC0DA86444
+docidentifier:
+- content: GB/T 4946-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-02-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 4946-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G04
+    text: 基础标准与通用方法
+  plannumber: GB/T 4946

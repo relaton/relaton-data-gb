@@ -1,0 +1,59 @@
+---
+id: GBT140791993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 软件维护指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 软件维护指南
+  type: main
+- language: en
+  script: Latn
+  content: Guideline on software maintenance
+  type: title-main
+- language: en
+  script: Latn
+  content: Guideline on software maintenance
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8252880C2055218A656FDAE98ECF7E4
+docidentifier:
+- content: GB/T 14079-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14079-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L77
+    text: 软件工程
+  plannumber: GB/T 14079

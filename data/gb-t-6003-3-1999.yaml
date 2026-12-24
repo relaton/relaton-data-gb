@@ -1,0 +1,57 @@
+---
+id: GBT600331999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电成型薄板试验筛
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电成型薄板试验筛
+  type: main
+- language: en
+  script: Latn
+  content: Test sieves of electroformed sheets
+  type: title-main
+- language: en
+  script: Latn
+  content: Test sieves of electroformed sheets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9173CD889177CC485921832643A3BC4C
+docidentifier:
+- content: GB/T 6003.3-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1999'
+      content: GB/T 6003.3-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A28
+    text: 筛分、筛板与筛网
+  plannumber: GB/T 6003

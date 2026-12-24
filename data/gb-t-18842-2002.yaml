@@ -1,0 +1,59 @@
+---
+id: GBT188422002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 圆锥直齿渐开线花键
+  type: title-main
+- language: zh
+  script: Hans
+  content: 圆锥直齿渐开线花键
+  type: main
+- language: en
+  script: Latn
+  content: Taper cylindrical involute splines
+  type: title-main
+- language: en
+  script: Latn
+  content: Taper cylindrical involute splines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DA2B249BFD76B46F2518E99CB85D6B2A
+docidentifier:
+- content: GB/T 18842-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.30
+    text: Keys and keyways, splines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18842-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 18842

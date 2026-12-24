@@ -1,0 +1,73 @@
+---
+id: GBT1948412013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 800MHz/2GHz cdma2000数字蜂窝移动通信系统的电磁兼容性要求和测量方法  第1部分：用户设备及其辅助设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 800MHz/2GHz cdma2000数字蜂窝移动通信系统的电磁兼容性要求和测量方法  第1部分：用户设备及其辅助设备
+  type: main
+- language: en
+  script: Latn
+  content: Requirements and measurement methods of electromagnetic compatibility for
+    800MHz
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements and measurement methods of electromagnetic compatibility for
+    800MHz
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=528928D3A9FE6919AAAB2B38A2522D8D
+docidentifier:
+- content: GB/T 19484.1-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-11-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2013'
+      content: GB/T 19484.1-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 19484

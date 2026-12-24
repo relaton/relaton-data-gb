@@ -1,0 +1,70 @@
+---
+id: GB97062172020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用电气设备 第2-17部分：自动控制式近距离治疗后装设备的基本安全和基本性能专用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用电气设备 第2-17部分：自动控制式近距离治疗后装设备的基本安全和基本性能专用要求
+  type: main
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01A7C7A1624AD0878881D6124A511BAB
+docidentifier:
+- content: GB 9706.217-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.60
+    text: Therapy equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 217
+      origyr: '2020'
+      content: GB 9706.217-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C 43
+  plannumber: GB 9706

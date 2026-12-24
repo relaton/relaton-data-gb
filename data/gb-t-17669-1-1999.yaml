@@ -1,0 +1,60 @@
+---
+id: GBT1766911999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑石膏  一般试验条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑石膏  一般试验条件
+  type: main
+- language: en
+  script: Latn
+  content: Gypsum plasters
+  type: title-main
+- language: en
+  script: Latn
+  content: Gypsum plasters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=973E5FBAE70A694C2D24FBE35C351033
+docidentifier:
+- content: GB/T 17669.1-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-02-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1999'
+      content: GB/T 17669.1-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q62
+    text: 石膏制品
+  plannumber: GB/T 17669

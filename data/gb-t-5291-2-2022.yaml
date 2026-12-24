@@ -1,0 +1,71 @@
+---
+id: GBT529122022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电火花成形机床  精度检验  第2部分：双立柱机床（移动主轴头型）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电火花成形机床  精度检验  第2部分：双立柱机床（移动主轴头型）
+  type: main
+- language: en
+  script: Latn
+  content: Die sinking electro
+  type: title-main
+- language: en
+  script: Latn
+  content: Die sinking electro
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81F2D3565B443F82B2539922A6DAB846
+docidentifier:
+- content: GB/T 5291.2-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.99
+    text: Other machine tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2022'
+      content: GB/T 5291.2-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J59
+    text: 特种加工机床
+  plannumber: GB/T 5291

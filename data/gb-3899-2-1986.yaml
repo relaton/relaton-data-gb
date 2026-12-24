@@ -1,0 +1,60 @@
+---
+id: GB389921986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 染料产品命名标准色卡(纺织品用染料)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 染料产品命名标准色卡(纺织品用染料)
+  type: main
+- language: en
+  script: Latn
+  content: 'Standard colour cards for the nomenclature of commercial dyestuffs '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Standard colour cards for the nomenclature of commercial dyestuffs '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4C5C87C80F426D5738A009AE7F5CF8C6
+docidentifier:
+- content: GB 3899.2-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-11-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87.060.10
+    text: Pigments and extenders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1986'
+      content: GB 3899.2-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G55
+    text: 染料基础标准与通用方法
+  plannumber: GB 3899

@@ -1,0 +1,59 @@
+---
+id: GB167981997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品机械安全卫生
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品机械安全卫生
+  type: main
+- language: en
+  script: Latn
+  content: Requirements of safety and sanitation for food machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements of safety and sanitation for food machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14BE3B7C5365F48FEF4D838BE2E552E7
+docidentifier:
+- content: GB 16798-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.020'
+    text: Processes in the food industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 16798-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y90
+    text: 轻工机械综合
+  plannumber: GB 16798

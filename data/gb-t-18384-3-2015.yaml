@@ -1,0 +1,60 @@
+---
+id: GBT1838432015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车  安全要求  第3部分：人员触电防护
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车  安全要求  第3部分：人员触电防护
+  type: main
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=05D8643C4BB4CBE7283959A83BC3E8C1
+docidentifier:
+- content: GB/T 18384.3-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-05-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2015'
+      content: GB/T 18384.3-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T40
+    text: 汽车综合
+  plannumber: GB/T 18384

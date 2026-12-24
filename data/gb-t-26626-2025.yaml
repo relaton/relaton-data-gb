@@ -1,0 +1,70 @@
+---
+id: GBT266262025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 动植物油脂  水分含量测定  卡尔费休法（无吡啶）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 动植物油脂  水分含量测定  卡尔费休法（无吡啶）
+  type: main
+- language: en
+  script: Latn
+  content: Animal and vegetable fats and oils
+  type: title-main
+- language: en
+  script: Latn
+  content: Animal and vegetable fats and oils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=31DFFA13174E0D6E10F930E63BE99BEA
+docidentifier:
+- content: GB/T 26626-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.200.10
+    text: Animal and vegetable fats and oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 26626-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X14
+    text: 油脂加工与制品
+  plannumber: GB/T 26626

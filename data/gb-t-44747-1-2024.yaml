@@ -1,0 +1,71 @@
+---
+id: GBT4474712024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑施工机械与设备 固定式混凝土布料机 第1部分：术语和商业规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑施工机械与设备 固定式混凝土布料机 第1部分：术语和商业规格
+  type: main
+- language: en
+  script: Latn
+  content: Building construction machinery and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Building construction machinery and equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E55E48B94B4235AB1729AE0F4F9B8916
+docidentifier:
+- content: GB/T 44747.1-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2024'
+      content: GB/T 44747.1-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 44747

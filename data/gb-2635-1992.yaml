@@ -1,0 +1,59 @@
+---
+id: GB26351992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烤烟
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烤烟
+  type: main
+- language: en
+  script: Latn
+  content: Flue
+  type: title-main
+- language: en
+  script: Latn
+  content: Flue
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CD0A065B8C67DC1EC3ABBB52D7457B9E
+docidentifier:
+- content: GB 2635-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.160'
+    text: Tobacco, tobacco products and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 2635-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B35
+    text: 烟草、饮料作物与产品
+  plannumber: GB 2635

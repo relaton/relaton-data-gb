@@ -1,0 +1,59 @@
+---
+id: GBT165751996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硫铁矿和硫精矿中铝含量的测定  EDTA容量法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硫铁矿和硫精矿中铝含量的测定  EDTA容量法
+  type: main
+- language: en
+  script: Latn
+  content: Pyrites and concentrate
+  type: title-main
+- language: en
+  script: Latn
+  content: Pyrites and concentrate
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=18ED6F325BE752501CB355102114BF1C
+docidentifier:
+- content: GB/T 16575-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-10-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.060.01
+    text: Metalliferous minerals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16575-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D51
+    text: 化工原料矿
+  plannumber: GB/T 16575

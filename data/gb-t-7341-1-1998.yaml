@@ -1,0 +1,60 @@
+---
+id: GBT734111998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 听力计  第1部分  纯音听力计
+  type: title-main
+- language: zh
+  script: Hans
+  content: 听力计  第1部分  纯音听力计
+  type: main
+- language: en
+  script: Latn
+  content: Audiometers
+  type: title-main
+- language: en
+  script: Latn
+  content: Audiometers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0273FBBADF134FCD4C0326E94F884746
+docidentifier:
+- content: GB/T 7341.1-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1998'
+      content: GB/T 7341.1-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/T 7341

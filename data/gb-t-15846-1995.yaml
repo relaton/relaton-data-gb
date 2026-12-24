@@ -1,0 +1,59 @@
+---
+id: GBT158461995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集装箱门框密封条
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集装箱门框密封条
+  type: main
+- language: en
+  script: Latn
+  content: The door gasket for freight containers
+  type: title-main
+- language: en
+  script: Latn
+  content: The door gasket for freight containers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A92B68BA27F4605CA0DD57AEC85F0FAB
+docidentifier:
+- content: GB/T 15846-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.180'
+    text: Freight distribution of goods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15846-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G43
+    text: 橡胶密封件
+  plannumber: GB/T 15846

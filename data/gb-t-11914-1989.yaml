@@ -1,0 +1,56 @@
+---
+id: GBT119141989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  化学需氧量的测定  重铬酸盐法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  化学需氧量的测定  重铬酸盐法
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=76DD23125EA4F70F483F92C350E90945
+docidentifier:
+- content: GB/T 11914-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-11-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11914-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z16
+    text: 水环境有毒害物质分析方法
+  plannumber: GB/T 11914

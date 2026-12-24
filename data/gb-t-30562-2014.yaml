@@ -1,0 +1,59 @@
+---
+id: GBT305622014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钛及钛合金焊丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钛及钛合金焊丝
+  type: main
+- language: en
+  script: Latn
+  content: Solid wire electrodes
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid wire electrodes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=31589FFC7520EF3F8D00D7294DCBFA9A
+docidentifier:
+- content: GB/T 30562-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30562-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 30562

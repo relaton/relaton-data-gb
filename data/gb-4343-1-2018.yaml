@@ -1,0 +1,71 @@
+---
+id: GB434312018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用电器、电动工具和类似器具的电磁兼容要求 第1部分：发射
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用电器、电动工具和类似器具的电磁兼容要求 第1部分：发射
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility requirements for household appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility requirements for household appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7A6F73E530A22E4D4D5F906EA3C1EC9E
+docidentifier:
+- content: GB 4343.1-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2018'
+      content: GB 4343.1-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB 4343

@@ -1,0 +1,60 @@
+---
+id: GBT1756282002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 频率低于3 MHz的矩形连接器  第8部分:具有4个信号接触件和电缆屏蔽用接地接触件的连接器详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 频率低于3 MHz的矩形连接器  第8部分:具有4个信号接触件和电缆屏蔽用接地接触件的连接器详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Rectangular connectors for frequencies below 3MHz
+  type: title-main
+- language: en
+  script: Latn
+  content: Rectangular connectors for frequencies below 3MHz
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=97AB0B06DD082E4DA164C1E658ECF242
+docidentifier:
+- content: GB/T 17562.8-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2002'
+      content: GB/T 17562.8-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 17562

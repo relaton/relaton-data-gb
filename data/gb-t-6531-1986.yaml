@@ -1,0 +1,70 @@
+---
+id: GBT65311986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原油和燃料油中沉淀物测定法(抽提法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原油和燃料油中沉淀物测定法(抽提法)
+  type: main
+- language: en
+  script: Latn
+  content: Crude petroleum and fuel oils
+  type: title-main
+- language: en
+  script: Latn
+  content: Crude petroleum and fuel oils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=83E1576FEBDB073C35E42E65C6FE8E19
+docidentifier:
+- content: GB/T 6531-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-06-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.040'
+    text: Crude petroleum
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6531-1986
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E21
+    text: 原油
+  plannumber: GB/T 6531

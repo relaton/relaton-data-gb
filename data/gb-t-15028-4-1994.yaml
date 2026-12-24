@@ -1,0 +1,60 @@
+---
+id: GBT1502841994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 摩托车操纵稳定性术语  空气动力特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 摩托车操纵稳定性术语  空气动力特性
+  type: main
+- language: en
+  script: Latn
+  content: Motorcycles
+  type: title-main
+- language: en
+  script: Latn
+  content: Motorcycles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C8913483D9393A3F4B03754F5E867338
+docidentifier:
+- content: GB/T 15028.4-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1994'
+      content: GB/T 15028.4-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T80
+    text: 摩托车综合
+  plannumber: GB/T 15028

@@ -1,0 +1,72 @@
+---
+id: GBT251702010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 畜禽基因组BAC文库构建与保存技术规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 畜禽基因组BAC文库构建与保存技术规程
+  type: main
+- language: en
+  script: Latn
+  content: Technical regulation of farm animals genome BAC library construction and
+    preservation
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical regulation of farm animals genome BAC library construction and
+    preservation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E5D6A3D510373FF19CEF1F43F8341D0F
+docidentifier:
+- content: GB/T 25170-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25170-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B43
+    text: 家畜、家禽
+  plannumber: GB/T 25170

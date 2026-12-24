@@ -1,0 +1,59 @@
+---
+id: GBT146612007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可转位A型刀夹
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可转位A型刀夹
+  type: main
+- language: en
+  script: Latn
+  content: Cartridges
+  type: title-main
+- language: en
+  script: Latn
+  content: Cartridges
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0A682CA9F0F3D33786E3B22DB72FD55E
+docidentifier:
+- content: GB/T 14661-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.10
+    text: Turning tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 14661-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 14661

@@ -1,0 +1,59 @@
+---
+id: GBT124502001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图书书名页
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图书书名页
+  type: main
+- language: en
+  script: Latn
+  content: Title leaves of books
+  type: title-main
+- language: en
+  script: Latn
+  content: Title leaves of books
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1B98AB2371B70E5DB181C15E1AA54D7B
+docidentifier:
+- content: GB/T 12450-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.40
+    text: Publishing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 12450-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A19
+    text: 编辑、出版
+  plannumber: GB/T 12450

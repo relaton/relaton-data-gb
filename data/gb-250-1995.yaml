@@ -1,0 +1,59 @@
+---
+id: GB2501995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 评定变色用灰色样卡
+  type: title-main
+- language: zh
+  script: Hans
+  content: 评定变色用灰色样卡
+  type: main
+- language: en
+  script: Latn
+  content: Gray scale for assessing change in colour
+  type: title-main
+- language: en
+  script: Latn
+  content: Gray scale for assessing change in colour
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8914406931A06FA55A489E89F2F38DDE
+docidentifier:
+- content: GB 250-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 250-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: W04
+    text: 基础标准与通用方法
+  plannumber: GB 250

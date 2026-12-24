@@ -1,0 +1,59 @@
+---
+id: GBT135931992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用蜂窝煤
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用蜂窝煤
+  type: main
+- language: en
+  script: Latn
+  content: Civil honeycomb briquet
+  type: title-main
+- language: en
+  script: Latn
+  content: Civil honeycomb briquet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D9F39156F1E2797D177AD6C6AEB8B5AD
+docidentifier:
+- content: GB/T 13593-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.10
+    text: Solid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13593-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y89
+    text: 其他日用品
+  plannumber: GB/T 13593

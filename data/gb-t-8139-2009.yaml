@@ -1,0 +1,70 @@
+---
+id: GBT81392009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 脱蜡紫胶片、脱色紫胶片和脱色脱蜡紫胶片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 脱蜡紫胶片、脱色紫胶片和脱色脱蜡紫胶片
+  type: main
+- language: en
+  script: Latn
+  content: Dewaxed shellac
+  type: title-main
+- language: en
+  script: Latn
+  content: Dewaxed shellac
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=35C7BAA47847182A12223778F4CCC531
+docidentifier:
+- content: GB/T 8139-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 8139-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B72
+    text: 林产化工原料
+  plannumber: GB/T 8139

@@ -1,0 +1,58 @@
+---
+id: GB87711988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铅笔涂漆层中含铅量卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铅笔涂漆层中含铅量卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for lead content of pencil coating
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for lead content of pencil coating
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F438466076E37111E419CA66B9F33128
+docidentifier:
+- content: GB 8771-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87-010
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 8771-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C56
+    text: 学校卫生
+  plannumber: GB 8771

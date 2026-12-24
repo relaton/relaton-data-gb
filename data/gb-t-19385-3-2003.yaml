@@ -1,0 +1,60 @@
+---
+id: GBT1938532003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  综框  第3部分:综框导板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  综框  第3部分:综框导板
+  type: main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F47DBF6B12C5F5E0C0E690245684AB73
+docidentifier:
+- content: GB/T 19385.3-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.30
+    text: Looms. Weaving machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2003'
+      content: GB/T 19385.3-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 19385

@@ -1,0 +1,70 @@
+---
+id: GBT13472008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钠钙硅玻璃化学分析方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钠钙硅玻璃化学分析方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of soda
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of soda
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=84D05680EA9FCE3B4A2A449E54EF06EF
+docidentifier:
+- content: GB/T 1347-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.20
+    text: Glass in building
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 1347-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q33
+    text: 建筑玻璃
+  plannumber: GB/T 1347

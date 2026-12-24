@@ -1,0 +1,71 @@
+---
+id: GBT3375712017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 分布式冷热电能源系统的节能率 第1部分：化石能源驱动系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 分布式冷热电能源系统的节能率 第1部分：化石能源驱动系统
+  type: main
+- language: en
+  script: Latn
+  content: Energy saving ratio for distributed energy systems of combined cooling
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy saving ratio for distributed energy systems of combined cooling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FCC5F20196F120D700560AE4E97C42FF
+docidentifier:
+- content: GB/T 33757.1-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2017'
+      content: GB/T 33757.1-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB/T 33757

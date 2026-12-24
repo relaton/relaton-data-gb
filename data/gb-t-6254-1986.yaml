@@ -1,0 +1,59 @@
+---
+id: GBT62541986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用C类预调可变电容器类型规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用C类预调可变电容器类型规范
+  type: main
+- language: en
+  script: Latn
+  content: Type specification for variable preset capacitors
+  type: title-main
+- language: en
+  script: Latn
+  content: Type specification for variable preset capacitors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E3544DC332709ECBC47A600A2250697
+docidentifier:
+- content: GB/T 6254-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.60
+    text: Variable capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6254-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L11
+    text: 电容器
+  plannumber: GB/T 6254

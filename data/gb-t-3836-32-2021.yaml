@@ -1,0 +1,71 @@
+---
+id: GBT3836322021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 爆炸性环境 第32部分：电子控制火花时限本质安全系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 爆炸性环境 第32部分：电子控制火花时限本质安全系统
+  type: main
+- language: en
+  script: Latn
+  content: Explosive atmospheres
+  type: title-main
+- language: en
+  script: Latn
+  content: Explosive atmospheres
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7CAE4D37A752A8826F234A5C60394AF1
+docidentifier:
+- content: GB/T 3836.32-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 32
+      origyr: '2021'
+      content: GB/T 3836.32-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K35
+    text: 防爆电器
+  plannumber: GB/T 3836

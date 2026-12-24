@@ -1,0 +1,59 @@
+---
+id: GBT2491989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体分立器件型号命名方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体分立器件型号命名方法
+  type: main
+- language: en
+  script: Latn
+  content: The rule of type designation for discrete semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: The rule of type designation for discrete semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=646B047757CA50A2F5A58F7371F77322
+docidentifier:
+- content: GB/T 249-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.080'
+    text: Semiconductor devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 249-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L40
+    text: 半导体分立器件综合
+  plannumber: GB/T 249

@@ -1,0 +1,59 @@
+---
+id: GBT220832008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑密封胶分级和要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑密封胶分级和要求
+  type: main
+- language: en
+  script: Latn
+  content: Classification and requirements for building sealants
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification and requirements for building sealants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=405350B8816F4F019E52054FDF79CE84
+docidentifier:
+- content: GB/T 22083-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.50
+    text: Binders. Sealing materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22083-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q24
+    text: 密封材料
+  plannumber: GB/T 22083

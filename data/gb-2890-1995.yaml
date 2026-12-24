@@ -1,0 +1,59 @@
+---
+id: GB28901995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 过滤式防毒面具通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 过滤式防毒面具通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General technical requirements for filter type respirators
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical requirements for filter type respirators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E77727A3B2DFE75CFA991AB6713BAE66
+docidentifier:
+- content: GB 2890-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.30
+    text: Respiratory protective devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 2890-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 2890

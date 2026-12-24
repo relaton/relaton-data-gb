@@ -1,0 +1,60 @@
+---
+id: GBT2110922007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 过程工业领域安全仪表系统的功能安全  第2部分：GB/T 21109.1的应用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 过程工业领域安全仪表系统的功能安全  第2部分：GB/T 21109.1的应用指南
+  type: main
+- language: en
+  script: Latn
+  content: Functional safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional safety
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F57693E825FFD58CB31238FB602FC92
+docidentifier:
+- content: GB/T 21109.2-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-10-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2007'
+      content: GB/T 21109.2-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 21109

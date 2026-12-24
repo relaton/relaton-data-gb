@@ -1,0 +1,59 @@
+---
+id: GB89661988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 白肋烟
+  type: title-main
+- language: zh
+  script: Hans
+  content: 白肋烟
+  type: main
+- language: en
+  script: Latn
+  content: Burley tobacco
+  type: title-main
+- language: en
+  script: Latn
+  content: Burley tobacco
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4591C2ED1324B6569CA68DA36DCFAA36
+docidentifier:
+- content: GB 8966-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.160'
+    text: Tobacco, tobacco products and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 8966-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B35
+    text: 烟草、饮料作物与产品
+  plannumber: GB 8966

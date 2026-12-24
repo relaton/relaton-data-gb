@@ -1,0 +1,60 @@
+---
+id: GBT1581421995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烟花爆竹药剂  密度测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烟花爆竹药剂  密度测定
+  type: main
+- language: en
+  script: Latn
+  content: Reagent of fireworks and firecracker
+  type: title-main
+- language: en
+  script: Latn
+  content: Reagent of fireworks and firecracker
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07D2223F82F967304F92B4D74CF56193
+docidentifier:
+- content: GB/T 15814.2-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1995'
+      content: GB/T 15814.2-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G89
+    text: 火工产品
+  plannumber: GB/T 15814

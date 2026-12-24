@@ -1,0 +1,60 @@
+---
+id: GBT1820922010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械电气安全  指示、标志和操作  第2部分：标志要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械电气安全  指示、标志和操作  第2部分：标志要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical safety of machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical safety of machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F8C898FCAEC446C175FBC55D0D740A8
+docidentifier:
+- content: GB/T 18209.2-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2010'
+      content: GB/T 18209.2-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 18209

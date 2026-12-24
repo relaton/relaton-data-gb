@@ -1,0 +1,70 @@
+---
+id: GBT71881987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 办公机器和数据处理设备数字应用的键盘布局
+  type: title-main
+- language: zh
+  script: Hans
+  content: 办公机器和数据处理设备数字应用的键盘布局
+  type: main
+- language: en
+  script: Latn
+  content: Office machines and data processing equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Office machines and data processing equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=20099EE2216F78E1AA10D4CEBAC8E091
+docidentifier:
+- content: GB/T 7188-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-01-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7188-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 7188

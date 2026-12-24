@@ -1,0 +1,62 @@
+---
+id: GBT1756422000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '电气元器件的标准数据元素类型和相关分类模式  第2部分: EXPRESS字典模式'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '电气元器件的标准数据元素类型和相关分类模式  第2部分: EXPRESS字典模式'
+  type: main
+- language: en
+  script: Latn
+  content: Standard data element types with associated classification scheme for electric
+    components
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard data element types with associated classification scheme for electric
+    components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1020ED479B4D47053C86E4F5DEECD1FA
+docidentifier:
+- content: GB/T 17564.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 17564.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 17564

@@ -1,0 +1,69 @@
+---
+id: GBT419652022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 摄影  冲洗废液  氨态氮总含量的测定  (微扩散凯氏氮法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 摄影  冲洗废液  氨态氮总含量的测定  (微扩散凯氏氮法)
+  type: main
+- language: en
+  script: Latn
+  content: Photography
+  type: title-main
+- language: en
+  script: Latn
+  content: Photography
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A44A53F65DA9760C2E6A0D009E276951
+docidentifier:
+- content: GB/T 41965-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.040.30;13.030.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41965-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G84
+    text: 照相级化学药品
+  plannumber: GB/T 41965

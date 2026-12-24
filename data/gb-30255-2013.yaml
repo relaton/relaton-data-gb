@@ -1,0 +1,72 @@
+---
+id: GB302552013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 普通照明用非定向自镇流LED灯能效限定值及能效等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 普通照明用非定向自镇流LED灯能效限定值及能效等级
+  type: main
+- language: en
+  script: Latn
+  content: Minimum allowable values of energy efficiency and energy efficiency grades
+    of non
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum allowable values of energy efficiency and energy efficiency grades
+    of non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D96319301123AFD0D059D7250A109E71
+docidentifier:
+- content: GB 30255-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB 30255-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 30255

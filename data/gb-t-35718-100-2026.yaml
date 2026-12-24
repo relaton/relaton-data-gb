@@ -1,0 +1,68 @@
+---
+id: GBT357181002026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力系统管理及其信息交换 长期互操作性 第100部分：CIM概要文件到XML模式映射
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力系统管理及其信息交换 长期互操作性 第100部分：CIM概要文件到XML模式映射
+  type: main
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CC5F9FDBF5CECFF95DEB758119E3BA2D
+docidentifier:
+- content: GB/T 35718.100-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 100
+      origyr: '2026'
+      content: GB/T 35718.100-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 35718

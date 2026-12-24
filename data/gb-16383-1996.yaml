@@ -1,0 +1,61 @@
+---
+id: GB163831996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗卫生用品辐射灭菌消毒质量控制标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗卫生用品辐射灭菌消毒质量控制标准
+  type: main
+- language: en
+  script: Latn
+  content: Quality control standards for radiation sterilization of medical and hygienical
+    products
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality control standards for radiation sterilization of medical and hygienical
+    products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E2E550B9C19C81F21F245352C607D666
+docidentifier:
+- content: GB 16383-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-05-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.080'
+    text: Sterilization and disinfection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16383-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C59
+    text: 传染病与消毒
+  plannumber: GB 16383

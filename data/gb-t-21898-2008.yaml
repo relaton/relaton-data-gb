@@ -1,0 +1,70 @@
+---
+id: GBT218982008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织品颜色表示方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织品颜色表示方法
+  type: main
+- language: en
+  script: Latn
+  content: Method of specification for textile colors
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of specification for textile colors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C1ADC930BC626B100265704E550DB804
+docidentifier:
+- content: GB/T 21898-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21898-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A26
+    text: 颜色
+  plannumber: GB/T 21898

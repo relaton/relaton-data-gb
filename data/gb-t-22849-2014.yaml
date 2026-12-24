@@ -1,0 +1,70 @@
+---
+id: GBT228492014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 针织T恤衫
+  type: title-main
+- language: zh
+  script: Hans
+  content: 针织T恤衫
+  type: main
+- language: en
+  script: Latn
+  content: Knitted T
+  type: title-main
+- language: en
+  script: Latn
+  content: Knitted T
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F627DE0EC93A0CAE061441F3A32EE494
+docidentifier:
+- content: GB/T 22849-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 22849-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W63
+    text: 针织品
+  plannumber: GB/T 22849

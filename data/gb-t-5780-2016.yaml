@@ -1,0 +1,59 @@
+---
+id: GBT57802016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 六角头螺栓  C级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 六角头螺栓  C级
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon head bolts
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon head bolts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82B9C0CD5FDE64B9EF4C0BFD68B3772F
+docidentifier:
+- content: GB/T 5780-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 5780-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 5780

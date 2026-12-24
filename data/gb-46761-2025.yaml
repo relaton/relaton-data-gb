@@ -1,0 +1,70 @@
+---
+id: GB467612025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用无人驾驶航空器实名登记和激活要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用无人驾驶航空器实名登记和激活要求
+  type: main
+- language: en
+  script: Latn
+  content: Registration and activation requirements for civil unmanned aircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Registration and activation requirements for civil unmanned aircraft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=495F3D69241E5961AFC4FA2939E383B4
+docidentifier:
+- content: GB 46761-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB 46761-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L07
+    text: 电子计算机应用
+  plannumber: GB 46761

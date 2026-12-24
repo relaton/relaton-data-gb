@@ -1,0 +1,60 @@
+---
+id: GBT725172015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备  第7部分：特定应用的成套设备--如码头、露营地、市集广场、电动车辆充电站
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备  第7部分：特定应用的成套设备--如码头、露营地、市集广场、电动车辆充电站
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F7AD633397CDBBAD66357E91B7B46534
+docidentifier:
+- content: GB/T 7251.7-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-05-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2015'
+      content: GB/T 7251.7-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 7251

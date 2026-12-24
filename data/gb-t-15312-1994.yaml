@@ -1,0 +1,59 @@
+---
+id: GBT153121994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 制造业自动化  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 制造业自动化  术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of automation for manufacturing
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of automation for manufacturing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B0326F970928029D8664E010AB7DEEA
+docidentifier:
+- content: GB/T 15312-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15312-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L60
+    text: 计算机综合
+  plannumber: GB/T 15312

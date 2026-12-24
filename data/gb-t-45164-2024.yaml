@@ -1,0 +1,70 @@
+---
+id: GBT451642024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 熔模铸件缺陷分类及命名
+  type: title-main
+- language: zh
+  script: Hans
+  content: 熔模铸件缺陷分类及命名
+  type: main
+- language: en
+  script: Latn
+  content: Classification and designation of defects in investment castings
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification and designation of defects in investment castings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EEB848AE3851333F5ECCF21FE2FE64F7
+docidentifier:
+- content: GB/T 45164-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.020'
+    text: Production of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 45164-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 45164

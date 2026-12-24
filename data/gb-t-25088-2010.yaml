@@ -1,0 +1,59 @@
+---
+id: GBT250882010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆  牵引车和挂车之间的电连接器 24V7芯辅助型（24S）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆  牵引车和挂车之间的电连接器 24V7芯辅助型（24S）
+  type: main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=148DCBE9EA4B59C0E2AADE6273F68BF2
+docidentifier:
+- content: GB/T 25088-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25088-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T37
+    text: 点火装置
+  plannumber: GB/T 25088

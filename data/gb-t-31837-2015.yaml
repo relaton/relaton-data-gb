@@ -1,0 +1,59 @@
+---
+id: GBT318372015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于探测、报警与识别放射性材料的手持式辐射监测仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于探测、报警与识别放射性材料的手持式辐射监测仪
+  type: main
+- language: en
+  script: Latn
+  content: Hand
+  type: title-main
+- language: en
+  script: Latn
+  content: Hand
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FED2FA4360324ED6856FF4F105C0EF33
+docidentifier:
+- content: GB/T 31837-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-07-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31837-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F84
+    text: 幅射防护仪器
+  plannumber: GB/T 31837

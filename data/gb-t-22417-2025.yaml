@@ -1,0 +1,70 @@
+---
+id: GBT224172025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业车辆  货叉叉套和伸缩式货叉  技术性能和强度要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业车辆  货叉叉套和伸缩式货叉  技术性能和强度要求
+  type: main
+- language: en
+  script: Latn
+  content: Industrial trucks
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial trucks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=74E2DA8FA5A2B90E8DF07575B8AAD043
+docidentifier:
+- content: GB/T 22417-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.060'
+    text: Industrial trucks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 22417-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J83
+    text: 仓储设备、装卸机械
+  plannumber: GB/T 22417

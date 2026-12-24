@@ -1,0 +1,60 @@
+---
+id: GBT1667511996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 技术制图  简化表示法  第1部分:图样画法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 技术制图  简化表示法  第1部分:图样画法
+  type: main
+- language: en
+  script: Latn
+  content: Technical drawings
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical drawings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=881A45E1D0CBBDA0774C7B485D5689F0
+docidentifier:
+- content: GB/T 16675.1-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.100.01
+    text: Technical drawings in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1996'
+      content: GB/T 16675.1-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 16675

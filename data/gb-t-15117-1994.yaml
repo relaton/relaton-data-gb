@@ -1,0 +1,59 @@
+---
+id: GBT151171994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铜合金压铸件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铜合金压铸件
+  type: main
+- language: en
+  script: Latn
+  content: Copper alloy die castings
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper alloy die castings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=060DFA7EA87FB3F8D344EA539E8E5D3B
+docidentifier:
+- content: GB/T 15117-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.30
+    text: Copper and copper alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15117-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 15117

@@ -1,0 +1,72 @@
+---
+id: GBT243562009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 测绘成果质量检查与验收
+  type: title-main
+- language: zh
+  script: Hans
+  content: 测绘成果质量检查与验收
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for quality inspection and acceptance of surveying and mapping
+    products
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for quality inspection and acceptance of surveying and mapping
+    products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D6DC401B4B28718BC3780C6606B3BDDC
+docidentifier:
+- content: GB/T 24356-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24356-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A75
+    text: 测绘综合
+  plannumber: GB/T 24356

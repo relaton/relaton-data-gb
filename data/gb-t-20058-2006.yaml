@@ -1,0 +1,59 @@
+---
+id: GBT200582006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚动轴承 单列角接触球轴承 外圈非推力端倒角尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚动轴承 单列角接触球轴承 外圈非推力端倒角尺寸
+  type: main
+- language: en
+  script: Latn
+  content: 'Rolling bearings '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rolling bearings '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D16791BFB5B5B669D2FA5F9C0815F727
+docidentifier:
+- content: GB/T 20058-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20058-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 20058

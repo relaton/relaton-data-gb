@@ -1,0 +1,59 @@
+---
+id: GBT297872013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 辐射防护仪器  测量环境中光子和中子辐射的移动式仪器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 辐射防护仪器  测量环境中光子和中子辐射的移动式仪器
+  type: main
+- language: en
+  script: Latn
+  content: 'Radiation protection instrumentation '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Radiation protection instrumentation '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E173469F7F3FF9D717EC71737134F298
+docidentifier:
+- content: GB/T 29787-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29787-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F84
+    text: 幅射防护仪器
+  plannumber: GB/T 29787

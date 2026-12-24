@@ -1,0 +1,70 @@
+---
+id: GB206852006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硫丹原药
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硫丹原药
+  type: main
+- language: en
+  script: Latn
+  content: Endosulfan technical
+  type: title-main
+- language: en
+  script: Latn
+  content: Endosulfan technical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=50A48F8C7C45C63719E84C792CBE5A67
+docidentifier:
+- content: GB 20685-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-08-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB 20685-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB 20685

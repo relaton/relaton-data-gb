@@ -1,0 +1,70 @@
+---
+id: GBT392972020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 二硝酰胺铵水溶液
+  type: title-main
+- language: zh
+  script: Hans
+  content: 二硝酰胺铵水溶液
+  type: main
+- language: en
+  script: Latn
+  content: Ammonium dinitramide aqueous solution
+  type: title-main
+- language: en
+  script: Latn
+  content: Ammonium dinitramide aqueous solution
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=448BF2ECB3EDC41ADBAE8F154715CFB4
+docidentifier:
+- content: GB/T 39297-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.99
+    text: Other inorganic chemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39297-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB/T 39297

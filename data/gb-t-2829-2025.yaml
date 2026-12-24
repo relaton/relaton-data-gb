@@ -1,0 +1,70 @@
+---
+id: GBT28292025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 周期检验计数抽样程序及表（适用于对过程稳定性的检验）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 周期检验计数抽样程序及表（适用于对过程稳定性的检验）
+  type: main
+- language: en
+  script: Latn
+  content: 'Sampling procedures and tables for periodic inspection by attributes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Sampling procedures and tables for periodic inspection by attributes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC9D6F7D9557D3F9628F8808F506881B
+docidentifier:
+- content: GB/T 2829-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 2829-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 2829

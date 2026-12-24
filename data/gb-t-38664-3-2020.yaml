@@ -1,0 +1,71 @@
+---
+id: GBT3866432020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术 大数据 政务数据开放共享 第3部分：开放程度评价
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术 大数据 政务数据开放共享 第3部分：开放程度评价
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D21FB31B581F2C60864225891ADAD12
+docidentifier:
+- content: GB/T 38664.3-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2020'
+      content: GB/T 38664.3-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L70
+    text: 信息处理技术综合
+  plannumber: GB/T 38664

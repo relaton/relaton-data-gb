@@ -1,0 +1,61 @@
+---
+id: GBT159371995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: VHF/UHF频段广播业务与移动和固定业务频率共用技术规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: VHF/UHF频段广播业务与移动和固定业务频率共用技术规定
+  type: main
+- language: en
+  script: Latn
+  content: The technical regulations for frequency sharing between the broadcasting
+    service and the mobile and fixed services in the VHF
+  type: title-main
+- language: en
+  script: Latn
+  content: The technical regulations for frequency sharing between the broadcasting
+    service and the mobile and fixed services in the VHF
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DE5B264FF49CAD5BA11B6FD247DB88A5
+docidentifier:
+- content: GB/T 15937-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15937-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB/T 15937

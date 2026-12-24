@@ -1,0 +1,71 @@
+---
+id: GBT5959412019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电热装置的安全 第41部分：对电阻加热装置的特殊要求 玻璃加热和熔化装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电热装置的安全 第41部分：对电阻加热装置的特殊要求 玻璃加热和熔化装置
+  type: main
+- language: en
+  script: Latn
+  content: Safety in elcctroheating installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety in elcctroheating installations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DD35B4CC89ABF6A50C4F7A1EB14074F8
+docidentifier:
+- content: GB/T 5959.41-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.180.10
+    text: Electric furnaces
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 41
+      origyr: '2019'
+      content: GB/T 5959.41-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K61
+    text: 工业电热设备
+  plannumber: GB/T 5959

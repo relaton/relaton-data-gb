@@ -1,0 +1,60 @@
+---
+id: GBT19882332007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动抄表系统  第3-3部分：应用层数据交换协议  COSEM应用层
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动抄表系统  第3-3部分：应用层数据交换协议  COSEM应用层
+  type: main
+- language: en
+  script: Latn
+  content: 'Automatic meter reading system '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Automatic meter reading system '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E850BDD300520D4FCEFFA96B59F89523
+docidentifier:
+- content: GB/T 19882.33-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-10-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 33
+      origyr: '2007'
+      content: GB/T 19882.33-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 19882

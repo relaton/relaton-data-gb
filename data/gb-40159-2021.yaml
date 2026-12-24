@@ -1,0 +1,70 @@
+---
+id: GB401592021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 埋刮板输送机  安全规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 埋刮板输送机  安全规范
+  type: main
+- language: en
+  script: Latn
+  content: En
+  type: title-main
+- language: en
+  script: Latn
+  content: En
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C99AB16E850E8DF4765B9B38474073B
+docidentifier:
+- content: GB 40159-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.040.01
+    text: Continuous handling equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB 40159-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J81
+    text: 输送机械
+  plannumber: GB 40159

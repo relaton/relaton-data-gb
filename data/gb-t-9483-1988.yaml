@@ -1,0 +1,59 @@
+---
+id: GBT94831988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业机械  料斗人工装载高度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业机械  料斗人工装载高度
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ECD2A8AAE91ECC14E917F32F4F89469F
+docidentifier:
+- content: GB/T 9483-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.060'
+    text: Agricultural machines, implements and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9483-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 9483

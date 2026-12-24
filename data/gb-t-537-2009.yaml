@@ -1,0 +1,59 @@
+---
+id: GBT5372009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业十水合四硼酸二钠
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业十水合四硼酸二钠
+  type: main
+- language: en
+  script: Latn
+  content: Disodium tetraborate decahydrate for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Disodium tetraborate decahydrate for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B1C776D0D5B6CC6F653DE9E8B3395613
+docidentifier:
+- content: GB/T 537-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 537-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB/T 537

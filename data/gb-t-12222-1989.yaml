@@ -1,0 +1,59 @@
+---
+id: GBT122221989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 多回转阀门驱动装置的连接
+  type: title-main
+- language: zh
+  script: Hans
+  content: 多回转阀门驱动装置的连接
+  type: main
+- language: en
+  script: Latn
+  content: Multi
+  type: title-main
+- language: en
+  script: Latn
+  content: Multi
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=17B85C67223E4B1A026AFB7A98D408ED
+docidentifier:
+- content: GB/T 12222-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-01-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.060'
+    text: Valves
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 12222-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J16
+    text: 阀门
+  plannumber: GB/T 12222

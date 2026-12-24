@@ -1,0 +1,59 @@
+---
+id: GB35311996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低温压力容器用低合金钢钢板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低温压力容器用低合金钢钢板
+  type: main
+- language: en
+  script: Latn
+  content: Low alloy steel plates for low temperature pressure vessels
+  type: title-main
+- language: en
+  script: Latn
+  content: Low alloy steel plates for low temperature pressure vessels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7EB1B666348C1F8EFDD654400F838408
+docidentifier:
+- content: GB 3531-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.30
+    text: Steels for pressure purposes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 3531-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB 3531

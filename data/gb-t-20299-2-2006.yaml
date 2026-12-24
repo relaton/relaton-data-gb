@@ -1,0 +1,71 @@
+---
+id: GBT2029922006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑及居住区数字化技术应用 第2部分：检测验收
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑及居住区数字化技术应用 第2部分：检测验收
+  type: main
+- language: en
+  script: Latn
+  content: 'Digital technique application of building and residence community '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Digital technique application of building and residence community '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9037009BAE0F13DBA53C935F270B530C
+docidentifier:
+- content: GB/T 20299.2-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2006'
+      content: GB/T 20299.2-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 20299

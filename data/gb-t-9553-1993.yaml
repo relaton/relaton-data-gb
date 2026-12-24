@@ -1,0 +1,59 @@
+---
+id: GBT95531993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 井冈霉素水剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 井冈霉素水剂
+  type: main
+- language: en
+  script: Latn
+  content: Jinggangmeisu aqueous solution
+  type: title-main
+- language: en
+  script: Latn
+  content: Jinggangmeisu aqueous solution
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D043F62F932D84564BEDF9507246A584
+docidentifier:
+- content: GB/T 9553-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 9553-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 9553

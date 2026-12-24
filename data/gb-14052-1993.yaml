@@ -1,0 +1,59 @@
+---
+id: GB140521993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 安装在设备上的同位素仪表的辐射安全性能要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 安装在设备上的同位素仪表的辐射安全性能要求
+  type: main
+- language: en
+  script: Latn
+  content: Radionuclide gauges
+  type: title-main
+- language: en
+  script: Latn
+  content: Radionuclide gauges
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A348E5D2B63BC8304334D2A3772F5AC0
+docidentifier:
+- content: GB 14052-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14052-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 14052

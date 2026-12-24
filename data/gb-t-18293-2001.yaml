@@ -1,0 +1,59 @@
+---
+id: GBT182932001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力整流设备运行效率的在线测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力整流设备运行效率的在线测量
+  type: main
+- language: en
+  script: Latn
+  content: 'On'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'On'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C0FE90DA9E8FD9F03263D8CB5158429B
+docidentifier:
+- content: GB/T 18293-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18293-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB/T 18293

@@ -1,0 +1,60 @@
+---
+id: GB125111989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工作场所的险情信号  险情听觉信号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工作场所的险情信号  险情听觉信号
+  type: main
+- language: en
+  script: Latn
+  content: Danger signals for work places
+  type: title-main
+- language: en
+  script: Latn
+  content: Danger signals for work places
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7236A78780EE97753CA2295633BCC136
+docidentifier:
+- content: GB 1251.1-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-02-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1989'
+      content: GB 1251.1-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A42
+    text: 物理学与力学
+  plannumber: GB 1251

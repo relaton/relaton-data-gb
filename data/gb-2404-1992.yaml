@@ -1,0 +1,59 @@
+---
+id: GB24041992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 氯苯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 氯苯
+  type: main
+- language: en
+  script: Latn
+  content: Chlorobenzene
+  type: title-main
+- language: en
+  script: Latn
+  content: Chlorobenzene
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BCF74AB1568B353012BC5D2FAA1759CB
+docidentifier:
+- content: GB 2404-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87.060.10
+    text: Pigments and extenders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 2404-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G56
+    text: 染料中间体
+  plannumber: GB 2404

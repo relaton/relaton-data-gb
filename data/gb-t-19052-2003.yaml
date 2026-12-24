@@ -1,0 +1,59 @@
+---
+id: GBT190522003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  机器和设备发射的噪声  噪声测试规范起草和表述的准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  机器和设备发射的噪声  噪声测试规范起草和表述的准则
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33A4700DC4D95C334328BB7A02BD8150
+docidentifier:
+- content: GB/T 19052-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19052-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB/T 19052

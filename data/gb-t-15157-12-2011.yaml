@@ -1,0 +1,60 @@
+---
+id: GBT15157122011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 频率低于3MHz的印制板连接器  第12部分：集成电路插座的尺寸、一般要求和试验方法详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 频率低于3MHz的印制板连接器  第12部分：集成电路插座的尺寸、一般要求和试验方法详细规范
+  type: main
+- language: en
+  script: Latn
+  content: 'Connectors for frequencies below 3 MHz for use with printed boards '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connectors for frequencies below 3 MHz for use with printed boards '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=55E2D68C6A130B10BE19258F863A4A74
+docidentifier:
+- content: GB/T 15157.12-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2011'
+      content: GB/T 15157.12-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 15157

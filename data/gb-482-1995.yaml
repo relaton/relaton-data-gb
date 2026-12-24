@@ -1,0 +1,59 @@
+---
+id: GB4821995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤层煤样采取方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤层煤样采取方法
+  type: main
+- language: en
+  script: Latn
+  content: Sampling of coal in seam
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling of coal in seam
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8703F3016823289C15A666BC98596E49
+docidentifier:
+- content: GB 482-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-08-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 482-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: D20
+    text: 固体燃料矿综合
+  plannumber: GB 482

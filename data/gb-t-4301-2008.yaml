@@ -1,0 +1,59 @@
+---
+id: GBT43012008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用电磁计程仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用电磁计程仪
+  type: main
+- language: en
+  script: Latn
+  content: Marine electromagnetic logs
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine electromagnetic logs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07913B160121B9C09B07E50C9CD09794
+docidentifier:
+- content: GB/T 4301-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-10-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 4301-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U65
+    text: 导航设备
+  plannumber: GB/T 4301

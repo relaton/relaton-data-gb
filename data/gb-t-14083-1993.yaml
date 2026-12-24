@@ -1,0 +1,59 @@
+---
+id: GBT140831993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汉字整字键盘通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汉字整字键盘通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Generic specification for the Chinese ideograph keyboard
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification for the Chinese ideograph keyboard
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=24288E1123E4145DA3645E9ECCA11CFC
+docidentifier:
+- content: GB/T 14083-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14083-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 14083

@@ -1,0 +1,70 @@
+---
+id: GBT18268322022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 测量、控制和实验室用的电设备 电磁兼容性要求 第32部分：安全相关系统和预期执行安全相关功能（功能安全）设备的抗扰度要求 特定电磁环境的工业应用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 测量、控制和实验室用的电设备 电磁兼容性要求 第32部分：安全相关系统和预期执行安全相关功能（功能安全）设备的抗扰度要求 特定电磁环境的工业应用
+  type: main
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=081243AA2F8F8F05A5572EFCB4FBF7B6
+docidentifier:
+- content: GB/T 18268.32-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40;33.100.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 32
+      origyr: '2022'
+      content: GB/T 18268.32-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 18268

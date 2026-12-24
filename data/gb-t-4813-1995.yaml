@@ -1,0 +1,59 @@
+---
+id: GBT48131995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 阔叶树锯切用原木尺寸、公差、分等
+  type: title-main
+- language: zh
+  script: Hans
+  content: 阔叶树锯切用原木尺寸、公差、分等
+  type: main
+- language: en
+  script: Latn
+  content: Broad leaves ripping logs
+  type: title-main
+- language: en
+  script: Latn
+  content: Broad leaves ripping logs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BF9F3FEE2851F61E0CD66BA853AF8240
+docidentifier:
+- content: GB/T 4813-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 4813-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B68
+    text: 原条与原木
+  plannumber: GB/T 4813

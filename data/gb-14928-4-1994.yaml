@@ -1,0 +1,60 @@
+---
+id: GB1492841994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品中溴氰菊酯最大残留限量标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品中溴氰菊酯最大残留限量标准
+  type: main
+- language: en
+  script: Latn
+  content: Maximum residue limits of deletamethrin in food
+  type: title-main
+- language: en
+  script: Latn
+  content: Maximum residue limits of deletamethrin in food
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=17705E9124259F1A5906C1AD28F2DA2A
+docidentifier:
+- content: GB 14928.4-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1994'
+      content: GB 14928.4-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 14928

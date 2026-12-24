@@ -1,0 +1,60 @@
+---
+id: GBT1260481995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无损检测术语  中子检测
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无损检测术语  中子检测
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for nondestructive testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for nondestructive testing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A531388717A271FA132F6870176B9882
+docidentifier:
+- content: GB/T 12604.8-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.19
+    text: Testing (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '1995'
+      content: GB/T 12604.8-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 12604

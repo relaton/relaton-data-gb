@@ -1,0 +1,59 @@
+---
+id: GB95571999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 40%辛硫磷乳油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 40%辛硫磷乳油
+  type: main
+- language: en
+  script: Latn
+  content: Phoxim emulsifiable concentrate
+  type: title-main
+- language: en
+  script: Latn
+  content: Phoxim emulsifiable concentrate
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E1486020EEFC059282F8DAEB996E9FB5
+docidentifier:
+- content: GB 9557-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-02-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 9557-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB 9557

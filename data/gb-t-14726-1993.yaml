@@ -1,0 +1,59 @@
+---
+id: GBT147261993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 残疾运动员的医学和功能分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 残疾运动员的医学和功能分级
+  type: main
+- language: en
+  script: Latn
+  content: Medical and functional classification for disabled athletes
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical and functional classification for disabled athletes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9182ADF43DC35E1F0B0A4DB5DAFE7436
+docidentifier:
+- content: GB/T 14726-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.180'
+    text: Aids for disabled or handicapped persons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14726-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C45
+    text: 体外循环、人工脏器、假体装置
+  plannumber: GB/T 14726

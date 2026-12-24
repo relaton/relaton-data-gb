@@ -1,0 +1,60 @@
+---
+id: GBT1522412004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤炭质量分级  第1部分:灰分
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤炭质量分级  第1部分:灰分
+  type: main
+- language: en
+  script: Latn
+  content: Classification for quality of coal
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification for quality of coal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F0D66F1BF583A59DE89C6B2CD4B6B8A8
+docidentifier:
+- content: GB/T 15224.1-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-04-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2004'
+      content: GB/T 15224.1-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D20
+    text: 固体燃料矿综合
+  plannumber: GB/T 15224

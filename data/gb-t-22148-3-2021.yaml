@@ -1,0 +1,70 @@
+---
+id: GBT2214832021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁发射的试验方法 第3部分：LED模块用电子控制装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁发射的试验方法 第3部分：LED模块用电子控制装置
+  type: main
+- language: en
+  script: Latn
+  content: Test method on electromagnetic emissions
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method on electromagnetic emissions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4FA52F38C956486C91E8C30B41D54F3D
+docidentifier:
+- content: GB/T 22148.3-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2021'
+      content: GB/T 22148.3-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L 06
+  plannumber: GB/T 22148

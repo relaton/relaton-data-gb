@@ -1,0 +1,59 @@
+---
+id: GB106811989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 普通照明灯泡
+  type: title-main
+- language: zh
+  script: Hans
+  content: 普通照明灯泡
+  type: main
+- language: en
+  script: Latn
+  content: General service incandescent lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: General service incandescent lamps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3DF39D4AAB5EA990FF57A6A7BE797169
+docidentifier:
+- content: GB 10681-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.140'
+    text: Lamps and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 10681-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K71
+    text: 电光源产品
+  plannumber: GB 10681

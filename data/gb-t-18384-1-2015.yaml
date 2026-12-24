@@ -1,0 +1,60 @@
+---
+id: GBT1838412015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车  安全要求  第1部分：车载可充电储能系统(REESS)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车  安全要求  第1部分：车载可充电储能系统(REESS)
+  type: main
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3E4D123AA6B7446F0571457E30F2EA33
+docidentifier:
+- content: GB/T 18384.1-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-05-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2015'
+      content: GB/T 18384.1-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T40
+    text: 汽车综合
+  plannumber: GB/T 18384

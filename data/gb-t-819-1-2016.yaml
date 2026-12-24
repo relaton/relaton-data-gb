@@ -1,0 +1,60 @@
+---
+id: GBT81912016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 十字槽沉头螺钉  第1部分：4.8级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 十字槽沉头螺钉  第1部分：4.8级
+  type: main
+- language: en
+  script: Latn
+  content: Countersunk flat head screws with cross recess
+  type: title-main
+- language: en
+  script: Latn
+  content: Countersunk flat head screws with cross recess
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B35C45A2EF1E5736AA22F14F09D7AB3
+docidentifier:
+- content: GB/T 819.1-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2016'
+      content: GB/T 819.1-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 819

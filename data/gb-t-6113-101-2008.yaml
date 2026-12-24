@@ -1,0 +1,62 @@
+---
+id: GBT61131012008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无线电骚扰和抗扰度测量设备和测量方法规范  第1-1部分： 无线电骚扰和抗扰度测量设备  测量设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无线电骚扰和抗扰度测量设备和测量方法规范  第1-1部分： 无线电骚扰和抗扰度测量设备  测量设备
+  type: main
+- language: en
+  script: Latn
+  content: 'Specification for radio disturbance and immunity measuring apparatus and
+    methods '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Specification for radio disturbance and immunity measuring apparatus and
+    methods '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F4AA07A6805908EB2FBA085B865E964
+docidentifier:
+- content: GB/T 6113.101-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-01-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 101
+      origyr: '2008'
+      content: GB/T 6113.101-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 6113

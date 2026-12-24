@@ -1,0 +1,59 @@
+---
+id: GBT137131992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纤维光学分路器  第一部分:总规范 (可供认证用)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纤维光学分路器  第一部分:总规范 (可供认证用)
+  type: main
+- language: en
+  script: Latn
+  content: Fibre optic branching devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre optic branching devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=387B1E78505E8C0CE5F092894CBA6AA4
+docidentifier:
+- content: GB/T 13713-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-10-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13713-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L51
+    text: 激光器件
+  plannumber: GB/T 13713

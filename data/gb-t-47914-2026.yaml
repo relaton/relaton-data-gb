@@ -1,0 +1,70 @@
+---
+id: GBT479142026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 复合钢管超声检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 复合钢管超声检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Method for ultrasonic testing of clad steel tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for ultrasonic testing of clad steel tubes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9594C2AC6C0D94EB3CB35EACFBCEADC
+docidentifier:
+- content: GB/T 47914-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.20
+    text: Non-destructive testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47914-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H26
+    text: 金属无损检验方法
+  plannumber: GB/T 47914

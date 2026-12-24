@@ -1,0 +1,59 @@
+---
+id: GB73241994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通用锂基润滑脂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通用锂基润滑脂
+  type: main
+- language: en
+  script: Latn
+  content: General purpose lithium lubricating grease
+  type: title-main
+- language: en
+  script: Latn
+  content: General purpose lithium lubricating grease
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F648F80EEFBE2C1E175635B1A8CDD67
+docidentifier:
+- content: GB 7324-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-08-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 7324-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E36
+    text: 润滑脂
+  plannumber: GB 7324

@@ -1,0 +1,59 @@
+---
+id: GBT11962008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 重熔用铝锭
+  type: title-main
+- language: zh
+  script: Hans
+  content: 重熔用铝锭
+  type: main
+- language: en
+  script: Latn
+  content: Unalloyed aluminium ingots for remelting
+  type: title-main
+- language: en
+  script: Latn
+  content: Unalloyed aluminium ingots for remelting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=36C48BD6E7B109A3EBFD14EA78769A73
+docidentifier:
+- content: GB/T 1196-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 1196-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H61
+    text: 轻金属及其合金
+  plannumber: GB/T 1196

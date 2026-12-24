@@ -1,0 +1,60 @@
+---
+id: GB523742004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铝合金建筑型材  第4部分:粉末喷涂型材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铝合金建筑型材  第4部分:粉末喷涂型材
+  type: main
+- language: en
+  script: Latn
+  content: Wrought aluminium alloy extrudedprofiles for architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: Wrought aluminium alloy extrudedprofiles for architecture
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D1D16603609DD87626AFBFBE4B495BA5
+docidentifier:
+- content: GB 5237.4-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-11-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.10
+    text: Aluminium products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2004'
+      content: GB 5237.4-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H61
+    text: 轻金属及其合金
+  plannumber: GB 5237

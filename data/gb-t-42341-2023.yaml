@@ -1,0 +1,70 @@
+---
+id: GBT423412023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 挖泥船离心式泥泵
+  type: title-main
+- language: zh
+  script: Hans
+  content: 挖泥船离心式泥泵
+  type: main
+- language: en
+  script: Latn
+  content: Centrifugal dredge pump
+  type: title-main
+- language: en
+  script: Latn
+  content: Centrifugal dredge pump
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=479339A291E7F266C618407A06DB35A2
+docidentifier:
+- content: GB/T 42341-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.99
+    text: Other standards related to shipbuilding and marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 42341-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U34
+    text: 工程船、调查船专用装备
+  plannumber: GB/T 42341

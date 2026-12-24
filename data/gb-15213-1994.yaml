@@ -1,0 +1,59 @@
+---
+id: GB152131994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用电子加速器性能和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用电子加速器性能和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Medical electron accelerators
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical electron accelerators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=975E650E871E0B042EE15FA660B87565
+docidentifier:
+- content: GB 15213-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15213-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F91
+    text: 医用加速器
+  plannumber: GB 15213

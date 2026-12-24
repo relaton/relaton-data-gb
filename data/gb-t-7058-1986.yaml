@@ -1,0 +1,59 @@
+---
+id: GBT70581986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路客运服务图形标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路客运服务图形标志
+  type: main
+- language: en
+  script: Latn
+  content: Pictograns used in railway passenger service
+  type: title-main
+- language: en
+  script: Latn
+  content: Pictograns used in railway passenger service
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=99BA38D4A0529B84234DF840D545430E
+docidentifier:
+- content: GB/T 7058-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-12-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.30
+    text: Transport by rail
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 7058-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S04
+    text: 基础标准与通用方法
+  plannumber: GB/T 7058

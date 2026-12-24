@@ -1,0 +1,59 @@
+---
+id: GB34461993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防水泵接合器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防水泵接合器
+  type: main
+- language: en
+  script: Latn
+  content: Siamese connection
+  type: title-main
+- language: en
+  script: Latn
+  content: Siamese connection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=44DC2E0FF28FC9A9990D4FBC79BFFFD9
+docidentifier:
+- content: GB 3446-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 3446-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 3446

@@ -1,0 +1,70 @@
+---
+id: GBT204122021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钙镁磷肥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钙镁磷肥
+  type: main
+- language: en
+  script: Latn
+  content: Fused calcium magnesium phosphate fertilizer
+  type: title-main
+- language: en
+  script: Latn
+  content: Fused calcium magnesium phosphate fertilizer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=990228647057835B1401114CD1A584BB
+docidentifier:
+- content: GB/T 20412-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 20412-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G21
+    text: 化肥、化学土壤调理剂
+  plannumber: GB/T 20412

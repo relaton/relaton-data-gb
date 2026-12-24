@@ -1,0 +1,70 @@
+---
+id: GBT343582017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自由锻件、辗轧环件热态尺寸测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自由锻件、辗轧环件热态尺寸测量
+  type: main
+- language: en
+  script: Latn
+  content: Dimension measurement of hot free forgings and rolled rings
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimension measurement of hot free forgings and rolled rings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=73D841EE5243B5A722F3EC1BD9A2388D
+docidentifier:
+- content: GB/T 34358-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.040'
+    text: Linear and angular measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34358-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J32
+    text: 锻压
+  plannumber: GB/T 34358

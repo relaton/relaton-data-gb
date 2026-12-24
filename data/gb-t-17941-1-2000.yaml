@@ -1,0 +1,60 @@
+---
+id: GBT1794112000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字测绘产品质量要求  第1部分:数字线划地形图、数字高程模型质量要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字测绘产品质量要求  第1部分:数字线划地形图、数字高程模型质量要求
+  type: main
+- language: en
+  script: Latn
+  content: Quality requirement for digital products of surveying and mapping
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality requirement for digital products of surveying and mapping
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=132F7043A39DEB211B4E4E3AE4C89B24
+docidentifier:
+- content: GB/T 17941.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 17941.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A75
+    text: 测绘综合
+  plannumber: GB/T 17941

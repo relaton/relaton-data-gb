@@ -1,0 +1,61 @@
+---
+id: GBT43641984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电信设备人工控制机构操作方向的标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电信设备人工控制机构操作方向的标记
+  type: main
+- language: en
+  script: Latn
+  content: Signs of operating directions of manual control mechanism of telecommunication
+    equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Signs of operating directions of manual control mechanism of telecommunication
+    equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=79157E06604D20EC4C3CEE6088580B36
+docidentifier:
+- content: GB/T 4364-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-05-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4364-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M30
+    text: 通信设备综合
+  plannumber: GB/T 4364

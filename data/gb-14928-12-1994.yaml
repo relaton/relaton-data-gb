@@ -1,0 +1,60 @@
+---
+id: GB14928121994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大米中杀虫双最大残留限量标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大米中杀虫双最大残留限量标准
+  type: main
+- language: en
+  script: Latn
+  content: Maximum residue limit of pesticide
+  type: title-main
+- language: en
+  script: Latn
+  content: Maximum residue limit of pesticide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=03022B541181F79E5EC1ED754E2D7372
+docidentifier:
+- content: GB 14928.12-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '1994'
+      content: GB 14928.12-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 14928

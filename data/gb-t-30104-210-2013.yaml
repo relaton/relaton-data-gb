@@ -1,0 +1,59 @@
+---
+id: GBT301042102013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字可寻址照明接口  第210部分：控制装置的特殊要求  程序装置（设备类型9）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字可寻址照明接口  第210部分：控制装置的特殊要求  程序装置（设备类型9）
+  type: main
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B79A5941701C074B3DD9B3DE7C0BBD12
+docidentifier:
+- content: GB/T 30104.210-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.50;29.140.99
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 210
+      origyr: '2013'
+      content: GB/T 30104.210-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K74
+    text: 灯具附件
+  plannumber: GB/T 30104

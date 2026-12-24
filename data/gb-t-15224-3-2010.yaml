@@ -1,0 +1,71 @@
+---
+id: GBT1522432010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤炭质量分级  第3部分：发热量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤炭质量分级  第3部分：发热量
+  type: main
+- language: en
+  script: Latn
+  content: 'Classification for quality of coal '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Classification for quality of coal '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=41358D812D1FB37F9EB87497AFBABA20
+docidentifier:
+- content: GB/T 15224.3-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2010'
+      content: GB/T 15224.3-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D20
+    text: 固体燃料矿综合
+  plannumber: GB/T 15224

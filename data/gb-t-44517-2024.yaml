@@ -1,0 +1,70 @@
+---
+id: GBT445172024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微机电系统（MEMS）技术 MEMS膜残余应力的晶圆曲率和悬臂梁挠度试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微机电系统（MEMS）技术 MEMS膜残余应力的晶圆曲率和悬臂梁挠度试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Micro
+  type: title-main
+- language: en
+  script: Latn
+  content: Micro
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BDD4AA42F50573BDC390DDCD73BB79DB
+docidentifier:
+- content: GB/T 44517-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44517-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L59
+    text: 微型组件
+  plannumber: GB/T 44517

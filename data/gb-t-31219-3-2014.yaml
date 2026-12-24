@@ -1,0 +1,71 @@
+---
+id: GBT3121932014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图书馆馆藏资源数字化加工规范  第3部分：图像资源
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图书馆馆藏资源数字化加工规范  第3部分：图像资源
+  type: main
+- language: en
+  script: Latn
+  content: Specification of library collections digitization
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of library collections digitization
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=44146FD5BCF6F599BD2B7390B2D306BF
+docidentifier:
+- content: GB/T 31219.3-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.240'
+    text: Applications of information technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2014'
+      content: GB/T 31219.3-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L70
+    text: 信息处理技术综合
+  plannumber: GB/T 31219

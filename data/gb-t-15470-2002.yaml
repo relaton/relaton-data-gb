@@ -1,0 +1,59 @@
+---
+id: GBT154702002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用直接作用式房间电加热器性能测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用直接作用式房间电加热器性能测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Household electric direct
+  type: title-main
+- language: en
+  script: Latn
+  content: Household electric direct
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=10DAF29AD9AB4F3504AC7A3543318569
+docidentifier:
+- content: GB/T 15470-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.100'
+    text: Domestic, commercial and industrial heating appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 15470-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y63
+    text: 家用电热器具
+  plannumber: GB/T 15470

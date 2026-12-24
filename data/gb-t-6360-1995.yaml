@@ -1,0 +1,59 @@
+---
+id: GBT63601995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 激光功率能量测试仪器规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 激光功率能量测试仪器规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for laser radiation power and energy measuring equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for laser radiation power and energy measuring equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B543E63CE148FF769E58D05C1D18008
+docidentifier:
+- content: GB/T 6360-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-07-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 6360-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N33
+    text: 电子光学与其他物理光学仪器
+  plannumber: GB/T 6360

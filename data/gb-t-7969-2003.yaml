@@ -1,0 +1,59 @@
+---
+id: GBT79692003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力电缆纸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力电缆纸
+  type: main
+- language: en
+  script: Latn
+  content: Electric power cable paper
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric power cable paper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=138D11A4E7AFE9F30083AD2EF19D4487
+docidentifier:
+- content: GB/T 7969-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.035.10
+    text: Paper and board insulating materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 7969-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y32
+    text: 纸
+  plannumber: GB/T 7969

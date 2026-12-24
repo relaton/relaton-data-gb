@@ -1,0 +1,59 @@
+---
+id: GBT141571993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水文地质术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水文地质术语
+  type: main
+- language: en
+  script: Latn
+  content: Hydrogeologic terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydrogeologic terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0F0B32515981D250B0ADD29232011430
+docidentifier:
+- content: GB/T 14157-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-02-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14157-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D10
+    text: 地质矿产勘察与开发综合
+  plannumber: GB/T 14157

@@ -1,0 +1,59 @@
+---
+id: GBT172811998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然气中丁烷至十六烷烃类的测定  气相色谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然气中丁烷至十六烷烃类的测定  气相色谱法
+  type: main
+- language: en
+  script: Latn
+  content: Natural gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural gas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FA4538B32A7BB2947D42F679E283795E
+docidentifier:
+- content: GB/T 17281-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17281-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E24
+    text: 天然气
+  plannumber: GB/T 17281

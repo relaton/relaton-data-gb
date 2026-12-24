@@ -1,0 +1,59 @@
+---
+id: GBT149861994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 耐蚀软磁合金技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 耐蚀软磁合金技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Corrosion
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3FC4AFBA6C44D43251030009AC63C25F
+docidentifier:
+- content: GB/T 14986-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.40
+    text: Steels with special magnetic properties
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 14986-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H58
+    text: 精密合金
+  plannumber: GB/T 14986

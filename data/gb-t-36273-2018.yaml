@@ -1,0 +1,72 @@
+---
+id: GBT362732018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 智能变电站继电保护和安全自动装置数字化接口技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 智能变电站继电保护和安全自动装置数字化接口技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Digital interface technical specification for relaying protection and security
+    automatic equipment in smart substation
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital interface technical specification for relaying protection and security
+    automatic equipment in smart substation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19A1B83F006C6EE0BC09DECDC4E90A79
+docidentifier:
+- content: GB/T 36273-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36273-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K45
+    text: 继电保护及自动装置
+  plannumber: GB/T 36273

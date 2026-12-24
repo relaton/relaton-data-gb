@@ -1,0 +1,59 @@
+---
+id: GBT74281994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 16mm磁片上两声轨磁头隙缝的位置和宽度尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 16mm磁片上两声轨磁头隙缝的位置和宽度尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Head gaps for two sound records on 16mm magnetic film
+  type: title-main
+- language: en
+  script: Latn
+  content: Head gaps for two sound records on 16mm magnetic film
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D6B76E0469540DFA0E923CAC71CF7CF2
+docidentifier:
+- content: GB/T 7428-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.30
+    text: Audio systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 7428-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A15
+    text: 电影与摄影技术
+  plannumber: GB/T 7428

@@ -1,0 +1,59 @@
+---
+id: GBT79261987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电火花线切割机精度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电火花线切割机精度
+  type: main
+- language: en
+  script: Latn
+  content: Accuracy of wire cut electric discharge machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Accuracy of wire cut electric discharge machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E69EF1143028ADA813B57F8414178DC7
+docidentifier:
+- content: GB/T 7926-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.10
+    text: Forging equipment. Presses. Shears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7926-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J59
+    text: 特种加工机床
+  plannumber: GB/T 7926

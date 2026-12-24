@@ -1,0 +1,56 @@
+---
+id: GBT124011990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国内卫星通信地球站天线(含馈源网络)和伺服系统设备技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国内卫星通信地球站天线(含馈源网络)和伺服系统设备技术要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Specificationof antenna '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Specificationof antenna '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E0936F8DF2CCB497C53676DBAC398EEE
+docidentifier:
+- content: GB/T 12401-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-07-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12401-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M50
+    text: 雷达、导航、遥控、遥测、天线综合
+  plannumber: GB/T 12401

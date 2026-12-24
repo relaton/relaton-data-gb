@@ -1,0 +1,59 @@
+---
+id: GBT9111966
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工具钢热轧及锻制扁钢品种
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工具钢热轧及锻制扁钢品种
+  type: main
+- language: en
+  script: Latn
+  content: Hot
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A3F55F4AD856CA85A3187DDAE0BF2607
+docidentifier:
+- content: GB/T 911-1966
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1966-04-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1966'
+      content: GB/T 911-1966
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 911

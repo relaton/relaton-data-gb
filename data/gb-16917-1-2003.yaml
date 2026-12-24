@@ -1,0 +1,60 @@
+---
+id: GB1691712003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途的带过电流保护的剩余电流动作断路器(RCBO)  第1部分:一般规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途的带过电流保护的剩余电流动作断路器(RCBO)  第1部分:一般规则
+  type: main
+- language: en
+  script: Latn
+  content: Residual current operated circuit
+  type: title-main
+- language: en
+  script: Latn
+  content: Residual current operated circuit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=42E4D0237ED3275D183582C3923CC5A4
+docidentifier:
+- content: GB 16917.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB 16917.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB 16917

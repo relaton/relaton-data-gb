@@ -1,0 +1,70 @@
+---
+id: GBT305772014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 燃气―蒸汽联合循环余热锅炉技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 燃气―蒸汽联合循环余热锅炉技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specification of heat recovery steam generator for combined
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of heat recovery steam generator for combined
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8D156E6C11F898F0A6D78907F6709520
+docidentifier:
+- content: GB/T 30577-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30577-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J98
+    text: 锅炉及其辅助设备
+  plannumber: GB/T 30577

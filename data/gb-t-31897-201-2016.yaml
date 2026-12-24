@@ -1,0 +1,60 @@
+---
+id: GBT318972012016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灯具性能  第2-1部分：LED灯具特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灯具性能  第2-1部分：LED灯具特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Luminaire performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Luminaire performance
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F2EA81E4B733C88A81C2D0E23FE07149
+docidentifier:
+- content: GB/T 31897.201-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.40
+    text: Luminaires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 201
+      origyr: '2016'
+      content: GB/T 31897.201-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K73
+    text: 特殊灯具
+  plannumber: GB/T 31897

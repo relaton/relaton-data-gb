@@ -1,0 +1,59 @@
+---
+id: GB133481992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液体石油产品静电安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液体石油产品静电安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety rules of static electricity with relation to liquid petroleum products
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety rules of static electricity with relation to liquid petroleum products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3EF0362A89DBE4E8018DCC54D7BE4E85
+docidentifier:
+- content: GB 13348-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-01-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13348-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C66
+    text: 安全控制技术
+  plannumber: GB 13348

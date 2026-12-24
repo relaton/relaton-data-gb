@@ -1,0 +1,59 @@
+---
+id: GB164091996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 板式换热器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 板式换热器
+  type: main
+- language: en
+  script: Latn
+  content: Plate heat exchanger
+  type: title-main
+- language: en
+  script: Latn
+  content: Plate heat exchanger
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F981C6B60075246ABE1EF977D0A5AEAD
+docidentifier:
+- content: GB 16409-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16409-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J75
+    text: 换热设备
+  plannumber: GB 16409

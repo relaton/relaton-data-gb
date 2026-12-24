@@ -1,0 +1,70 @@
+---
+id: GBT48901985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据的统计处理和解释  正态分布均值和方差检验的功效
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据的统计处理和解释  正态分布均值和方差检验的功效
+  type: main
+- language: en
+  script: Latn
+  content: Statistical interpretation of data
+  type: title-main
+- language: en
+  script: Latn
+  content: Statistical interpretation of data
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B80679030C89BB81D31B48C1DA114B4B
+docidentifier:
+- content: GB/T 4890-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-01-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.020'
+    text: Mathematics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 4890-1985
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 4890

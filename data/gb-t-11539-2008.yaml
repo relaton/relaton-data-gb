@@ -1,0 +1,70 @@
+---
+id: GBT115392008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 香料  填充柱气相色谱分析  通用法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 香料  填充柱气相色谱分析  通用法
+  type: main
+- language: en
+  script: Latn
+  content: Fragrance
+  type: title-main
+- language: en
+  script: Latn
+  content: Fragrance
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1EDFAA41ED030665020550200F108E44
+docidentifier:
+- content: GB/T 11539-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 11539-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y41
+    text: 香精、香料
+  plannumber: GB/T 11539

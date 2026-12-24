@@ -1,0 +1,59 @@
+---
+id: GBT209132007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 乘用车正面偏置碰撞的乘员保护
+  type: title-main
+- language: zh
+  script: Hans
+  content: 乘用车正面偏置碰撞的乘员保护
+  type: main
+- language: en
+  script: Latn
+  content: The protection of the occupants in the event of an off
+  type: title-main
+- language: en
+  script: Latn
+  content: The protection of the occupants in the event of an off
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54E7853D3A947BE4CE199D70A98A8B52
+docidentifier:
+- content: GB/T 20913-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-04-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 20913-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 20913

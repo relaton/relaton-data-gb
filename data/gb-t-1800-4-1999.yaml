@@ -1,0 +1,60 @@
+---
+id: GBT180041999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 极限与配合  标准公差等级和孔、轴的极限偏差表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 极限与配合  标准公差等级和孔、轴的极限偏差表
+  type: main
+- language: en
+  script: Latn
+  content: Limits and fits
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and fits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4DCFA15523E73991D1AEC2B2923259C8
+docidentifier:
+- content: GB/T 1800.4-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1999'
+      content: GB/T 1800.4-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 1800

@@ -1,0 +1,60 @@
+---
+id: GBT946511988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高空作业车分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高空作业车分类
+  type: main
+- language: en
+  script: Latn
+  content: Aerial platform
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerial platform
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FCAF220F45BAAB9323D9AE9EEF3FC981
+docidentifier:
+- content: GB/T 9465.1-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1988'
+      content: GB/T 9465.1-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T53
+    text: 工程汽车
+  plannumber: GB/T 9465

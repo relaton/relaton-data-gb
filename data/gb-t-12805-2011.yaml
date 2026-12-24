@@ -1,0 +1,59 @@
+---
+id: GBT128052011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 实验室玻璃仪器  滴定管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 实验室玻璃仪器  滴定管
+  type: main
+- language: en
+  script: Latn
+  content: 'Laboratory glassware '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Laboratory glassware '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E5C7F39986E6CDE2F7A567A43E924BF
+docidentifier:
+- content: GB/T 12805-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.01
+    text: Glass in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 12805-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N64
+    text: 实验室用玻璃、陶瓷、塑料器皿
+  plannumber: GB/T 12805

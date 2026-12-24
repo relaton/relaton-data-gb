@@ -1,0 +1,60 @@
+---
+id: GBT485751992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装  运输包装件  跌落试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装  运输包装件  跌落试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=66377410B6B8E86D7D41BB4CE7D36D5D
+docidentifier:
+- content: GB/T 4857.5-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-02-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1992'
+      content: GB/T 4857.5-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB/T 4857

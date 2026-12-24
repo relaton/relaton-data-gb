@@ -1,0 +1,55 @@
+---
+id: GBT103051988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 阴极碳酸盐粒度分布的测定  离心沉降法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 阴极碳酸盐粒度分布的测定  离心沉降法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for particle distribution of cathode carb
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for particle distribution of cathode carb
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CAF13D3B3146053140F07E71A2C19DD6
+docidentifier:
+- content: GB/T 10305-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31-030
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10305-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 10305

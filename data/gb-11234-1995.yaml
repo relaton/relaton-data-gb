@@ -1,0 +1,59 @@
+---
+id: GB112341995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 宫腔形宫内节育器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 宫腔形宫内节育器
+  type: main
+- language: en
+  script: Latn
+  content: Uterine cavity form intra
+  type: title-main
+- language: en
+  script: Latn
+  content: Uterine cavity form intra
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43C8C5EA72520EC791C884E1E92898C4
+docidentifier:
+- content: GB 11234-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-02-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.200'
+    text: Birth control. Mechanical contraceptives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 11234-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C36
+    text: 其他专科器械
+  plannumber: GB 11234

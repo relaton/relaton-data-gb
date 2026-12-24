@@ -1,0 +1,71 @@
+---
+id: GBT1006682006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电热装置的试验方法  第8部分：电渣重熔炉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电热装置的试验方法  第8部分：电渣重熔炉
+  type: main
+- language: en
+  script: Latn
+  content: 'Test methods for electroheat installations '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test methods for electroheat installations '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=904654A930D08AE9E3873E4274D0681D
+docidentifier:
+- content: GB/T 10066.8-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-11-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.180.10
+    text: Electric furnaces
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2006'
+      content: GB/T 10066.8-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K60
+    text: 电气设备与器具综合
+  plannumber: GB/T 10066

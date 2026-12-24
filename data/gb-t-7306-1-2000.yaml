@@ -1,0 +1,60 @@
+---
+id: GBT730612000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 55°密封管螺纹  第1部分:圆柱内螺纹与圆锥外螺纹
+  type: title-main
+- language: zh
+  script: Hans
+  content: 55°密封管螺纹  第1部分:圆柱内螺纹与圆锥外螺纹
+  type: main
+- language: en
+  script: Latn
+  content: Pipe threads with 55 degree thread angle where pressure
+  type: title-main
+- language: en
+  script: Latn
+  content: Pipe threads with 55 degree thread angle where pressure
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=40A1EE4E58107DADA02D92374946EA6E
+docidentifier:
+- content: GB/T 7306.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.040.30
+    text: Special screw threads
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 7306.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 7306

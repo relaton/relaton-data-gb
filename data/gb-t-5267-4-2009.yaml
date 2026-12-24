@@ -1,0 +1,71 @@
+---
+id: GBT526742009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件表面处理  耐腐蚀不锈钢钝化处理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件表面处理  耐腐蚀不锈钢钝化处理
+  type: main
+- language: en
+  script: Latn
+  content: Passivation of corrosion
+  type: title-main
+- language: en
+  script: Latn
+  content: Passivation of corrosion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82583A699B10050D29082CF58384D04C
+docidentifier:
+- content: GB/T 5267.4-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2009'
+      content: GB/T 5267.4-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 5267

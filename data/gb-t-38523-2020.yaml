@@ -1,0 +1,59 @@
+---
+id: GBT385232020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 混合气体的制备 压力法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 混合气体的制备 压力法
+  type: main
+- language: en
+  script: Latn
+  content: Preparation of gas mixtures
+  type: title-main
+- language: en
+  script: Latn
+  content: Preparation of gas mixtures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9BA86555DB3AC0C2D1C4E420264F456
+docidentifier:
+- content: GB/T 38523-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.20
+    text: Gases for industrial application
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38523-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G86
+    text: 工业气体与化学气体
+  plannumber: GB/T 38523

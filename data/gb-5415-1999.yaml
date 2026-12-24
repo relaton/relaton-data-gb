@@ -1,0 +1,59 @@
+---
+id: GB54151999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 奶油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 奶油
+  type: main
+- language: en
+  script: Latn
+  content: Butter
+  type: title-main
+- language: en
+  script: Latn
+  content: Butter
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43217B349E9F026C50B16A1E30C89544
+docidentifier:
+- content: GB 5415-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.100.20
+    text: Butter
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 5415-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X16
+    text: 乳与乳制品
+  plannumber: GB 5415

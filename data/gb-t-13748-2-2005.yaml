@@ -1,0 +1,73 @@
+---
+id: GBT1374822005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镁及镁合金化学分析方法  锡含量的测定  邻苯二酚紫分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镁及镁合金化学分析方法  锡含量的测定  邻苯二酚紫分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Chemical analysis methods of magnesium and magnesium alloys Determination
+    of tin content Pyrocatechol violet spectrophotometric method
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical analysis methods of magnesium and magnesium alloys Determination
+    of tin content Pyrocatechol violet spectrophotometric method
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=18B000B73BDC5194E8F64BBA06A41B4B
+docidentifier:
+- content: GB/T 13748.2-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.20
+    text: Magnesium and magnesium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2005'
+      content: GB/T 13748.2-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H12
+    text: 轻金属及其合金分析方法
+  plannumber: GB/T 13748

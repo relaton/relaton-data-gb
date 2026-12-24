@@ -1,0 +1,59 @@
+---
+id: GBT78992006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焊接、切割及类似工艺用气瓶减压器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焊接、切割及类似工艺用气瓶减压器
+  type: main
+- language: en
+  script: Latn
+  content: Regulators for welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Regulators for welding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=972F936A5B91FFBEC29378385383B1F3
+docidentifier:
+- content: GB/T 7899-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-03-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 7899-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N11
+    text: 温度与压力仪表
+  plannumber: GB/T 7899

@@ -1,0 +1,59 @@
+---
+id: GBT127722016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 排水用柔性接口铸铁管、管件及附件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 排水用柔性接口铸铁管、管件及附件
+  type: main
+- language: en
+  script: Latn
+  content: Cast iron pipes
+  type: title-main
+- language: en
+  script: Latn
+  content: Cast iron pipes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=469A56496F57F3B0A6CFFFCEE0644B0D
+docidentifier:
+- content: GB/T 12772-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 12772-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H48
+    text: 钢管、铸铁管
+  plannumber: GB/T 12772

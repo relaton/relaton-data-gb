@@ -1,0 +1,71 @@
+---
+id: GBT4235112023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 颗粒标准样品的制备 第1部分：基于单分散球形颗粒尖桩栅栏分布的多分散标准样品
+  type: title-main
+- language: zh
+  script: Hans
+  content: 颗粒标准样品的制备 第1部分：基于单分散球形颗粒尖桩栅栏分布的多分散标准样品
+  type: main
+- language: en
+  script: Latn
+  content: Preparation of particulate reference materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Preparation of particulate reference materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B5F1A0444A59FE68385D1667461E3AD3
+docidentifier:
+- content: GB/T 42351.1-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2023'
+      content: GB/T 42351.1-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A28
+    text: 筛分、筛板与筛网
+  plannumber: GB/T 42351

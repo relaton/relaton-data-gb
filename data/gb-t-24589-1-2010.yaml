@@ -1,0 +1,71 @@
+---
+id: GBT2458912010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 财经信息技术 会计核算软件数据接口  第1部分：企业
+  type: title-main
+- language: zh
+  script: Hans
+  content: 财经信息技术 会计核算软件数据接口  第1部分：企业
+  type: main
+- language: en
+  script: Latn
+  content: 'Financial information technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Financial information technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=919E58900FD38A6DB19E4AB166BAD195
+docidentifier:
+- content: GB/T 24589.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.240'
+    text: Applications of information technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 24589.1-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L74
+    text: 程序语言
+  plannumber: GB/T 24589

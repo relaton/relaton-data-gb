@@ -1,0 +1,70 @@
+---
+id: GBT450322024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 智慧城市 面向城市治理的知识可信赖评估框架
+  type: title-main
+- language: zh
+  script: Hans
+  content: 智慧城市 面向城市治理的知识可信赖评估框架
+  type: main
+- language: en
+  script: Latn
+  content: Smart city
+  type: title-main
+- language: en
+  script: Latn
+  content: Smart city
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=92CDD9133F55218ED7DB332D94B63417
+docidentifier:
+- content: GB/T 45032-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.01
+    text: Application of information technology in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 45032-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A69
+    text: 工程技术特性标准物质
+  plannumber: GB/T 45032

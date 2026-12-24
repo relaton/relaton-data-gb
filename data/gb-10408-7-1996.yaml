@@ -1,0 +1,60 @@
+---
+id: GB1040871996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 超声和被动红外复合入侵探测器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 超声和被动红外复合入侵探测器
+  type: main
+- language: en
+  script: Latn
+  content: Combination ultrasonic and passive infrared intrusion detector
+  type: title-main
+- language: en
+  script: Latn
+  content: Combination ultrasonic and passive infrared intrusion detector
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B40646EC78D85BD591EA6255EB83D405
+docidentifier:
+- content: GB 10408.7-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-10-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1996'
+      content: GB 10408.7-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB 10408

@@ -1,0 +1,70 @@
+---
+id: GBT11512012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内燃机  主轴瓦及连杆轴瓦  技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内燃机  主轴瓦及连杆轴瓦  技术条件
+  type: main
+- language: en
+  script: Latn
+  content: 'Internal combustion engines '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Internal combustion engines '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F32E00A5C8CDA4F367F9CEDE04834F65
+docidentifier:
+- content: GB/T 1151-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 1151-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J92
+    text: 机体与运动件
+  plannumber: GB/T 1151

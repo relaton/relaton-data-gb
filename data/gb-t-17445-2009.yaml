@@ -1,0 +1,59 @@
+---
+id: GBT174452009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸造磨球
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸造磨球
+  type: main
+- language: en
+  script: Latn
+  content: Cast grinding balls
+  type: title-main
+- language: en
+  script: Latn
+  content: Cast grinding balls
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=02849C5FF26D2C087C0C5E4E77C30391
+docidentifier:
+- content: GB/T 17445-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 17445-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 17445

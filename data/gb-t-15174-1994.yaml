@@ -1,0 +1,59 @@
+---
+id: GBT151741994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可靠性增长大纲
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可靠性增长大纲
+  type: main
+- language: en
+  script: Latn
+  content: Programmes for reliability growth
+  type: title-main
+- language: en
+  script: Latn
+  content: Programmes for reliability growth
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D6B58192495EA0FE1F08847F7AFBDF8C
+docidentifier:
+- content: GB/T 15174-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-08-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15174-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L05
+    text: 可靠性和可维护性
+  plannumber: GB/T 15174

@@ -1,0 +1,70 @@
+---
+id: GBT458632025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数控立式外拉床检验条件 精度检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数控立式外拉床检验条件 精度检验
+  type: main
+- language: en
+  script: Latn
+  content: Test conditions for numerically controlled vertical surface broaching machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Test conditions for numerically controlled vertical surface broaching machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2DD0B833EE75ADD8CCD90FD47EA5775A
+docidentifier:
+- content: GB/T 45863-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.30
+    text: Broaching machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45863-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J57
+    text: 插、拉、刨、锯床
+  plannumber: GB/T 45863

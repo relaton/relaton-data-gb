@@ -1,0 +1,59 @@
+---
+id: GBT137492003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 柴油打桩机  安全操作规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 柴油打桩机  安全操作规程
+  type: main
+- language: en
+  script: Latn
+  content: Diesel pile driver
+  type: title-main
+- language: en
+  script: Latn
+  content: Diesel pile driver
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B99C4E9FF4D52689CD474866B963011C
+docidentifier:
+- content: GB/T 13749-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 13749-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 13749

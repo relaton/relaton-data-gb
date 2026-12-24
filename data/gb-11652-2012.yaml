@@ -1,0 +1,70 @@
+---
+id: GB116522012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烟花爆竹作业安全技术规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烟花爆竹作业安全技术规程
+  type: main
+- language: en
+  script: Latn
+  content: Technical regulations for the working safety of fireworks and firecrackers
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical regulations for the working safety of fireworks and firecrackers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F448385751E8FB05EA1798382D00B78D
+docidentifier:
+- content: GB 11652-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB 11652-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C65
+    text: 劳动安全技术综合
+  plannumber: GB 11652

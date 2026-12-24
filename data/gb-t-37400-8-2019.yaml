@@ -1,0 +1,71 @@
+---
+id: GBT3740082019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 重型机械通用技术条件  第8部分：锻件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 重型机械通用技术条件  第8部分：锻件
+  type: main
+- language: en
+  script: Latn
+  content: Heavy mechanical general technical specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Heavy mechanical general technical specification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B13F82D04BCDEE588CF54535ECD2D1D4
+docidentifier:
+- content: GB/T 37400.8-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.85
+    text: Iron and steel forgings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2019'
+      content: GB/T 37400.8-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J32
+    text: 锻压
+  plannumber: GB/T 37400

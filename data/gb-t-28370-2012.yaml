@@ -1,0 +1,70 @@
+---
+id: GBT283702012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 长途客车内空气质量检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 长途客车内空气质量检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Detect methods for the air quality inside long distance coach
+  type: title-main
+- language: en
+  script: Latn
+  content: Detect methods for the air quality inside long distance coach
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43A08AFCB42D923D83988C72453A5FA7
+docidentifier:
+- content: GB/T 28370-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-04-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.20
+    text: Buses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28370-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T42
+    text: 客车
+  plannumber: GB/T 28370

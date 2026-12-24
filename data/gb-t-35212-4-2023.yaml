@@ -1,0 +1,73 @@
+---
+id: GBT3521242023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然气处理厂气体及溶液分析与脱硫、脱碳及硫磺回收分析评价方法  第4部分：用离子色谱法测定醇胺脱硫溶液中钠、镁、钙离子组成
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然气处理厂气体及溶液分析与脱硫、脱碳及硫磺回收分析评价方法  第4部分：用离子色谱法测定醇胺脱硫溶液中钠、镁、钙离子组成
+  type: main
+- language: en
+  script: Latn
+  content: Analysis and evaluation methods of gas and solution and desulfurization
+    decarbonization and sulfur recovery for natural gas treating plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Analysis and evaluation methods of gas and solution and desulfurization
+    decarbonization and sulfur recovery for natural gas treating plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=238567D3E94FC0F218AEA5FA8D5210A9
+docidentifier:
+- content: GB/T 35212.4-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.020'
+    text: Extraction and processing of petroleum and natural gas
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2023'
+      content: GB/T 35212.4-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E24
+    text: 天然气
+  plannumber: GB/T 35212

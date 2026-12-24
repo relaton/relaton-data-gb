@@ -1,0 +1,59 @@
+---
+id: GBT200842006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 植物保护机械  喷雾机  连接螺纹
+  type: title-main
+- language: zh
+  script: Hans
+  content: 植物保护机械  喷雾机  连接螺纹
+  type: main
+- language: en
+  script: Latn
+  content: 'Equipment for crop protection '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Equipment for crop protection '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A4B46EC2535F65097A6D7883012B6DCA
+docidentifier:
+- content: GB/T 20084-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.40
+    text: Plant care equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20084-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 20084

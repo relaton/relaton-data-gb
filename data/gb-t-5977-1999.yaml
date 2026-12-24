@@ -1,0 +1,59 @@
+---
+id: GBT59771999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电阻温度计用铂丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电阻温度计用铂丝
+  type: main
+- language: en
+  script: Latn
+  content: Platinum wires for resistance thermometers
+  type: title-main
+- language: en
+  script: Latn
+  content: Platinum wires for resistance thermometers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=254853F855B497F26FA98248A1F5D892
+docidentifier:
+- content: GB/T 5977-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 5977-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N05
+    text: 仪器、仪表用材料和元件
+  plannumber: GB/T 5977

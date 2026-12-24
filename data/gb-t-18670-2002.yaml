@@ -1,0 +1,59 @@
+---
+id: GBT186702002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化妆品分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化妆品分类
+  type: main
+- language: en
+  script: Latn
+  content: Cosmetic classification
+  type: title-main
+- language: en
+  script: Latn
+  content: Cosmetic classification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=25D9AAF629EEC07D7ADE367D698968A1
+docidentifier:
+- content: GB/T 18670-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.70
+    text: Cosmetics. Toiletries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18670-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y42
+    text: 化妆品
+  plannumber: GB/T 18670

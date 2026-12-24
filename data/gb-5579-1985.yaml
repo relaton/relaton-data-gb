@@ -1,0 +1,59 @@
+---
+id: GB55791985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用X射线设备高压电缆插头插座连接
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用X射线设备高压电缆插头插座连接
+  type: main
+- language: en
+  script: Latn
+  content: High
+  type: title-main
+- language: en
+  script: Latn
+  content: High
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D6402A95C1F0699C439BB8274958F57
+docidentifier:
+- content: GB 5579-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-10-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB 5579-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB 5579

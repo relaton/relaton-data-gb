@@ -1,0 +1,59 @@
+---
+id: GBT96301988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磁性氧化物制成的罐形磁芯及其附件的尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磁性氧化物制成的罐形磁芯及其附件的尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of pot
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of pot
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8D6FE740EC98EA1B415057EC18004E43
+docidentifier:
+- content: GB/T 9630-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9630-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L19
+    text: 磁性元器件
+  plannumber: GB/T 9630

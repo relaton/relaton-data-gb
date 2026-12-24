@@ -1,0 +1,59 @@
+---
+id: GBT176481998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 绝缘液体  局部放电起始电压测定  试验程序
+  type: title-main
+- language: zh
+  script: Hans
+  content: 绝缘液体  局部放电起始电压测定  试验程序
+  type: main
+- language: en
+  script: Latn
+  content: Insulating liquids
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulating liquids
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=444ACCC11FC484FA9D19BFEAAD38AC4B
+docidentifier:
+- content: GB/T 17648-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17648-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 17648

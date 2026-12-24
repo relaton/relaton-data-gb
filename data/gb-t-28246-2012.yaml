@@ -1,0 +1,70 @@
+---
+id: GBT282462012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高炉煤气能量回收透平膨胀机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高炉煤气能量回收透平膨胀机
+  type: main
+- language: en
+  script: Latn
+  content: Top gas pressure recovery turbine expander
+  type: title-main
+- language: en
+  script: Latn
+  content: Top gas pressure recovery turbine expander
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=68B52133FB5C0D3D1E4FF5E0855BE902
+docidentifier:
+- content: GB/T 28246-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28246-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J72
+    text: 压缩机、风机
+  plannumber: GB/T 28246

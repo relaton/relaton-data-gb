@@ -1,0 +1,59 @@
+---
+id: GBT794032001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气动  五气口方向控制阀  第3部分:功能识别编码体系
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气动  五气口方向控制阀  第3部分:功能识别编码体系
+  type: main
+- language: en
+  script: Latn
+  content: Pneumatic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Pneumatic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B99F7462BD1664549B18B459B94BC71
+docidentifier:
+- content: GB/T 7940.3-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-02-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2001'
+      content: GB/T 7940.3-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 7940

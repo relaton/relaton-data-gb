@@ -1,0 +1,59 @@
+---
+id: GBT128151991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁道客车照明设计基本参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁道客车照明设计基本参数
+  type: main
+- language: en
+  script: Latn
+  content: Design of illumination for railway passenger cars
+  type: title-main
+- language: en
+  script: Latn
+  content: Design of illumination for railway passenger cars
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5D626D02B7260DD41FC5FBA241DD136B
+docidentifier:
+- content: GB/T 12815-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-04-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 45.060.20
+    text: Trailing stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12815-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S51
+    text: 铁路客车
+  plannumber: GB/T 12815

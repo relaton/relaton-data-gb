@@ -1,0 +1,59 @@
+---
+id: GBT38051993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 特低电压(ELV)  限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 特低电压(ELV)  限值
+  type: main
+- language: en
+  script: Latn
+  content: Extra
+  type: title-main
+- language: en
+  script: Latn
+  content: Extra
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=46876506AE8CD147AC66636E34AA0333
+docidentifier:
+- content: GB/T 3805-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 3805-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 3805

@@ -1,0 +1,60 @@
+---
+id: GBT599122000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 香料烟  包装、标志与贮运
+  type: title-main
+- language: zh
+  script: Hans
+  content: 香料烟  包装、标志与贮运
+  type: main
+- language: en
+  script: Latn
+  content: Aromatic tobacco
+  type: title-main
+- language: en
+  script: Latn
+  content: Aromatic tobacco
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A82A24D8637038031F396B8B1B556C3
+docidentifier:
+- content: GB/T 5991.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.160'
+    text: Tobacco, tobacco products and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 5991.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X87
+    text: 烟草制品
+  plannumber: GB/T 5991

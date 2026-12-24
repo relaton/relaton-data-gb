@@ -1,0 +1,67 @@
+---
+id: GBT203672006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌  医疗保健机构湿热灭菌的确认和常规控制要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌  医疗保健机构湿热灭菌的确认和常规控制要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Sterilization of health care products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Sterilization of health care products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=13D858D56BEAC49687B5F53C12FA6922
+docidentifier:
+- content: GB/T 20367-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-06-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20367-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C47
+    text: 公共医疗设备
+  plannumber: GB/T 20367

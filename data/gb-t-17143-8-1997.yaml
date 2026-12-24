@@ -1,0 +1,60 @@
+---
+id: GBT1714381997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  系统管理  第8部分:安全审计跟踪功能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  系统管理  第8部分:安全审计跟踪功能
+  type: main
+- language: en
+  script: Latn
+  content: Informationtechnology
+  type: title-main
+- language: en
+  script: Latn
+  content: Informationtechnology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1634FEB2342040221B277CEA05C52AB8
+docidentifier:
+- content: GB/T 17143.8-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '1997'
+      content: GB/T 17143.8-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 17143

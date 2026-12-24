@@ -1,0 +1,71 @@
+---
+id: GBT2774822022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固定式燃料电池发电系统 第2部分：性能试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固定式燃料电池发电系统 第2部分：性能试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Stationary fuel cell power system
+  type: title-main
+- language: en
+  script: Latn
+  content: Stationary fuel cell power system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2D7DA5B2D9F4D55AB5E627A41BCDFA2D
+docidentifier:
+- content: GB/T 27748.2-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2022'
+      content: GB/T 27748.2-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K82
+    text: 化学电源
+  plannumber: GB/T 27748

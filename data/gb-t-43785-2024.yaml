@@ -1,0 +1,70 @@
+---
+id: GBT437852024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光钟性能表征及测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光钟性能表征及测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Characterization and measurement of the performance of optical clocks
+  type: title-main
+- language: en
+  script: Latn
+  content: Characterization and measurement of the performance of optical clocks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D9828B5B4F6F2B98C579A8F06F802429
+docidentifier:
+- content: GB/T 43785-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 43785-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A57
+    text: 时间、频率计量
+  plannumber: GB/T 43785

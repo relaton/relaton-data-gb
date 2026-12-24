@@ -1,0 +1,59 @@
+---
+id: GBT6752011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  碘
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  碘
+  type: main
+- language: en
+  script: Latn
+  content: 'Chemical reagent '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Chemical reagent '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CFF9AE778036D3AB70C4D9E38C811CF0
+docidentifier:
+- content: GB/T 675-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 675-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G62
+    text: 一般无机试剂
+  plannumber: GB/T 675

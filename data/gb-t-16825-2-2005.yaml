@@ -1,0 +1,71 @@
+---
+id: GBT1682522005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 静力单轴试验机的检验 第2部分：拉力蠕变试验机施加力的检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 静力单轴试验机的检验 第2部分：拉力蠕变试验机施加力的检验
+  type: main
+- language: en
+  script: Latn
+  content: Verification of static uniaxial testing machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Verification of static uniaxial testing machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E155873117E48406B8BAB11DD6874C8E
+docidentifier:
+- content: GB/T 16825.2-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.060'
+    text: Mechanical testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2005'
+      content: GB/T 16825.2-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H22
+    text: 金属力学性能试验方法
+  plannumber: GB/T 16825

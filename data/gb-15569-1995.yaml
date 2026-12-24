@@ -1,0 +1,59 @@
+---
+id: GB155691995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业植物调运检疫规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业植物调运检疫规程
+  type: main
+- language: en
+  script: Latn
+  content: Plant quarantine rules transporting of agricultural plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Plant quarantine rules transporting of agricultural plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E5C5D57E7F1239C770763A645DD65ABA
+docidentifier:
+- content: GB 15569-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.020'
+    text: Farming and forestry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 15569-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B16
+    text: 植物检疫、病虫害防治
+  plannumber: GB 15569

@@ -1,0 +1,59 @@
+---
+id: GBT12372000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件标记方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件标记方法
+  type: main
+- language: en
+  script: Latn
+  content: Designation system for fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Designation system for fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71AC3D46378BE90B84CA4961BEDC4511
+docidentifier:
+- content: GB/T 1237-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.01
+    text: Fasteners in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 1237-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 1237

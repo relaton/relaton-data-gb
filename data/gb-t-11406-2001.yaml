@@ -1,0 +1,59 @@
+---
+id: GBT114062001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业邻苯二甲酸二辛酯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业邻苯二甲酸二辛酯
+  type: main
+- language: en
+  script: Latn
+  content: Di
+  type: title-main
+- language: en
+  script: Latn
+  content: Di
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=38399830A8482D1C9AD3E92F80534798
+docidentifier:
+- content: GB/T 11406-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.080'
+    text: Organic chemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 11406-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G71
+    text: 化学助剂
+  plannumber: GB/T 11406

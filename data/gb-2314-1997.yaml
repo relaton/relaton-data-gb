@@ -1,0 +1,59 @@
+---
+id: GB23141997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力金具通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力金具通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General technical requirements for electric powerfittings
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical requirements for electric powerfittings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4B2842569A5B42B555BA57734E9D1DBC
+docidentifier:
+- content: GB 2314-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 2314-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K47
+    text: 输电线路器材
+  plannumber: GB 2314

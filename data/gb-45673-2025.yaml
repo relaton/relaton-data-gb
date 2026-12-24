@@ -1,0 +1,71 @@
+---
+id: GB456732025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 危险化学品企业安全生产标准化通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 危险化学品企业安全生产标准化通用规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for safety production standardization of hazardous
+    chemical enterprises
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for safety production standardization of hazardous
+    chemical enterprises
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2B5FB91F00A1C10AE3750A6DEF40C749
+docidentifier:
+- content: GB 45673-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB 45673-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G 09
+  plannumber: GB 45673

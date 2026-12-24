@@ -1,0 +1,56 @@
+---
+id: GB104401989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 圆柱形复合罐
+  type: title-main
+- language: zh
+  script: Hans
+  content: 圆柱形复合罐
+  type: main
+- language: en
+  script: Latn
+  content: Round composite cans
+  type: title-main
+- language: en
+  script: Latn
+  content: Round composite cans
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8EA92493BC028A1CBE6B3472B46E6CD4
+docidentifier:
+- content: GB 10440-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 10440-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB 10440

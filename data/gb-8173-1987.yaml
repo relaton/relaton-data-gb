@@ -1,0 +1,59 @@
+---
+id: GB81731987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农用粉煤灰中污染物控制标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农用粉煤灰中污染物控制标准
+  type: main
+- language: en
+  script: Latn
+  content: Control standards of pollutants in fly ash for agricultural use
+  type: title-main
+- language: en
+  script: Latn
+  content: Control standards of pollutants in fly ash for agricultural use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D343C14552A86D8A27CC6AE81C88A277
+docidentifier:
+- content: GB 8173-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.030'
+    text: Wastes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 8173-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z71
+    text: 一般固体废弃物控制标准
+  plannumber: GB 8173

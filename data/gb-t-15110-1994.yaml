@@ -1,0 +1,59 @@
+---
+id: GBT151101994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印刷定位系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印刷定位系统
+  type: main
+- language: en
+  script: Latn
+  content: Register system for printing
+  type: title-main
+- language: en
+  script: Latn
+  content: Register system for printing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8B256483DAA64E781B06FF4AE7ED92E
+docidentifier:
+- content: GB/T 15110-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.100'
+    text: Graphic technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15110-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A17
+    text: 印刷技术
+  plannumber: GB/T 15110

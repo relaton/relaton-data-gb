@@ -1,0 +1,60 @@
+---
+id: GBT1768031999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂应急计划与准备准则  场外应急设施功能与特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂应急计划与准备准则  场外应急设施功能与特性
+  type: main
+- language: en
+  script: Latn
+  content: Criteria for emergency planning and preparedness for nuclear power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Criteria for emergency planning and preparedness for nuclear power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C2E6FA3C0E7E8025689181079CEFD217
+docidentifier:
+- content: GB/T 17680.3-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1999'
+      content: GB/T 17680.3-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F77
+    text: 核幅射事故应急与处理
+  plannumber: GB/T 17680

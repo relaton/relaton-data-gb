@@ -1,0 +1,60 @@
+---
+id: GBT1765111998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电缆或光缆在特定条件下燃烧的烟密度测定  第1部分:试验装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电缆或光缆在特定条件下燃烧的烟密度测定  第1部分:试验装置
+  type: main
+- language: en
+  script: Latn
+  content: Measurement of smoke density of cables burning under defined conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of smoke density of cables burning under defined conditions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7E43F7A5567EEABAA4A4AE051517974E
+docidentifier:
+- content: GB/T 17651.1-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1998'
+      content: GB/T 17651.1-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 17651

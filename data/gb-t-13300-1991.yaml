@@ -1,0 +1,59 @@
+---
+id: GBT133001991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高电阻电热合金快速寿命试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高电阻电热合金快速寿命试验方法
+  type: main
+- language: en
+  script: Latn
+  content: High resistance alloys for electrical heating
+  type: title-main
+- language: en
+  script: Latn
+  content: High resistance alloys for electrical heating
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CF6C50FD0AFDFB18C8E3669E47FFD147
+docidentifier:
+- content: GB/T 13300-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13300-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H21
+    text: 金属物理性能试验方法
+  plannumber: GB/T 13300

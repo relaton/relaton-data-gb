@@ -1,0 +1,56 @@
+---
+id: GBT164681996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 静电感应晶体管系列型谱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 静电感应晶体管系列型谱
+  type: main
+- language: en
+  script: Latn
+  content: Series programmes for static induction transistors
+  type: title-main
+- language: en
+  script: Latn
+  content: Series programmes for static induction transistors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=490F7D262DD9179408D0C8966725D566
+docidentifier:
+- content: GB/T 16468-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-07-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16468-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L44
+    text: 场效应器件
+  plannumber: GB/T 16468

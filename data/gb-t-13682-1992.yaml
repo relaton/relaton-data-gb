@@ -1,0 +1,59 @@
+---
+id: GBT136821992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 螺纹紧固件轴向载荷疲劳试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 螺纹紧固件轴向载荷疲劳试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Axial load fatigue testing for threadedfasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Axial load fatigue testing for threadedfasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=775B678A02D49D3F0C4B6413CFCBFA08
+docidentifier:
+- content: GB/T 13682-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-09-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.060'
+    text: Fasteners
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13682-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 13682

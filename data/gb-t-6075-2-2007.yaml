@@ -1,0 +1,60 @@
+---
+id: GBT607522007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '在非旋转部件上测量和评价机器的机械振动  第2部分: 50MW以上,额定转速1500r/min、1800r/min、3000r/min、3600r/min陆地安装的汽轮机和发电机'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '在非旋转部件上测量和评价机器的机械振动  第2部分: 50MW以上,额定转速1500r/min、1800r/min、3000r/min、3600r/min陆地安装的汽轮机和发电机'
+  type: main
+- language: en
+  script: Latn
+  content: 'Mechanical vibration '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Mechanical vibration '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=24E9CE893584E5B9891D857D24792488
+docidentifier:
+- content: GB/T 6075.2-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-04-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2007'
+      content: GB/T 6075.2-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 6075

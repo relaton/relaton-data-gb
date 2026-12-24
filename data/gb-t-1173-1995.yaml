@@ -1,0 +1,59 @@
+---
+id: GBT11731995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸造铝合金
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸造铝合金
+  type: main
+- language: en
+  script: Latn
+  content: Casting aluminium alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Casting aluminium alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B121564A2C0DB75FB76295D11A5702DE
+docidentifier:
+- content: GB/T 1173-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 1173-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 1173

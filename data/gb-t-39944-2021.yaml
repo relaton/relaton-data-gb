@@ -1,0 +1,70 @@
+---
+id: GBT399442021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 筒子纱数字化染色成套装备  通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 筒子纱数字化染色成套装备  通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Digital cone yarn dyeing complete equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital cone yarn dyeing complete equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EACE1647639E47A32909FE487EF6A7D9
+docidentifier:
+- content: GB/T 39944-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.50
+    text: Dyeing and finishing equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 39944-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W95
+    text: 染整机械与器具
+  plannumber: GB/T 39944

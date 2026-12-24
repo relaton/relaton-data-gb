@@ -1,0 +1,59 @@
+---
+id: GBT239322009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑用金属面绝热夹芯板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑用金属面绝热夹芯板
+  type: main
+- language: en
+  script: Latn
+  content: Double skin metal faced insulating panels for building
+  type: title-main
+- language: en
+  script: Latn
+  content: Double skin metal faced insulating panels for building
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E206007266EF2B28003EF9F23EEBB2B0
+docidentifier:
+- content: GB/T 23932-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23932-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q25
+    text: 绝热、吸声、轻质与防火材料
+  plannumber: GB/T 23932

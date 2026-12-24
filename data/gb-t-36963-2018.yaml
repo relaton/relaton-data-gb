@@ -1,0 +1,72 @@
+---
+id: GBT369632018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光伏建筑一体化系统防雷技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光伏建筑一体化系统防雷技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications for lightning protection of building integrated
+    photovoltaic systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications for lightning protection of building integrated
+    photovoltaic systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=273055C3FB5D6B4E157EB030C111D83A
+docidentifier:
+- content: GB/T 36963-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.120.40
+    text: Lightning protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36963-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M04
+    text: 基础标准和通用方法
+  plannumber: GB/T 36963

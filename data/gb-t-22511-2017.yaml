@@ -1,0 +1,70 @@
+---
+id: GBT225112017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化工产品包装用铝瓶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化工产品包装用铝瓶
+  type: main
+- language: en
+  script: Latn
+  content: Aluminum bottles packaging for chemical products
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminum bottles packaging for chemical products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F22D96EDFC9C06CAB46B605CFA254F0
+docidentifier:
+- content: GB/T 22511-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.100'
+    text: Bottles. Pots. Jars
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 22511-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 22511

@@ -1,0 +1,71 @@
+---
+id: GBT417182022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂关键设备状态监测管理导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂关键设备状态监测管理导则
+  type: main
+- language: en
+  script: Latn
+  content: Guideline for critical component condition monitoring management in nuclear
+    power plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Guideline for critical component condition monitoring management in nuclear
+    power plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=93D78CE6EB00367266AF32A40B84AF74
+docidentifier:
+- content: GB/T 41718-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41718-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F 69
+  plannumber: GB/T 41718

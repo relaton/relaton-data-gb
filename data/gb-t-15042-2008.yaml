@@ -1,0 +1,59 @@
+---
+id: GBT150422008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灯用附件  放电灯(管形荧光灯除外)用镇流器  性能要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灯用附件  放电灯(管形荧光灯除外)用镇流器  性能要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Auxiliaries for lamps '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Auxiliaries for lamps '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E72F8176258EA02F61FA520D0457BB85
+docidentifier:
+- content: GB/T 15042-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.30
+    text: Fluorescent lamps. Discharge lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 15042-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K74
+    text: 灯具附件
+  plannumber: GB/T 15042

@@ -1,0 +1,70 @@
+---
+id: GBT443372024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海平面变化观测与影响评价
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海平面变化观测与影响评价
+  type: main
+- language: en
+  script: Latn
+  content: Sea level change observation and impact assessment
+  type: title-main
+- language: en
+  script: Latn
+  content: Sea level change observation and impact assessment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=821C3219CAF32E8102549AF345311A5E
+docidentifier:
+- content: GB/T 44337-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44337-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A45
+    text: 海洋学
+  plannumber: GB/T 44337

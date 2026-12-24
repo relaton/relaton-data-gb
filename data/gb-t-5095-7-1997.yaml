@@ -1,0 +1,60 @@
+---
+id: GBT509571997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用机电元件  基本试验规程及测量方法  第7部分:机械操作试验和密封性试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用机电元件  基本试验规程及测量方法  第7部分:机械操作试验和密封性试验
+  type: main
+- language: en
+  script: Latn
+  content: Electromechanical components for electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromechanical components for electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C368111041654926E68D6234B2933FE8
+docidentifier:
+- content: GB/T 5095.7-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.220'
+    text: Electromechanical components for electronic and telecommunications equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1997'
+      content: GB/T 5095.7-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 5095

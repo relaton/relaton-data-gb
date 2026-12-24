@@ -1,0 +1,59 @@
+---
+id: GBT88442003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压铸模技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压铸模技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specification of the die
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of the die
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=00EF25E39D6E2A041D37D7C2224EE021
+docidentifier:
+- content: GB/T 8844-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.30
+    text: Moulding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 8844-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J46
+    text: 模具
+  plannumber: GB/T 8844

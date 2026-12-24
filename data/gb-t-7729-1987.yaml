@@ -1,0 +1,56 @@
+---
+id: GBT77291987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冶金产品化学分析  分光光度法通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冶金产品化学分析  分光光度法通则
+  type: main
+- language: en
+  script: Latn
+  content: Chemical analysis of metallurgical products
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical analysis of metallurgical products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9980BDCCE37930CB3CB9D6CF2AE9BC88
+docidentifier:
+- content: GB/T 7729-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7729-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H10
+    text: 金属化学分析方法综合
+  plannumber: GB/T 7729

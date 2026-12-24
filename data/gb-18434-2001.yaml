@@ -1,0 +1,59 @@
+---
+id: GB184342001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 油船油码头安全作业规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 油船油码头安全作业规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety operation rules for oil tankers and terminals
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety operation rules for oil tankers and terminals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3019906C01A4D347E014813414C00085
+docidentifier:
+- content: GB 18434-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18434-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 18434

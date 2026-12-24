@@ -1,0 +1,59 @@
+---
+id: GBT258672010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 根菜类  冷藏和冷藏运输
+  type: title-main
+- language: zh
+  script: Hans
+  content: 根菜类  冷藏和冷藏运输
+  type: main
+- language: en
+  script: Latn
+  content: 'Root vegetables '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Root vegetables '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2D97ECC7C09A277ED37D350371B2E7BD
+docidentifier:
+- content: GB/T 25867-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25867-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 25867

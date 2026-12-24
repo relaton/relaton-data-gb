@@ -1,0 +1,59 @@
+---
+id: GBT174782004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压直流电源设备的性能特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压直流电源设备的性能特性
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C59F85A92D525E0E48D07656468253AE
+docidentifier:
+- content: GB/T 17478-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 17478-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K81
+    text: 交直流电源装置
+  plannumber: GB/T 17478

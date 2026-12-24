@@ -1,0 +1,71 @@
+---
+id: GBT1728632010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液态烃动态测量  体积计量流量计检定系统  第3部分：脉冲插入技术
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液态烃动态测量  体积计量流量计检定系统  第3部分：脉冲插入技术
+  type: main
+- language: en
+  script: Latn
+  content: 'Liquid hydrocarbon '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Liquid hydrocarbon '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F8072BF10DDC396C72B24ACB4C03D892
+docidentifier:
+- content: GB/T 17286.3-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.30
+    text: Volumetric equipment and measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2010'
+      content: GB/T 17286.3-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E98
+    text: 油、气集输设备
+  plannumber: GB/T 17286

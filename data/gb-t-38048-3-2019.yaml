@@ -1,0 +1,71 @@
+---
+id: GBT3804832019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 表面清洁器具 第3部分：湿式地毯清洁器具 性能测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 表面清洁器具 第3部分：湿式地毯清洁器具 性能测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Surface cleaning appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface cleaning appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0148069043C2DCC2876A0D0FBA0C3F5A
+docidentifier:
+- content: GB/T 38048.3-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.080'
+    text: Cleaning appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2019'
+      content: GB/T 38048.3-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y62
+    text: 家用清洁、整容器具
+  plannumber: GB/T 38048

@@ -1,0 +1,63 @@
+---
+id: GBT60742006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 板式链、连接环和槽轮
+  type: title-intro
+- language: zh
+  script: Hans
+  content: 尺寸、测量力和抗拉强度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 板式链、连接环和槽轮 - 尺寸、测量力和抗拉强度
+  type: main
+- language: en
+  script: Latn
+  content: Leaf chains
+  type: title-main
+- language: en
+  script: Latn
+  content: Leaf chains
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8CCF34BC961A98FB394AFAF5EA6D7C72
+docidentifier:
+- content: GB/T 6074-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.30
+    text: Chain drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 6074-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 6074

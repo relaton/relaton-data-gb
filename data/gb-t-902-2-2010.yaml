@@ -1,0 +1,60 @@
+---
+id: GBT90222010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电弧螺柱焊用焊接螺柱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电弧螺柱焊用焊接螺柱
+  type: main
+- language: en
+  script: Latn
+  content: Threaded studs for drawn arc stud welding with ceramic ferrule
+  type: title-main
+- language: en
+  script: Latn
+  content: Threaded studs for drawn arc stud welding with ceramic ferrule
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F03203EE53E3B950BE9AFC03B7E6F21
+docidentifier:
+- content: GB/T 902.2-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2010'
+      content: GB/T 902.2-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 902

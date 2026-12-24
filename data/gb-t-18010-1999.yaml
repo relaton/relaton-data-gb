@@ -1,0 +1,59 @@
+---
+id: GBT180101999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 腰果仁  规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 腰果仁  规格
+  type: main
+- language: en
+  script: Latn
+  content: Cashew kernels
+  type: title-main
+- language: en
+  script: Latn
+  content: Cashew kernels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7AF9DC7372F3B44DD3BE3FAC773C232F
+docidentifier:
+- content: GB/T 18010-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.10
+    text: Fruits and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 18010-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B33
+    text: 油料作物与产品
+  plannumber: GB/T 18010

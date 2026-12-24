@@ -1,0 +1,70 @@
+---
+id: GBT188772020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 有机无机复混肥料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 有机无机复混肥料
+  type: main
+- language: en
+  script: Latn
+  content: Organic inorganic compound fertilizer
+  type: title-main
+- language: en
+  script: Latn
+  content: Organic inorganic compound fertilizer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1D058CB95DC9BD89C0CFDFEF9B9A2DDE
+docidentifier:
+- content: GB/T 18877-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 18877-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G21
+    text: 化肥、化学土壤调理剂
+  plannumber: GB/T 18877

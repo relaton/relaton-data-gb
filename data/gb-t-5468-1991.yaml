@@ -1,0 +1,59 @@
+---
+id: GBT54681991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锅炉烟尘测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锅炉烟尘测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement method of smoke and dust emission from boilers
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement method of smoke and dust emission from boilers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=87BB981EC6E52F348C09608B66CC0173
+docidentifier:
+- content: GB/T 5468-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-11-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 5468-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z25
+    text: 废气排放污染物分析方法
+  plannumber: GB/T 5468

@@ -1,0 +1,59 @@
+---
+id: GBT193942003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光伏(PV)组件紫外试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光伏(PV)组件紫外试验
+  type: main
+- language: en
+  script: Latn
+  content: UV test for photovoltaic
+  type: title-main
+- language: en
+  script: Latn
+  content: UV test for photovoltaic
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=115A72CC00E8F67BDE665A9CF67BC987
+docidentifier:
+- content: GB/T 19394-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19394-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K83
+    text: 物理电源
+  plannumber: GB/T 19394

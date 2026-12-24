@@ -1,0 +1,70 @@
+---
+id: GBT30272012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用白炽照明灯具
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用白炽照明灯具
+  type: main
+- language: en
+  script: Latn
+  content: Marine incandescent illumination lights
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine incandescent illumination lights
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=721E0A40A7261482D78001853F3C410D
+docidentifier:
+- content: GB/T 3027-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 3027-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U63
+    text: 船用照明与其他电器
+  plannumber: GB/T 3027

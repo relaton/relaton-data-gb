@@ -1,0 +1,71 @@
+---
+id: GBT1020942010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磷酸一铵、磷酸二铵的测定方法  第4部分：粒度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磷酸一铵、磷酸二铵的测定方法  第4部分：粒度
+  type: main
+- language: en
+  script: Latn
+  content: 'Determination of monoammonium phosphate and diammonium phoshpate '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Determination of monoammonium phosphate and diammonium phoshpate '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63BA2782684325F003DB22E71C1E18B5
+docidentifier:
+- content: GB/T 10209.4-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2010'
+      content: GB/T 10209.4-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G20
+    text: 化肥基础标准与通用方法
+  plannumber: GB/T 10209

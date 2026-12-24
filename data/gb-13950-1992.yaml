@@ -1,0 +1,56 @@
+---
+id: GB139501992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气绝缘用聚酯薄膜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气绝缘用聚酯薄膜
+  type: main
+- language: en
+  script: Latn
+  content: Polyester film used as electrical insulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyester film used as electrical insulation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AB384A58CD7A9E989AF95B43FFEBDB10
+docidentifier:
+- content: GB 13950-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13950-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB 13950

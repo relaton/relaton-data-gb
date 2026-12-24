@@ -1,0 +1,71 @@
+---
+id: GBT2800412021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸尿裤 第1部分：婴儿纸尿裤
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸尿裤 第1部分：婴儿纸尿裤
+  type: main
+- language: en
+  script: Latn
+  content: Disposable diapers
+  type: title-main
+- language: en
+  script: Latn
+  content: Disposable diapers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D074A0CE4190CBABE8C9B0A7D4FEAC86
+docidentifier:
+- content: GB/T 28004.1-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.080'
+    text: Paper products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2021'
+      content: GB/T 28004.1-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y39
+    text: 其他纸
+  plannumber: GB/T 28004

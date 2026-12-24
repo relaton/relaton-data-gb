@@ -1,0 +1,59 @@
+---
+id: GBT134281992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 增量调制终端设备测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 增量调制终端设备测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measurement for the delta modulation equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement for the delta modulation equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27945C816BE068689B478EB914ED38F1
+docidentifier:
+- content: GB/T 13428-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-03-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13428-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 13428

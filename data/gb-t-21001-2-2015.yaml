@@ -1,0 +1,60 @@
+---
+id: GBT2100122015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 制冷陈列柜  第2部分：分类、要求和试验条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 制冷陈列柜  第2部分：分类、要求和试验条件
+  type: main
+- language: en
+  script: Latn
+  content: Refrigerated display cabinets
+  type: title-main
+- language: en
+  script: Latn
+  content: Refrigerated display cabinets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=243877A82E424A8FC6666ECC09C169F4
+docidentifier:
+- content: GB/T 21001.2-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.130.20
+    text: Commercial refrigerating appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2015'
+      content: GB/T 21001.2-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB/T 21001

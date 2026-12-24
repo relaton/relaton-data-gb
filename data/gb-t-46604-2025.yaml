@@ -1,0 +1,69 @@
+---
+id: GBT466042025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 膜生物反应器有机平板膜组器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 膜生物反应器有机平板膜组器
+  type: main
+- language: en
+  script: Latn
+  content: Organic flat membrane unit for membrane bioreactor
+  type: title-main
+- language: en
+  script: Latn
+  content: Organic flat membrane unit for membrane bioreactor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C48CCCFA67D45D78DA1AE41FC4C5F13
+docidentifier:
+- content: GB/T 46604-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30;13.020
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 46604-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J88
+    text: 环境保护设备
+  plannumber: GB/T 46604

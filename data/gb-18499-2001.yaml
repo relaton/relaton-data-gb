@@ -1,0 +1,59 @@
+---
+id: GB184992001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途的剩余电流动作保护器(RCD)  电磁兼容性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途的剩余电流动作保护器(RCD)  电磁兼容性
+  type: main
+- language: en
+  script: Latn
+  content: Residual currentoperated protective devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Residual currentoperated protective devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C55A3C93C4069FDBED90961AD625528
+docidentifier:
+- content: GB 18499-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18499-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB 18499

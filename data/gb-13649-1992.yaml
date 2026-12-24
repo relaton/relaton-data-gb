@@ -1,0 +1,59 @@
+---
+id: GB136491992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 杀螟硫磷原药
+  type: title-main
+- language: zh
+  script: Hans
+  content: 杀螟硫磷原药
+  type: main
+- language: en
+  script: Latn
+  content: Fenitrothion technical
+  type: title-main
+- language: en
+  script: Latn
+  content: Fenitrothion technical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC01E488D0BA2F62772BE15342C84F29
+docidentifier:
+- content: GB 13649-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13649-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB 13649

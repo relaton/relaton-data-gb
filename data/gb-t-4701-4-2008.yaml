@@ -1,0 +1,71 @@
+---
+id: GBT470142008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钛铁  锰含量的测定  亚砷酸盐  亚硝酸盐滴定法和高碘酸盐光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钛铁  锰含量的测定  亚砷酸盐  亚硝酸盐滴定法和高碘酸盐光度法
+  type: main
+- language: en
+  script: Latn
+  content: 'Ferrotitanium '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ferrotitanium '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=47336EAA35B2A375DD0EDD86B0C5C164
+docidentifier:
+- content: GB/T 4701.4-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2008'
+      content: GB/T 4701.4-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 4701

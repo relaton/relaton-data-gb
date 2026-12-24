@@ -1,0 +1,60 @@
+---
+id: GBT454991984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁道车辆名词术语  电气装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁道车辆名词术语  电气装置
+  type: main
+- language: en
+  script: Latn
+  content: Rolling stock terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling stock terms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0BD187E6EAD5ED06D8C8B74BC7C7D93C
+docidentifier:
+- content: GB/T 4549.9-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-07-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '1984'
+      content: GB/T 4549.9-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S50
+    text: 铁路车辆综合
+  plannumber: GB/T 4549

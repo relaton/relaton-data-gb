@@ -1,0 +1,60 @@
+---
+id: GBT2141122009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气工业井下设备  人工举升用螺杆泵系统  第2部分：地面驱动装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气工业井下设备  人工举升用螺杆泵系统  第2部分：地面驱动装置
+  type: main
+- language: en
+  script: Latn
+  content: 'Downhole equipment for petroleum and natural gas industries '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Downhole equipment for petroleum and natural gas industries '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A87B7954630DF4274988425B146AFC6E
+docidentifier:
+- content: GB/T 21411.2-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2009'
+      content: GB/T 21411.2-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E92
+    text: 石油钻采设备与仪器
+  plannumber: GB/T 21411

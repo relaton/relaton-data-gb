@@ -1,0 +1,71 @@
+---
+id: GBT7052008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内六角量规
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内六角量规
+  type: main
+- language: en
+  script: Latn
+  content: Gauging of hexagon sockets
+  type: title-main
+- language: en
+  script: Latn
+  content: Gauging of hexagon sockets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=80FAC70D732306AA4706B2844D8A37B5
+docidentifier:
+- content: GB/T 70.5-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2008'
+      content: GB/T 70.5-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 70

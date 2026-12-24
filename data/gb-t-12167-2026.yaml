@@ -1,0 +1,69 @@
+---
+id: GBT121672026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带电作业用卡线器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带电作业用卡线器
+  type: main
+- language: en
+  script: Latn
+  content: Wire clamps for live working
+  type: title-main
+- language: en
+  script: Latn
+  content: Wire clamps for live working
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=260C4B8F235469339DF1D2C35CB9D079
+docidentifier:
+- content: GB/T 12167-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.260;25.140
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 12167-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F20
+    text: 电力综合
+  plannumber: GB/T 12167

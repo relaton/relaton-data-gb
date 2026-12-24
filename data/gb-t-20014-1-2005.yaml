@@ -1,0 +1,71 @@
+---
+id: GBT2001412005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 良好农业规范  第1部分：术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 良好农业规范  第1部分：术语
+  type: main
+- language: en
+  script: Latn
+  content: 'Good agricultural practice '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Good agricultural practice '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5CE30FEF24E9690D71CE7629BC0C22DB
+docidentifier:
+- content: GB/T 20014.1-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2005'
+      content: GB/T 20014.1-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B04
+    text: 基础标准与通用方法
+  plannumber: GB/T 20014

@@ -1,0 +1,59 @@
+---
+id: GBT151191994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集装箱常用残损代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集装箱常用残损代码
+  type: main
+- language: en
+  script: Latn
+  content: General codes for broken and damaged container
+  type: title-main
+- language: en
+  script: Latn
+  content: General codes for broken and damaged container
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=66767C1C8D66DCDD58CB6632649804CA
+docidentifier:
+- content: GB/T 15119-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15119-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 15119

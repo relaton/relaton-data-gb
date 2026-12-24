@@ -1,0 +1,70 @@
+---
+id: GBT179362022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卡口灯座
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卡口灯座
+  type: main
+- language: en
+  script: Latn
+  content: Bayonet lampholders
+  type: title-main
+- language: en
+  script: Latn
+  content: Bayonet lampholders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5765D7E7BA85799E8A35488CDC27D5BA
+docidentifier:
+- content: GB/T 17936-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.10
+    text: Lamp caps and holders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 17936-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K74
+    text: 灯具附件
+  plannumber: GB/T 17936

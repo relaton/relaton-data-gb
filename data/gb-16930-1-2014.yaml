@@ -1,0 +1,71 @@
+---
+id: GB1693012014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 盲杖  第1部分：安全色标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 盲杖  第1部分：安全色标志
+  type: main
+- language: en
+  script: Latn
+  content: Tactile sticks
+  type: title-main
+- language: en
+  script: Latn
+  content: Tactile sticks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3B6048A3DEEE86E8A2B936CC3C242153
+docidentifier:
+- content: GB 16930.1-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.180'
+    text: Aids for disabled or handicapped persons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2014'
+      content: GB 16930.1-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C45
+    text: 体外循环、人工脏器、假体装置
+  plannumber: GB 16930

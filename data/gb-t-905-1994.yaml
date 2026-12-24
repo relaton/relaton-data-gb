@@ -1,0 +1,59 @@
+---
+id: GBT9051994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冷拉圆钢、方钢、六角钢尺寸、外形、重量及允许偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冷拉圆钢、方钢、六角钢尺寸、外形、重量及允许偏差
+  type: main
+- language: en
+  script: Latn
+  content: Dimension
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimension
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C803CF4F90DAC9DD2CD840063AD8606C
+docidentifier:
+- content: GB/T 905-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.70
+    text: Steel profiles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 905-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H40
+    text: 钢铁产品综合
+  plannumber: GB/T 905

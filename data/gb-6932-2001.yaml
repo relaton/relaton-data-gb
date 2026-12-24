@@ -1,0 +1,59 @@
+---
+id: GB69322001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用燃气快速热水器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用燃气快速热水器
+  type: main
+- language: en
+  script: Latn
+  content: Domestic gas instantaneous water heater
+  type: title-main
+- language: en
+  script: Latn
+  content: Domestic gas instantaneous water heater
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2137A9357CEAD7CCF92DAC32CB377330
+docidentifier:
+- content: GB 6932-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.100'
+    text: Domestic, commercial and industrial heating appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 6932-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q82
+    text: 供气器材设备
+  plannumber: GB 6932

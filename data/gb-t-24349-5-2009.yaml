@@ -1,0 +1,71 @@
+---
+id: GBT2434952009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  圆柱形筒管  第5部分：合成长丝用筒管的尺寸、偏差和标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  圆柱形筒管  第5部分：合成长丝用筒管的尺寸、偏差和标记
+  type: main
+- language: en
+  script: Latn
+  content: 'Textile machinery and accessories '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Textile machinery and accessories '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33113D6D1647D9D726F62D65A7EFE4A8
+docidentifier:
+- content: GB/T 24349.5-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '59.120'
+    text: Textile machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2009'
+      content: GB/T 24349.5-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 24349

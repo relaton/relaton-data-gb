@@ -1,0 +1,59 @@
+---
+id: GBT164141996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤矿科技术语  岩石力学
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤矿科技术语  岩石力学
+  type: main
+- language: en
+  script: Latn
+  content: Terms relating to coal mining
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms relating to coal mining
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6FD5417762B7F206D4DA929D99CC47E7
+docidentifier:
+- content: GB/T 16414-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-06-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16414-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D20
+    text: 固体燃料矿综合
+  plannumber: GB/T 16414

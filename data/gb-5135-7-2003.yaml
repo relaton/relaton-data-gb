@@ -1,0 +1,60 @@
+---
+id: GB513572003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '自动喷水灭火系统  第7部分: 水流指示器'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '自动喷水灭火系统  第7部分: 水流指示器'
+  type: main
+- language: en
+  script: Latn
+  content: Automatic sprinkler system
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic sprinkler system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DCE520A8D6B5F9EF2EE5F86460B158AB
+docidentifier:
+- content: GB 5135.7-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2003'
+      content: GB 5135.7-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C83
+    text: 灭火技术
+  plannumber: GB 5135

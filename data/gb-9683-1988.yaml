@@ -1,0 +1,59 @@
+---
+id: GB96831988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 复合食品包装袋卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 复合食品包装袋卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for composite laminated foodpackaging bag
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for composite laminated foodpackaging bag
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=557A035CFE7F39A82B8ABCC7644902B4
+docidentifier:
+- content: GB 9683-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 9683-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 9683

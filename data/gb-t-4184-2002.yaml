@@ -1,0 +1,59 @@
+---
+id: GBT41842002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钨铼合金丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钨铼合金丝
+  type: main
+- language: en
+  script: Latn
+  content: Tungsten
+  type: title-main
+- language: en
+  script: Latn
+  content: Tungsten
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=97C38875CD34FD6956D380E1DE8AAF55
+docidentifier:
+- content: GB/T 4184-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-07-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.080'
+    text: Ferrous metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 4184-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L90
+    text: 电子技术专用材料
+  plannumber: GB/T 4184

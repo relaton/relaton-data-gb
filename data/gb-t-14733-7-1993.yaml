@@ -1,0 +1,60 @@
+---
+id: GBT1473371993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电信术语  振荡、信号和相关器件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电信术语  振荡、信号和相关器件
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for telecommunications
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for telecommunications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=061B9D2376712C9F1368E561247A87BF
+docidentifier:
+- content: GB/T 14733.7-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1993'
+      content: GB/T 14733.7-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M04
+    text: 基础标准和通用方法
+  plannumber: GB/T 14733

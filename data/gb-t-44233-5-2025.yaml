@@ -1,0 +1,71 @@
+---
+id: GBT4423352025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蓄电池和蓄电池组安装的安全要求 第5部分：固定锂离子电池的安全操作
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蓄电池和蓄电池组安装的安全要求 第5部分：固定锂离子电池的安全操作
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for secondary batteries and battery installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for secondary batteries and battery installations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5015F2FA0D6E1FC5CDCE5FD986DC656E
+docidentifier:
+- content: GB/T 44233.5-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2025'
+      content: GB/T 44233.5-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K84
+    text: 蓄电能装置
+  plannumber: GB/T 44233

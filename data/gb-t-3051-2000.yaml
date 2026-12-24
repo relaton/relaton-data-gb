@@ -1,0 +1,59 @@
+---
+id: GBT30512000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无机化工产品中氯化物含量测定的通用方法  汞量法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无机化工产品中氯化物含量测定的通用方法  汞量法
+  type: main
+- language: en
+  script: Latn
+  content: Inorganic chemical products for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Inorganic chemical products for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=51B08524B3EBCCB7C3E00260E0FC74ED
+docidentifier:
+- content: GB/T 3051-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 3051-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G10
+    text: 无机化工原料综合
+  plannumber: GB/T 3051

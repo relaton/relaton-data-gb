@@ -1,0 +1,60 @@
+---
+id: GBT880432003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '热塑性塑料管材  拉伸性能测定  第3部分: 聚烯烃管材'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '热塑性塑料管材  拉伸性能测定  第3部分: 聚烯烃管材'
+  type: main
+- language: en
+  script: Latn
+  content: Thermoplastic pipes
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermoplastic pipes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2452808E0586EEA2146EB89A6EFBB7E2
+docidentifier:
+- content: GB/T 8804.3-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2003'
+      content: GB/T 8804.3-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 8804

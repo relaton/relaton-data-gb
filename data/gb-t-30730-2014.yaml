@@ -1,0 +1,70 @@
+---
+id: GBT307302014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤炭机械化采样系统技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤炭机械化采样系统技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specifications of mechanical sampling equipment for coal
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications of mechanical sampling equipment for coal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F29AE700C1FB082A67C2C6DF1972AC94
+docidentifier:
+- content: GB/T 30730-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30730-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D21
+    text: 煤炭分析方法
+  plannumber: GB/T 30730

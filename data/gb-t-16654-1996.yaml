@@ -1,0 +1,59 @@
+---
+id: GBT166541996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: ISDN(2B+D)NT1用户-网络接口设备技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: ISDN(2B+D)NT1用户-网络接口设备技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for ISDN
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for ISDN
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2410768E387F6FDC73837945314D9007
+docidentifier:
+- content: GB/T 16654-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16654-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 16654

@@ -1,0 +1,60 @@
+---
+id: GBT1667831996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理系统  光纤分布式数据接口(FDDI)  第3部分:令牌环物理层媒体相关部分(PMD)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理系统  光纤分布式数据接口(FDDI)  第3部分:令牌环物理层媒体相关部分(PMD)
+  type: main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8F971CA8D21A0F5A5861D07C13DCCF08
+docidentifier:
+- content: GB/T 16678.3-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1996'
+      content: GB/T 16678.3-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L65
+    text: 系统设备接口
+  plannumber: GB/T 16678

@@ -1,0 +1,71 @@
+---
+id: GBT16886172025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗器械生物学评价  第17部分：医疗器械成分的毒理学风险评估
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗器械生物学评价  第17部分：医疗器械成分的毒理学风险评估
+  type: main
+- language: en
+  script: Latn
+  content: Biological evaluation of medical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Biological evaluation of medical devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F0D674DE28DD68AEDF9A10E45CA7F445
+docidentifier:
+- content: GB/T 16886.17-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.100'
+    text: Laboratory medicine
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 17
+      origyr: '2025'
+      content: GB/T 16886.17-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 16886

@@ -1,0 +1,59 @@
+---
+id: GB187392002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 宣纸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 宣纸
+  type: main
+- language: en
+  script: Latn
+  content: Xuan paper
+  type: title-main
+- language: en
+  script: Latn
+  content: Xuan paper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3DF4441958B9683E6297213E2C2A29CD
+docidentifier:
+- content: GB 18739-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-05-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB 18739-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y32
+    text: 纸
+  plannumber: GB 18739

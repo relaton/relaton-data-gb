@@ -1,0 +1,60 @@
+---
+id: GBT1094102003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力变压器  第10部分:声级测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力变压器  第10部分:声级测定
+  type: main
+- language: en
+  script: Latn
+  content: Power transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Power transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7563FD52C001F28F7EDDC2DF941A03D3
+docidentifier:
+- content: GB/T 1094.10-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2003'
+      content: GB/T 1094.10-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 1094

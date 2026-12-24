@@ -1,0 +1,70 @@
+---
+id: GBT210312007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 节水灌溉设备现场验收规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 节水灌溉设备现场验收规程
+  type: main
+- language: en
+  script: Latn
+  content: Acceptance code of practice for water
+  type: title-main
+- language: en
+  script: Latn
+  content: Acceptance code of practice for water
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9523B316EC1A8BF853CA4A3902F5F43
+docidentifier:
+- content: GB/T 21031-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.35
+    text: Irrigation and drainage equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21031-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 21031

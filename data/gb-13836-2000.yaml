@@ -1,0 +1,59 @@
+---
+id: GB138362000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电视和声音信号电缆分配系统  第2部分:设备的电磁兼容
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电视和声音信号电缆分配系统  第2部分:设备的电磁兼容
+  type: main
+- language: en
+  script: Latn
+  content: Cabled distributionsystems for television and sound signals
+  type: title-main
+- language: en
+  script: Latn
+  content: Cabled distributionsystems for television and sound signals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=517E044F6820BCB92B96573C02C3A9B3
+docidentifier:
+- content: GB 13836-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 13836-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M31
+    text: 载波通信设备
+  plannumber: GB 13836

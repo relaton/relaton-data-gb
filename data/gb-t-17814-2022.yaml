@@ -1,0 +1,70 @@
+---
+id: GBT178142022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饲料中丁基羟基茴香醚、二丁基羟基甲苯、特丁基对苯二酚、乙氧基喹啉和没食子酸丙酯的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饲料中丁基羟基茴香醚、二丁基羟基甲苯、特丁基对苯二酚、乙氧基喹啉和没食子酸丙酯的测定
+  type: main
+- language: en
+  script: Latn
+  content: Determination of butyl hydroxy anisole
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of butyl hydroxy anisole
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3A456C74C0BA0921B04BF076B3080CB7
+docidentifier:
+- content: GB/T 17814-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 17814-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B46
+    text: 畜禽饲料与添加剂
+  plannumber: GB/T 17814

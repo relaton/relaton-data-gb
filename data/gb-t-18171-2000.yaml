@@ -1,0 +1,59 @@
+---
+id: GBT181712000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 百菌清悬浮剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 百菌清悬浮剂
+  type: main
+- language: en
+  script: Latn
+  content: Chlorothalonil aqueous suspension concentrates
+  type: title-main
+- language: en
+  script: Latn
+  content: Chlorothalonil aqueous suspension concentrates
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2EF555B0997A4598ED59337894CEB4D4
+docidentifier:
+- content: GB/T 18171-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18171-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 18171

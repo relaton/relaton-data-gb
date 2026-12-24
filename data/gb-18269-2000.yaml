@@ -1,0 +1,59 @@
+---
+id: GB182692000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流1 kV、直流1.5 kV及以下电压带电作业用绝缘手工工具
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流1 kV、直流1.5 kV及以下电压带电作业用绝缘手工工具
+  type: main
+- language: en
+  script: Latn
+  content: Insulating hand tools for live working up to 1 000 V a
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulating hand tools for live working up to 1 000 V a
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=38B9D602D480F9D5C07FDE9F3019BEC3
+docidentifier:
+- content: GB 18269-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18269-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K47
+    text: 输电线路器材
+  plannumber: GB 18269

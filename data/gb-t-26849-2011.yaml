@@ -1,0 +1,70 @@
+---
+id: GBT268492011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 太阳能光伏照明用电子控制装置  性能要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 太阳能光伏照明用电子控制装置  性能要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Electronic controllers for solar photovoltaic '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electronic controllers for solar photovoltaic '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5BA6E4AA4AE8790359A6B7EE1CBEC017
+docidentifier:
+- content: GB/T 26849-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26849-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K74
+    text: 灯具附件
+  plannumber: GB/T 26849

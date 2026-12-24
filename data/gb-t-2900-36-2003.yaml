@@ -1,0 +1,60 @@
+---
+id: GBT2900362003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  电力牵引
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  电力牵引
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8752DECE99001472559700B9024AFA45
+docidentifier:
+- content: GB/T 2900.36-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 36
+      origyr: '2003'
+      content: GB/T 2900.36-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K63
+    text: 牵引电气设备
+  plannumber: GB/T 2900

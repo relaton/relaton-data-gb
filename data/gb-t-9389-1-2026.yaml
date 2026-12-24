@@ -1,0 +1,71 @@
+---
+id: GBT938912026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 使用红外辐射传输音频和/或视频及相关信号 第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 使用红外辐射传输音频和/或视频及相关信号 第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: Transmission of audio and
+  type: title-main
+- language: en
+  script: Latn
+  content: Transmission of audio and
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D693219087295F3156E4ADB8671720B3
+docidentifier:
+- content: GB/T 9389.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 9389.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB/T 9389

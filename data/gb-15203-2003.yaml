@@ -1,0 +1,59 @@
+---
+id: GB152032003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 淀粉糖卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 淀粉糖卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for corn sweetener
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for corn sweetener
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0E71CD707403F3D251D69C63D8D415F8
+docidentifier:
+- content: GB 15203-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.180.20
+    text: Starch and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 15203-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 15203

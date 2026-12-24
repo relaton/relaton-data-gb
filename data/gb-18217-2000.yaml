@@ -1,0 +1,59 @@
+---
+id: GB182172000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 激光安全标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 激光安全标志
+  type: main
+- language: en
+  script: Latn
+  content: Laser safety signs
+  type: title-main
+- language: en
+  script: Latn
+  content: Laser safety signs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AC10976A4BF96F95C3F799D886E37626
+docidentifier:
+- content: GB 18217-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.01
+    text: Protective equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18217-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C72
+    text: 生产环境安全卫生设施
+  plannumber: GB 18217

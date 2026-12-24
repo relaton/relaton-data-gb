@@ -1,0 +1,59 @@
+---
+id: GBT188092002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空气离子测量仪通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空气离子测量仪通用规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for air ion measuring instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for air ion measuring instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2167E99767D5BC2B8095D89207A25435
+docidentifier:
+- content: GB/T 18809-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18809-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N56
+    text: 环境监测仪器及其成套装置
+  plannumber: GB/T 18809

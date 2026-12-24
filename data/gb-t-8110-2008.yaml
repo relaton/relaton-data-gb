@@ -1,0 +1,61 @@
+---
+id: GBT81102008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气体保护电弧焊用碳钢、低合金钢焊丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气体保护电弧焊用碳钢、低合金钢焊丝
+  type: main
+- language: en
+  script: Latn
+  content: Welding electrodes and rods for gas shielding arc welding of carbon and
+    low alloy steel
+  type: title-main
+- language: en
+  script: Latn
+  content: Welding electrodes and rods for gas shielding arc welding of carbon and
+    low alloy steel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A609EA4A4E4B7A9E1E26BD7FB56C81F8
+docidentifier:
+- content: GB/T 8110-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 8110-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 8110

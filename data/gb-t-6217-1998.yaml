@@ -1,0 +1,59 @@
+---
+id: GBT62171998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件  第7部分:双极型晶体管  第一篇  高低频放大环境额定的双极型晶体管空白详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  分立器件  第7部分:双极型晶体管  第一篇  高低频放大环境额定的双极型晶体管空白详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A4EC28D71F73C8CDC39046B53FBEAC85
+docidentifier:
+- content: GB/T 6217-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.30
+    text: Transistors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 6217-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L42
+    text: 半导体三极管
+  plannumber: GB/T 6217

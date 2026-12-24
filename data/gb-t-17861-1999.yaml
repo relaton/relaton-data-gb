@@ -1,0 +1,59 @@
+---
+id: GBT178611999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 办公机械  胶印机  印版的安装特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 办公机械  胶印机  印版的安装特性
+  type: main
+- language: en
+  script: Latn
+  content: Office equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Office equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B81F24E4EC69485CF2F311151C82DD68
+docidentifier:
+- content: GB/T 17861-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17861-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N47
+    text: 缩微复印机械
+  plannumber: GB/T 17861

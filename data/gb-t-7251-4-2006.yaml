@@ -1,0 +1,60 @@
+---
+id: GBT725142006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备 第4部分：对建筑工地用成套设备(ACS)的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备 第4部分：对建筑工地用成套设备(ACS)的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4D8456E751193338E53850EF2301CB7E
+docidentifier:
+- content: GB/T 7251.4-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2006'
+      content: GB/T 7251.4-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 7251

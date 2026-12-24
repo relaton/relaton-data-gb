@@ -1,0 +1,61 @@
+---
+id: GBT102361988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体电力变流器与电网互相干扰及其防护方法导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体电力变流器与电网互相干扰及其防护方法导则
+  type: main
+- language: en
+  script: Latn
+  content: Guide for evaluation ofinterference effects and compatibility technology
+    between semiconductor convertors and power supply system
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for evaluation ofinterference effects and compatibility technology
+    between semiconductor convertors and power supply system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5CB2C0A34FA683D93947A9545E4A6B3
+docidentifier:
+- content: GB/T 10236-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10236-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K46
+    text: 电力半导体器件、部件
+  plannumber: GB/T 10236

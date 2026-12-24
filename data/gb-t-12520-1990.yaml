@@ -1,0 +1,59 @@
+---
+id: GBT125201990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高扭矩十字槽
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高扭矩十字槽
+  type: main
+- language: en
+  script: Latn
+  content: Offset cruciform recess for rotary fastening devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Offset cruciform recess for rotary fastening devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DB2EA2F9EADCAA20247C2F388E1BB2C9
+docidentifier:
+- content: GB/T 12520-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-11-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.060'
+    text: Fasteners
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12520-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J45
+    text: 组合卡具
+  plannumber: GB/T 12520

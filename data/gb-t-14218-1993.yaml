@@ -1,0 +1,59 @@
+---
+id: GBT142181993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子调光设备性能参数与测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子调光设备性能参数与测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Electronic lighting control equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic lighting control equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1A96C64A70FF152FD7852977B5CE8EC9
+docidentifier:
+- content: GB/T 14218-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.140'
+    text: Lamps and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14218-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K70
+    text: 电气照明综合
+  plannumber: GB/T 14218

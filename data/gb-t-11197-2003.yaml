@@ -1,0 +1,59 @@
+---
+id: GBT111972003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海上船舶无线电通话标准用语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海上船舶无线电通话标准用语
+  type: main
+- language: en
+  script: Latn
+  content: Standard for marine radio communication vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for marine radio communication vocabulary
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7881CE68B163FB4E32C29B4E633ABB06
+docidentifier:
+- content: GB/T 11197-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 11197-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U66
+    text: 船舶通信设备
+  plannumber: GB/T 11197

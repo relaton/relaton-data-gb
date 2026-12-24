@@ -1,0 +1,59 @@
+---
+id: GBT385612020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息安全技术   网络安全管理支撑系统技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息安全技术   网络安全管理支撑系统技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Information security technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A78FA7958D47E1DFB209D1AA4E80B016
+docidentifier:
+- content: GB/T 38561-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38561-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L80
+    text: 数据加密
+  plannumber: GB/T 38561

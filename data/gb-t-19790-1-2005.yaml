@@ -1,0 +1,71 @@
+---
+id: GBT1979012005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 一次性筷子  第1部分:木筷
+  type: title-main
+- language: zh
+  script: Hans
+  content: 一次性筷子  第1部分:木筷
+  type: main
+- language: en
+  script: Latn
+  content: Disposable Wooden Chopsticks
+  type: title-main
+- language: en
+  script: Latn
+  content: Disposable Wooden Chopsticks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E058F503D4C772DB65FAC5F2560A3108
+docidentifier:
+- content: GB/T 19790.1-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-06-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.020'
+    text: Home economics in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2005'
+      content: GB/T 19790.1-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y87
+    text: 日用竹、木、藤制品与编织品
+  plannumber: GB/T 19790

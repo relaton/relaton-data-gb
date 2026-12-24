@@ -1,0 +1,59 @@
+---
+id: GBT139941992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 60路PCM/ADPCM编码转换设备技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 60路PCM/ADPCM编码转换设备技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for a 60
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for a 60
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B34D5EDD130AC592831C64F50DE53288
+docidentifier:
+- content: GB/T 13994-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13994-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M38
+    text: 数字通信设备
+  plannumber: GB/T 13994

@@ -1,0 +1,60 @@
+---
+id: GB1828212000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌  化学指示物  第1部分:通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌  化学指示物  第1部分:通则
+  type: main
+- language: en
+  script: Latn
+  content: Sterilization of health care products
+  type: title-main
+- language: en
+  script: Latn
+  content: Sterilization of health care products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=89975820EF967DBB629F64BCA09D44CB
+docidentifier:
+- content: GB 18282.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.080'
+    text: Sterilization and disinfection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB 18282.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C47
+    text: 公共医疗设备
+  plannumber: GB 18282

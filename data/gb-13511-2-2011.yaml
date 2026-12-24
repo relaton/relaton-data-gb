@@ -1,0 +1,71 @@
+---
+id: GB1351122011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 配装眼镜  第2部分：渐变焦
+  type: title-main
+- language: zh
+  script: Hans
+  content: 配装眼镜  第2部分：渐变焦
+  type: main
+- language: en
+  script: Latn
+  content: 'Assembled spectacles '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Assembled spectacles '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE8F10E66469FBCE91DFB1E8CE675877
+docidentifier:
+- content: GB 13511.2-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2011'
+      content: GB 13511.2-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y89
+    text: 其他日用品
+  plannumber: GB 13511

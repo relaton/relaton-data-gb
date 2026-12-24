@@ -1,0 +1,70 @@
+---
+id: GBT462622025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消费品质量分级 家用电器 空气净化器具
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消费品质量分级 家用电器 空气净化器具
+  type: main
+- language: en
+  script: Latn
+  content: 'Quality grading of consumer products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Quality grading of consumer products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D1B63048AA21F3909C3E82B868AD8A3D
+docidentifier:
+- content: GB/T 46262-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.030'
+    text: Domestic electrical appliances in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 46262-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y62
+    text: 家用清洁、整容器具
+  plannumber: GB/T 46262

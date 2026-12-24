@@ -1,0 +1,59 @@
+---
+id: GBT168351997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高等学校本科、专科专业名称代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高等学校本科、专科专业名称代码
+  type: main
+- language: en
+  script: Latn
+  content: Code of normal and short
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of normal and short
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F3A1FCB7A61BD1BDBF120BA89F279B50
+docidentifier:
+- content: GB/T 16835-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16835-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L70
+    text: 信息处理技术综合
+  plannumber: GB/T 16835

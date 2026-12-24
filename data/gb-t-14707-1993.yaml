@@ -1,0 +1,59 @@
+---
+id: GBT147071993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图像复制用校对符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图像复制用校对符号
+  type: main
+- language: en
+  script: Latn
+  content: Proofreader
+  type: title-main
+- language: en
+  script: Latn
+  content: Proofreader
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F3989F6AC5CDCA309140A9DA3171BC63
+docidentifier:
+- content: GB/T 14707-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-11-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.40
+    text: Publishing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14707-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A19
+    text: 编辑、出版
+  plannumber: GB/T 14707

@@ -1,0 +1,60 @@
+---
+id: GB656812000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带电作业用屏蔽服装
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带电作业用屏蔽服装
+  type: main
+- language: en
+  script: Latn
+  content: Screen clothes for live working
+  type: title-main
+- language: en
+  script: Latn
+  content: Screen clothes for live working
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4C0A0D2BDD925B67504E5143CAA2D224
+docidentifier:
+- content: GB 6568.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB 6568.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 6568

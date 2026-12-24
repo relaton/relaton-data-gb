@@ -1,0 +1,59 @@
+---
+id: GBT57891986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 六角法兰面螺栓  加大系列  B级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 六角法兰面螺栓  加大系列  B级
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon flange bolts
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon flange bolts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5548F9B3DABAB26476518758333E88AF
+docidentifier:
+- content: GB/T 5789-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-01-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 5789-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 5789

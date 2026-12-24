@@ -1,0 +1,70 @@
+---
+id: GBT33722026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 拖拉机和农业、林业机械用轮辋系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 拖拉机和农业、林业机械用轮辋系列
+  type: main
+- language: en
+  script: Latn
+  content: Rims series for tractors
+  type: title-main
+- language: en
+  script: Latn
+  content: Rims series for tractors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=87EE7C31E71152EF6E725F2F3E3B7C94
+docidentifier:
+- content: GB/T 3372-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.30
+    text: Tyres for agricultural machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 3372-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB/T 3372

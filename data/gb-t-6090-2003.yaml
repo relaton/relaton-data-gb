@@ -1,0 +1,59 @@
+---
+id: GBT60902003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钻夹头圆锥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钻夹头圆锥
+  type: main
+- language: en
+  script: Latn
+  content: Drill chuck tapers
+  type: title-main
+- language: en
+  script: Latn
+  content: Drill chuck tapers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=622A6BECACC77DE1346E2B7790BFAA07
+docidentifier:
+- content: GB/T 6090-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.30
+    text: Drills, countersinks, reamers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 6090-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J52
+    text: 机床辅具与附件
+  plannumber: GB/T 6090

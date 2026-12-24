@@ -1,0 +1,59 @@
+---
+id: GBT233102009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 240级芳族聚酰亚胺薄膜绕包铜扁线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 240级芳族聚酰亚胺薄膜绕包铜扁线
+  type: main
+- language: en
+  script: Latn
+  content: Aromatic polyimide tape wrapped rectangular copper wire
+  type: title-main
+- language: en
+  script: Latn
+  content: Aromatic polyimide tape wrapped rectangular copper wire
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1036EAC122CEA4684906D4F0792DB31D
+docidentifier:
+- content: GB/T 23310-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23310-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K12
+    text: 带绝缘层电线
+  plannumber: GB/T 23310

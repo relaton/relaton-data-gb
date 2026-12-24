@@ -1,0 +1,61 @@
+---
+id: GB197612005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通风机能效限定值及节能评价值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通风机能效限定值及节能评价值
+  type: main
+- language: en
+  script: Latn
+  content: Limited values of energy efficiency and evaluating values of energy conservation
+    for fan
+  type: title-main
+- language: en
+  script: Latn
+  content: Limited values of energy efficiency and evaluating values of energy conservation
+    for fan
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B643BD8D6B65F53355D53F20C8FA74E7
+docidentifier:
+- content: GB 19761-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-05-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 19761-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 19761

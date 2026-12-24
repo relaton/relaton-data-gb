@@ -1,0 +1,59 @@
+---
+id: GB165681996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 奶牛场卫生及检疫规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 奶牛场卫生及检疫规范
+  type: main
+- language: en
+  script: Latn
+  content: Health and quarantine requirement for dairy cattle farms
+  type: title-main
+- language: en
+  script: Latn
+  content: Health and quarantine requirement for dairy cattle farms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F49C454D57EE78B80678F2D07578AF4A
+docidentifier:
+- content: GB 16568-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-10-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16568-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B41
+    text: 动物检疫、兽医与疫病防治
+  plannumber: GB 16568

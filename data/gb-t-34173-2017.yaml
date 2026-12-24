@@ -1,0 +1,70 @@
+---
+id: GBT341732017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城镇排水与污水处理服务
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城镇排水与污水处理服务
+  type: main
+- language: en
+  script: Latn
+  content: Urban drainage and sewage treatment service
+  type: title-main
+- language: en
+  script: Latn
+  content: Urban drainage and sewage treatment service
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5998B3DBF3314A7A76A9945750FB7D21
+docidentifier:
+- content: GB/T 34173-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.140'
+    text: Installations in buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34173-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P40
+    text: 给水、排水工程综合
+  plannumber: GB/T 34173

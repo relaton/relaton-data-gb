@@ -1,0 +1,60 @@
+---
+id: GBT1515311998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 远动设备及系统  第2部分:工作条件  第1篇:电源和电磁兼容性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 远动设备及系统  第2部分:工作条件  第1篇:电源和电磁兼容性
+  type: main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF2ACC08CE802B54073B54DC0EBB6330
+docidentifier:
+- content: GB/T 15153.1-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.100'
+    text: Power stations in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1998'
+      content: GB/T 15153.1-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 15153

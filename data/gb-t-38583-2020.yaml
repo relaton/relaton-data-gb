@@ -1,0 +1,59 @@
+---
+id: GBT385832020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 刺参
+  type: title-main
+- language: zh
+  script: Hans
+  content: 刺参
+  type: main
+- language: en
+  script: Latn
+  content: Sea cucumber
+  type: title-main
+- language: en
+  script: Latn
+  content: Sea cucumber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC34BD1BCD4ABAD15C74B7D3D3921E8B
+docidentifier:
+- content: GB/T 38583-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.150'
+    text: Fishing and fish breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38583-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B51
+    text: 海水养殖与产品
+  plannumber: GB/T 38583

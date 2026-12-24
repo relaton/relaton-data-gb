@@ -1,0 +1,59 @@
+---
+id: GBT152382000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 术语工作  辞书编纂基本术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 术语工作  辞书编纂基本术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology work
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology work
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E42F47A2229F5F714805AD8600F23FF0
+docidentifier:
+- content: GB/T 15238-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.040'
+    text: Vocabularies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 15238-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 15238

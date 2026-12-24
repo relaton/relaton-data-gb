@@ -1,0 +1,59 @@
+---
+id: GBT50481999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 防潮包装
+  type: title-main
+- language: zh
+  script: Hans
+  content: 防潮包装
+  type: main
+- language: en
+  script: Latn
+  content: Moistureproof packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Moistureproof packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E36A42E5DEF04F1D16992740DB8893FF
+docidentifier:
+- content: GB/T 5048-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 5048-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A83
+    text: 包装方法
+  plannumber: GB/T 5048

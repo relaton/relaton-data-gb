@@ -1,0 +1,59 @@
+---
+id: GBT164311996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国盲文音乐符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国盲文音乐符号
+  type: main
+- language: en
+  script: Latn
+  content: China braille musical signs
+  type: title-main
+- language: en
+  script: Latn
+  content: China braille musical signs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7502B8078D77403C8DF9DBCE5EF515C3
+docidentifier:
+- content: GB/T 16431-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-06-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.140'
+    text: Information sciences. Publishing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16431-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 16431

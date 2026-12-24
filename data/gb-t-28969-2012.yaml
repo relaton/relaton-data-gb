@@ -1,0 +1,70 @@
+---
+id: GBT289692012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子收费  车载单元初始化设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子收费  车载单元初始化设备
+  type: main
+- language: en
+  script: Latn
+  content: 'Electronic toll collection '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electronic toll collection '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3C142EAD31E5301F1060837EB000C9A8
+docidentifier:
+- content: GB/T 28969-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28969-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L65
+    text: 系统设备接口
+  plannumber: GB/T 28969

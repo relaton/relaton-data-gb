@@ -1,0 +1,70 @@
+---
+id: GB12552007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工作基准试剂  无水碳酸钠
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工作基准试剂  无水碳酸钠
+  type: main
+- language: en
+  script: Latn
+  content: 'Working chemical '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Working chemical '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A5B71FED8B07578F2CA1C04DD9692FC
+docidentifier:
+- content: GB 1255-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB 1255-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G61
+    text: 基准试剂
+  plannumber: GB 1255

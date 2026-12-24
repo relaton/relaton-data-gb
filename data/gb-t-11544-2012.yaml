@@ -1,0 +1,59 @@
+---
+id: GBT115442012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带传动  普通V带和窄V带  尺寸（基准宽度制）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带传动  普通V带和窄V带  尺寸（基准宽度制）
+  type: main
+- language: en
+  script: Latn
+  content: 'Belt drives '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Belt drives '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=714AFC2CC4F1A71815703C4BBA7668FF
+docidentifier:
+- content: GB/T 11544-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 11544-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/T 11544

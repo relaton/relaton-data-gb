@@ -1,0 +1,59 @@
+---
+id: GBT156971995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理  按记录组处理顺序文卷的程序流程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理  按记录组处理顺序文卷的程序流程
+  type: main
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9F9C68DDB4BFA226E1441332D7D501AA
+docidentifier:
+- content: GB/T 15697-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-08-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15697-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L75
+    text: 标号和文卷结构
+  plannumber: GB/T 15697

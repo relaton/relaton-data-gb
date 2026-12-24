@@ -1,0 +1,59 @@
+---
+id: GB127681991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 重熔用电工铝锭
+  type: title-main
+- language: zh
+  script: Hans
+  content: 重熔用电工铝锭
+  type: main
+- language: en
+  script: Latn
+  content: Electrical aluminium ingots for remelting
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical aluminium ingots for remelting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=48342B4A41A1EADEC669BE1761F94791
+docidentifier:
+- content: GB 12768-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-03-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 12768-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H61
+    text: 轻金属及其合金
+  plannumber: GB 12768

@@ -1,0 +1,59 @@
+---
+id: GBT131941991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  硝基苯、硝基甲苯、硝基氯苯、二硝基甲苯的测定  气相色谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  硝基苯、硝基甲苯、硝基氯苯、二硝基甲苯的测定  气相色谱法
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=737FBF08F4467BD974AA95BBAC555C4F
+docidentifier:
+- content: GB/T 13194-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-08-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13194-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z16
+    text: 水环境有毒害物质分析方法
+  plannumber: GB/T 13194

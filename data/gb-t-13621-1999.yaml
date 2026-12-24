@@ -1,0 +1,59 @@
+---
+id: GBT136211999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 100～1000 MHz接力通信系统的容量系列波道配置及设备的主要技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 100～1000 MHz接力通信系统的容量系列波道配置及设备的主要技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Capacity series and radio
+  type: title-main
+- language: en
+  script: Latn
+  content: Capacity series and radio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DB8070C11D3508870A9281248A0A9E31
+docidentifier:
+- content: GB/T 13621-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 13621-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M18
+    text: 通信设备容量系列
+  plannumber: GB/T 13621

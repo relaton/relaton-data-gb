@@ -1,0 +1,70 @@
+---
+id: GB215492008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 实验室玻璃仪器  玻璃烧器的安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 实验室玻璃仪器  玻璃烧器的安全要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Laboratory glassware '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Laboratory glassware '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C5BE3E7DA03DCF842B959BB44F29D904
+docidentifier:
+- content: GB 21549-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.01
+    text: Analytical chemistry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 21549-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: N64
+    text: 实验室用玻璃、陶瓷、塑料器皿
+  plannumber: GB 21549

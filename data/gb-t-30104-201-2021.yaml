@@ -1,0 +1,71 @@
+---
+id: GBT301042012021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字可寻址照明接口 第201部分：控制装置的特殊要求 荧光灯(设备类型0)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字可寻址照明接口 第201部分：控制装置的特殊要求 荧光灯(设备类型0)
+  type: main
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=94D04E976A25FF819241BF7D371EE84F
+docidentifier:
+- content: GB/T 30104.201-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-11-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 201
+      origyr: '2021'
+      content: GB/T 30104.201-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K74
+    text: 灯具附件
+  plannumber: GB/T 30104

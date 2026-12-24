@@ -1,0 +1,60 @@
+---
+id: GBT1826612000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 体育场所等级的划分  第1部分:保龄球馆星级的划分及评定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 体育场所等级的划分  第1部分:保龄球馆星级的划分及评定
+  type: main
+- language: en
+  script: Latn
+  content: Ranking standard for gymnasium and playground
+  type: title-main
+- language: en
+  script: Latn
+  content: Ranking standard for gymnasium and playground
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=658DC019A44325EAAEE6C5FE5E41108A
+docidentifier:
+- content: GB/T 18266.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.200'
+    text: Leisure. Tourism
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 18266.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y56
+    text: 体育用品
+  plannumber: GB/T 18266

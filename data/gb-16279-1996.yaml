@@ -1,0 +1,59 @@
+---
+id: GB162791996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防车定型试验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防车定型试验规程
+  type: main
+- language: en
+  script: Latn
+  content: Fire vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=25F60551E7CA029549D35FA7B231E04A
+docidentifier:
+- content: GB 16279-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16279-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 16279

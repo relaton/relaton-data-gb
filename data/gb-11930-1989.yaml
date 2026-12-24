@@ -1,0 +1,59 @@
+---
+id: GB119301989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 操作开放型放射性物质的辐射防护规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 操作开放型放射性物质的辐射防护规定
+  type: main
+- language: en
+  script: Latn
+  content: Regulation of radiation protection for handling nonsealed radioactive material
+  type: title-main
+- language: en
+  script: Latn
+  content: Regulation of radiation protection for handling nonsealed radioactive material
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27C4C57B1012CACB0464B1FA3E49E380
+docidentifier:
+- content: GB 11930-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11930-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F70
+    text: 辐射防护与监测综合
+  plannumber: GB 11930

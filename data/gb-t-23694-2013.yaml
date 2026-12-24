@@ -1,0 +1,60 @@
+---
+id: GBT236942013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 风险管理  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 风险管理  术语
+  type: main
+- language: en
+  script: Latn
+  content: Risk management
+  type: title-main
+- language: en
+  script: Latn
+  content: Risk management
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F42A210F4D9C477F2BBCBF3B57A292D5
+docidentifier:
+- content: GB/T 23694-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.03
+    text: Services. Company organization, management and quality. Administration.
+      Transport. Sociology. (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 23694-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 23694

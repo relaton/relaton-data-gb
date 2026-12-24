@@ -1,0 +1,61 @@
+---
+id: GBT92251999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂安全系统可靠性分析一般原则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂安全系统可靠性分析一般原则
+  type: main
+- language: en
+  script: Latn
+  content: General principles of reliability analysis for nuclear power plant safety
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: General principles of reliability analysis for nuclear power plant safety
+    systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0E491C4F64312A9DC1F683CEE935DC05
+docidentifier:
+- content: GB/T 9225-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-04-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 9225-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F83
+    text: 反应堆、核电厂安全配电设备
+  plannumber: GB/T 9225

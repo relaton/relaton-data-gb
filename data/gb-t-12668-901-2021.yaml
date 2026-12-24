@@ -1,0 +1,70 @@
+---
+id: GBT126689012021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 调速电气传动系统  第9-1部分：电气传动系统、电机起动器、电力电子设备及其传动应用的生态设计 采用扩展产品法（EPA）和半解析模型（SAM）制定电气传动设备能效标准的一般要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 调速电气传动系统  第9-1部分：电气传动系统、电机起动器、电力电子设备及其传动应用的生态设计 采用扩展产品法（EPA）和半解析模型（SAM）制定电气传动设备能效标准的一般要求
+  type: main
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=39252ECE1C30480FB2DAA56C5B1B9DC3
+docidentifier:
+- content: GB/T 12668.901-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.01;29.160.30;29.200
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 901
+      origyr: '2021'
+      content: GB/T 12668.901-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K62
+    text: 电气传动控制装置
+  plannumber: GB/T 12668

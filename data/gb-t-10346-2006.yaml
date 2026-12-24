@@ -1,0 +1,70 @@
+---
+id: GBT103462006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 白酒检验规则和标志、包装、运输、贮存
+  type: title-main
+- language: zh
+  script: Hans
+  content: 白酒检验规则和标志、包装、运输、贮存
+  type: main
+- language: en
+  script: Latn
+  content: General principle of inspection for Chinese spirits
+  type: title-main
+- language: en
+  script: Latn
+  content: General principle of inspection for Chinese spirits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=20E83D62DB1850A4F458B1EA02A778BA
+docidentifier:
+- content: GB/T 10346-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-07-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.160.10
+    text: Alcoholic beverages
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 10346-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X61
+    text: 蒸馏酒
+  plannumber: GB/T 10346

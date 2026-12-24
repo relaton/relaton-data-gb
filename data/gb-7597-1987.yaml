@@ -1,0 +1,59 @@
+---
+id: GB75971987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力用油(变压器油、汽轮机油)取样方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力用油(变压器油、汽轮机油)取样方法
+  type: main
+- language: en
+  script: Latn
+  content: Method of sampling for transformer and turbine oils in electric power industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of sampling for transformer and turbine oils in electric power industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EB083473625197F05DC67AD68AB3209E
+docidentifier:
+- content: GB 7597-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 7597-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E38
+    text: 绝缘油
+  plannumber: GB 7597

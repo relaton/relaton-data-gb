@@ -1,0 +1,60 @@
+---
+id: GBT908952008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '户外严酷条件下的电气设施  第5部分: 操作要求'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '户外严酷条件下的电气设施  第5部分: 操作要求'
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical installations for outdoor sites under heavy conditions '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical installations for outdoor sites under heavy conditions '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0C327E95688AD60A0A34B04B2893B23E
+docidentifier:
+- content: GB/T 9089.5-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2008'
+      content: GB/T 9089.5-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 9089

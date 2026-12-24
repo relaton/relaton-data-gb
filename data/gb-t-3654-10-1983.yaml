@@ -1,0 +1,71 @@
+---
+id: GBT3654101983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铌铁化学分析方法  EDTA容量法测定铝量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铌铁化学分析方法  EDTA容量法测定铝量
+  type: main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of ferroniobium
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of ferroniobium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=15F70DE140CF118A71500AA2F810F37E
+docidentifier:
+- content: GB/T 3654.10-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '1983'
+      content: GB/T 3654.10-1983
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 3654

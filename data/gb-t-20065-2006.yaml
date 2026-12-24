@@ -1,0 +1,59 @@
+---
+id: GBT200652006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 预应力混凝土用螺纹钢筋
+  type: title-main
+- language: zh
+  script: Hans
+  content: 预应力混凝土用螺纹钢筋
+  type: main
+- language: en
+  script: Latn
+  content: Screw
+  type: title-main
+- language: en
+  script: Latn
+  content: Screw
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14BCCA3BFD072FC74D54547B0A163B34
+docidentifier:
+- content: GB/T 20065-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-02-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20065-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 20065

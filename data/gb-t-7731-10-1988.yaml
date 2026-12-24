@@ -1,0 +1,71 @@
+---
+id: GBT7731101988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钨铁化学分析方法  红外线吸收法测定碳量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钨铁化学分析方法  红外线吸收法测定碳量
+  type: main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of ferrotungsten
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of ferrotungsten
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5E7559DC4767212FB4F1E12EFBFE8631
+docidentifier:
+- content: GB/T 7731.10-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '1988'
+      content: GB/T 7731.10-1988
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 7731

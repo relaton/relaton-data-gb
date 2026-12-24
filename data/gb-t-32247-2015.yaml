@@ -1,0 +1,70 @@
+---
+id: GBT322472015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低温铁素体球墨铸铁件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低温铁素体球墨铸铁件
+  type: main
+- language: en
+  script: Latn
+  content: Ferritic ductile iron castings suitable for low temperature service
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferritic ductile iron castings suitable for low temperature service
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14CD97D4611E23EE784577DE13D2A8D8
+docidentifier:
+- content: GB/T 32247-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32247-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 32247

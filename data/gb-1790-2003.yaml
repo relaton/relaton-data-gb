@@ -1,0 +1,59 @@
+---
+id: GB17902003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医药凡士林
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医药凡士林
+  type: main
+- language: en
+  script: Latn
+  content: Medicinal vaseline
+  type: title-main
+- language: en
+  script: Latn
+  content: Medicinal vaseline
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=667D47B77AA8C82B3B43A07FAD7D75DE
+docidentifier:
+- content: GB 1790-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.140'
+    text: Waxes, bituminous materials and other petroleum products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 1790-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E42
+    text: 石油蜡
+  plannumber: GB 1790

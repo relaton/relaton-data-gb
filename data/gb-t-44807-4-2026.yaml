@@ -1,0 +1,71 @@
+---
+id: GBT4480742026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集成电路电磁兼容建模 第4部分：集成电路射频抗扰度特性仿真模型 传导抗扰度建模 (ICIM-CI)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集成电路电磁兼容建模 第4部分：集成电路射频抗扰度特性仿真模型 传导抗扰度建模 (ICIM-CI)
+  type: main
+- language: en
+  script: Latn
+  content: EMC IC Modelling
+  type: title-main
+- language: en
+  script: Latn
+  content: EMC IC Modelling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=31A38F36F654763C5369AAFD2496E9E1
+docidentifier:
+- content: GB/T 44807.4-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2026'
+      content: GB/T 44807.4-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 44807

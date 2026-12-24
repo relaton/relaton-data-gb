@@ -1,0 +1,59 @@
+---
+id: GBT76101987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 音频脉冲编码调制特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 音频脉冲编码调制特性
+  type: main
+- language: en
+  script: Latn
+  content: Characteristics of pulse code modulation for voice
+  type: title-main
+- language: en
+  script: Latn
+  content: Characteristics of pulse code modulation for voice
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C644E48B6D6DF26E5836E8E40E08D971
+docidentifier:
+- content: GB/T 7610-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-04-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7610-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 7610

@@ -1,0 +1,59 @@
+---
+id: GBT162761996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料薄膜粘连性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料薄膜粘连性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for blocking of plastic film
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for blocking of plastic film
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F42BB17138F400FE6797624366EF5FE5
+docidentifier:
+- content: GB/T 16276-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.140'
+    text: Rubber and plastics products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16276-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G31
+    text: 合成树脂、塑料基础标准与通用方法
+  plannumber: GB/T 16276

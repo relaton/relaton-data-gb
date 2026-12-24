@@ -1,0 +1,69 @@
+---
+id: GBT38302024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 软聚氯乙烯压延薄膜和片材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 软聚氯乙烯压延薄膜和片材
+  type: main
+- language: en
+  script: Latn
+  content: Calendered film and sheet from flexible polyvinyl chloride
+  type: title-main
+- language: en
+  script: Latn
+  content: Calendered film and sheet from flexible polyvinyl chloride
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F2ED00882CC59B75B0646F7E9C2986C
+docidentifier:
+- content: GB/T 3830-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 3830-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G 33
+  plannumber: GB/T 3830

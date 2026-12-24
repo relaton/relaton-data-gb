@@ -1,0 +1,70 @@
+---
+id: GBT50011985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 日用陶瓷分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 日用陶瓷分类
+  type: main
+- language: en
+  script: Latn
+  content: Classification of domestic ceramics
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of domestic ceramics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F2C5FCA1A779A65ECDBD767EF96699CF
+docidentifier:
+- content: GB/T 5001-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-03-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.060.20
+    text: Ceramic products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5001-1985
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y24
+    text: 日用陶瓷制品
+  plannumber: GB/T 5001

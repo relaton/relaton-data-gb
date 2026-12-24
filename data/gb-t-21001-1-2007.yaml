@@ -1,0 +1,60 @@
+---
+id: GBT2100112007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '冷藏陈列柜  第1部分: 术语'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '冷藏陈列柜  第1部分: 术语'
+  type: main
+- language: en
+  script: Latn
+  content: 'Refrigerated display cabinets '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Refrigerated display cabinets '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4C7661D80FA0609691FD1B6506137C6F
+docidentifier:
+- content: GB/T 21001.1-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-07-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.130.20
+    text: Commercial refrigerating appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2007'
+      content: GB/T 21001.1-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB/T 21001

@@ -1,0 +1,58 @@
+---
+id: GBT73421987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 测听耳机校准用IEC临时参考耦合腔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 测听耳机校准用IEC临时参考耦合腔
+  type: main
+- language: en
+  script: Latn
+  content: IEC provisional reference coupler for the calibration of earphones used
+    in audiometry
+  type: title-main
+- language: en
+  script: Latn
+  content: IEC provisional reference coupler for the calibration of earphones used
+    in audiometry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0794B0C7CC9C9283131D88C18C5798B4
+docidentifier:
+- content: GB/T 7342-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-02-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7342-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/T 7342

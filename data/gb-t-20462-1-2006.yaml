@@ -1,0 +1,59 @@
+---
+id: GBT2046212006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '汽车用热塑性非增强软管和软管  第1部分: 非燃油用'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '汽车用热塑性非增强软管和软管  第1部分: 非燃油用'
+  type: main
+- language: en
+  script: Latn
+  content: Thermoplastic tubing and hoses for automotive use
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermoplastic tubing and hoses for automotive use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5A29A14A4D4C229AAE930AF08CCC1285
+docidentifier:
+- content: GB/T 20462.1-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-08-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.01;83.140.40;83.140.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2006'
+      content: GB/T 20462.1-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/T 20462

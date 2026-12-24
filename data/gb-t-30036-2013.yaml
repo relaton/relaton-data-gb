@@ -1,0 +1,59 @@
+---
+id: GBT300362013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车用自适应前照明系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车用自适应前照明系统
+  type: main
+- language: en
+  script: Latn
+  content: Adaptive front
+  type: title-main
+- language: en
+  script: Latn
+  content: Adaptive front
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED86E9B376474B7FB9F51C251BC94699
+docidentifier:
+- content: GB/T 30036-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30036-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T38
+    text: 照明与信号设备
+  plannumber: GB/T 30036

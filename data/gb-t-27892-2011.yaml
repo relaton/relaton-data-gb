@@ -1,0 +1,70 @@
+---
+id: GBT278922011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  机舱易燃油料系统  易燃油料泄漏预防
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  机舱易燃油料系统  易燃油料泄漏预防
+  type: main
+- language: en
+  script: Latn
+  content: 'Ship and marine technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ship and marine technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D28773559BA80A67E121821FFA9C15D9
+docidentifier:
+- content: GB/T 27892-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 27892-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U40
+    text: 船用主辅机综合
+  plannumber: GB/T 27892

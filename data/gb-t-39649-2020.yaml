@@ -1,0 +1,70 @@
+---
+id: GBT396492020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 实验动物 实验鱼质量控制
+  type: title-main
+- language: zh
+  script: Hans
+  content: 实验动物 实验鱼质量控制
+  type: main
+- language: en
+  script: Latn
+  content: Laboratory animal
+  type: title-main
+- language: en
+  script: Latn
+  content: Laboratory animal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B83B1419DD2CDA5F005B417F4E9139A9
+docidentifier:
+- content: GB/T 39649-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39649-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B44
+    text: 饲养动物
+  plannumber: GB/T 39649

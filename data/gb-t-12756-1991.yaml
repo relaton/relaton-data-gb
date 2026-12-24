@@ -1,0 +1,59 @@
+---
+id: GBT127561991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 胶管用钢丝绳
+  type: title-main
+- language: zh
+  script: Hans
+  content: 胶管用钢丝绳
+  type: main
+- language: en
+  script: Latn
+  content: Steel wire ropes for rubber hose
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel wire ropes for rubber hose
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D9B811035823CB680155AE125255A758
+docidentifier:
+- content: GB/T 12756-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.50
+    text: Ropes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12756-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB/T 12756

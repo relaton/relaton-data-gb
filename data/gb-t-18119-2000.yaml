@@ -1,0 +1,59 @@
+---
+id: GBT181192000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低比特率通信的视频编码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低比特率通信的视频编码
+  type: main
+- language: en
+  script: Latn
+  content: Video coding for low bit rate communication
+  type: title-main
+- language: en
+  script: Latn
+  content: Video coding for low bit rate communication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D536CCF48AC576C4D187DE7E675243C5
+docidentifier:
+- content: GB/T 18119-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18119-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M16
+    text: 信息传输指标
+  plannumber: GB/T 18119

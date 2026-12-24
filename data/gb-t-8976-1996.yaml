@@ -1,0 +1,61 @@
+---
+id: GBT89761996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 膜集成电路和混合膜集成电路总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 膜集成电路和混合膜集成电路总规范
+  type: main
+- language: en
+  script: Latn
+  content: Generic specification for film integrated circuits and hybrid film integrated
+    circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification for film integrated circuits and hybrid film integrated
+    circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=368FE5549F5D381350F0043185E60B8F
+docidentifier:
+- content: GB/T 8976-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-07-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 8976-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L55
+    text: 微电路综合
+  plannumber: GB/T 8976

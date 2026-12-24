@@ -1,0 +1,59 @@
+---
+id: GBT138181992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压铸锌合金
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压铸锌合金
+  type: main
+- language: en
+  script: Latn
+  content: Zinc die
+  type: title-main
+- language: en
+  script: Latn
+  content: Zinc die
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=035A064E32A52B9372A1DA3C57AB7E3F
+docidentifier:
+- content: GB/T 13818-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13818-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 13818

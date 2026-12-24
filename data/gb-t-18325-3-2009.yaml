@@ -1,0 +1,60 @@
+---
+id: GBT1832532009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑动轴承  轴承疲劳  第3部分：金属多层轴承材料平带试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑动轴承  轴承疲劳  第3部分：金属多层轴承材料平带试验
+  type: main
+- language: en
+  script: Latn
+  content: 'Plain bearing '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plain bearing '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F4432C89A815B9C4EB97821EA48B0E28
+docidentifier:
+- content: GB/T 18325.3-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2009'
+      content: GB/T 18325.3-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 18325

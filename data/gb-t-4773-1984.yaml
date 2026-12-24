@@ -1,0 +1,61 @@
+---
+id: GBT47731984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 供热式汽轮机参数系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 供热式汽轮机参数系列
+  type: main
+- language: en
+  script: Latn
+  content: Parameters of steam turbines in conventional combined heating and power
+    stations
+  type: title-main
+- language: en
+  script: Latn
+  content: Parameters of steam turbines in conventional combined heating and power
+    stations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E2141A3D37C9CF1295E52D5C4D7BFA5
+docidentifier:
+- content: GB/T 4773-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-11-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.040'
+    text: Gas and steam turbines. Steam engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4773-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K54
+    text: 汽轮机及其辅助设备
+  plannumber: GB/T 4773

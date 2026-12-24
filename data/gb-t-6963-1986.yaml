@@ -1,0 +1,56 @@
+---
+id: GBT69631986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 渔具、渔具材料量、单位及符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 渔具、渔具材料量、单位及符号
+  type: main
+- language: en
+  script: Latn
+  content: Quantities
+  type: title-main
+- language: en
+  script: Latn
+  content: Quantities
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E2D69CFFC3AF0061E3D57A0984166F9
+docidentifier:
+- content: GB/T 6963-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-10-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6963-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B56
+    text: 水产、渔业用器具
+  plannumber: GB/T 6963

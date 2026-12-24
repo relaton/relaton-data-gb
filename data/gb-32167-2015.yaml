@@ -1,0 +1,70 @@
+---
+id: GB321672015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 油气输送管道完整性管理规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 油气输送管道完整性管理规范
+  type: main
+- language: en
+  script: Latn
+  content: Oil and gas pipeline integrity management specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil and gas pipeline integrity management specification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ABCEE62F82A7FDBB99F2E5B5228CA040
+docidentifier:
+- content: GB 32167-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB 32167-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E98
+    text: 油、气集输设备
+  plannumber: GB 32167

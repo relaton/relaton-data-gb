@@ -1,0 +1,59 @@
+---
+id: GBT12461976
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路道岔号数系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路道岔号数系列
+  type: main
+- language: en
+  script: Latn
+  content: Railway turn out number series
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway turn out number series
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5D445EC7EBC839C5CE73C96F0BBEC84
+docidentifier:
+- content: GB/T 1246-1976
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1976-09-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.040'
+    text: Materials and components for railway engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1976'
+      content: GB/T 1246-1976
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S12
+    text: 道岔与钢轨伸缩器
+  plannumber: GB/T 1246

@@ -1,0 +1,70 @@
+---
+id: GBT397242020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铯原子钟技术要求及测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铯原子钟技术要求及测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications and testing methods for cesium atomic clock
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications and testing methods for cesium atomic clock
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=06490094E6DDB71022B772CC45974A50
+docidentifier:
+- content: GB/T 39724-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.080'
+    text: Measurement of time, velocity, acceleration, angular velocity
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39724-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A57
+    text: 时间、频率计量
+  plannumber: GB/T 39724

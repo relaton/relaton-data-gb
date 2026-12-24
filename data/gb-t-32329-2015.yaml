@@ -1,0 +1,70 @@
+---
+id: GBT323292015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 氮氧化物材料抗氧化性试验方法  变温氧化法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 氮氧化物材料抗氧化性试验方法  变温氧化法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for oxidation resistance of oxynitride materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for oxidation resistance of oxynitride materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4AE7941366285830AB90F7A9B5F36FB4
+docidentifier:
+- content: GB/T 32329-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.080'
+    text: Refractories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32329-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q49
+    text: 其他耐火材料
+  plannumber: GB/T 32329

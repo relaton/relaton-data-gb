@@ -1,0 +1,61 @@
+---
+id: GBT120511989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理用蒙古文24点阵字模集及数据集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理用蒙古文24点阵字模集及数据集
+  type: main
+- language: en
+  script: Latn
+  content: 24 Dot matrix font set and data set of Mongolian characters for information
+    processing
+  type: title-main
+- language: en
+  script: Latn
+  content: 24 Dot matrix font set and data set of Mongolian characters for information
+    processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDC6ADAC46A6D2BBA77F38EFEE8A54E5
+docidentifier:
+- content: GB/T 12051-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 12051-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 12051

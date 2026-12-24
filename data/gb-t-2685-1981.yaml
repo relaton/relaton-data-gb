@@ -1,0 +1,59 @@
+---
+id: GBT26851981
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑动轴承  粉末冶金筒形轴承型式、尺寸与公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑动轴承  粉末冶金筒形轴承型式、尺寸与公差
+  type: main
+- language: en
+  script: Latn
+  content: Powder metallurgy plain bearing
+  type: title-main
+- language: en
+  script: Latn
+  content: Powder metallurgy plain bearing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D0E0CA4FB4739EFA176CDC92B31FEBAD
+docidentifier:
+- content: GB/T 2685-1981
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1981'
+      content: GB/T 2685-1981
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 2685

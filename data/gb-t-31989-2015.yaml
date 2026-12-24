@@ -1,0 +1,70 @@
+---
+id: GBT319892015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压电力用户用电安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压电力用户用电安全
+  type: main
+- language: en
+  script: Latn
+  content: Power supply safety  for high voltage consumer
+  type: title-main
+- language: en
+  script: Latn
+  content: Power supply safety  for high voltage consumer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AB2A567B5BD2B74D5AC496FC1A1C1CB3
+docidentifier:
+- content: GB/T 31989-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31989-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C65
+    text: 劳动安全技术综合
+  plannumber: GB/T 31989

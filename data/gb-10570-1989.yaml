@@ -1,0 +1,59 @@
+---
+id: GB105701989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 精制铝箔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 精制铝箔
+  type: main
+- language: en
+  script: Latn
+  content: Patterned
+  type: title-main
+- language: en
+  script: Latn
+  content: Patterned
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6DA37AC8D1EF1CADF474055375B1944C
+docidentifier:
+- content: GB 10570-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 10570-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H61
+    text: 轻金属及其合金
+  plannumber: GB 10570

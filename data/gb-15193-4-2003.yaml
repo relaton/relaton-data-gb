@@ -1,0 +1,60 @@
+---
+id: GB1519342003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 鼠伤寒沙门氏菌/哺乳动物微粒体酶试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 鼠伤寒沙门氏菌/哺乳动物微粒体酶试验
+  type: main
+- language: en
+  script: Latn
+  content: Salmonella typhimurium
+  type: title-main
+- language: en
+  script: Latn
+  content: Salmonella typhimurium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=406C716FCE06FDA77691691024E4651A
+docidentifier:
+- content: GB 15193.4-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2003'
+      content: GB 15193.4-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 15193

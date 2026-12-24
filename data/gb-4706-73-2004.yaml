@@ -1,0 +1,60 @@
+---
+id: GB4706732004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  涡流浴缸的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  涡流浴缸的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01029C993EC66178F612D48E7BFB4992
+docidentifier:
+- content: GB 4706.73-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.170'
+    text: Body care equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 73
+      origyr: '2004'
+      content: GB 4706.73-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y64
+    text: 家用保健器具
+  plannumber: GB 4706

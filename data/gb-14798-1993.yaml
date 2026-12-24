@@ -1,0 +1,59 @@
+---
+id: GB147981993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土工布  鉴别标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土工布  鉴别标志
+  type: main
+- language: en
+  script: Latn
+  content: Geotextiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Geotextiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A738F00A5B3CCAF0FFEE49E37C7913F6
+docidentifier:
+- content: GB 14798-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.70
+    text: Geotextiles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14798-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: W59
+    text: 其他纺织制品
+  plannumber: GB 14798

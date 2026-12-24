@@ -1,0 +1,62 @@
+---
+id: GBT393222006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 床身铣床检验条件 精度检验 第2部分:立式铣床
+  type: title-main
+- language: zh
+  script: Hans
+  content: 床身铣床检验条件 精度检验 第2部分:立式铣床
+  type: main
+- language: en
+  script: Latn
+  content: 'Test conditions for manually controlled milling machines with table of
+    fixed height '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test conditions for manually controlled milling machines with table of
+    fixed height '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1A511625ED8BA24170924D72FBD859F3
+docidentifier:
+- content: GB/T 3932.2-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.20
+    text: Boring and milling machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2006'
+      content: GB/T 3932.2-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J54
+    text: 钻、镗、铣床
+  plannumber: GB/T 3932

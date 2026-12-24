@@ -1,0 +1,59 @@
+---
+id: GBT118681996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 救生艇用柴油机组
+  type: title-main
+- language: zh
+  script: Hans
+  content: 救生艇用柴油机组
+  type: main
+- language: en
+  script: Latn
+  content: Diesel engine set for lifeboats
+  type: title-main
+- language: en
+  script: Latn
+  content: Diesel engine set for lifeboats
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=084659029284BEA459FC2D88E1DDE987
+docidentifier:
+- content: GB/T 11868-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 11868-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U44
+    text: 船用内燃机
+  plannumber: GB/T 11868

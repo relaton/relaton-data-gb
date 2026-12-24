@@ -1,0 +1,70 @@
+---
+id: GBT53262009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 精梳涤棉混纺印染布
+  type: title-main
+- language: zh
+  script: Hans
+  content: 精梳涤棉混纺印染布
+  type: main
+- language: en
+  script: Latn
+  content: Combed printed or dyed polyester
+  type: title-main
+- language: en
+  script: Latn
+  content: Combed printed or dyed polyester
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3855D273575C068309C2ACDDD9834026
+docidentifier:
+- content: GB/T 5326-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 5326-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W71
+    text: 棉与棉混纺织物印染品
+  plannumber: GB/T 5326

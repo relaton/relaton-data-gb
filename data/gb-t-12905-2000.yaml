@@ -1,0 +1,59 @@
+---
+id: GBT129052000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 条码术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 条码术语
+  type: main
+- language: en
+  script: Latn
+  content: Bar coding terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Bar coding terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6888C3845C13CE57A1D993A6FA496E7B
+docidentifier:
+- content: GB/T 12905-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 12905-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 12905

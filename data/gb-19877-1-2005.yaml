@@ -1,0 +1,71 @@
+---
+id: GB1987712005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 特种洗手液
+  type: title-main
+- language: zh
+  script: Hans
+  content: 特种洗手液
+  type: main
+- language: en
+  script: Latn
+  content: Special Hand Cleaner
+  type: title-main
+- language: en
+  script: Latn
+  content: Special Hand Cleaner
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D5AAD769658C4256A9687042431F54B
+docidentifier:
+- content: GB 19877.1-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.100'
+    text: Products of the chemical industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2005'
+      content: GB 19877.1-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y43
+    text: 牙膏、肥皂、洗涤剂
+  plannumber: GB 19877

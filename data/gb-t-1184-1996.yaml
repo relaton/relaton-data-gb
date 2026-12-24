@@ -1,0 +1,59 @@
+---
+id: GBT11841996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 形状和位置公差  未注公差值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 形状和位置公差  未注公差值
+  type: main
+- language: en
+  script: Latn
+  content: Geometrical tolerancing
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical tolerancing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3BB9267B84AF0E621CCF04C5A055280D
+docidentifier:
+- content: GB/T 1184-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 1184-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 1184

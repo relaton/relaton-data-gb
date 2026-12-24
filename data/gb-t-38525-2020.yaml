@@ -1,0 +1,59 @@
+---
+id: GBT385252020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑幕墙用槽式预埋组件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑幕墙用槽式预埋组件
+  type: main
+- language: en
+  script: Latn
+  content: Anchor channel assemblies for building curtain wall
+  type: title-main
+- language: en
+  script: Latn
+  content: Anchor channel assemblies for building curtain wall
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0CA49EBC8B5D357166A7442348BDE327
+docidentifier:
+- content: GB/T 38525-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.060.10
+    text: Walls. Partitions. Façades
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38525-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q73
+    text: 金属构配件
+  plannumber: GB/T 38525

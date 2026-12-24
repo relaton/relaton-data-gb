@@ -1,0 +1,60 @@
+---
+id: GBT1650531996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理系统  开放系统互连  文卷传送、访问和管理  第3部分:文卷服务定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理系统  开放系统互连  文卷传送、访问和管理  第3部分:文卷服务定义
+  type: main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=75C8BA9424F10726782C5BF9681DD44A
+docidentifier:
+- content: GB/T 16505.3-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1996'
+      content: GB/T 16505.3-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 16505

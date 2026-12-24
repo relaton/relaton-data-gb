@@ -1,0 +1,58 @@
+---
+id: GBT258502010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机  指派人员的培训
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机  指派人员的培训
+  type: main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8F8E1DC166401C853E1505C1E8ECE1F9
+docidentifier:
+- content: GB/T 25850-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.100.30;53.020.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25850-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 25850

@@ -1,0 +1,59 @@
+---
+id: GB62492011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核动力厂环境辐射防护规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核动力厂环境辐射防护规定
+  type: main
+- language: en
+  script: Latn
+  content: Regulations for environmental radiation protection of nuclear power plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Regulations for environmental radiation protection of nuclear power plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=676A6BD2116264B666CE348685F8EA6B
+docidentifier:
+- content: GB 6249-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB 6249-2011
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F72
+    text: 核设施的幅射安全
+  plannumber: GB 6249

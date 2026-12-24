@@ -1,0 +1,59 @@
+---
+id: GBT183662001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国际贸易运输船舶名称与代码编制原则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国际贸易运输船舶名称与代码编制原则
+  type: main
+- language: en
+  script: Latn
+  content: Rules of names and codes for international
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules of names and codes for international
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C717EB59CD0502B1A9F1B12444064F2
+docidentifier:
+- content: GB/T 18366-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-05-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18366-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R07
+    text: 电子计算机应用
+  plannumber: GB/T 18366

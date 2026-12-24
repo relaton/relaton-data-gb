@@ -1,0 +1,59 @@
+---
+id: GB343302017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固体废物鉴别标准—通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固体废物鉴别标准—通则
+  type: main
+- language: en
+  script: Latn
+  content: Identification standards for solid wastes  General rules
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification standards for solid wastes  General rules
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E504811E9808FE7EB250B38D49461DEE
+docidentifier:
+- content: GB 34330-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-09-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.10
+    text: Solid wastes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB 34330-2017
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z70
+    text: 有毒害固体废弃物控制标准
+  plannumber: GB 34330

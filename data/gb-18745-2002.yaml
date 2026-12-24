@@ -1,0 +1,59 @@
+---
+id: GB187452002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 武夷岩茶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 武夷岩茶
+  type: main
+- language: en
+  script: Latn
+  content: Wuyi rock
+  type: title-main
+- language: en
+  script: Latn
+  content: Wuyi rock
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6BE93AD160C58AABAF72972EC9B72350
+docidentifier:
+- content: GB 18745-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.140.10
+    text: Tea
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB 18745-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X55
+    text: 茶叶制品
+  plannumber: GB 18745

@@ -1,0 +1,70 @@
+---
+id: GBT244032023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金枪鱼罐头质量通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金枪鱼罐头质量通则
+  type: main
+- language: en
+  script: Latn
+  content: General quality requirements for canned tuna
+  type: title-main
+- language: en
+  script: Latn
+  content: General quality requirements for canned tuna
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E5CA5AB4E2E35ED2E7D709D7EDD4B36C
+docidentifier:
+- content: GB/T 24403-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.30
+    text: Fish and fishery products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 24403-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X73
+    text: 水产罐头
+  plannumber: GB/T 24403

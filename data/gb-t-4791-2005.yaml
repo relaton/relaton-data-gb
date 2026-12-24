@@ -1,0 +1,70 @@
+---
+id: GBT47912005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶管路附件图形符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶管路附件图形符号
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols for pipline accessory of ships
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for pipline accessory of ships
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=75262B92881BE11BB3B36CD44FF8DFBB
+docidentifier:
+- content: GB/T 4791-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.30
+    text: Piping systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 4791-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U50
+    text: 船舶管路附件综合
+  plannumber: GB/T 4791

@@ -1,0 +1,59 @@
+---
+id: GBT80982003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压传动  带补偿的流量控制阀  安装面
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压传动  带补偿的流量控制阀  安装面
+  type: main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1444508FA57E92F07ED303416FB05BF2
+docidentifier:
+- content: GB/T 8098-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.50
+    text: Control components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 8098-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 8098

@@ -1,0 +1,60 @@
+---
+id: GBT2433922009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通  通信、信号和处理系统  第2部分：开放式传输系统中的安全相关通信
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通  通信、信号和处理系统  第2部分：开放式传输系统中的安全相关通信
+  type: main
+- language: en
+  script: Latn
+  content: 'Railway application '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Railway application '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=05BB649BF61F09E2FA9B54FC19B04562
+docidentifier:
+- content: GB/T 24339.2-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2009'
+      content: GB/T 24339.2-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S30
+    text: 机车车辆通用标准综合
+  plannumber: GB/T 24339

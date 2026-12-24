@@ -1,0 +1,59 @@
+---
+id: GBT8351988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚花平头螺钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚花平头螺钉
+  type: main
+- language: en
+  script: Latn
+  content: Knurled screws
+  type: title-main
+- language: en
+  script: Latn
+  content: Knurled screws
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=506EB05238E717342C9121E7CDB9880B
+docidentifier:
+- content: GB/T 835-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 835-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 835

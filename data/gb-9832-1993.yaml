@@ -1,0 +1,59 @@
+---
+id: GB98321993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 毛绒、布制玩具安全与质量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 毛绒、布制玩具安全与质量
+  type: main
+- language: en
+  script: Latn
+  content: Safety and quality of sewed plush and cloth toys
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety and quality of sewed plush and cloth toys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9AEE743AC5AC2A0869501260BED41EF7
+docidentifier:
+- content: GB 9832-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.200.50
+    text: Toys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 9832-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y57
+    text: 玩具
+  plannumber: GB 9832

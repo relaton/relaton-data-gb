@@ -1,0 +1,59 @@
+---
+id: GBT132241991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业导爆索试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业导爆索试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test methods for industrial detonating cord
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for industrial detonating cord
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=862071ED09C2AE4C13C26457F6E04A4B
+docidentifier:
+- content: GB/T 13224-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-10-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13224-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G89
+    text: 火工产品
+  plannumber: GB/T 13224

@@ -1,0 +1,70 @@
+---
+id: GBT475962026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 显示面板剥离废液回收再利用方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 显示面板剥离废液回收再利用方法
+  type: main
+- language: en
+  script: Latn
+  content: Recycling and reusing method for waste liquid from display panel stripping
+  type: title-main
+- language: en
+  script: Latn
+  content: Recycling and reusing method for waste liquid from display panel stripping
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F18D9BDC44EE3BB6B865ECFA74243E0
+docidentifier:
+- content: GB/T 47596-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.20
+    text: Liquid wastes. Sludge
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47596-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z05
+    text: 污染控制技术规范
+  plannumber: GB/T 47596

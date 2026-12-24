@@ -1,0 +1,59 @@
+---
+id: GBT8841986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 螺钉锁紧挡圈
+  type: title-main
+- language: zh
+  script: Hans
+  content: 螺钉锁紧挡圈
+  type: main
+- language: en
+  script: Latn
+  content: Lock ring with screw
+  type: title-main
+- language: en
+  script: Latn
+  content: Lock ring with screw
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=08CE45BF620EE0A5E90579F25DA03F5B
+docidentifier:
+- content: GB/T 884-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.30
+    text: Washers, locking elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 884-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 884

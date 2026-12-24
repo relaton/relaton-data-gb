@@ -1,0 +1,59 @@
+---
+id: GBT2551977
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油产品馏程测定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油产品馏程测定法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of distillation of petroleum products
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of distillation of petroleum products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EC694DB0E959FEAB3721E8FE3308C756
+docidentifier:
+- content: GB/T 255-1977
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1977-11-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1977'
+      content: GB/T 255-1977
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 255

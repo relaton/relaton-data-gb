@@ -1,0 +1,70 @@
+---
+id: GBT412092021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 月球与行星探测激光测距仪通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 月球与行星探测激光测距仪通用规范
+  type: main
+- language: en
+  script: Latn
+  content: General specifications for laser rangefinder for lunar and planetary exploration
+  type: title-main
+- language: en
+  script: Latn
+  content: General specifications for laser rangefinder for lunar and planetary exploration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=265FD751E4A2D40AB8591099653F880E
+docidentifier:
+- content: GB/T 41209-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 41209-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V26
+    text: 传感元件
+  plannumber: GB/T 41209

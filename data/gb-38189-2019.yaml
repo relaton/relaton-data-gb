@@ -1,0 +1,70 @@
+---
+id: GB381892019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 与通信网络电气连接的电子设备的安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 与通信网络电气连接的电子设备的安全
+  type: main
+- language: en
+  script: Latn
+  content: Safety of equipment electrically connected to a telecommunication network
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of equipment electrically connected to a telecommunication network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7A14FB133512165DFC6B7DD6B96CADD3
+docidentifier:
+- content: GB 38189-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB 38189-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 38189

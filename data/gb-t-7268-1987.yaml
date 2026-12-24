@@ -1,0 +1,61 @@
+---
+id: GBT72681987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力系统二次回路控制、保护装置用插箱及插件面板基本尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力系统二次回路控制、保护装置用插箱及插件面板基本尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Series of basic dimensions of subracks and associated panels of plugin
+    units for control and protective equipment of secondary circuit of power system
+  type: title-main
+- language: en
+  script: Latn
+  content: Series of basic dimensions of subracks and associated panels of plugin
+    units for control and protective equipment of secondary circuit of power system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=371D939CF143296A6A3604A943A9B68D
+docidentifier:
+- content: GB/T 7268-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-02-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7268-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K05
+    text: 电工产品机械结构
+  plannumber: GB/T 7268

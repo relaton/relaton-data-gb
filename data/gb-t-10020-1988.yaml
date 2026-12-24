@@ -1,0 +1,59 @@
+---
+id: GBT100201988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 加法器  功能键盘的布局
+  type: title-main
+- language: zh
+  script: Hans
+  content: 加法器  功能键盘的布局
+  type: main
+- language: en
+  script: Latn
+  content: Adding machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Adding machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A658110714FA27FFA2212648F72124FA
+docidentifier:
+- content: GB/T 10020-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10020-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 10020

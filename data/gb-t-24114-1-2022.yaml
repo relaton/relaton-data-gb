@@ -1,0 +1,71 @@
+---
+id: GBT2411412022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械电气设备 缝制机械数字控制系统 第1部分：通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械电气设备 缝制机械数字控制系统 第1部分：通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Elecrtical equipments of machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Elecrtical equipments of machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC374803CB43DF73232CA9C5298D2C3E
+docidentifier:
+- content: GB/T 24114.1-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2022'
+      content: GB/T 24114.1-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 24114

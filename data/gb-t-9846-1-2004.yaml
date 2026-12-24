@@ -1,0 +1,60 @@
+---
+id: GBT984612004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 胶合板  第1部分:分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 胶合板  第1部分:分类
+  type: main
+- language: en
+  script: Latn
+  content: Plywood
+  type: title-main
+- language: en
+  script: Latn
+  content: Plywood
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5496ED4EBE9F1F6CFBBCAD012A38DF8C
+docidentifier:
+- content: GB/T 9846.1-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.060.10
+    text: Plywood
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2004'
+      content: GB/T 9846.1-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B70
+    text: 人造板
+  plannumber: GB/T 9846

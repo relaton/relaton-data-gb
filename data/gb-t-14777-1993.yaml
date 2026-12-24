@@ -1,0 +1,59 @@
+---
+id: GBT147771993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 几何定向及运动方向
+  type: title-main
+- language: zh
+  script: Hans
+  content: 几何定向及运动方向
+  type: main
+- language: en
+  script: Latn
+  content: Geometrical orientation and directions of movements
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical orientation and directions of movements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=52F71E5AB488813823083D098C61B923
+docidentifier:
+- content: GB/T 14777-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14777-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 14777

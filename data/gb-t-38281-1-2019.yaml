@@ -1,0 +1,71 @@
+---
+id: GBT3828112019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的指示灯装置 第1部分:通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的指示灯装置 第1部分:通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Indicator light units for household and similar fixed
+  type: title-main
+- language: en
+  script: Latn
+  content: Indicator light units for household and similar fixed
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AFD8CE7C5D342E29C77DB13899B1E282
+docidentifier:
+- content: GB/T 38281.1-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.99
+    text: Other electrical accessories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2019'
+      content: GB/T 38281.1-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K65
+    text: 其它电气器具
+  plannumber: GB/T 38281

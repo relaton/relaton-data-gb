@@ -1,0 +1,70 @@
+---
+id: GBT241422025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电压陶瓷材料性能试验方法 长条横向长度伸缩振动模式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电压陶瓷材料性能试验方法 长条横向长度伸缩振动模式
+  type: main
+- language: en
+  script: Latn
+  content: Test methods for the properties of piezoelectric ceramics
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for the properties of piezoelectric ceramics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BB4945068A78963319291E68E31B91B7
+docidentifier:
+- content: GB/T 2414.2-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2025'
+      content: GB/T 2414.2-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L 90
+  plannumber: GB/T 2414

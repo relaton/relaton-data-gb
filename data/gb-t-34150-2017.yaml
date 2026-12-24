@@ -1,0 +1,70 @@
+---
+id: GBT341502017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印刷机械 卷筒料无溶剂复合机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印刷机械 卷筒料无溶剂复合机
+  type: main
+- language: en
+  script: Latn
+  content: Printing machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Printing machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1DB9D098CADC74D1BFE96957DCB0D4AC
+docidentifier:
+- content: GB/T 34150-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34150-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J87
+    text: 印刷机械
+  plannumber: GB/T 34150

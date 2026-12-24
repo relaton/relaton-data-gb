@@ -1,0 +1,59 @@
+---
+id: GB167541997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全  急停  设计原则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全  急停  设计原则
+  type: main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1325E8385F7348AB46E9E6299233F26D
+docidentifier:
+- content: GB 16754-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 16754-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 16754

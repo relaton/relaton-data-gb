@@ -1,0 +1,72 @@
+---
+id: GBT476592026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途浊度敏感控制器技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途浊度敏感控制器技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for turbidity sensitive controllers for household
+    and similar purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for turbidity sensitive controllers for household
+    and similar purposes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=99E6789645D4CFCD1EB30E61F489B3D0
+docidentifier:
+- content: GB/T 47659-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47659-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K32
+    text: 控制电器
+  plannumber: GB/T 47659

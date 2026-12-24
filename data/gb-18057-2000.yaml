@@ -1,0 +1,59 @@
+---
+id: GB180572000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 居住区大气中正己烷卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 居住区大气中正己烷卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for n
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for n
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1D0ED44B942FFC5F3C35D720275CD19D
+docidentifier:
+- content: GB 18057-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18057-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB 18057

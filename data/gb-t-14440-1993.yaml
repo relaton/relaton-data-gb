@@ -1,0 +1,59 @@
+---
+id: GBT144401993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低温作业分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低温作业分级
+  type: main
+- language: en
+  script: Latn
+  content: Classification of works in cold environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of works in cold environment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C43EA6DAFEA1A4CC917A66F00DBC351D
+docidentifier:
+- content: GB/T 14440-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14440-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C71
+    text: 工业物理因素危害控制
+  plannumber: GB/T 14440

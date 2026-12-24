@@ -1,0 +1,59 @@
+---
+id: GB13441999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 矿渣硅酸盐水泥、火山灰质硅酸盐水泥及粉煤灰硅酸盐水泥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 矿渣硅酸盐水泥、火山灰质硅酸盐水泥及粉煤灰硅酸盐水泥
+  type: main
+- language: en
+  script: Latn
+  content: Portland blastfurnace
+  type: title-main
+- language: en
+  script: Latn
+  content: Portland blastfurnace
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D3A67FCF5898D5E0449C4B0E082AF394
+docidentifier:
+- content: GB 1344-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-07-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 1344-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q11
+    text: 水泥
+  plannumber: GB 1344

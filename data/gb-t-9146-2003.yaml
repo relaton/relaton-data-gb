@@ -1,0 +1,59 @@
+---
+id: GBT91462003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 普通螺纹  粗糙精度、优选系列的极限尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 普通螺纹  粗糙精度、优选系列的极限尺寸
+  type: main
+- language: en
+  script: Latn
+  content: General purpose metric screw threads
+  type: title-main
+- language: en
+  script: Latn
+  content: General purpose metric screw threads
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3C342270105B9307B92B101ADC88AF36
+docidentifier:
+- content: GB/T 9146-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.040.10
+    text: Metric screw threads
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 9146-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 9146

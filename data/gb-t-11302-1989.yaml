@@ -1,0 +1,61 @@
+---
+id: GBT113021989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用B 类微调可变电容器空白详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用B 类微调可变电容器空白详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Blank detail specification for variable trimmer capacitors type B in electronic
+    equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Blank detail specification for variable trimmer capacitors type B in electronic
+    equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E808E7B56C73EC03992681B2799416D9
+docidentifier:
+- content: GB/T 11302-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.60
+    text: Variable capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11302-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L11
+    text: 电容器
+  plannumber: GB/T 11302

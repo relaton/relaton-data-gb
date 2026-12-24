@@ -1,0 +1,59 @@
+---
+id: GB177501999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 涂装作业安全规程  浸涂工艺安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 涂装作业安全规程  浸涂工艺安全
+  type: main
+- language: en
+  script: Latn
+  content: Safety code for painting
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety code for painting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=73173E2DD97E1154EDC9DE9CC0EABD84
+docidentifier:
+- content: GB 17750-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-05-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 17750-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C72
+    text: 生产环境安全卫生设施
+  plannumber: GB 17750

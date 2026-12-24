@@ -1,0 +1,70 @@
+---
+id: GBT163092026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纤维增强水泥及其制品术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纤维增强水泥及其制品术语
+  type: main
+- language: en
+  script: Latn
+  content: Terms of fiber reinforced cement and related products
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms of fiber reinforced cement and related products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=793CA0C08348B6E3BA18FCDEDC2CC7E9
+docidentifier:
+- content: GB/T 16309-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.40
+    text: Products in fibre-reinforced cement
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 16309-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q14
+    text: 混凝土制品
+  plannumber: GB/T 16309

@@ -1,0 +1,60 @@
+---
+id: GB1404842003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  机电式接触器和电动机起动器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  机电式接触器和电动机起动器
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F50A0C249A2DA01288B437955F7DFC78
+docidentifier:
+- content: GB 14048.4-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2003'
+      content: GB 14048.4-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K32
+    text: 控制电器
+  plannumber: GB 14048

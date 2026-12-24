@@ -1,0 +1,59 @@
+---
+id: GBT60872003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 扳手三爪钻夹头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 扳手三爪钻夹头
+  type: main
+- language: en
+  script: Latn
+  content: Key type three
+  type: title-main
+- language: en
+  script: Latn
+  content: Key type three
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E0FA173262AEBCEFB248FD2740A9BCC0
+docidentifier:
+- content: GB/T 6087-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.30
+    text: Drills, countersinks, reamers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 6087-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J52
+    text: 机床辅具与附件
+  plannumber: GB/T 6087

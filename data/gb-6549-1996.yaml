@@ -1,0 +1,59 @@
+---
+id: GB65491996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 氯化钾
+  type: title-main
+- language: zh
+  script: Hans
+  content: 氯化钾
+  type: main
+- language: en
+  script: Latn
+  content: Potassium chloride
+  type: title-main
+- language: en
+  script: Latn
+  content: Potassium chloride
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDADF1ACD1CAFB58799690D3D4D1CC5A
+docidentifier:
+- content: GB 6549-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 6549-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB 6549

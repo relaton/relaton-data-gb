@@ -1,0 +1,60 @@
+---
+id: GBT109452008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力变压器  第5部分：承受短路的能力
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力变压器  第5部分：承受短路的能力
+  type: main
+- language: en
+  script: Latn
+  content: 'Power transformers '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Power transformers '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9AF3BEAA7A8E4A9C553D3AC69010AF4A
+docidentifier:
+- content: GB/T 1094.5-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2008'
+      content: GB/T 1094.5-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 1094

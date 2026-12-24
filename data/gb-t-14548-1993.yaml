@@ -1,0 +1,59 @@
+---
+id: GBT145481993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用半导体变流器通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用半导体变流器通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification for marine semiconductor convertors
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for marine semiconductor convertors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6631A6DFF8E100B46FC032E1E0E5A1ED
+docidentifier:
+- content: GB/T 14548-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14548-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U61
+    text: 船用发电、变电与配电设备
+  plannumber: GB/T 14548

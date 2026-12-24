@@ -1,0 +1,70 @@
+---
+id: GBT204772006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 红火蚁检疫鉴定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 红火蚁检疫鉴定方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of quarantine and identification of Solenopsis invicta Buren
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of quarantine and identification of Solenopsis invicta Buren
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=79D612F8A318022C088F5C771847E363
+docidentifier:
+- content: GB/T 20477-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.99
+    text: Other standards related to farming and forestry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20477-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B16
+    text: 植物检疫、病虫害防治
+  plannumber: GB/T 20477

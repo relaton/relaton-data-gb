@@ -1,0 +1,60 @@
+---
+id: GBT32522010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装容器  钢桶  第2部分：最小总容量208L、210L和216.5L全开口钢桶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装容器  钢桶  第2部分：最小总容量208L、210L和216.5L全开口钢桶
+  type: main
+- language: en
+  script: Latn
+  content: 'Packaging container '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Packaging container '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9077E203E1D64DA304C2A72567BFC5FA
+docidentifier:
+- content: GB/T 325.2-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.140'
+    text: Barrels. Drums. Canisters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2010'
+      content: GB/T 325.2-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 325

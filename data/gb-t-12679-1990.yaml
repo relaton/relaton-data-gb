@@ -1,0 +1,59 @@
+---
+id: GBT126791990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车耐久性行驶试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车耐久性行驶试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CEFDE9B452215938A0158E96227DAAE1
+docidentifier:
+- content: GB/T 12679-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12679-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T04
+    text: 基础标准与通用方法
+  plannumber: GB/T 12679

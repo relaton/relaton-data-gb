@@ -1,0 +1,59 @@
+---
+id: GBT119771989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 住宅卫生间功能和尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 住宅卫生间功能和尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Bathrooms in housing functions and series of dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Bathrooms in housing functions and series of dimensions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DCE708C413832B9FFE3A1C54CCBF198B
+docidentifier:
+- content: GB/T 11977-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.70
+    text: Sanitary installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11977-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P30
+    text: 工业与民用建筑工程综合
+  plannumber: GB/T 11977

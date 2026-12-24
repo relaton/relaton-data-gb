@@ -1,0 +1,59 @@
+---
+id: GBT130181991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 聚乙烯(PE)管材  外径和壁厚极限偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 聚乙烯(PE)管材  外径和壁厚极限偏差
+  type: main
+- language: en
+  script: Latn
+  content: 'Polyethylene '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Polyethylene '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B2F1082DBBE4EFC0CA29420F6E048715
+docidentifier:
+- content: GB/T 13018-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-07-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13018-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 13018

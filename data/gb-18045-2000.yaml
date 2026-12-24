@@ -1,0 +1,59 @@
+---
+id: GB180452000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路车辆用安全玻璃
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路车辆用安全玻璃
+  type: main
+- language: en
+  script: Latn
+  content: Safety glass for railway rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety glass for railway rolling stock
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=62B5C172AF391BF75027CE927FC4147E
+docidentifier:
+- content: GB 18045-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.040'
+    text: Glass
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18045-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q37
+    text: 特种玻璃
+  plannumber: GB 18045

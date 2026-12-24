@@ -1,0 +1,59 @@
+---
+id: GBT207042006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 岩石钻孔  干式钻杆和钻头 连接尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 岩石钻孔  干式钻杆和钻头 连接尺寸
+  type: main
+- language: en
+  script: Latn
+  content: 'Rock drilling '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rock drilling '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72A0455615CFDC0E12F6D0A8DB3E5CDB
+docidentifier:
+- content: GB/T 20704-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.100.30
+    text: Equipment for drilling and mine excavation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20704-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D91
+    text: 建井设备
+  plannumber: GB/T 20704

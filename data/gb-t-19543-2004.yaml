@@ -1,0 +1,70 @@
+---
+id: GBT195432004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 假肢  髋关节结构检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 假肢  髋关节结构检验
+  type: main
+- language: en
+  script: Latn
+  content: Prostheses
+  type: title-main
+- language: en
+  script: Latn
+  content: Prostheses
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=47B1A240A7D8FB85B7425FE2D2060215
+docidentifier:
+- content: GB/T 19543-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 19543-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C45
+    text: 体外循环、人工脏器、假体装置
+  plannumber: GB/T 19543

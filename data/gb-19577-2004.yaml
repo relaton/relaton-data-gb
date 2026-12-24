@@ -1,0 +1,59 @@
+---
+id: GB195772004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冷水机组能效限定值及能源效率等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冷水机组能效限定值及能源效率等级
+  type: main
+- language: en
+  script: Latn
+  content: The minimum allowable values of the energy effic
+  type: title-main
+- language: en
+  script: Latn
+  content: The minimum allowable values of the energy effic
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=621E4D765CA6064EAF56A6493EB0489D
+docidentifier:
+- content: GB 19577-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-08-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 19577-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 19577

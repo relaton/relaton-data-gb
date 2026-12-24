@@ -1,0 +1,59 @@
+---
+id: GBT9202002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公路路面等级与面层类型代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公路路面等级与面层类型代码
+  type: main
+- language: en
+  script: Latn
+  content: Code for classification and type of highwaypavement
+  type: title-main
+- language: en
+  script: Latn
+  content: Code for classification and type of highwaypavement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=04A6AB6769C7F665AD608DBC74D6C3DD
+docidentifier:
+- content: GB/T 920-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-01-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 920-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R07
+    text: 电子计算机应用
+  plannumber: GB/T 920

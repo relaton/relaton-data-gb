@@ -1,0 +1,61 @@
+---
+id: GBT159111995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业电热设备节能监测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业电热设备节能监测方法
+  type: main
+- language: en
+  script: Latn
+  content: Monitoring and testing method for energy saving of electroheat device in
+    industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Monitoring and testing method for energy saving of electroheat device in
+    industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BB2FED0885E63C43C71A5F42AC08EF45
+docidentifier:
+- content: GB/T 15911-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15911-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB/T 15911

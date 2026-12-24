@@ -1,0 +1,59 @@
+---
+id: GB180932000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航海日志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航海日志
+  type: main
+- language: en
+  script: Latn
+  content: Deck log book
+  type: title-main
+- language: en
+  script: Latn
+  content: Deck log book
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=08F046BC0E1310B44C4B3F2846476122
+docidentifier:
+- content: GB 18093-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-05-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18093-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R22
+    text: 船舶航行安全与船舶安全标准
+  plannumber: GB 18093

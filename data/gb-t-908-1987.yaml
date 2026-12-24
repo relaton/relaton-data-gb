@@ -1,0 +1,59 @@
+---
+id: GBT9081987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锻制圆钢和方钢尺寸、外形、重量及允许偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锻制圆钢和方钢尺寸、外形、重量及允许偏差
+  type: main
+- language: en
+  script: Latn
+  content: Forged round and square steels
+  type: title-main
+- language: en
+  script: Latn
+  content: Forged round and square steels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=60596B18BD621E0D9087BF21BDFC6101
+docidentifier:
+- content: GB/T 908-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-02-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.70
+    text: Steel profiles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 908-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 908

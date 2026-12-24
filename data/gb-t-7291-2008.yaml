@@ -1,0 +1,70 @@
+---
+id: GBT72912008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图形符号　基于消费者需求的技术指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图形符号　基于消费者需求的技术指南
+  type: main
+- language: en
+  script: Latn
+  content: 'Graphical symbols '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Graphical symbols '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A294FC8934721E613904445CAC991081
+docidentifier:
+- content: GB/T 7291-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.01
+    text: Graphical symbols in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 7291-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 7291

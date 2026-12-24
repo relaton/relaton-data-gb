@@ -1,0 +1,59 @@
+---
+id: GBT149841994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁合金术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁合金术语
+  type: main
+- language: en
+  script: Latn
+  content: Ferroalloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferroalloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4AA9FBD89204472E90DC2F06A7537975
+docidentifier:
+- content: GB/T 14984-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 14984-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H42
+    text: 铁合金
+  plannumber: GB/T 14984

@@ -1,0 +1,59 @@
+---
+id: GBT139632008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 复印机术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 复印机术语
+  type: main
+- language: en
+  script: Latn
+  content: Copying machines vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Copying machines vocabulary
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1A7DDA596ED66F89C05C63B95B46DCA5
+docidentifier:
+- content: GB/T 13963-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 13963-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N04
+    text: 基础标准与通用方法
+  plannumber: GB/T 13963

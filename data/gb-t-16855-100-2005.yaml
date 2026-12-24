@@ -1,0 +1,57 @@
+---
+id: GBT168551002005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全  控制系统有关安全部件  第100部分:GB/T 16855.1的应用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全  控制系统有关安全部件  第100部分:GB/T 16855.1的应用指南
+  type: main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5E5199007933114515E61416F4E463D0
+docidentifier:
+- content: GB/T 16855.100-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-02-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 100
+      origyr: '2005'
+      content: GB/T 16855.100-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 16855

@@ -1,0 +1,59 @@
+---
+id: GBT166421996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 计算机集成制造系统体系结构
+  type: title-main
+- language: zh
+  script: Hans
+  content: 计算机集成制造系统体系结构
+  type: main
+- language: en
+  script: Latn
+  content: Computer integrated manufacturing system architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: Computer integrated manufacturing system architecture
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3EE0936684305D237B98C398A967A7E5
+docidentifier:
+- content: GB/T 16642-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16642-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N17
+    text: 自动控制与遥控装置
+  plannumber: GB/T 16642

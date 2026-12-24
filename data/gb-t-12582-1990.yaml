@@ -1,0 +1,59 @@
+---
+id: GBT125821990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液态烃类电导率测定法  (精密静电计法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液态烃类电导率测定法  (精密静电计法)
+  type: main
+- language: en
+  script: Latn
+  content: Liquid hydrocarbons
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquid hydrocarbons
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1352F287A062EBA1C6083B2F26725568
+docidentifier:
+- content: GB/T 12582-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12582-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 12582

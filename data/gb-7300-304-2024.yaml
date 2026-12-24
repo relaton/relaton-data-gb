@@ -1,0 +1,71 @@
+---
+id: GB73003042024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饲料添加剂  第3部分：矿物元素及其络（螯）合物  甘氨酸铁络合物
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饲料添加剂  第3部分：矿物元素及其络（螯）合物  甘氨酸铁络合物
+  type: main
+- language: en
+  script: Latn
+  content: Feed additives
+  type: title-main
+- language: en
+  script: Latn
+  content: Feed additives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=73E9E9FDD9DB1B859B708573B3123A03
+docidentifier:
+- content: GB 7300.304-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 304
+      origyr: '2024'
+      content: GB 7300.304-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B46
+    text: 畜禽饲料与添加剂
+  plannumber: GB 7300

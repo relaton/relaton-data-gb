@@ -1,0 +1,59 @@
+---
+id: GBT122721990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 射频同轴连接器耐射频高电位电压测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 射频同轴连接器耐射频高电位电压测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Measuring method of radio
+  type: title-main
+- language: en
+  script: Latn
+  content: Measuring method of radio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=836FC2898282A43668F217258AC1538C
+docidentifier:
+- content: GB/T 12272-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-03-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12272-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 12272

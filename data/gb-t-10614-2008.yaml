@@ -1,0 +1,70 @@
+---
+id: GBT106142008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 芯型弹性联轴器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 芯型弹性联轴器
+  type: main
+- language: en
+  script: Latn
+  content: Resilient coupling with core element
+  type: title-main
+- language: en
+  script: Latn
+  content: Resilient coupling with core element
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD04559EE562BFD4D03FE2488D59ACEB
+docidentifier:
+- content: GB/T 10614-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.30
+    text: Keys and keyways, splines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 10614-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J19
+    text: 联轴器、制动器与变速器
+  plannumber: GB/T 10614

@@ -1,0 +1,71 @@
+---
+id: GBT19903132019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动化系统与集成 物理设备控制  计算机数值控制器用的数据模型  第13部分：电火花线切割加工用工艺数据
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动化系统与集成 物理设备控制  计算机数值控制器用的数据模型  第13部分：电火花线切割加工用工艺数据
+  type: main
+- language: en
+  script: Latn
+  content: Automation systems and integration
+  type: title-main
+- language: en
+  script: Latn
+  content: Automation systems and integration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=39CC3E72213D55EFCB840BD516F46455
+docidentifier:
+- content: GB/T 19903.13-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '2019'
+      content: GB/T 19903.13-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N04
+    text: 基础标准与通用方法
+  plannumber: GB/T 19903

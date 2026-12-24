@@ -1,0 +1,60 @@
+---
+id: GBT2156222015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通  可靠性、可用性、可维修性和安全性规范及示例  第2部分：安全性的应用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通  可靠性、可用性、可维修性和安全性规范及示例  第2部分：安全性的应用指南
+  type: main
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=429EF17899FE8A2A22383AD52B84822B
+docidentifier:
+- content: GB/T 21562.2-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2015'
+      content: GB/T 21562.2-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S04
+    text: 基础标准与通用方法
+  plannumber: GB/T 21562

@@ -1,0 +1,59 @@
+---
+id: GBT46061984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆  半挂车鞍座50号牵引销主要尺寸和安装、互换性尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆  半挂车鞍座50号牵引销主要尺寸和安装、互换性尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=506D9CF5976AD4B0A9A4E96F287A72E5
+docidentifier:
+- content: GB/T 4606-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4606-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T72
+    text: 牵引装置
+  plannumber: GB/T 4606

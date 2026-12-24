@@ -1,0 +1,71 @@
+---
+id: GBT1129792015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热释电材料介质损耗角正切tanδ的测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热释电材料介质损耗角正切tanδ的测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for dielectric tangent of loss angle of pyroelectric materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for dielectric tangent of loss angle of pyroelectric materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B23B525274E94B95F62FA016ABA5FA52
+docidentifier:
+- content: GB/T 11297.9-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2015'
+      content: GB/T 11297.9-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L90
+    text: 电子技术专用材料
+  plannumber: GB/T 11297

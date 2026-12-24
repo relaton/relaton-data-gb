@@ -1,0 +1,70 @@
+---
+id: GBT391232020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: X射线和γ射线探测器用碲锌镉单晶材料规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: X射线和γ射线探测器用碲锌镉单晶材料规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for cadmium
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for cadmium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9884F88C1C3C3F77F7EA2B6137127719
+docidentifier:
+- content: GB/T 39123-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.030'
+    text: Physics. Chemistry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39123-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q65
+    text: 人工晶体
+  plannumber: GB/T 39123

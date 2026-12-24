@@ -1,0 +1,70 @@
+---
+id: GBT61951986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水果、蔬菜维生素C含量测定法 (2，6-二氯靛酚滴定法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水果、蔬菜维生素C含量测定法 (2，6-二氯靛酚滴定法)
+  type: main
+- language: en
+  script: Latn
+  content: Determination of vitamin C in vegetables and fruits
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of vitamin C in vegetables and fruits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8F3CAB6DD8C3D8E0C2668DE32F1AA248
+docidentifier:
+- content: GB/T 6195-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-01-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.080'
+    text: Fruits. Vegetables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6195-1986
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B31
+    text: 爪果、蔬菜种植与产品
+  plannumber: GB/T 6195

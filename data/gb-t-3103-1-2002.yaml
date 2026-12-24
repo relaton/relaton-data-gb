@@ -1,0 +1,60 @@
+---
+id: GBT310312002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件公差  螺栓、螺钉、螺柱和螺母
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件公差  螺栓、螺钉、螺柱和螺母
+  type: main
+- language: en
+  script: Latn
+  content: Tolerances for fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Tolerances for fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B38EBE004FAADEB4BE0D1A7F2FE4ACB
+docidentifier:
+- content: GB/T 3103.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 3103.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 3103

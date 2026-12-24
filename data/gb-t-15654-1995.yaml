@@ -1,0 +1,59 @@
+---
+id: GBT156541995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用膜固定电阻网络  第1部分:总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用膜固定电阻网络  第1部分:总规范
+  type: main
+- language: en
+  script: Latn
+  content: Fixed film resistor networks for use in electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed film resistor networks for use in electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B4731CE92D6AA49D36FDADAE123D0587
+docidentifier:
+- content: GB/T 15654-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-07-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.040.10
+    text: Fixed resistors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15654-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L13
+    text: 电阻器
+  plannumber: GB/T 15654

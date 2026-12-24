@@ -1,0 +1,59 @@
+---
+id: GBT99521988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据通信  15插针DTE/DCE接口连接器和插针分配
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据通信  15插针DTE/DCE接口连接器和插针分配
+  type: main
+- language: en
+  script: Latn
+  content: Data communication
+  type: title-main
+- language: en
+  script: Latn
+  content: Data communication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7715FA58F5F21CDEC50E74AA2C5E6E39
+docidentifier:
+- content: GB/T 9952-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-10-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9952-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 9952

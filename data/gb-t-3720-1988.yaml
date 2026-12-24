@@ -1,0 +1,59 @@
+---
+id: GBT37201988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光学长度计量仪器  基本参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光学长度计量仪器  基本参数
+  type: main
+- language: en
+  script: Latn
+  content: Optical length measuring instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Optical length measuring instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4FBD7C95C538DB77DB44FA879FA29E83
+docidentifier:
+- content: GB/T 3720-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-01-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.180.30
+    text: Optical measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 3720-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N34
+    text: 光学计量仪器
+  plannumber: GB/T 3720

@@ -1,0 +1,59 @@
+---
+id: GBT30912015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压流体输送用焊接钢管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压流体输送用焊接钢管
+  type: main
+- language: en
+  script: Latn
+  content: Welded steel pipes for low pressure liquid delivery
+  type: title-main
+- language: en
+  script: Latn
+  content: Welded steel pipes for low pressure liquid delivery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=144E4577DBEDC0BD0D98E10C0EE28145
+docidentifier:
+- content: GB/T 3091-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.75
+    text: Steel pipes and tubes for specific use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 3091-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H48
+    text: 钢管、铸铁管
+  plannumber: GB/T 3091

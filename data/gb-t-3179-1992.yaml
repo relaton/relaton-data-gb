@@ -1,0 +1,59 @@
+---
+id: GBT31791992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 科学技术期刊编排格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 科学技术期刊编排格式
+  type: main
+- language: en
+  script: Latn
+  content: Presentation of scientific and technical periodicals
+  type: title-main
+- language: en
+  script: Latn
+  content: Presentation of scientific and technical periodicals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3EB483166F3B2ED0FB92C968E1893C2
+docidentifier:
+- content: GB/T 3179-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-03-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.10
+    text: Writing and transliteration
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 3179-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/T 3179

@@ -1,0 +1,59 @@
+---
+id: GBT23382002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 架空电力线路间隔棒技术条件和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 架空电力线路间隔棒技术条件和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Requirements and tests for overhead line spacers
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements and tests for overhead line spacers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=47301CAFD545C9C99D76B006FA663C1E
+docidentifier:
+- content: GB/T 2338-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 2338-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K51
+    text: 电站设备自动化装置
+  plannumber: GB/T 2338

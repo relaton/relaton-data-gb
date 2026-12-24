@@ -1,0 +1,59 @@
+---
+id: GB180602000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 居住区大气中肼卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 居住区大气中肼卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for hydrazine in air of residential areas
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for hydrazine in air of residential areas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A8D59B27B8C376A1979788F01B9DDB1A
+docidentifier:
+- content: GB 18060-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18060-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB 18060

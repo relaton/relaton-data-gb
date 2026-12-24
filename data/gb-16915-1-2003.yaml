@@ -1,0 +1,60 @@
+---
+id: GB1691512003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的开关  第1部分:通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的开关  第1部分:通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Switches for household and similar fixed
+  type: title-main
+- language: en
+  script: Latn
+  content: Switches for household and similar fixed
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0DAD84C1CE98E04384C634C177CD247E
+docidentifier:
+- content: GB 16915.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB 16915.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K60
+    text: 电气设备与器具综合
+  plannumber: GB 16915

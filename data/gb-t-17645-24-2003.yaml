@@ -1,0 +1,60 @@
+---
+id: GBT17645242003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '工业自动化系统与集成  零件库  第24部分: 逻辑资源: 供应商库的逻辑模型'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '工业自动化系统与集成  零件库  第24部分: 逻辑资源: 供应商库的逻辑模型'
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=48EE52239E425BA87BB26CC0E7B694D1
+docidentifier:
+- content: GB/T 17645.24-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 24
+      origyr: '2003'
+      content: GB/T 17645.24-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 17645

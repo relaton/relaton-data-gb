@@ -1,0 +1,70 @@
+---
+id: GBT114642013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子测量仪器术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子测量仪器术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for electronic measuring instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for electronic measuring instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=914B87BAFB1420D48228E63B6D2E83E3
+docidentifier:
+- content: GB/T 11464-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 11464-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L85
+    text: 电子测量与仪器综合
+  plannumber: GB/T 11464

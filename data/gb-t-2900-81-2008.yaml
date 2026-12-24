@@ -1,0 +1,70 @@
+---
+id: GBT2900812008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  核仪器  物理现象和基本概念
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  核仪器  物理现象和基本概念
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrotechnical terminology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrotechnical terminology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=96866B0A3907DDF7446E9896396B2863
+docidentifier:
+- content: GB/T 2900.81-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.01;01.040.17
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 81
+      origyr: '2008'
+      content: GB/T 2900.81-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F80
+    text: 核仪器与核探测器综合
+  plannumber: GB/T 2900

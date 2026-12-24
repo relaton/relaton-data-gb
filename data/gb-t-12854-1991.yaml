@@ -1,0 +1,59 @@
+---
+id: GBT128541991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 脉冲调制管空白详细规范 (可供认证用)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 脉冲调制管空白详细规范 (可供认证用)
+  type: main
+- language: en
+  script: Latn
+  content: Blank detail specification for pulse modulator tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: Blank detail specification for pulse modulator tubes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8238C694269A1487B7357AA8699D1B50
+docidentifier:
+- content: GB/T 12854-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-04-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.100'
+    text: Electronic tubes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12854-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L36
+    text: 收、发信管
+  plannumber: GB/T 12854

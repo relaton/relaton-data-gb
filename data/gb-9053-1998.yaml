@@ -1,0 +1,59 @@
+---
+id: GB90531998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 稳定轻烃
+  type: title-main
+- language: zh
+  script: Hans
+  content: 稳定轻烃
+  type: main
+- language: en
+  script: Latn
+  content: Natural gasoline
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural gasoline
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD742245AD8E8BC63D0BE35EAEC0C27D
+docidentifier:
+- content: GB 9053-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 9053-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E24
+    text: 天然气
+  plannumber: GB 9053

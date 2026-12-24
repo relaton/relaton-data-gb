@@ -1,0 +1,70 @@
+---
+id: GBT77491987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 胶粘剂劈裂强度试验方法 (金属对金属)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 胶粘剂劈裂强度试验方法 (金属对金属)
+  type: main
+- language: en
+  script: Latn
+  content: 'Test method of cleavage strength of adhesive '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test method of cleavage strength of adhesive '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=117C55AFAE8205BC6D1ED47809C1436E
+docidentifier:
+- content: GB/T 7749-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7749-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G38
+    text: 胶粘剂基础标准与通用方法
+  plannumber: GB/T 7749

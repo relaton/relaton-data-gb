@@ -1,0 +1,59 @@
+---
+id: GBT119421989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 彩色建筑材料色度测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 彩色建筑材料色度测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Colorimetric methods for colour building materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Colorimetric methods for colour building materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=28B8EAF4475C4BAF8D0EA47F4E140F98
+docidentifier:
+- content: GB/T 11942-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.100'
+    text: Construction materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11942-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q04
+    text: 基础标准与通用方法
+  plannumber: GB/T 11942

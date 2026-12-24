@@ -1,0 +1,71 @@
+---
+id: GBT1948812004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子政务数据元  第1部分:设计和管理规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子政务数据元  第1部分:设计和管理规范
+  type: main
+- language: en
+  script: Latn
+  content: Data elements for e
+  type: title-main
+- language: en
+  script: Latn
+  content: Data elements for e
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A581C64689E2FC7981C88B4C3B3CC51F
+docidentifier:
+- content: GB/T 19488.1-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2004'
+      content: GB/T 19488.1-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L72
+    text: 数据元表示方法
+  plannumber: GB/T 19488

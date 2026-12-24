@@ -1,0 +1,71 @@
+---
+id: GBT4216822026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 避孕套 临床研究指南 第2部分：女用避孕套基于自我报告的临床功能研究
+  type: title-main
+- language: zh
+  script: Hans
+  content: 避孕套 临床研究指南 第2部分：女用避孕套基于自我报告的临床功能研究
+  type: main
+- language: en
+  script: Latn
+  content: Condoms
+  type: title-main
+- language: en
+  script: Latn
+  content: Condoms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9CDCAEE5FAC1D46226BE2453E8E1ED1B
+docidentifier:
+- content: GB/T 42168.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.200'
+    text: Birth control. Mechanical contraceptives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/T 42168.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C36
+    text: 其他专科器械
+  plannumber: GB/T 42168

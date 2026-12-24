@@ -1,0 +1,59 @@
+---
+id: GBT129311991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航海六分仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航海六分仪
+  type: main
+- language: en
+  script: Latn
+  content: Marine sextant
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine sextant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=70282E08E4D496AFBF0E66910575718B
+docidentifier:
+- content: GB/T 12931-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12931-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U68
+    text: 船舶观察设备
+  plannumber: GB/T 12931

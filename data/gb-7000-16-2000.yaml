@@ -1,0 +1,62 @@
+---
+id: GB7000162000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医院和康复大楼  诊所用灯具安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医院和康复大楼  诊所用灯具安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for luminaires used in clinical areas of hospitals
+    and health care buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for luminaires used in clinical areas of hospitals
+    and health care buildings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=88BC34DC178C57D21614F080607EAD25
+docidentifier:
+- content: GB 7000.16-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.01
+    text: Lamps in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 16
+      origyr: '2000'
+      content: GB 7000.16-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K72
+    text: 一般灯具
+  plannumber: GB 7000

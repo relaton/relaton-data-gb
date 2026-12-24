@@ -1,0 +1,59 @@
+---
+id: GBT185182001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 黄瓜  贮藏和冷藏运输
+  type: title-main
+- language: zh
+  script: Hans
+  content: 黄瓜  贮藏和冷藏运输
+  type: main
+- language: en
+  script: Latn
+  content: Cucumbers
+  type: title-main
+- language: en
+  script: Latn
+  content: Cucumbers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BD182843742AC4C67351F84361EAC5C6
+docidentifier:
+- content: GB/T 18518-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.20
+    text: Vegetables and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18518-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B31
+    text: 爪果、蔬菜种植与产品
+  plannumber: GB/T 18518

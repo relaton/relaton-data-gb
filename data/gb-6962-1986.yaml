@@ -1,0 +1,59 @@
+---
+id: GB69621986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 1:500、1:1000、1:2000 比例尺地形图航空摄影规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 1:500、1:1000、1:2000 比例尺地形图航空摄影规范
+  type: main
+- language: en
+  script: Latn
+  content: Aerial photographic specification for 1
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerial photographic specification for 1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EE670349A55B5AC601A2710085C174F9
+docidentifier:
+- content: GB 6962-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-10-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.040'
+    text: Photography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 6962-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A77
+    text: 摄影与遥感测绘
+  plannumber: GB 6962

@@ -1,0 +1,61 @@
+---
+id: GBT72522001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 变压器油中溶解气体分析和判断导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 变压器油中溶解气体分析和判断导则
+  type: main
+- language: en
+  script: Latn
+  content: Guide to the analysis and the diagnosis of gases dissolved in transformer
+    oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide to the analysis and the diagnosis of gases dissolved in transformer
+    oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A57E43FCEFE6BF58F902C294BE1E015
+docidentifier:
+- content: GB/T 7252-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 7252-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E38
+    text: 绝缘油
+  plannumber: GB/T 7252

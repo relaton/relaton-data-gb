@@ -1,0 +1,59 @@
+---
+id: GB95561999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 辛硫磷原药
+  type: title-main
+- language: zh
+  script: Hans
+  content: 辛硫磷原药
+  type: main
+- language: en
+  script: Latn
+  content: Phoxim technical
+  type: title-main
+- language: en
+  script: Latn
+  content: Phoxim technical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=170030FB382EF28D3753D490427339E0
+docidentifier:
+- content: GB 9556-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-02-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 9556-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB 9556

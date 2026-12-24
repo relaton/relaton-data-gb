@@ -1,0 +1,59 @@
+---
+id: GBT165542003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钻石分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钻石分级
+  type: main
+- language: en
+  script: Latn
+  content: Diamond grading
+  type: title-main
+- language: en
+  script: Latn
+  content: Diamond grading
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43F7A0F0A6A53C4D600C306D22854577
+docidentifier:
+- content: GB/T 16554-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '39.060'
+    text: Jewellery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 16554-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D59
+    text: 其他非金属矿
+  plannumber: GB/T 16554

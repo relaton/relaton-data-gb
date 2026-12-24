@@ -1,0 +1,59 @@
+---
+id: GB14021998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁道干线电力牵引交流电压
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁道干线电力牵引交流电压
+  type: main
+- language: en
+  script: Latn
+  content: A
+  type: title-main
+- language: en
+  script: Latn
+  content: A
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=416DEB9E3B14E9C5254D3891D5ADFA58
+docidentifier:
+- content: GB 1402-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 1402-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: S04
+    text: 基础标准与通用方法
+  plannumber: GB 1402

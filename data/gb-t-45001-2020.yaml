@@ -1,0 +1,59 @@
+---
+id: GBT450012020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 职业健康安全管理体系 要求及使用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 职业健康安全管理体系 要求及使用指南
+  type: main
+- language: en
+  script: Latn
+  content: Occupational health and safety management systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Occupational health and safety management systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A509BECF074159862C3E3E2DEC2487E6
+docidentifier:
+- content: GB/T 45001-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 45001-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C78
+    text: 安全卫生管理
+  plannumber: GB/T 45001

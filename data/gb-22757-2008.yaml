@@ -1,0 +1,70 @@
+---
+id: GB227572008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轻型汽车燃料消耗量标识
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轻型汽车燃料消耗量标识
+  type: main
+- language: en
+  script: Latn
+  content: Fuel consumption label for light vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Fuel consumption label for light vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AEBA80D1C4DA8D870939E823920E729B
+docidentifier:
+- content: GB 22757-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 22757-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T08
+    text: 标志、包装、运输、贮存
+  plannumber: GB 22757

@@ -1,0 +1,71 @@
+---
+id: GBT1962822005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用金属丝  网和金属丝编织网  网孔尺寸与金属丝直径组合选择指南  金属丝编织网的优先组合选择
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用金属丝  网和金属丝编织网  网孔尺寸与金属丝直径组合选择指南  金属丝编织网的优先组合选择
+  type: main
+- language: en
+  script: Latn
+  content: Industrial wire screens woven wire cloth
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial wire screens woven wire cloth
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1DFA9CB14C79795090444591128F129A
+docidentifier:
+- content: GB/T 19628.2-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.120'
+    text: Equipment for processing of minerals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2005'
+      content: GB/T 19628.2-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A28
+    text: 筛分、筛板与筛网
+  plannumber: GB/T 19628

@@ -1,0 +1,59 @@
+---
+id: GBT165611996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集装箱设备交接单
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集装箱设备交接单
+  type: main
+- language: en
+  script: Latn
+  content: Equipment interchange receipt for freight container
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment interchange receipt for freight container
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1362D88A56252A59F222938EE05D0A3B
+docidentifier:
+- content: GB/T 16561-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 55.180.01
+    text: Freight distribution of goods in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16561-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A87
+    text: 运输、贮存
+  plannumber: GB/T 16561

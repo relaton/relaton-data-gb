@@ -1,0 +1,67 @@
+---
+id: GB89991988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电离辐射监测质量保证一般规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电离辐射监测质量保证一般规定
+  type: main
+- language: en
+  script: Latn
+  content: General rule of quality assurance for ionizing radiation monitoring
+  type: title-main
+- language: en
+  script: Latn
+  content: General rule of quality assurance for ionizing radiation monitoring
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=23B645E37CBBA345DEACCB0CCE9BC390
+docidentifier:
+- content: GB 8999-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-04-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 8999-1988
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F70
+    text: 辐射防护与监测综合
+  plannumber: GB 8999

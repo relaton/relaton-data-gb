@@ -1,0 +1,62 @@
+---
+id: GBT304781996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高度进制为44.45mm的窄柜基本尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高度进制为44.45mm的窄柜基本尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Series of basic dimension of narrow cabinets for vertical increment of
+    44
+  type: title-main
+- language: en
+  script: Latn
+  content: Series of basic dimension of narrow cabinets for vertical increment of
+    44
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1B4F257438A6B7796B250613308BC360
+docidentifier:
+- content: GB/T 3047.8-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '1996'
+      content: GB/T 3047.8-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L94
+    text: 电子设备机械结构件
+  plannumber: GB/T 3047

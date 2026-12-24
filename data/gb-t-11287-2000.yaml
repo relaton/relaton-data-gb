@@ -1,0 +1,59 @@
+---
+id: GBT112872000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气继电器  第21部分:量度继电器和保护装置的振动、冲击、碰撞和地震试验  第1篇:振动试验(正弦)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气继电器  第21部分:量度继电器和保护装置的振动、冲击、碰撞和地震试验  第1篇:振动试验(正弦)
+  type: main
+- language: en
+  script: Latn
+  content: Electrical relays
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical relays
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EF8EF0060E1EF8F79981629C7DA0A0DA
+docidentifier:
+- content: GB/T 11287-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 11287-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K33
+    text: 控制继电器
+  plannumber: GB/T 11287

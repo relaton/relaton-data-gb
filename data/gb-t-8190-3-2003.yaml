@@ -1,0 +1,60 @@
+---
+id: GBT819032003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '往复式内燃机  排放测量  第3部分: 稳态工况排气烟度的定义和测量方法'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '往复式内燃机  排放测量  第3部分: 稳态工况排气烟度的定义和测量方法'
+  type: main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81A5F16D29A7F8F0F6A5B65955612818
+docidentifier:
+- content: GB/T 8190.3-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2003'
+      content: GB/T 8190.3-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J90
+    text: 活塞式内燃机与其它动力设备综合
+  plannumber: GB/T 8190

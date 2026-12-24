@@ -1,0 +1,60 @@
+---
+id: GB700012007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '灯具  第1部分: 一般要求与试验'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '灯具  第1部分: 一般要求与试验'
+  type: main
+- language: en
+  script: Latn
+  content: 'Luminaires '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Luminaires '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=51185582D76349E853FD187CD3C8ABF8
+docidentifier:
+- content: GB 7000.1-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.01
+    text: Lamps in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2007'
+      content: GB 7000.1-2007
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K72
+    text: 一般灯具
+  plannumber: GB 7000

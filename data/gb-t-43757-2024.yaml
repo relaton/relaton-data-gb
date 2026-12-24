@@ -1,0 +1,70 @@
+---
+id: GBT437572024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锁紧盘
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锁紧盘
+  type: main
+- language: en
+  script: Latn
+  content: Shrink disk
+  type: title-main
+- language: en
+  script: Latn
+  content: Shrink disk
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F84BBD19AE23985009D5CE8162F4EBA
+docidentifier:
+- content: GB/T 43757-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.99
+    text: Other standards related to shafts and couplings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 43757-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J19
+    text: 联轴器、制动器与变速器
+  plannumber: GB/T 43757

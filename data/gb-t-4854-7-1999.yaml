@@ -1,0 +1,60 @@
+---
+id: GBT485471999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  校准测听设备的基准零级  第7部分:自由场与扩散场测听的基准听阈
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  校准测听设备的基准零级  第7部分:自由场与扩散场测听的基准听阈
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A646D752FD864B4D444CDAA37E9F4A38
+docidentifier:
+- content: GB/T 4854.7-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1999'
+      content: GB/T 4854.7-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A42
+    text: 物理学与力学
+  plannumber: GB/T 4854

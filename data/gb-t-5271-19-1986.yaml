@@ -1,0 +1,60 @@
+---
+id: GBT5271191986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据处理词汇  19部分  模拟计算
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据处理词汇  19部分  模拟计算
+  type: main
+- language: en
+  script: Latn
+  content: Data processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Data processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=22265F205E58E1219AB84EBF0AB0209E
+docidentifier:
+- content: GB/T 5271.19-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 19
+      origyr: '1986'
+      content: GB/T 5271.19-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L70
+    text: 信息处理技术综合
+  plannumber: GB/T 5271

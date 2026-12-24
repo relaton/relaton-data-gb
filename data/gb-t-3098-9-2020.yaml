@@ -1,0 +1,71 @@
+---
+id: GBT309892020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件机械性能 有效力矩型钢锁紧螺母
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件机械性能 有效力矩型钢锁紧螺母
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical properties of fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical properties of fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=631AE2C646B92EEA9977B8F6B345453E
+docidentifier:
+- content: GB/T 3098.9-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2020'
+      content: GB/T 3098.9-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 3098

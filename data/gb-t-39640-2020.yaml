@@ -1,0 +1,72 @@
+---
+id: GBT396402020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用电器及类似器具电磁场相对于人体曝露的测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用电器及类似器具电磁场相对于人体曝露的测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement methods for electromagnetic fields of household appliances
+    and similar apparatus with regard to human exposure
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement methods for electromagnetic fields of household appliances
+    and similar apparatus with regard to human exposure
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1243608EA4D46A6D2528C8EFB06E109D
+docidentifier:
+- content: GB/T 39640-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.030'
+    text: Domestic electrical appliances in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39640-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 39640

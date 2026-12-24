@@ -1,0 +1,70 @@
+---
+id: GBT361672018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 选煤实验室分步释放浮选试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 选煤实验室分步释放浮选试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Method for coal preparation laboratory timed
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for coal preparation laboratory timed
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E9C87B1768FCA2489EBFF267CA60DB39
+docidentifier:
+- content: GB/T 36167-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36167-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D27
+    text: 选煤
+  plannumber: GB/T 36167

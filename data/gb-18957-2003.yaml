@@ -1,0 +1,59 @@
+---
+id: GB189572003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原产地域产品  洞庭(山)碧螺春茶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原产地域产品  洞庭(山)碧螺春茶
+  type: main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: title-main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F9876B723ADDF17D90D95D9058BDD07
+docidentifier:
+- content: GB 18957-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.140.10
+    text: Tea
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 18957-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X55
+    text: 茶叶制品
+  plannumber: GB 18957

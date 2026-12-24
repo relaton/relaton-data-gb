@@ -1,0 +1,70 @@
+---
+id: GBT65322012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原油中盐含量的测定  电位滴定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原油中盐含量的测定  电位滴定法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for salt in crude oils
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for salt in crude oils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B70F55EFF97CE47F03E8F51C2E313349
+docidentifier:
+- content: GB/T 6532-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.040'
+    text: Crude petroleum
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 6532-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E21
+    text: 原油
+  plannumber: GB/T 6532

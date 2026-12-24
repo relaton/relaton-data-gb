@@ -1,0 +1,70 @@
+---
+id: GBT444672024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 分子体外诊断检验 唾液检验前过程的规范 提取人类DNA
+  type: title-main
+- language: zh
+  script: Hans
+  content: 分子体外诊断检验 唾液检验前过程的规范 提取人类DNA
+  type: main
+- language: en
+  script: Latn
+  content: Molecular in vitro diagnostic examinations
+  type: title-main
+- language: en
+  script: Latn
+  content: Molecular in vitro diagnostic examinations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7A3028BC434A8E74FD773B80F57E6DA4
+docidentifier:
+- content: GB/T 44467-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.100.10
+    text: In vitro diagnostic test systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44467-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 44467

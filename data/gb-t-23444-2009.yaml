@@ -1,0 +1,59 @@
+---
+id: GBT234442009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属及金属复合材料吊顶板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属及金属复合材料吊顶板
+  type: main
+- language: en
+  script: Latn
+  content: Metal and metal
+  type: title-main
+- language: en
+  script: Latn
+  content: Metal and metal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12C6CC7637EAF7371F37448B365F57D1
+docidentifier:
+- content: GB/T 23444-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.060'
+    text: Elements of buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23444-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q73
+    text: 金属构配件
+  plannumber: GB/T 23444

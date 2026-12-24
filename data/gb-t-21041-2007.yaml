@@ -1,0 +1,59 @@
+---
+id: GBT210412007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '电子设备用固定电容器  第21部分: 分规范  表面安装用1类多层瓷介固定电容器'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '电子设备用固定电容器  第21部分: 分规范  表面安装用1类多层瓷介固定电容器'
+  type: main
+- language: en
+  script: Latn
+  content: 'Fixed capacitors for use in eiectronic equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fixed capacitors for use in eiectronic equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EC643196925F1F7A4B916EB45DE8355B
+docidentifier:
+- content: GB/T 21041-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.10
+    text: Fixed capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21041-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L11
+    text: 电容器
+  plannumber: GB/T 21041

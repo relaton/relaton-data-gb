@@ -1,0 +1,60 @@
+---
+id: GB540821999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灭菌乳
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灭菌乳
+  type: main
+- language: en
+  script: Latn
+  content: Sterilized milk
+  type: title-main
+- language: en
+  script: Latn
+  content: Sterilized milk
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED051C6A389E904B7A2E378A41F4F726
+docidentifier:
+- content: GB 5408.2-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1999'
+      content: GB 5408.2-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X16
+    text: 乳与乳制品
+  plannumber: GB 5408

@@ -1,0 +1,59 @@
+---
+id: GBT68661986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 园艺工具  分类与命名
+  type: title-main
+- language: zh
+  script: Hans
+  content: 园艺工具  分类与命名
+  type: main
+- language: en
+  script: Latn
+  content: Garden tools classification and nomenclature
+  type: title-main
+- language: en
+  script: Latn
+  content: Garden tools classification and nomenclature
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0638C22883727440DD151201F2DBFDD9
+docidentifier:
+- content: GB/T 6866-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.70
+    text: Horticultural equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6866-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J47
+    text: 手工工具
+  plannumber: GB/T 6866

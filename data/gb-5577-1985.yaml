@@ -1,0 +1,59 @@
+---
+id: GB55771985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 合成橡胶牌号规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 合成橡胶牌号规定
+  type: main
+- language: en
+  script: Latn
+  content: Codification of types for synthetic rubbers
+  type: title-main
+- language: en
+  script: Latn
+  content: Codification of types for synthetic rubbers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1C22D42F270B7E930DF36862FD904546
+docidentifier:
+- content: GB 5577-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-10-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB 5577-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G34
+    text: 合成橡胶基础标准与通用方法
+  plannumber: GB 5577

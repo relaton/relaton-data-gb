@@ -1,0 +1,59 @@
+---
+id: GBT131872012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磁带录放音系统   一般条件与要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磁带录放音系统   一般条件与要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Magnetic tape sound recording and reproducing systems '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Magnetic tape sound recording and reproducing systems '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D2CC79BC1D7DCF71EC086C1082F1E60
+docidentifier:
+- content: GB/T 13187-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.30
+    text: Audio systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 13187-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M71
+    text: 录制设备
+  plannumber: GB/T 13187

@@ -1,0 +1,60 @@
+---
+id: GBT1409361997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械产品环境技术要求  海洋环境用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械产品环境技术要求  海洋环境用
+  type: main
+- language: en
+  script: Latn
+  content: Environmental technical requirements of machinery products for ocean environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental technical requirements of machinery products for ocean environment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB1CD7EDA5EBB431D53D9670E53CD4B7
+docidentifier:
+- content: GB/T 14093.6-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '1997'
+      content: GB/T 14093.6-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A21
+    text: 环境条件与通用试验方法
+  plannumber: GB/T 14093

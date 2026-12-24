@@ -1,0 +1,72 @@
+---
+id: GB487612026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海上助航特殊应用报文（ASM）信息技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海上助航特殊应用报文（ASM）信息技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for application specific messages of marine aids
+    to navigation
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for application specific messages of marine aids
+    to navigation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD82BA51EC2DAED0448D4D67E96C993D
+docidentifier:
+- content: GB 48761-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB 48761-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R28
+    text: 船舶通信、导航设备的管理、使用及维修
+  plannumber: GB 48761

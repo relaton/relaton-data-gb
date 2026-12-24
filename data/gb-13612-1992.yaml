@@ -1,0 +1,59 @@
+---
+id: GB136121992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人工煤气
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人工煤气
+  type: main
+- language: en
+  script: Latn
+  content: Manufactured gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Manufactured gas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D1214E7B7F0D0FC5669B7D2E2383C338
+docidentifier:
+- content: GB 13612-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13612-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: P45
+    text: 供热、供气、空调及制冷工程综合
+  plannumber: GB 13612

@@ -1,0 +1,70 @@
+---
+id: GBT454152025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纯电动汽车火灾缺陷分析方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纯电动汽车火灾缺陷分析方法
+  type: main
+- language: en
+  script: Latn
+  content: Defect analysis methods for battery electric vehicles fire accidents
+  type: title-main
+- language: en
+  script: Latn
+  content: Defect analysis methods for battery electric vehicles fire accidents
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=77ABFF8C116B99B1C43AF6438DC25984
+docidentifier:
+- content: GB/T 45415-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45415-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T40
+    text: 汽车综合
+  plannumber: GB/T 45415

@@ -1,0 +1,70 @@
+---
+id: GBT158012011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 棉红铃虫测报技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 棉红铃虫测报技术规范
+  type: main
+- language: en
+  script: Latn
+  content: 'Rules for monitoring and forecast of the cotton pink bollworm '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rules for monitoring and forecast of the cotton pink bollworm '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=803D28DF530C8A4968A1FFE1CAD7F5A9
+docidentifier:
+- content: GB/T 15801-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 15801-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B15
+    text: 植物保护综合
+  plannumber: GB/T 15801

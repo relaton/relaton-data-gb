@@ -1,0 +1,59 @@
+---
+id: GBT149501994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 摄影测量与遥感术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 摄影测量与遥感术语
+  type: main
+- language: en
+  script: Latn
+  content: Photogrammetry and remote sensing terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Photogrammetry and remote sensing terms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1612B55CB33B3018B41CD1516501B131
+docidentifier:
+- content: GB/T 14950-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 14950-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A77
+    text: 摄影与遥感测绘
+  plannumber: GB/T 14950

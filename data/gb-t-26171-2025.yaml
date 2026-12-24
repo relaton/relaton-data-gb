@@ -1,0 +1,70 @@
+---
+id: GBT261712025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电线电缆专用设备检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电线电缆专用设备检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Inspection methods for special equipment of electric wire and cable
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection methods for special equipment of electric wire and cable
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D642911A5E750C2D49E3DB09D4C8EEEF
+docidentifier:
+- content: GB/T 26171-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.01
+    text: Components for electrical equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 26171-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K97
+    text: 其他电工生产设备
+  plannumber: GB/T 26171

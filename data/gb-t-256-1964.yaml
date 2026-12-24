@@ -1,0 +1,59 @@
+---
+id: GBT2561964
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽油诱导期测定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽油诱导期测定法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of induction period of automobile gasoline
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of induction period of automobile gasoline
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5713DDDABEC6837D2175D60F0BB978A
+docidentifier:
+- content: GB/T 256-1964
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1964-04-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1964'
+      content: GB/T 256-1964
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E31
+    text: 燃料油
+  plannumber: GB/T 256

@@ -1,0 +1,59 @@
+---
+id: GBT166671996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电焊设备节能监测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电焊设备节能监测方法
+  type: main
+- language: en
+  script: Latn
+  content: Monitoring and testing method for energy saving of electrical welding installation
+  type: title-main
+- language: en
+  script: Latn
+  content: Monitoring and testing method for energy saving of electrical welding installation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B4A6608537E45317123C3B0A57DD654E
+docidentifier:
+- content: GB/T 16667-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16667-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F04
+    text: 基础标准与通用方法
+  plannumber: GB/T 16667

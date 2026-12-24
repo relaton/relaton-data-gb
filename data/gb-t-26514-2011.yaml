@@ -1,0 +1,59 @@
+---
+id: GBT265142011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 互叶白千层(精)油，松油烯-4-醇型[茶树(精)油]
+  type: title-main
+- language: zh
+  script: Hans
+  content: 互叶白千层(精)油，松油烯-4-醇型[茶树(精)油]
+  type: main
+- language: en
+  script: Latn
+  content: Oil of Melaleuca
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil of Melaleuca
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=75A5388F5F561454F21F97D9FCDC0072
+docidentifier:
+- content: GB/T 26514-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26514-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y41
+    text: 香精、香料
+  plannumber: GB/T 26514

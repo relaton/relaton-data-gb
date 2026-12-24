@@ -1,0 +1,71 @@
+---
+id: GB522632005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全 机械电气设备 第11部分：电压高于1000Va.c.或1500Vd.c.但不超过36kV的高压设备的技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全 机械电气设备 第11部分：电压高于1000Va.c.或1500Vd.c.但不超过36kV的高压设备的技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Sefety of machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Sefety of machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=997B7FF47AE1785E44D62947716DA5EE
+docidentifier:
+- content: GB 5226.3-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2005'
+      content: GB 5226.3-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 5226

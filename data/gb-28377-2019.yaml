@@ -1,0 +1,72 @@
+---
+id: GB283772019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小便器水效限定值及水效等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小便器水效限定值及水效等级
+  type: main
+- language: en
+  script: Latn
+  content: Minimum allowable values of water efficiency and water efficiency grades
+    for urinals
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum allowable values of water efficiency and water efficiency grades
+    for urinals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=219327157C69D17773E81B64AE40476C
+docidentifier:
+- content: GB 28377-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.70
+    text: Sanitary installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB 28377-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q31
+    text: 建筑卫生陶瓷
+  plannumber: GB 28377

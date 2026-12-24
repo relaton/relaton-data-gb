@@ -1,0 +1,59 @@
+---
+id: GB149721994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品中粉锈宁最大残留限量标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品中粉锈宁最大残留限量标准
+  type: main
+- language: en
+  script: Latn
+  content: Maximum residue limits of triadimefon in food
+  type: title-main
+- language: en
+  script: Latn
+  content: Maximum residue limits of triadimefon in food
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F46D0B9FD4DEA3A1C08455AD0C242FF1
+docidentifier:
+- content: GB 14972-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-03-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 14972-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 14972

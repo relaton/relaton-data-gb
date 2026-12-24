@@ -1,0 +1,70 @@
+---
+id: GBT471432026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗产品灭菌 低温汽化过氧化氢 医疗器械灭菌过程的开发、确认和常规控制要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗产品灭菌 低温汽化过氧化氢 医疗器械灭菌过程的开发、确认和常规控制要求
+  type: main
+- language: en
+  script: Latn
+  content: Sterilization of health care products
+  type: title-main
+- language: en
+  script: Latn
+  content: Sterilization of health care products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14CC14F28D575176FDBEB7C0BD0F68C4
+docidentifier:
+- content: GB/T 47143-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.080.01
+    text: Sterilization and disinfection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47143-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C47
+    text: 公共医疗设备
+  plannumber: GB/T 47143

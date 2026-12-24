@@ -1,0 +1,59 @@
+---
+id: GB58421996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液化石油气钢瓶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液化石油气钢瓶
+  type: main
+- language: en
+  script: Latn
+  content: Liquefied petroleum gas cylinders
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquefied petroleum gas cylinders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD27315BC94D7831AEF4062D339E198D
+docidentifier:
+- content: GB 5842-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-01-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 5842-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J76
+    text: 气体分离与液化设备
+  plannumber: GB 5842

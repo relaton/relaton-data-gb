@@ -1,0 +1,62 @@
+---
+id: GBT1097821989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 煤矿防爆特殊型电源装置用铅酸蓄电池  产品品种与规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 煤矿防爆特殊型电源装置用铅酸蓄电池  产品品种与规格
+  type: main
+- language: en
+  script: Latn
+  content: Lead acid batteriesfor special type explosion proof power unit in coal
+    mine
+  type: title-main
+- language: en
+  script: Latn
+  content: Lead acid batteriesfor special type explosion proof power unit in coal
+    mine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B2887E565914A3730836E7D73B613224
+docidentifier:
+- content: GB/T 10978.2-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1989'
+      content: GB/T 10978.2-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K84
+    text: 蓄电能装置
+  plannumber: GB/T 10978

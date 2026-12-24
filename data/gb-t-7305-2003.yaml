@@ -1,0 +1,61 @@
+---
+id: GBT73052003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油和合成液水分离性测定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油和合成液水分离性测定法
+  type: main
+- language: en
+  script: Latn
+  content: Standard test method for water separabilityof petroleum oils and synthetic
+    fluids
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard test method for water separabilityof petroleum oils and synthetic
+    fluids
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=68E93FCA812B03BE7E84A04399398671
+docidentifier:
+- content: GB/T 7305-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 7305-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 7305

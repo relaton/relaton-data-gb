@@ -1,0 +1,59 @@
+---
+id: GB172841998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽油机助力自行车
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽油机助力自行车
+  type: main
+- language: en
+  script: Latn
+  content: Gasoline engine boosting bicycle
+  type: title-main
+- language: en
+  script: Latn
+  content: Gasoline engine boosting bicycle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A2969FEE866820C78C292C3FAE98E051
+docidentifier:
+- content: GB 17284-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.150'
+    text: Cycles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 17284-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y14
+    text: 自行车
+  plannumber: GB 17284

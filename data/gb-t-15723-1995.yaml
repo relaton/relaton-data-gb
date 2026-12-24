@@ -1,0 +1,59 @@
+---
+id: GBT157231995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 实验室玻璃仪器  干燥器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 实验室玻璃仪器  干燥器
+  type: main
+- language: en
+  script: Latn
+  content: Laboratory glassware
+  type: title-main
+- language: en
+  script: Latn
+  content: Laboratory glassware
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F3824D839E77634C458D9EC426C7D85
+docidentifier:
+- content: GB/T 15723-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-10-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.20
+    text: Laboratory ware and related apparatus
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15723-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N64
+    text: 实验室用玻璃、陶瓷、塑料器皿
+  plannumber: GB/T 15723

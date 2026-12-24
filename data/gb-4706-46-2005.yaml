@@ -1,0 +1,60 @@
+---
+id: GB4706462005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  挤奶机的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  挤奶机的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A0F9035956E2A70257EB65AA29DCB7F
+docidentifier:
+- content: GB 4706.46-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.99
+    text: Other agricultural machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 46
+      origyr: '2005'
+      content: GB 4706.46-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y68
+    text: 炊事机具、基础标准与通用方法
+  plannumber: GB 4706

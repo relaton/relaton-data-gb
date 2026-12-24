@@ -1,0 +1,60 @@
+---
+id: GB529641998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消费品使用说明  纺织品和服装使用说明
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消费品使用说明  纺织品和服装使用说明
+  type: main
+- language: en
+  script: Latn
+  content: Instructions for use of products of consumer interest
+  type: title-main
+- language: en
+  script: Latn
+  content: Instructions for use of products of consumer interest
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5B60EA5C921D2D64470FF5853242A238
+docidentifier:
+- content: GB 5296.4-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1998'
+      content: GB 5296.4-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A12
+    text: 供应与使用关系
+  plannumber: GB 5296

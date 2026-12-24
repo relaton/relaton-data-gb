@@ -1,0 +1,71 @@
+---
+id: GBT1208552010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光学和光学仪器  环境试验方法  第5部分：低温、低气压综合试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光学和光学仪器  环境试验方法  第5部分：低温、低气压综合试验
+  type: main
+- language: en
+  script: Latn
+  content: 'Optics and optical instruments '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Optics and optical instruments '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=94B8496D9AB0ACCD843F4F01577FEA55
+docidentifier:
+- content: GB/T 12085.5-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2010'
+      content: GB/T 12085.5-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N30
+    text: 光学仪器综合
+  plannumber: GB/T 12085

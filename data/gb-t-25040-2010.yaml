@@ -1,0 +1,59 @@
+---
+id: GBT250402010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玻璃纤维缝编织物
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玻璃纤维缝编织物
+  type: main
+- language: en
+  script: Latn
+  content: Glass fibre stitched  fabrics
+  type: title-main
+- language: en
+  script: Latn
+  content: Glass fibre stitched  fabrics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CEAB61DFC351B7400C5AF11B936B4B8C
+docidentifier:
+- content: GB/T 25040-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.100.10
+    text: Textile glass materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25040-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q36
+    text: 玻璃纤维
+  plannumber: GB/T 25040

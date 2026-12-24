@@ -1,0 +1,59 @@
+---
+id: GBT216532008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镍及镍合金线和拉制线坯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镍及镍合金线和拉制线坯
+  type: main
+- language: en
+  script: Latn
+  content: Nickel and Nickel
+  type: title-main
+- language: en
+  script: Latn
+  content: Nickel and Nickel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2040F0F779525A9AF1223D1D29773B89
+docidentifier:
+- content: GB/T 21653-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.40
+    text: Nickel and chromium products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21653-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H13
+    text: 重金属及其合金分析方法
+  plannumber: GB/T 21653

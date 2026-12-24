@@ -1,0 +1,61 @@
+---
+id: GB213472008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镁冶炼企业单位产品能源消耗限额
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镁冶炼企业单位产品能源消耗限额
+  type: main
+- language: en
+  script: Latn
+  content: The norm of energy consumption per unit products of magnesium metallurgical
+    enterprise
+  type: title-main
+- language: en
+  script: Latn
+  content: The norm of energy consumption per unit products of magnesium metallurgical
+    enterprise
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19CA3A67000B34F114783E008F52216E
+docidentifier:
+- content: GB 21347-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-01-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 21347-2008
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 21347

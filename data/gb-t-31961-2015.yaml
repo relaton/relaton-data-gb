@@ -1,0 +1,58 @@
+---
+id: GBT319612015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 载货汽车和客车轮辋规格系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 载货汽车和客车轮辋规格系列
+  type: main
+- language: en
+  script: Latn
+  content: Rims for truck
+  type: title-main
+- language: en
+  script: Latn
+  content: Rims for truck
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5FE5D50A9F4F5E92BB6A476D07D34BD8
+docidentifier:
+- content: GB/T 31961-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31961-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G 41
+  plannumber: GB/T 31961

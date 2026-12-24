@@ -1,0 +1,59 @@
+---
+id: GBT219342008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土方机械  沉头方颈螺栓
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土方机械  沉头方颈螺栓
+  type: main
+- language: en
+  script: Latn
+  content: Earth
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=96C06B92D2D4C934C9FDFD3C5FDD0F61
+docidentifier:
+- content: GB/T 21934-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21934-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 21934

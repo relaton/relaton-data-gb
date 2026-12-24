@@ -1,0 +1,59 @@
+---
+id: GBT101562009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水准仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水准仪
+  type: main
+- language: en
+  script: Latn
+  content: Level
+  type: title-main
+- language: en
+  script: Latn
+  content: Level
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FF3C354C865CFD8E4D646FDEBC9F7069
+docidentifier:
+- content: GB/T 10156-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 10156-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N31
+    text: 望远镜、大地测量与航测仪器
+  plannumber: GB/T 10156

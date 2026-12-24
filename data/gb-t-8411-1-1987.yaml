@@ -1,0 +1,54 @@
+---
+id: GBT841111987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电瓷材料  第一部分:定义、分类和性能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电瓷材料  第一部分:定义、分类和性能
+  type: main
+- language: en
+  script: Latn
+  content: Porcelain insulating material for electrical applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Porcelain insulating material for electrical applications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A35F7583E48D4C60FEAA9E597659954
+docidentifier:
+- content: GB/T 8411.1-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-12-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1987'
+      content: GB/T 8411.1-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 8411

@@ -1,0 +1,60 @@
+---
+id: GBT28029102020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通电子设备 列车通信网络（TCN） 第3-2部分：多功能车辆总线(MVB)一致性测试
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通电子设备 列车通信网络（TCN） 第3-2部分：多功能车辆总线(MVB)一致性测试
+  type: main
+- language: en
+  script: Latn
+  content: Electronic railway equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic railway equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DE1706DD57060B8AB7104F61F2C1E62A
+docidentifier:
+- content: GB/T 28029.10-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2020'
+      content: GB/T 28029.10-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S70
+    text: 铁路通信综合
+  plannumber: GB/T 28029

@@ -1,0 +1,59 @@
+---
+id: GBT179372009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工用铝包钢线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工用铝包钢线
+  type: main
+- language: en
+  script: Latn
+  content: Aluminium
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FC7D7A353260C34A681ABC97767DE4A2
+docidentifier:
+- content: GB/T 17937-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 17937-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K11
+    text: 裸电线
+  plannumber: GB/T 17937

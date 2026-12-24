@@ -1,0 +1,59 @@
+---
+id: GBT8051988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 扣紧螺母
+  type: title-main
+- language: zh
+  script: Hans
+  content: 扣紧螺母
+  type: main
+- language: en
+  script: Latn
+  content: Tight nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Tight nuts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8764F111A6B45B43223B823D0121981C
+docidentifier:
+- content: GB/T 805-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 805-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 805

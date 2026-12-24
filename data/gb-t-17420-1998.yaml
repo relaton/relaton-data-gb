@@ -1,0 +1,59 @@
+---
+id: GBT174201998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微量元素叶面肥料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微量元素叶面肥料
+  type: main
+- language: en
+  script: Latn
+  content: Foliar microelement fertilizer
+  type: title-main
+- language: en
+  script: Latn
+  content: Foliar microelement fertilizer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=965AFAEDF5F93AF374E48962F2A68796
+docidentifier:
+- content: GB/T 17420-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17420-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G21
+    text: 化肥、化学土壤调理剂
+  plannumber: GB/T 17420

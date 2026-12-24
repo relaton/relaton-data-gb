@@ -1,0 +1,72 @@
+---
+id: GBT245602009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电解、电镀设备节能监测
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电解、电镀设备节能监测
+  type: main
+- language: en
+  script: Latn
+  content: Monitoring and testing for energy saving of electrolyzation and electroplating
+    equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Monitoring and testing for energy saving of electrolyzation and electroplating
+    equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A9703A9ABF1EEB5B079F36DD6B92FDAF
+docidentifier:
+- content: GB/T 24560-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24560-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB/T 24560

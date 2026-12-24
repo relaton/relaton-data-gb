@@ -1,0 +1,60 @@
+---
+id: GBT1076012003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 离网型风力发电机组用发电机  第1部分:技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 离网型风力发电机组用发电机  第1部分:技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Generator of off
+  type: title-main
+- language: en
+  script: Latn
+  content: Generator of off
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B6797F71328C3F0FC731B4BBE128E4CF
+docidentifier:
+- content: GB/T 10760.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 10760.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F11
+    text: 风能
+  plannumber: GB/T 10760

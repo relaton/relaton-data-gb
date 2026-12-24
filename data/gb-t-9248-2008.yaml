@@ -1,0 +1,72 @@
+---
+id: GBT92482008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 不可压缩流体流量计性能评定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 不可压缩流体流量计性能评定方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of evaluating the performance of flowmeters for incompressible
+    fluids
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of evaluating the performance of flowmeters for incompressible
+    fluids
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2B53EEB47563D4183B2E63AFDA74E106
+docidentifier:
+- content: GB/T 9248-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 9248-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N12
+    text: 流量与物位仪表
+  plannumber: GB/T 9248

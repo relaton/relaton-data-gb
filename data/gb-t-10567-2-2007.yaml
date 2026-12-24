@@ -1,0 +1,71 @@
+---
+id: GBT1056722007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铜及铜合金加工材残余应力检验方法 氨薰试验法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铜及铜合金加工材残余应力检验方法 氨薰试验法
+  type: main
+- language: en
+  script: Latn
+  content: 'Wrought copper and copper alloys '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Wrought copper and copper alloys '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=895B87D782958888EBE38D072A6870B1
+docidentifier:
+- content: GB/T 10567.2-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-10-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.01
+    text: Testing of metals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2007'
+      content: GB/T 10567.2-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H25
+    text: 金属化学性能试验方法
+  plannumber: GB/T 10567

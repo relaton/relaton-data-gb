@@ -1,0 +1,59 @@
+---
+id: GBT38071994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 聚氯乙烯微孔塑料拖鞋
+  type: title-main
+- language: zh
+  script: Hans
+  content: 聚氯乙烯微孔塑料拖鞋
+  type: main
+- language: en
+  script: Latn
+  content: Polyvinyl chloride cellular plastic slippers
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyvinyl chloride cellular plastic slippers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C61D4FB39C704DE02D2C061788DC6EB8
+docidentifier:
+- content: GB/T 3807-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-03-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.060'
+    text: Footwear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 3807-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y28
+    text: 日用塑料制品
+  plannumber: GB/T 3807

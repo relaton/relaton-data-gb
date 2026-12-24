@@ -1,0 +1,60 @@
+---
+id: GB529631995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消费品使用说明  化妆品通用标签
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消费品使用说明  化妆品通用标签
+  type: main
+- language: en
+  script: Latn
+  content: Instructions for use of products
+  type: title-main
+- language: en
+  script: Latn
+  content: Instructions for use of products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=84E059D77E8BFF5815719EF8A2A8D002
+docidentifier:
+- content: GB 5296.3-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-07-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1995'
+      content: GB 5296.3-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y40
+    text: 日用化工品综合
+  plannumber: GB 5296

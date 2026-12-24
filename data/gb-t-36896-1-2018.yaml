@@ -1,0 +1,71 @@
+---
+id: GBT3689612018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轻型有缆遥控水下机器人 第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轻型有缆遥控水下机器人 第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: Light duty remotely operated vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Light duty remotely operated vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=458F41AA5F407838970AC8E2CCA19CB9
+docidentifier:
+- content: GB/T 36896.1-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2018'
+      content: GB/T 36896.1-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N92
+    text: 海洋仪器
+  plannumber: GB/T 36896

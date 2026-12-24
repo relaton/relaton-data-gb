@@ -1,0 +1,71 @@
+---
+id: GBT730822021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑动轴承 有法兰或无法兰薄壁轴瓦  第2部分:轴瓦壁厚和法兰厚度测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑动轴承 有法兰或无法兰薄壁轴瓦  第2部分:轴瓦壁厚和法兰厚度测量
+  type: main
+- language: en
+  script: Latn
+  content: Plain bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Plain bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B99AF22E43A9E6CD0198DA03D458714D
+docidentifier:
+- content: GB/T 7308.2-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2021'
+      content: GB/T 7308.2-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 7308

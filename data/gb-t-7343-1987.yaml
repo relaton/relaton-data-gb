@@ -1,0 +1,74 @@
+---
+id: GBT73431987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 10 kHz～30 MHz无源无线电干扰滤波器和抑制元件抑制特性的测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 10 kHz～30 MHz无源无线电干扰滤波器和抑制元件抑制特性的测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measurement of the suppresion characteristics of passive radio
+    interference filters and suppression components over the frequency range of 10kHz
+    to 30MHz
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement of the suppresion characteristics of passive radio
+    interference filters and suppression components over the frequency range of 10kHz
+    to 30MHz
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C5F7778630DAC5F7BE4CC3DF9A99CD13
+docidentifier:
+- content: GB/T 7343-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7343-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 7343

@@ -1,0 +1,70 @@
+---
+id: GBT17980382026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药 田间药效试验准则 第38部分：杀线虫剂防治作物线虫病（根结线虫、根腐线虫、茎线虫）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药 田间药效试验准则 第38部分：杀线虫剂防治作物线虫病（根结线虫、根腐线虫、茎线虫）
+  type: main
+- language: en
+  script: Latn
+  content: Pesticide
+  type: title-main
+- language: en
+  script: Latn
+  content: Pesticide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B1587F270475B32DB220FC6EB0F1D421
+docidentifier:
+- content: GB/T 17980.38-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 38
+      origyr: '2026'
+      content: GB/T 17980.38-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B 17
+  plannumber: GB/T 17980

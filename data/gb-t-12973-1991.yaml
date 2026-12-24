@@ -1,0 +1,59 @@
+---
+id: GBT129731991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 换向器和集电环的尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 换向器和集电环的尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions for commutators and sliprings
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions for commutators and sliprings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B3B1544E7B12EB54162F0D454E167891
+docidentifier:
+- content: GB/T 12973-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-06-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.10
+    text: Components for rotating machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12973-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K20
+    text: 旋转电机综合
+  plannumber: GB/T 12973

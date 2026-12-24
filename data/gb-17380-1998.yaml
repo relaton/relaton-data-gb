@@ -1,0 +1,59 @@
+---
+id: GB173801998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国海区水中建(构)筑物标志规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国海区水中建(构)筑物标志规定
+  type: main
+- language: en
+  script: Latn
+  content: The regulation for the marking of offshore structures in China
+  type: title-main
+- language: en
+  script: Latn
+  content: The regulation for the marking of offshore structures in China
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C61C8DDEB1F882C08B5D33D1B15D0D7D
+docidentifier:
+- content: GB 17380-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '93.140'
+    text: Construction of waterways, ports and dykes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 17380-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R60
+    text: 航道与航标综合
+  plannumber: GB 17380

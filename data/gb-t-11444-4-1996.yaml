@@ -1,0 +1,60 @@
+---
+id: GBT1144441996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国内卫星通信地球站发射、接收和地面通信设备技术要求  第四部分  中速数据传输设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国内卫星通信地球站发射、接收和地面通信设备技术要求  第四部分  中速数据传输设备
+  type: main
+- language: en
+  script: Latn
+  content: Transmitter
+  type: title-main
+- language: en
+  script: Latn
+  content: Transmitter
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=55C5C70BFB25EC7E34F95966CE9D7EBB
+docidentifier:
+- content: GB/T 11444.4-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.080'
+    text: Integrated Services Digital Network (ISDN)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1996'
+      content: GB/T 11444.4-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M35
+    text: 卫星通信设备
+  plannumber: GB/T 11444

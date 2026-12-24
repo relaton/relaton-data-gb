@@ -1,0 +1,59 @@
+---
+id: GB186142002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 七氟丙烷(HFC227ea)灭火剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 七氟丙烷(HFC227ea)灭火剂
+  type: main
+- language: en
+  script: Latn
+  content: Fire extinguishing agent
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire extinguishing agent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C2240A2579763A79AB2019FFF260EFF
+docidentifier:
+- content: GB 18614-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB 18614-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 18614

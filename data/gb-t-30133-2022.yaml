@@ -1,0 +1,70 @@
+---
+id: GBT301332022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 一次性卫生用品用面层
+  type: title-main
+- language: zh
+  script: Hans
+  content: 一次性卫生用品用面层
+  type: main
+- language: en
+  script: Latn
+  content: Topsheet for disposal sanitary products
+  type: title-main
+- language: en
+  script: Latn
+  content: Topsheet for disposal sanitary products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=039D5D7F23AAD4D940A37BCF9FC763AD
+docidentifier:
+- content: GB/T 30133-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.080'
+    text: Paper products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 30133-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y39
+    text: 其他纸
+  plannumber: GB/T 30133

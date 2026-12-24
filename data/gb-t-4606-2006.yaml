@@ -1,0 +1,70 @@
+---
+id: GBT46062006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆 半挂车牵引座50号牵引销的基本尺寸和安装、互换性尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆 半挂车牵引座50号牵引销的基本尺寸和安装、互换性尺寸
+  type: main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=957C0B03F59C473D8A5E31A44807CFCE
+docidentifier:
+- content: GB/T 4606-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.10
+    text: Trucks and trailers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 4606-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T72
+    text: 牵引装置
+  plannumber: GB/T 4606

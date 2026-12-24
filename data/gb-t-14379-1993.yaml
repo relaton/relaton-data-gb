@@ -1,0 +1,59 @@
+---
+id: GBT143791993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 罗兰C系统通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 罗兰C系统通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Generic specification for Loran
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification for Loran
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C1522AA686BBFBA57F07204916F93DD
+docidentifier:
+- content: GB/T 14379-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-04-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14379-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M53
+    text: 雷达、导航设备与系统
+  plannumber: GB/T 14379

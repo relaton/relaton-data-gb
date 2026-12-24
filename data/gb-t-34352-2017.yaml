@@ -1,0 +1,70 @@
+---
+id: GBT343522017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 有机热载体锅炉及系统清洗导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 有机热载体锅炉及系统清洗导则
+  type: main
+- language: en
+  script: Latn
+  content: Cleaning guide for the boiler and system with organic heat transfer fluids
+  type: title-main
+- language: en
+  script: Latn
+  content: Cleaning guide for the boiler and system with organic heat transfer fluids
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86F18D23539B48A0BD7D2505F72DD366
+docidentifier:
+- content: GB/T 34352-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.060.01
+    text: Burners and boilers in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34352-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J98
+    text: 锅炉及其辅助设备
+  plannumber: GB/T 34352

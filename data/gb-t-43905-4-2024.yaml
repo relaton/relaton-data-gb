@@ -1,0 +1,71 @@
+---
+id: GBT4390542024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焊接及相关工艺中烟尘和气体取样的实验室方法 第4部分：焊接材料焊接烟尘排放限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焊接及相关工艺中烟尘和气体取样的实验室方法 第4部分：焊接材料焊接烟尘排放限值
+  type: main
+- language: en
+  script: Latn
+  content: Laboratory method for sampling fume and gases in welding and allied processes
+  type: title-main
+- language: en
+  script: Latn
+  content: Laboratory method for sampling fume and gases in welding and allied processes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=046AB8EB4A453D4D6E76DF5635F43D57
+docidentifier:
+- content: GB/T 43905.4-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.10
+    text: Welding processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2024'
+      content: GB/T 43905.4-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 43905

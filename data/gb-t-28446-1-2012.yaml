@@ -1,0 +1,71 @@
+---
+id: GBT2844612012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手持和身体佩戴使用的无线通信设备对人体的电磁照射 人体模型、仪器和规程 第1部分：靠近耳边使用的手持式无线通信设备的SAR评估规程（频率范围300MHz～3GHz）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手持和身体佩戴使用的无线通信设备对人体的电磁照射 人体模型、仪器和规程 第1部分：靠近耳边使用的手持式无线通信设备的SAR评估规程（频率范围300MHz～3GHz）
+  type: main
+- language: en
+  script: Latn
+  content: Human exposure to radio frequency fields from hand
+  type: title-main
+- language: en
+  script: Latn
+  content: Human exposure to radio frequency fields from hand
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BCC25476805BD182250C196A0763FF0D
+docidentifier:
+- content: GB/T 28446.1-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2012'
+      content: GB/T 28446.1-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 28446

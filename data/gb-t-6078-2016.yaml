@@ -1,0 +1,59 @@
+---
+id: GBT60782016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中心钻
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中心钻
+  type: main
+- language: en
+  script: Latn
+  content: Centre drills
+  type: title-main
+- language: en
+  script: Latn
+  content: Centre drills
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1C7C46D3C8733456080405CB62E2A80B
+docidentifier:
+- content: GB/T 6078-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.30
+    text: Drills, countersinks, reamers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 6078-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 6078

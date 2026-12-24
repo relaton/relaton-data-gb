@@ -1,0 +1,59 @@
+---
+id: GBT214572008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机和相关设备  试验中参数的测量精度要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机和相关设备  试验中参数的测量精度要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Cranes and related equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cranes and related equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EA06BEE653C3BCCA1F3B417D8CE88D96
+docidentifier:
+- content: GB/T 21457-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-02-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21457-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 21457

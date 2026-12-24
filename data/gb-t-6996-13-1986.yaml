@@ -1,0 +1,60 @@
+---
+id: GBT6996131986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 透射式电视灰度测试图  B型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 透射式电视灰度测试图  B型
+  type: main
+- language: en
+  script: Latn
+  content: Grayscale test chart B of transparencies fortelevision
+  type: title-main
+- language: en
+  script: Latn
+  content: Grayscale test chart B of transparencies fortelevision
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=35C9E186AD409F244FE03B65D5460B0E
+docidentifier:
+- content: GB/T 6996.13-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-11-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.140'
+    text: Special measuring equipment for use in telecommunications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '1986'
+      content: GB/T 6996.13-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M70
+    text: 广播、电视设备综合
+  plannumber: GB/T 6996

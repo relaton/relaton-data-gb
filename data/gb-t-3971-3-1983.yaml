@@ -1,0 +1,68 @@
+---
+id: GBT397131983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电话自动交换网多频记发器信号技术指标测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电话自动交换网多频记发器信号技术指标测试方法
+  type: main
+- language: en
+  script: Latn
+  content: The test methods for the technical specifications of multi
+  type: title-main
+- language: en
+  script: Latn
+  content: The test methods for the technical specifications of multi
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1E146EE6F8E196B617BAD6F19CD4FA9B
+docidentifier:
+- content: GB/T 3971.3-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1983'
+      content: GB/T 3971.3-1983
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M12
+    text: 通信网编号、信号、接续
+  plannumber: GB/T 3971

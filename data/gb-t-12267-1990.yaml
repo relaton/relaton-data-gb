@@ -1,0 +1,59 @@
+---
+id: GBT122671990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用导航设备通用要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用导航设备通用要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Marine navigational equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine navigational equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F777F2FF9294FFBE4293232B3D665E5
+docidentifier:
+- content: GB/T 12267-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-03-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12267-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U60
+    text: 船舶电气、观通、导航设备综合
+  plannumber: GB/T 12267

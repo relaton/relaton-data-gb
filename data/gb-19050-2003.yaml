@@ -1,0 +1,59 @@
+---
+id: GB190502003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原产地域产品  高邮咸鸭蛋
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原产地域产品  高邮咸鸭蛋
+  type: main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: title-main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0CF7A9311863A88292D7C6455A16FFE1
+docidentifier:
+- content: GB 19050-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.20
+    text: Poultry and eggs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19050-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X18
+    text: 禽、蛋加工与制品
+  plannumber: GB 19050

@@ -1,0 +1,60 @@
+---
+id: GBT1254522001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 商用车辆燃料消耗量试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 商用车辆燃料消耗量试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Commercial vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Commercial vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9956B3D9B03B6D2131ACC21AD4EE6193
+docidentifier:
+- content: GB/T 12545.2-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2001'
+      content: GB/T 12545.2-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T40
+    text: 汽车综合
+  plannumber: GB/T 12545

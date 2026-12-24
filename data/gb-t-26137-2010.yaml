@@ -1,0 +1,72 @@
+---
+id: GBT261372010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高炉煤气能量回收透平膨胀机热力性能试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高炉煤气能量回收透平膨胀机热力性能试验
+  type: main
+- language: en
+  script: Latn
+  content: Thermodynamic performance testing for blast furnace gas energy recovery
+    turbo
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermodynamic performance testing for blast furnace gas energy recovery
+    turbo
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0A845AA11551F875DDFAAA8C74210710
+docidentifier:
+- content: GB/T 26137-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26137-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J72
+    text: 压缩机、风机
+  plannumber: GB/T 26137

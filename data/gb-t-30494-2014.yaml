@@ -1,0 +1,59 @@
+---
+id: GBT304942014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶和海上技术  船用风向风速仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶和海上技术  船用风向风速仪
+  type: main
+- language: en
+  script: Latn
+  content: Ship and marine technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Ship and marine technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=84DC0E74C734FA9620A4B5E18C35811A
+docidentifier:
+- content: GB/T 30494-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30494-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U65
+    text: 导航设备
+  plannumber: GB/T 30494

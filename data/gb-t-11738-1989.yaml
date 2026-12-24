@@ -1,0 +1,61 @@
+---
+id: GBT117381989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 居住区大气中甲醇、丙酮卫生检验标准方法  气相色谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 居住区大气中甲醇、丙酮卫生检验标准方法  气相色谱法
+  type: main
+- language: en
+  script: Latn
+  content: Standard methodfor hygienic examination of methanol and acetone in air
+    of residential areas
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard methodfor hygienic examination of methanol and acetone in air
+    of residential areas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=97FA7399C20E466636579CC826D38466
+docidentifier:
+- content: GB/T 11738-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-09-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11738-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB/T 11738

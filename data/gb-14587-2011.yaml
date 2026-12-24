@@ -1,0 +1,61 @@
+---
+id: GB145872011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂放射性液态流出物排放技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂放射性液态流出物排放技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for discharge of radioactive liquid effluents from
+    nuclear power plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for discharge of radioactive liquid effluents from
+    nuclear power plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=46B0237991B6D39934B4E69EB657C9B8
+docidentifier:
+- content: GB 14587-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB 14587-2011
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F75
+    text: 放射性三废处理
+  plannumber: GB 14587

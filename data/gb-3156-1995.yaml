@@ -1,0 +1,59 @@
+---
+id: GB31561995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: OCu宫内节育器
+  type: title-main
+- language: zh
+  script: Hans
+  content: OCu宫内节育器
+  type: main
+- language: en
+  script: Latn
+  content: OCu intra
+  type: title-main
+- language: en
+  script: Latn
+  content: OCu intra
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86B18F7954BC5CC4B7FCE8A57AEFB438
+docidentifier:
+- content: GB 3156-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-02-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.200'
+    text: Birth control. Mechanical contraceptives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 3156-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C36
+    text: 其他专科器械
+  plannumber: GB 3156

@@ -1,0 +1,59 @@
+---
+id: GB191512003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机动车用三角警告牌
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机动车用三角警告牌
+  type: main
+- language: en
+  script: Latn
+  content: Warning triangles for motor vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Warning triangles for motor vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=80C96B538A5524E90864E9F05309056E
+docidentifier:
+- content: GB 19151-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19151-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T38
+    text: 照明与信号设备
+  plannumber: GB 19151

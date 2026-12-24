@@ -1,0 +1,59 @@
+---
+id: GBT325792016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通  地面装置  变流机组额定参数的协调及其试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通  地面装置  变流机组额定参数的协调及其试验
+  type: main
+- language: en
+  script: Latn
+  content: Railway application
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway application
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1AC4BD22DC3B7385D827D12EEB95DAF6
+docidentifier:
+- content: GB/T 32579-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32579-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S81
+    text: 牵引变电
+  plannumber: GB/T 32579

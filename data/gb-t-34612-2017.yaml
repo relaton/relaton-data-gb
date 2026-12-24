@@ -1,0 +1,70 @@
+---
+id: GBT346122017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蓝宝石晶体X射线双晶衍射摇摆曲线测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蓝宝石晶体X射线双晶衍射摇摆曲线测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement method for X
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement method for X
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=79A2F00ACEAC5732C0C1121265552B5E
+docidentifier:
+- content: GB/T 34612-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.040'
+    text: Testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34612-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H21
+    text: 金属物理性能试验方法
+  plannumber: GB/T 34612

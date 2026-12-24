@@ -1,0 +1,59 @@
+---
+id: GBT212072007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备 入网工业设备描述的基本原则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备 入网工业设备描述的基本原则
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71FAE68EDD8E673CAE5EBF13BBADD32A
+docidentifier:
+- content: GB/T 21207-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-12-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21207-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/T 21207

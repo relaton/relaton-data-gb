@@ -1,0 +1,70 @@
+---
+id: GBT156742009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食用菌中粗脂肪含量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食用菌中粗脂肪含量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Determination of crude fat in edible mushroom
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of crude fat in edible mushroom
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43AF770E899BE8B8716CA2ACB7A62F60
+docidentifier:
+- content: GB/T 15674-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.20
+    text: Vegetables and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 15674-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X26
+    text: 蔬菜加工与制品
+  plannumber: GB/T 15674

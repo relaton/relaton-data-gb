@@ -1,0 +1,61 @@
+---
+id: GBT167321997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑采暖通风空调净化设备  计量单位及符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑采暖通风空调净化设备  计量单位及符号
+  type: main
+- language: en
+  script: Latn
+  content: Units and symbols of heating ventilation air conditioning and air cleaning
+    equipment in building
+  type: title-main
+- language: en
+  script: Latn
+  content: Units and symbols of heating ventilation air conditioning and air cleaning
+    equipment in building
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A9370B341B0A720927EB7345174823D2
+docidentifier:
+- content: GB/T 16732-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-01-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16732-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P04
+    text: 基础标准与通用方法
+  plannumber: GB/T 16732

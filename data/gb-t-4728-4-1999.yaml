@@ -1,0 +1,60 @@
+---
+id: GBT472841999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '电气简图用图形符号  第4部分: 基本无源元件'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '电气简图用图形符号  第4部分: 基本无源元件'
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=57D6BE347E71D8CB46B542E4E30D41BD
+docidentifier:
+- content: GB/T 4728.4-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-05-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1999'
+      content: GB/T 4728.4-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 4728

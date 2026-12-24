@@ -1,0 +1,59 @@
+---
+id: GBT192322003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 风机盘管机组
+  type: title-main
+- language: zh
+  script: Hans
+  content: 风机盘管机组
+  type: main
+- language: en
+  script: Latn
+  content: Fan
+  type: title-main
+- language: en
+  script: Latn
+  content: Fan
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=10F08E78FDA585C5D7D7E589709F6A5C
+docidentifier:
+- content: GB/T 19232-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19232-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P48
+    text: 通风、空调工程
+  plannumber: GB/T 19232

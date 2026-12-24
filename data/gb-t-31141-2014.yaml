@@ -1,0 +1,70 @@
+---
+id: GBT311412014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途双稳态电磁阀的通用检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途双稳态电磁阀的通用检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method of bistable solenoid valve for household and similar use
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method of bistable solenoid valve for household and similar use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E05C61C75650A39E539282C0F0B2FFB
+docidentifier:
+- content: GB/T 31141-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31141-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K32
+    text: 控制电器
+  plannumber: GB/T 31141

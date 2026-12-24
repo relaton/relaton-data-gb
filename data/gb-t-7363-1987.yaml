@@ -1,0 +1,70 @@
+---
+id: GBT73631987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石蜡中稠环芳烃试验法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石蜡中稠环芳烃试验法
+  type: main
+- language: en
+  script: Latn
+  content: Paraffin wax
+  type: title-main
+- language: en
+  script: Latn
+  content: Paraffin wax
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63ADF9DDFD7C65E84188221E439EA3A5
+docidentifier:
+- content: GB/T 7363-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.140'
+    text: Waxes, bituminous materials and other petroleum products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7363-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E42
+    text: 石油蜡
+  plannumber: GB/T 7363

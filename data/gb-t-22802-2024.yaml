@@ -1,0 +1,70 @@
+---
+id: GBT228022024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用废弃食物处理器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用废弃食物处理器
+  type: main
+- language: en
+  script: Latn
+  content: Household food waste disposers
+  type: title-main
+- language: en
+  script: Latn
+  content: Household food waste disposers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F446384350B8F5206B0EC52C4E4CC157
+docidentifier:
+- content: GB/T 22802-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.040'
+    text: Kitchen equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 22802-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y60
+    text: 家用电器基础标准与通用方法
+  plannumber: GB/T 22802

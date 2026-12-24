@@ -1,0 +1,70 @@
+---
+id: GBT323072024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航天器磁性评估和控制方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航天器磁性评估和控制方法
+  type: main
+- language: en
+  script: Latn
+  content: Assessment and control methods of spacecraft magnetic property
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment and control methods of spacecraft magnetic property
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD46A53816E1013D32CBEC7E6498CB19
+docidentifier:
+- content: GB/T 32307-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 32307-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V71
+    text: 航天器总体
+  plannumber: GB/T 32307

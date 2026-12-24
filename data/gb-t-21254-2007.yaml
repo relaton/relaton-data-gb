@@ -1,0 +1,59 @@
+---
+id: GBT212542007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 呼出气体酒精含量检测仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 呼出气体酒精含量检测仪
+  type: main
+- language: en
+  script: Latn
+  content: Breath alcohol analyzers
+  type: title-main
+- language: en
+  script: Latn
+  content: Breath alcohol analyzers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D10DBF2628370BDDE29F10DB4AEAFA53
+docidentifier:
+- content: GB/T 21254-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21254-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N50
+    text: 物质成份分析仪器与环境监测仪器综合
+  plannumber: GB/T 21254

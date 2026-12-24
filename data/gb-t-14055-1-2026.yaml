@@ -1,0 +1,71 @@
+---
+id: GBT1405512026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中子参考辐射 第1部分：辐射特性和产生方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中子参考辐射 第1部分：辐射特性和产生方法
+  type: main
+- language: en
+  script: Latn
+  content: Neutron reference radiations
+  type: title-main
+- language: en
+  script: Latn
+  content: Neutron reference radiations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E1A2DE858C2155BE32252EE1DF422AC6
+docidentifier:
+- content: GB/T 14055.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 14055.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F85
+    text: 勘探采矿和工艺监测核仪器
+  plannumber: GB/T 14055

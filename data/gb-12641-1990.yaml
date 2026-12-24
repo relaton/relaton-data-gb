@@ -1,0 +1,59 @@
+---
+id: GB126411990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 视听、视频和电视设备及系统维护与操作的安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 视听、视频和电视设备及系统维护与操作的安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safe handling and operation of audiovisual
+  type: title-main
+- language: en
+  script: Latn
+  content: Safe handling and operation of audiovisual
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0DE85F5AEBC03D59C1926392FE4DC476
+docidentifier:
+- content: GB 12641-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12641-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M79
+    text: 广播、电视设备的维护
+  plannumber: GB 12641

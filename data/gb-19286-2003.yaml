@@ -1,0 +1,61 @@
+---
+id: GB192862003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电信网络设备的电磁兼容性要求及测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电信网络设备的电磁兼容性要求及测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility requirement and measurement methods for telecommunication
+    network equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility requirement and measurement methods for telecommunication
+    network equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BAAA7988FD4EC318FA1A276CF5707773
+docidentifier:
+- content: GB 19286-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19286-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB 19286

@@ -1,0 +1,59 @@
+---
+id: GB184352001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 潜水呼吸气体
+  type: title-main
+- language: zh
+  script: Hans
+  content: 潜水呼吸气体
+  type: main
+- language: en
+  script: Latn
+  content: Breathing gases for divers
+  type: title-main
+- language: en
+  script: Latn
+  content: Breathing gases for divers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E76E01302F71AD817F7237A69C339D9C
+docidentifier:
+- content: GB 18435-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18435-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R55
+    text: 潜水装备
+  plannumber: GB 18435

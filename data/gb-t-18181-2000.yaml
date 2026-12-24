@@ -1,0 +1,59 @@
+---
+id: GBT181812000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 三峡枢纽过坝货船(队)尺度系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 三峡枢纽过坝货船(队)尺度系列
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions series of cargo carrier
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions series of cargo carrier
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=62EFA42C1DF658BB15E3B763AA9631E1
+docidentifier:
+- content: GB/T 18181-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18181-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U10
+    text: 船舶总体综合
+  plannumber: GB/T 18181

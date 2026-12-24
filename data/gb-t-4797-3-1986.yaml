@@ -1,0 +1,62 @@
+---
+id: GBT479731986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品自然环境条件  生物
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品自然环境条件  生物
+  type: main
+- language: en
+  script: Latn
+  content: Environmental conditions appearing in nature for electric and electronic
+    products
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental conditions appearing in nature for electric and electronic
+    products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CB6CA657408702B4429E087BC7BD0D62
+docidentifier:
+- content: GB/T 4797.3-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-11-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1986'
+      content: GB/T 4797.3-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 4797

@@ -1,0 +1,60 @@
+---
+id: GBT742432003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '光缆  第3部分: 分规范  室外光缆'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '光缆  第3部分: 分规范  室外光缆'
+  type: main
+- language: en
+  script: Latn
+  content: Optical fibre cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Optical fibre cables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=797AEFBE88C513BB7FB0A4B7456E625F
+docidentifier:
+- content: GB/T 7424.3-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2003'
+      content: GB/T 7424.3-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 7424

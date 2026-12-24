@@ -1,0 +1,71 @@
+---
+id: GBT1856912020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全 减小由机械排放的有害物质对健康的风险 第1部分：用于机械制造商的原则和规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全 减小由机械排放的有害物质对健康的风险 第1部分：用于机械制造商的原则和规范
+  type: main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C77A11D172663D657D4A39FD5FBAD91A
+docidentifier:
+- content: GB/T 18569.1-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2020'
+      content: GB/T 18569.1-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 18569

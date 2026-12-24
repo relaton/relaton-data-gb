@@ -1,0 +1,59 @@
+---
+id: GBT19441980
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用轻型吊货杆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用轻型吊货杆
+  type: main
+- language: en
+  script: Latn
+  content: Light cargo hoisting rod
+  type: title-main
+- language: en
+  script: Latn
+  content: Light cargo hoisting rod
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=13B1476FD1FC75289CD23D8EF8CA69A5
+docidentifier:
+- content: GB/T 1944-1980
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1980-05-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.40
+    text: Lifting and cargo handling equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1980'
+      content: GB/T 1944-1980
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U24
+    text: 船用装置
+  plannumber: GB/T 1944

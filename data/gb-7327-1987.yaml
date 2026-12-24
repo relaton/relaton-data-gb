@@ -1,0 +1,59 @@
+---
+id: GB73271987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流系统用碳化硅阀式避雷器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流系统用碳化硅阀式避雷器
+  type: main
+- language: en
+  script: Latn
+  content: Silicon carbide surge arresters for A
+  type: title-main
+- language: en
+  script: Latn
+  content: Silicon carbide surge arresters for A
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01DB52F47648EAA9851A565C648801FE
+docidentifier:
+- content: GB 7327-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 7327-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K49
+    text: 避雷器
+  plannumber: GB 7327

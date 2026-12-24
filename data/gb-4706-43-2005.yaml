@@ -1,0 +1,73 @@
+---
+id: GB4706432005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  投影仪和类似用途器具的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  投影仪和类似用途器具的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances Particular requirements
+    for projectors and similar appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances Particular requirements
+    for projectors and similar appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5CE0AE6B1EB98111401EA0573F7A4926
+docidentifier:
+- content: GB 4706.43-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 43
+      origyr: '2005'
+      content: GB 4706.43-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: N45
+    text: 投影器、幻灯机
+  plannumber: GB 4706

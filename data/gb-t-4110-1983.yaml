@@ -1,0 +1,70 @@
+---
+id: GBT41101983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 脉冲编码调制通信系统系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 脉冲编码调制通信系统系列
+  type: main
+- language: en
+  script: Latn
+  content: Pulse code modulation communication system hierarchy
+  type: title-main
+- language: en
+  script: Latn
+  content: Pulse code modulation communication system hierarchy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E066FDC4AB8C6CD0960CF1CEC787115E
+docidentifier:
+- content: GB/T 4110-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 4110-1983
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M13
+    text: 通信网结构
+  plannumber: GB/T 4110

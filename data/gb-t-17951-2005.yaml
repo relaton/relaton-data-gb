@@ -1,0 +1,59 @@
+---
+id: GBT179512005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬磁材料一般技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬磁材料一般技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Standard specification for magnetically hard materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard specification for magnetically hard materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=98FF4AAB35E599DEC867E66530BF226A
+docidentifier:
+- content: GB/T 17951-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.030'
+    text: Magnetic materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 17951-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K14
+    text: 电工合金零件
+  plannumber: GB/T 17951

@@ -1,0 +1,59 @@
+---
+id: GB71281986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车气压制动胶管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车气压制动胶管
+  type: main
+- language: en
+  script: Latn
+  content: Rubber hose for automotive air brake system
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber hose for automotive air brake system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ADEC5A8F6A55338185794C0E50E16B52
+docidentifier:
+- content: GB 7128-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 7128-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB 7128

@@ -1,0 +1,70 @@
+---
+id: GBT478692026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 运载火箭海上发射基础设施核心元数据要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 运载火箭海上发射基础设施核心元数据要求
+  type: main
+- language: en
+  script: Latn
+  content: Core metadata requirements of launch vehicle offshore launch infrastructure
+  type: title-main
+- language: en
+  script: Latn
+  content: Core metadata requirements of launch vehicle offshore launch infrastructure
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=30E36540411F4F0E9CD9347AA6F1D2AD
+docidentifier:
+- content: GB/T 47869-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47869-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V85
+    text: 发射、发控设备
+  plannumber: GB/T 47869

@@ -1,0 +1,56 @@
+---
+id: GBT49631985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自由场纯音标准等响线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自由场纯音标准等响线
+  type: main
+- language: en
+  script: Latn
+  content: Normal equal
+  type: title-main
+- language: en
+  script: Latn
+  content: Normal equal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=31501247C262877BA9AA01C258B7497C
+docidentifier:
+- content: GB/T 4963-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-02-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 4963-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A42
+    text: 物理学与力学
+  plannumber: GB/T 4963

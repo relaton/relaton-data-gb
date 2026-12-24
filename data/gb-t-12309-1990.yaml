@@ -1,0 +1,59 @@
+---
+id: GBT123091990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业玉米淀粉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业玉米淀粉
+  type: main
+- language: en
+  script: Latn
+  content: Industry corn starch
+  type: title-main
+- language: en
+  script: Latn
+  content: Industry corn starch
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1D8701C2F1B3779F0F5BD46E77925EC6
+docidentifier:
+- content: GB/T 12309-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-04-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12309-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X11
+    text: 粮食加工与制品
+  plannumber: GB/T 12309

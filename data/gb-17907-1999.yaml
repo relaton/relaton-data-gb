@@ -1,0 +1,59 @@
+---
+id: GB179071999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械式停车设备  通用安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械式停车设备  通用安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical parking systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical parking systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8B29F2FBAFB2920314AFE8D314B367D2
+docidentifier:
+- content: GB 17907-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.080'
+    text: Storage equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 17907-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J83
+    text: 仓储设备、装卸机械
+  plannumber: GB 17907

@@ -1,0 +1,59 @@
+---
+id: GB129532003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 氯化聚乙烯防水卷材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 氯化聚乙烯防水卷材
+  type: main
+- language: en
+  script: Latn
+  content: Chlorinated polyethylene plastic sheets for waterproofing
+  type: title-main
+- language: en
+  script: Latn
+  content: Chlorinated polyethylene plastic sheets for waterproofing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2085447D2363C1E356AC3E1093E9820F
+docidentifier:
+- content: GB 12953-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-02-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.060.30
+    text: Ceilings. Floors. Stairs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 12953-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q17
+    text: 屋面、铺面防水与防潮材料
+  plannumber: GB 12953

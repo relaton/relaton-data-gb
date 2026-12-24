@@ -1,0 +1,59 @@
+---
+id: GB170511997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 二次供水设施卫生规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 二次供水设施卫生规范
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic specification for facilities of secondary water supply
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic specification for facilities of secondary water supply
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C76DA2E4E58D93BB7423008E43DD4E4
+docidentifier:
+- content: GB 17051-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.060'
+    text: Water quality
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 17051-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB 17051

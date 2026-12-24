@@ -1,0 +1,59 @@
+---
+id: GBT181872000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 酿造食醋
+  type: title-main
+- language: zh
+  script: Hans
+  content: 酿造食醋
+  type: main
+- language: en
+  script: Latn
+  content: Fermented vinegar
+  type: title-main
+- language: en
+  script: Latn
+  content: Fermented vinegar
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9EB9DCA78EE8F6BDC8DEAAF62C277DAF
+docidentifier:
+- content: GB/T 18187-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.220'
+    text: Spices and condiments. Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18187-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X66
+    text: 调味品
+  plannumber: GB/T 18187

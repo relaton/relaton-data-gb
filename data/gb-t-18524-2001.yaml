@@ -1,0 +1,56 @@
+---
+id: GBT185242001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品辐照通用技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品辐照通用技术要求
+  type: main
+- language: en
+  script: Latn
+  content: The codex general technical requirement for food irradiation
+  type: title-main
+- language: en
+  script: Latn
+  content: The codex general technical requirement for food irradiation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E24A8935FB36D303AC4901BAC252653B
+docidentifier:
+- content: GB/T 18524-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18524-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X04
+    text: 基础标准与通用方法
+  plannumber: GB/T 18524

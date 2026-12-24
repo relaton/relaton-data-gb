@@ -1,0 +1,59 @@
+---
+id: GBT56111998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸造术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸造术语
+  type: main
+- language: en
+  script: Latn
+  content: Foundry terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Foundry terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A56FC608D88218793BBEB02FA95334C2
+docidentifier:
+- content: GB/T 5611-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-07-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.020'
+    text: Manufacturing forming processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 5611-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 5611

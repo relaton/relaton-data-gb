@@ -1,0 +1,70 @@
+---
+id: GBT291602012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带辅助能源的太阳能热水系统(储水箱容积大于0.6m3)性能试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带辅助能源的太阳能热水系统(储水箱容积大于0.6m3)性能试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test methods for solar
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for solar
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=700A814E9FAF5EC7E06B6CFE7D2DA9C7
+docidentifier:
+- content: GB/T 29160-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 29160-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F12
+    text: 太阳能
+  plannumber: GB/T 29160

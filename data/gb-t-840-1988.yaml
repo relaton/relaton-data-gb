@@ -1,0 +1,59 @@
+---
+id: GBT8401988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料滚花头螺钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料滚花头螺钉
+  type: main
+- language: en
+  script: Latn
+  content: Plastic diamond knurlhead screws
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastic diamond knurlhead screws
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9BFE13D902EA7C17107EA1F3DC464AE
+docidentifier:
+- content: GB/T 840-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 840-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 840

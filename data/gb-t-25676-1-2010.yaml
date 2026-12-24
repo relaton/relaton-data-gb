@@ -1,0 +1,71 @@
+---
+id: GBT2567612010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印刷机械  宽幅面喷绘机  第1部分：卷材型宽幅面喷绘机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印刷机械  宽幅面喷绘机  第1部分：卷材型宽幅面喷绘机
+  type: main
+- language: en
+  script: Latn
+  content: 'Printing machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Printing machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B7D2F8383B030536BE9CDE87385473B6
+docidentifier:
+- content: GB/T 25676.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 25676.1-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J87
+    text: 印刷机械
+  plannumber: GB/T 25676

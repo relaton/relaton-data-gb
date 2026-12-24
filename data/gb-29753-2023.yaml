@@ -1,0 +1,70 @@
+---
+id: GB297532023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路运输 易腐食品与生物制品 冷藏车安全要求及试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路运输 易腐食品与生物制品 冷藏车安全要求及试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Road transportation
+  type: title-main
+- language: en
+  script: Latn
+  content: Road transportation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=17D551A108AA6EDB56633768FCD9310F
+docidentifier:
+- content: GB 29753-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB 29753-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T54
+    text: 农、牧、副、渔用汽车
+  plannumber: GB 29753

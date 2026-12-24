@@ -1,0 +1,72 @@
+---
+id: GBT342582017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农产品购销基本信息描述  薯芋类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农产品购销基本信息描述  薯芋类
+  type: main
+- language: en
+  script: Latn
+  content: Basic information description of agricultural products for purchase and
+    sale
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic information description of agricultural products for purchase and
+    sale
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=26B26A9ECA845E9409827037BD6BCE60
+docidentifier:
+- content: GB/T 34258-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.020'
+    text: Farming and forestry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34258-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B01
+    text: 技术管理
+  plannumber: GB/T 34258

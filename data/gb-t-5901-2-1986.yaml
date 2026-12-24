@@ -1,0 +1,60 @@
+---
+id: GBT590121986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 四爪单动卡盘  精度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 四爪单动卡盘  精度
+  type: main
+- language: en
+  script: Latn
+  content: Testing of accuracy of four
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing of accuracy of four
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B63A0232135F0ED070FB7B0AD2DDD08
+docidentifier:
+- content: GB/T 5901.2-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-03-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.060.20
+    text: Dividing and tool-workpiece holding devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1986'
+      content: GB/T 5901.2-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J52
+    text: 机床辅具与附件
+  plannumber: GB/T 5901

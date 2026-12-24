@@ -1,0 +1,71 @@
+---
+id: GBT4795622026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 租赁自行车交通服务规范 第2部分：互联网租赁自行车
+  type: title-main
+- language: zh
+  script: Hans
+  content: 租赁自行车交通服务规范 第2部分：互联网租赁自行车
+  type: main
+- language: en
+  script: Latn
+  content: Specification for traffic service of rental bicycle
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for traffic service of rental bicycle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=87FF5B1A4BB8600C18A6EC386794C0CE
+docidentifier:
+- content: GB/T 47956.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.99
+    text: Other forms of transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/T 47956.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R11
+    text: 客运
+  plannumber: GB/T 47956

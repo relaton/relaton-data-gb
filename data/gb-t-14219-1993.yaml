@@ -1,0 +1,59 @@
+---
+id: GBT142191993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中文图文电视广播规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中文图文电视广播规范
+  type: main
+- language: en
+  script: Latn
+  content: Chinese character system teletext broadcasting specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Chinese character system teletext broadcasting specification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7DF1BA3E5784C639001AB7761394033C
+docidentifier:
+- content: GB/T 14219-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14219-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M60
+    text: 广播、电视网综合
+  plannumber: GB/T 14219

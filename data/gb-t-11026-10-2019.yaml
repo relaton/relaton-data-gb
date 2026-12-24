@@ -1,0 +1,70 @@
+---
+id: GBT11026102019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气绝缘材料 耐热性 第10部分：利用分析试验方法加速确定相对耐热指数(RTEA) 基于活化能计算的导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气绝缘材料 耐热性 第10部分：利用分析试验方法加速确定相对耐热指数(RTEA) 基于活化能计算的导则
+  type: main
+- language: en
+  script: Latn
+  content: Electrical insulating materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical insulating materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F49713DE52482B99EAFC202230760627
+docidentifier:
+- content: GB/T 11026.10-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 19.020;29.020;29.035.01
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2019'
+      content: GB/T 11026.10-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 11026

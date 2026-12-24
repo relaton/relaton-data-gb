@@ -1,0 +1,59 @@
+---
+id: GB104571989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 聚乙烯自粘保鲜膜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 聚乙烯自粘保鲜膜
+  type: main
+- language: en
+  script: Latn
+  content: Cling wrap polyethylene film for keeping fresh of food
+  type: title-main
+- language: en
+  script: Latn
+  content: Cling wrap polyethylene film for keeping fresh of food
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CCBFA9EE88AB33E510196F643C358815
+docidentifier:
+- content: GB 10457-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.080'
+    text: Sacks. Bags
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 10457-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB 10457

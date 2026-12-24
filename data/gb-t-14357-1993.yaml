@@ -1,0 +1,59 @@
+---
+id: GBT143571993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用普通矩形窗定位
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用普通矩形窗定位
+  type: main
+- language: en
+  script: Latn
+  content: Positioning for ship
+  type: title-main
+- language: en
+  script: Latn
+  content: Positioning for ship
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=37EA3A7FB4BF78B004F4FBEFA5B5A477
+docidentifier:
+- content: GB/T 14357-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-04-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.10
+    text: Hulls and their structure elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14357-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U26
+    text: 舱面属具
+  plannumber: GB/T 14357

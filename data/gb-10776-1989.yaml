@@ -1,0 +1,59 @@
+---
+id: GB107761989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 婴幼儿辅助食品  胡萝卜泥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 婴幼儿辅助食品  胡萝卜泥
+  type: main
+- language: en
+  script: Latn
+  content: Supplementary foods for infants and young children
+  type: title-main
+- language: en
+  script: Latn
+  content: Supplementary foods for infants and young children
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C69512C31035755F22A826AB05ABB084
+docidentifier:
+- content: GB 10776-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.20
+    text: Vegetables and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 10776-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X83
+    text: 保健食品
+  plannumber: GB 10776

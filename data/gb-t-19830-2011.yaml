@@ -1,0 +1,58 @@
+---
+id: GBT198302011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气工业  油气井套管或油管用钢管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气工业  油气井套管或油管用钢管
+  type: main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5DB34DB149B7272DE87F36148993FBA0
+docidentifier:
+- content: GB/T 19830-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.75;75.180.10
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 19830-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H48
+    text: 钢管、铸铁管
+  plannumber: GB/T 19830

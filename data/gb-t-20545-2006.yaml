@@ -1,0 +1,70 @@
+---
+id: GBT205452006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 银行业务和相关金融服务 信息交换 托收指示格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 银行业务和相关金融服务 信息交换 托收指示格式
+  type: main
+- language: en
+  script: Latn
+  content: 'Banking and related financial services '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Banking and related financial services '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B6F45B79F00BDD9BB1491B8CAAD175FF
+docidentifier:
+- content: GB/T 20545-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20545-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A11
+    text: 金融、保险
+  plannumber: GB/T 20545

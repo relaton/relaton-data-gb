@@ -1,0 +1,59 @@
+---
+id: GBT181832000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车同步带疲劳试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车同步带疲劳试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Automotive synchronous belt industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Automotive synchronous belt industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C444B3CC05549AD78AAFF45CA0CF894F
+docidentifier:
+- content: GB/T 18183-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.01
+    text: Rubber and plastics products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18183-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/T 18183

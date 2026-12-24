@@ -1,0 +1,59 @@
+---
+id: GBT86831988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机织物  一般术语和基本组织的定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机织物  一般术语和基本组织的定义
+  type: main
+- language: en
+  script: Latn
+  content: Textiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=504946E40103A4E56ECE69060DE2CD5C
+docidentifier:
+- content: GB/T 8683-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 8683-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W04
+    text: 基础标准与通用方法
+  plannumber: GB/T 8683

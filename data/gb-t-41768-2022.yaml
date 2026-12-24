@@ -1,0 +1,70 @@
+---
+id: GBT417682022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑用绝热材料 有机物含量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑用绝热材料 有机物含量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Thermal insulating materials for building applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal insulating materials for building applications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7B2C845A3D887C6A039CD9882EE5CC4
+docidentifier:
+- content: GB/T 41768-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.60
+    text: Thermal and sound insulating materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41768-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q25
+    text: 绝热、吸声、轻质与防火材料
+  plannumber: GB/T 41768

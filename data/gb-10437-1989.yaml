@@ -1,0 +1,56 @@
+---
+id: GB104371989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 作业场所超高频辐射卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 作业场所超高频辐射卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for ultra high frequency radiation in the work environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for ultra high frequency radiation in the work environment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=396C4A796494F8A0F26080E59AFFD808
+docidentifier:
+- content: GB 10437-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 10437-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C52
+    text: 劳动卫生
+  plannumber: GB 10437

@@ -1,0 +1,59 @@
+---
+id: GBT127732008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内燃机气阀用钢及合金棒材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内燃机气阀用钢及合金棒材
+  type: main
+- language: en
+  script: Latn
+  content: Valve steel and superalloy bars for internal combustion engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Valve steel and superalloy bars for internal combustion engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CA42D189A34F9D2E811B0C63E5E4EFF7
+docidentifier:
+- content: GB/T 12773-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 12773-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 12773

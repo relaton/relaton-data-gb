@@ -1,0 +1,59 @@
+---
+id: GBT157711995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图文电视通道基本技术参数及测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图文电视通道基本技术参数及测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Basic technical parameter and methods of measurement of teletext channel
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic technical parameter and methods of measurement of teletext channel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4B08B3F385E48138689E37178057DF57
+docidentifier:
+- content: GB/T 15771-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15771-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB/T 15771

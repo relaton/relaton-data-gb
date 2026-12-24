@@ -1,0 +1,59 @@
+---
+id: GB183822001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 肥料标识  内容和要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 肥料标识  内容和要求
+  type: main
+- language: en
+  script: Latn
+  content: Fertilizer marking
+  type: title-main
+- language: en
+  script: Latn
+  content: Fertilizer marking
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7D2E62CA5F01B551903EEE3C34CBE78
+docidentifier:
+- content: GB 18382-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18382-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G21
+    text: 化肥、化学土壤调理剂
+  plannumber: GB 18382

@@ -1,0 +1,61 @@
+---
+id: GBT43271993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防技术文件用消防设备图形符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防技术文件用消防设备图形符号
+  type: main
+- language: en
+  script: Latn
+  content: Equipment for fire protection and fire fighting graphical symbols for fire
+    protection plans
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment for fire protection and fire fighting graphical symbols for fire
+    protection plans
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=37A9179931248F85EEC1A234BFFB26B2
+docidentifier:
+- content: GB/T 4327-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 4327-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C80
+    text: 消防综合
+  plannumber: GB/T 4327

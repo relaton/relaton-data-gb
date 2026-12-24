@@ -1,0 +1,59 @@
+---
+id: GBT181072000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 红木
+  type: title-main
+- language: zh
+  script: Hans
+  content: 红木
+  type: main
+- language: en
+  script: Latn
+  content: Hongmu
+  type: title-main
+- language: en
+  script: Latn
+  content: Hongmu
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7DD5946DB0C022CD9387120AE31CE0AC
+docidentifier:
+- content: GB/T 18107-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18107-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B69
+    text: 木材加工材
+  plannumber: GB/T 18107

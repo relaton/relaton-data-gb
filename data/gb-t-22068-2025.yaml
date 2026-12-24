@@ -1,0 +1,70 @@
+---
+id: GBT220682025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车空调用电动压缩机总成
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车空调用电动压缩机总成
+  type: main
+- language: en
+  script: Latn
+  content: Electrically driven compressor assembly for automobile air conditioning
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrically driven compressor assembly for automobile air conditioning
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E07E643B3ECE4D3693D1CADEA81FBE2F
+docidentifier:
+- content: GB/T 22068-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-01-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.200'
+    text: Refrigerating technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 22068-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB/T 22068

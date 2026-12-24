@@ -1,0 +1,59 @@
+---
+id: GBT44361995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铝及铝合金管材外形尺寸及允许偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铝及铝合金管材外形尺寸及允许偏差
+  type: main
+- language: en
+  script: Latn
+  content: Wrought aluminium and aluminium alloytubes
+  type: title-main
+- language: en
+  script: Latn
+  content: Wrought aluminium and aluminium alloytubes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C4A2E333E8031BCD4D6915FF2E359815
+docidentifier:
+- content: GB/T 4436-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-04-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.15
+    text: Non-ferrous metal pipes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 4436-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H61
+    text: 轻金属及其合金
+  plannumber: GB/T 4436

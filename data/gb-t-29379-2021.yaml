@@ -1,0 +1,70 @@
+---
+id: GBT293792021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 马铃薯脱毒种薯贮藏、运输技术规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 马铃薯脱毒种薯贮藏、运输技术规程
+  type: main
+- language: en
+  script: Latn
+  content: Code of practice for virus free seed potatoes storage and transportation
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for virus free seed potatoes storage and transportation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=64EEF981F53915E36CB667692E8D2A08
+docidentifier:
+- content: GB/T 29379-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 29379-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B05
+    text: 农林技术
+  plannumber: GB/T 29379

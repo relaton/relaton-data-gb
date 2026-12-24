@@ -1,0 +1,72 @@
+---
+id: GBT349262017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压0.6/1kV及以下云母带矿物绝缘波纹铜护套电缆及终端
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压0.6/1kV及以下云母带矿物绝缘波纹铜护套电缆及终端
+  type: main
+- language: en
+  script: Latn
+  content: Corrugated copper metallic sheath mica tape mineral insulated cables and
+    their terminations with a rated voltage up to and including 0
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrugated copper metallic sheath mica tape mineral insulated cables and
+    their terminations with a rated voltage up to and including 0
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F0EC67AB254C43D69CDB9DAEB970811
+docidentifier:
+- content: GB/T 34926-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34926-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 34926

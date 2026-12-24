@@ -1,0 +1,59 @@
+---
+id: GBT288172012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 聚合物电解质燃料电池单电池测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 聚合物电解质燃料电池单电池测试方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Single cell test methods for polymer electrolyte fuel cell '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Single cell test methods for polymer electrolyte fuel cell '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B65E86199ACD256C5CE444C1F4D4AEE
+docidentifier:
+- content: GB/T 28817-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.01
+    text: Galvanic cells and batteries in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28817-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K82
+    text: 化学电源
+  plannumber: GB/T 28817

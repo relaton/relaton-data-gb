@@ -1,0 +1,59 @@
+---
+id: GBT19792001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 结构钢低倍组织缺陷评级图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 结构钢低倍组织缺陷评级图
+  type: main
+- language: en
+  script: Latn
+  content: Standard diagrams for macrostructure and defect of structural steels
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard diagrams for macrostructure and defect of structural steels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F44400103D30D7101A4DA4E4D951E8A
+docidentifier:
+- content: GB/T 1979-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.01
+    text: Testing of metals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 1979-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H24
+    text: 金相检验方法
+  plannumber: GB/T 1979

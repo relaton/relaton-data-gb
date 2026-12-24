@@ -1,0 +1,70 @@
+---
+id: GBT242382017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 预应力钢丝及钢绞线用热轧盘条
+  type: title-main
+- language: zh
+  script: Hans
+  content: 预应力钢丝及钢绞线用热轧盘条
+  type: main
+- language: en
+  script: Latn
+  content: Hot
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=02AA811B2B89FFBAE35B2D90CF954A40
+docidentifier:
+- content: GB/T 24238-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 24238-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 24238

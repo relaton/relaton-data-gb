@@ -1,0 +1,59 @@
+---
+id: GBT235392009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 涂附磨具  带轴页轮
+  type: title-main
+- language: zh
+  script: Hans
+  content: 涂附磨具  带轴页轮
+  type: main
+- language: en
+  script: Latn
+  content: 'Coated abrasives '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Coated abrasives '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C76D60272B4D38040D4FCFA581580430
+docidentifier:
+- content: GB/T 23539-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23539-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J43
+    text: 磨料与磨具
+  plannumber: GB/T 23539

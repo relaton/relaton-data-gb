@@ -1,0 +1,68 @@
+---
+id: GBT529622008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消费品使用说明  第2部分：家用和类似用途电器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消费品使用说明  第2部分：家用和类似用途电器
+  type: main
+- language: en
+  script: Latn
+  content: 'Instructions for use of products of consumer interest '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Instructions for use of products of consumer interest '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B4DFF317C010BF87A23D5EA109D2CE5D
+docidentifier:
+- content: GB/T 5296.2-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-11-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2008'
+      content: GB/T 5296.2-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A12
+    text: 供应与使用关系
+  plannumber: GB/T 5296

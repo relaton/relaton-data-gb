@@ -1,0 +1,59 @@
+---
+id: GBT147911993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 螺纹术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 螺纹术语
+  type: main
+- language: en
+  script: Latn
+  content: The terms of screw threads
+  type: title-main
+- language: en
+  script: Latn
+  content: The terms of screw threads
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB29BEE8C9BB6CAB48EC92D100898861
+docidentifier:
+- content: GB/T 14791-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.040'
+    text: Screw threads
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14791-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 14791

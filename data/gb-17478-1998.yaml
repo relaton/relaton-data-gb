@@ -1,0 +1,59 @@
+---
+id: GB174781998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压直流电源设备的特性和安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压直流电源设备的特性和安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C0B5D5688F6AD15781F592ADC78BDC1
+docidentifier:
+- content: GB 17478-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 17478-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K81
+    text: 交直流电源装置
+  plannumber: GB 17478

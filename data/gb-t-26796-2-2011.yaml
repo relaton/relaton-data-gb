@@ -1,0 +1,71 @@
+---
+id: GBT2679622011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于工业测量与控制系统的EPA规范  第2部分：协议一致性测试规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于工业测量与控制系统的EPA规范  第2部分：协议一致性测试规范
+  type: main
+- language: en
+  script: Latn
+  content: 'EPA Specification for use in industrial measurement and control systems '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'EPA Specification for use in industrial measurement and control systems '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=74CC5CA89EBBDF90A93BF3067571F65E
+docidentifier:
+- content: GB/T 26796.2-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2011'
+      content: GB/T 26796.2-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 26796

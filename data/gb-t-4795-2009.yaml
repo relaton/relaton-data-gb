@@ -1,0 +1,59 @@
+---
+id: GBT47952009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 15ppm舱底水分离器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 15ppm舱底水分离器
+  type: main
+- language: en
+  script: Latn
+  content: 15ppm bilge separators
+  type: title-main
+- language: en
+  script: Latn
+  content: 15ppm bilge separators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FCE9A847E2DF131BAC94645AF663C409
+docidentifier:
+- content: GB/T 4795-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 4795-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U47
+    text: 舱室辅机
+  plannumber: GB/T 4795

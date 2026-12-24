@@ -1,0 +1,59 @@
+---
+id: GBT145371993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 量度继电器和保护装置的冲击与碰撞试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 量度继电器和保护装置的冲击与碰撞试验
+  type: main
+- language: en
+  script: Latn
+  content: Shock and bump tests on measuringrelays and protection equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Shock and bump tests on measuringrelays and protection equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=97AD7FB47A884E3AAF01B933D4FAA5F1
+docidentifier:
+- content: GB/T 14537-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14537-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB/T 14537

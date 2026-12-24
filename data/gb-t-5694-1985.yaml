@@ -1,0 +1,59 @@
+---
+id: GBT56941985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: CAMAC 系统中的块传送
+  type: title-main
+- language: zh
+  script: Hans
+  content: CAMAC 系统中的块传送
+  type: main
+- language: en
+  script: Latn
+  content: Block transfers in CAMAC systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Block transfers in CAMAC systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EE6ABA7419BB29294A852E9A63B17E99
+docidentifier:
+- content: GB/T 5694-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-11-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5694-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N26
+    text: 综合测试系统
+  plannumber: GB/T 5694

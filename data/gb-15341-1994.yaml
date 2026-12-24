@@ -1,0 +1,58 @@
+---
+id: GB153411994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑石
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑石
+  type: main
+- language: en
+  script: Latn
+  content: Talc lumps
+  type: title-main
+- language: en
+  script: Latn
+  content: Talc lumps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72854CF078CF811DC4C61D7E1F1312BE
+docidentifier:
+- content: GB 15341-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15341-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q64
+    text: 滑石制品
+  plannumber: GB 15341

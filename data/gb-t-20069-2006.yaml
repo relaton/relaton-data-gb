@@ -1,0 +1,59 @@
+---
+id: GBT200692006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆 牵引座强度试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆 牵引座强度试验
+  type: main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=242D966DD3686E1555B06868B52BDB84
+docidentifier:
+- content: GB/T 20069-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.10
+    text: Trucks and trailers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20069-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T72
+    text: 牵引装置
+  plannumber: GB/T 20069

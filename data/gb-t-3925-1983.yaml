@@ -1,0 +1,59 @@
+---
+id: GBT39251983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 2.0级交流电度表的验收方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 2.0级交流电度表的验收方法
+  type: main
+- language: en
+  script: Latn
+  content: Acceptance inspection of class 2 alternatingcurrent watthour meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Acceptance inspection of class 2 alternatingcurrent watthour meters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C46A2F5081149FE91D58BA270BAB186D
+docidentifier:
+- content: GB/T 3925-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-11-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 3925-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 3925

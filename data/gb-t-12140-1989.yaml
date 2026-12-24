@@ -1,0 +1,59 @@
+---
+id: GBT121401989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 糕点工业术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 糕点工业术语
+  type: main
+- language: en
+  script: Latn
+  content: Pastry industry terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Pastry industry terms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C63C0E8DC2D62784D3C003ECFC114C77
+docidentifier:
+- content: GB/T 12140-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 12140-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X28
+    text: 焙烤制品
+  plannumber: GB/T 12140

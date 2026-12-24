@@ -1,0 +1,71 @@
+---
+id: GBT1981222005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料节水灌溉器材  压力补偿式滴头及滴灌管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料节水灌溉器材  压力补偿式滴头及滴灌管
+  type: main
+- language: en
+  script: Latn
+  content: Plastic equipment for water saving irrigation
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastic equipment for water saving irrigation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FE6E99D4973E598A856F8E3436F5D520
+docidentifier:
+- content: GB/T 19812.2-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2005'
+      content: GB/T 19812.2-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 19812

@@ -1,0 +1,60 @@
+---
+id: GBT2164542010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动交换光网络(ASON）技术要求  第4部分：信令技术
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动交换光网络(ASON）技术要求  第4部分：信令技术
+  type: main
+- language: en
+  script: Latn
+  content: 'Technical requirements for automatically switched optical network '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Technical requirements for automatically switched optical network '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A917A18B6C26C656790C8E48C79848F6
+docidentifier:
+- content: GB/T 21645.4-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2010'
+      content: GB/T 21645.4-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 21645

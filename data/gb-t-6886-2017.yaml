@@ -1,0 +1,70 @@
+---
+id: GBT68862017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烧结不锈钢过滤元件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烧结不锈钢过滤元件
+  type: main
+- language: en
+  script: Latn
+  content: Sintered stainless steel filter elements
+  type: title-main
+- language: en
+  script: Latn
+  content: Sintered stainless steel filter elements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=29D4906FDDC602A9A99E57CE6AACB998
+docidentifier:
+- content: GB/T 6886-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 6886-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H72
+    text: 粉末冶金材料与制品
+  plannumber: GB/T 6886

@@ -1,0 +1,60 @@
+---
+id: GB1844712001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业轮式和履带拖拉机  安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业轮式和履带拖拉机  安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for agricultural wheeled and crawler tractors
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for agricultural wheeled and crawler tractors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0673BE8C8B82916D12935E27B1EC11FA
+docidentifier:
+- content: GB 18447.1-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2001'
+      content: GB 18447.1-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T61
+    text: 拖拉机
+  plannumber: GB 18447

@@ -1,0 +1,59 @@
+---
+id: GBT385392020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: LED体育照明应用技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: LED体育照明应用技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for application of LED sports lighting
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for application of LED sports lighting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E13A4C01556C8C557537E8424C731377
+docidentifier:
+- content: GB/T 38539-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.160.01
+    text: Lighting in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38539-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P31
+    text: 建筑物理
+  plannumber: GB/T 38539

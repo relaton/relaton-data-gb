@@ -1,0 +1,70 @@
+---
+id: GBT418432022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 功能、残疾、健康分类的康复组合评定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 功能、残疾、健康分类的康复组合评定
+  type: main
+- language: en
+  script: Latn
+  content: Assessment of rehabilitation set for classification of functioning
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment of rehabilitation set for classification of functioning
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=91EB0797C2A1847EF6B3E46F094C838B
+docidentifier:
+- content: GB/T 41843-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.180.01
+    text: Aids for disabled and handicapped persons in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41843-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 41843

@@ -1,0 +1,58 @@
+---
+id: GBT1581996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机床工作台  T形槽和相应螺栓
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机床工作台  T形槽和相应螺栓
+  type: main
+- language: en
+  script: Latn
+  content: Machine tool tables
+  type: title-main
+- language: en
+  script: Latn
+  content: Machine tool tables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9EFA4991C4E64D03DE0D6173C8F8AD98
+docidentifier:
+- content: GB/T 158-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-07-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25-010
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 158-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J52
+    text: 机床辅具与附件
+  plannumber: GB/T 158

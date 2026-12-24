@@ -1,0 +1,69 @@
+---
+id: GBT416522022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 刻蚀机用硅电极及硅环
+  type: title-main
+- language: zh
+  script: Hans
+  content: 刻蚀机用硅电极及硅环
+  type: main
+- language: en
+  script: Latn
+  content: Silicon electrode and silicon ring for plasma etching machine
+  type: title-main
+- language: en
+  script: Latn
+  content: Silicon electrode and silicon ring for plasma etching machine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D2EF07B50E0C1BC36D8165368710BE40
+docidentifier:
+- content: GB/T 41652-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.045'
+    text: Semiconducting materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41652-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H 82
+  plannumber: GB/T 41652

@@ -1,0 +1,59 @@
+---
+id: GBT151581994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 音响设备用连接器系列和品种
+  type: title-main
+- language: zh
+  script: Hans
+  content: 音响设备用连接器系列和品种
+  type: main
+- language: en
+  script: Latn
+  content: Series and style of connectors for radio and associated sound equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Series and style of connectors for radio and associated sound equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6787F054FB580B1638E948453D8075B9
+docidentifier:
+- content: GB/T 15158-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15158-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 15158

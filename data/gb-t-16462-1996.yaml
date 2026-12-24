@@ -1,0 +1,59 @@
+---
+id: GBT164621996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数控卧式车床  精度检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数控卧式车床  精度检验
+  type: main
+- language: en
+  script: Latn
+  content: Numerically controlled turning machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Numerically controlled turning machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0CC35FB8865BB4A6CA58A2818379EE84
+docidentifier:
+- content: GB/T 16462-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-07-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16462-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J53
+    text: 车床
+  plannumber: GB/T 16462

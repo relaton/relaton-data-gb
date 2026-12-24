@@ -1,0 +1,70 @@
+---
+id: GBT100922009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据的统计处理和解释  测试结果的多重比较
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据的统计处理和解释  测试结果的多重比较
+  type: main
+- language: en
+  script: Latn
+  content: 'Statistical interpretation of data '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Statistical interpretation of data '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B54DC6F4A5ED0644EFEE974CF30A5A1
+docidentifier:
+- content: GB/T 10092-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 10092-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 10092

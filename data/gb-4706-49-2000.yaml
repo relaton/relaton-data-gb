@@ -1,0 +1,60 @@
+---
+id: GB4706492000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  废弃食物处理器的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  废弃食物处理器的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of householdand similar electrical appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of householdand similar electrical appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=93B3E593D0C6653E1E3FB07084152DF8
+docidentifier:
+- content: GB 4706.49-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 49
+      origyr: '2000'
+      content: GB 4706.49-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 4706

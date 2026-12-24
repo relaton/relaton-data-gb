@@ -1,0 +1,59 @@
+---
+id: GBT59812005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 挤奶设备  词汇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 挤奶设备  词汇
+  type: main
+- language: en
+  script: Latn
+  content: Milking machine installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Milking machine installations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=17352CD53EE40AA068F76C088FE9BD3E
+docidentifier:
+- content: GB/T 5981-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-06-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.040.10
+    text: Livestock buildings, installations and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 5981-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B92
+    text: 畜牧、家禽机械与设备
+  plannumber: GB/T 5981

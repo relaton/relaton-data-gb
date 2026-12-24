@@ -1,0 +1,71 @@
+---
+id: GBT3562012017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 养老保险精算数据指标体系规范 第1部分：企业职工基本养老保险
+  type: title-main
+- language: zh
+  script: Hans
+  content: 养老保险精算数据指标体系规范 第1部分：企业职工基本养老保险
+  type: main
+- language: en
+  script: Latn
+  content: Norms for the actuarial data index system for old
+  type: title-main
+- language: en
+  script: Latn
+  content: Norms for the actuarial data index system for old
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=26AAF17D59C534886258B00439435E51
+docidentifier:
+- content: GB/T 35620.1-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2017'
+      content: GB/T 35620.1-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A11
+    text: 金融、保险
+  plannumber: GB/T 35620

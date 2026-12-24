@@ -1,0 +1,70 @@
+---
+id: GBT32422012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 棉花原种生产技术操作规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 棉花原种生产技术操作规程
+  type: main
+- language: en
+  script: Latn
+  content: Rules of operation for the production technology of cotton stock seed
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules of operation for the production technology of cotton stock seed
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=79CC5951F186A504A9003DA03A6897F9
+docidentifier:
+- content: GB/T 3242-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 3242-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B05
+    text: 农林技术
+  plannumber: GB/T 3242

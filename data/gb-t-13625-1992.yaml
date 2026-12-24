@@ -1,0 +1,61 @@
+---
+id: GBT136251992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂安全系统电气设备抗震鉴定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂安全系统电气设备抗震鉴定
+  type: main
+- language: en
+  script: Latn
+  content: Seismic qualification of electrical equipment of the safety system for
+    nuclear power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Seismic qualification of electrical equipment of the safety system for
+    nuclear power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C69448710E3B960BB5B0DADFE8ED5B81
+docidentifier:
+- content: GB/T 13625-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13625-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F65
+    text: 核电厂核岛
+  plannumber: GB/T 13625

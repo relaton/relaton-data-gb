@@ -1,0 +1,60 @@
+---
+id: GBT1788631999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标称电压1 kV及以下交流电力系统用非自愈式并联电容器  第3部分:内部熔丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标称电压1 kV及以下交流电力系统用非自愈式并联电容器  第3部分:内部熔丝
+  type: main
+- language: en
+  script: Latn
+  content: Shut power capacitor of the non
+  type: title-main
+- language: en
+  script: Latn
+  content: Shut power capacitor of the non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=413CA804764414552AB50C197FEDF674
+docidentifier:
+- content: GB/T 17886.3-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1999'
+      content: GB/T 17886.3-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K42
+    text: 电力电容器
+  plannumber: GB/T 17886

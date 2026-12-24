@@ -1,0 +1,71 @@
+---
+id: GBT4624012025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: IPv6网络设备安全技术要求和测试方法 第1部分：路由器
+  type: title-main
+- language: zh
+  script: Hans
+  content: IPv6网络设备安全技术要求和测试方法 第1部分：路由器
+  type: main
+- language: en
+  script: Latn
+  content: Security requirements and testing methods of IPv6 network equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Security requirements and testing methods of IPv6 network equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B15F693565357C74578D5D90ACFD652B
+docidentifier:
+- content: GB/T 46240.1-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2025'
+      content: GB/T 46240.1-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 46240

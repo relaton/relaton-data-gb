@@ -1,0 +1,71 @@
+---
+id: GBT1688662022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗器械生物学评价  第6部分：植入后局部反应试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗器械生物学评价  第6部分：植入后局部反应试验
+  type: main
+- language: en
+  script: Latn
+  content: Biological evaluation of medical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Biological evaluation of medical devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5A2811BAA7074D4D9DC6C2EB8F5A2518
+docidentifier:
+- content: GB/T 16886.6-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.100.20
+    text: Biological evaluation of medical devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2022'
+      content: GB/T 16886.6-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 16886

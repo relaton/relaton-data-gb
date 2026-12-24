@@ -1,0 +1,59 @@
+---
+id: GBT55821993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压电力设备外绝缘污秽等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压电力设备外绝缘污秽等级
+  type: main
+- language: en
+  script: Latn
+  content: External insulation pollution classes of high
+  type: title-main
+- language: en
+  script: Latn
+  content: External insulation pollution classes of high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D2CB8CBCB25BDDE9ADF670B982F12F0
+docidentifier:
+- content: GB/T 5582-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 5582-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K48
+    text: 绝缘子
+  plannumber: GB/T 5582

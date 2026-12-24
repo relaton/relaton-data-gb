@@ -1,0 +1,59 @@
+---
+id: GBT156202008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镍及镍合金焊丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镍及镍合金焊丝
+  type: main
+- language: en
+  script: Latn
+  content: Nickel and Nickel alloy wires and rodes
+  type: title-main
+- language: en
+  script: Latn
+  content: Nickel and Nickel alloy wires and rodes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2B620AB4E3080E8536E402C4F84E1B96
+docidentifier:
+- content: GB/T 15620-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 15620-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 15620

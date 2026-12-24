@@ -1,0 +1,70 @@
+---
+id: GBT335832017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 陆上石油地震勘探资料采集技术规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 陆上石油地震勘探资料采集技术规程
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications for seismic data acquisition on land
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications for seismic data acquisition on land
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BFCF5773A666D70DC8A96B9CEA3A3905
+docidentifier:
+- content: GB/T 33583-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33583-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E11
+    text: 石油地质勘探
+  plannumber: GB/T 33583

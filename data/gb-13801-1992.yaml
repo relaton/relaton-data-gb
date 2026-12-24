@@ -1,0 +1,59 @@
+---
+id: GB138011992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 燃油式火化机污染物排放限值及监测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 燃油式火化机污染物排放限值及监测方法
+  type: main
+- language: en
+  script: Latn
+  content: Limit value and determination of pollutants emission for diesel oil cremator
+  type: title-main
+- language: en
+  script: Latn
+  content: Limit value and determination of pollutants emission for diesel oil cremator
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA19F0D0E69055F449A655F963394677
+docidentifier:
+- content: GB 13801-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13801-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z68
+    text: 城市生活污染源控制标准
+  plannumber: GB 13801

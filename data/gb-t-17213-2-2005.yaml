@@ -1,0 +1,71 @@
+---
+id: GBT1721322005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业过程控制阀  第2-1部分：流通能力  安装条件下流体流量的计算公式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业过程控制阀  第2-1部分：流通能力  安装条件下流体流量的计算公式
+  type: main
+- language: en
+  script: Latn
+  content: Industrial
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F4440908B496FBDDA49EF9B3E714260C
+docidentifier:
+- content: GB/T 17213.2-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.060.01
+    text: Valves in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2005'
+      content: GB/T 17213.2-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N16
+    text: 执行器
+  plannumber: GB/T 17213

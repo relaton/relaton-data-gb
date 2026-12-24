@@ -1,0 +1,59 @@
+---
+id: GBT91162010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带颈平焊钢制管法兰
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带颈平焊钢制管法兰
+  type: main
+- language: en
+  script: Latn
+  content: Hubbed slip
+  type: title-main
+- language: en
+  script: Latn
+  content: Hubbed slip
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D6F3DE34E3F818CA41B4C27FBA9AC518
+docidentifier:
+- content: GB/T 9116-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.60
+    text: Flanges, couplings and joints
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 9116-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J15
+    text: 管路附件
+  plannumber: GB/T 9116

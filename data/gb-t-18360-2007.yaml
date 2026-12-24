@@ -1,0 +1,70 @@
+---
+id: GBT183602007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公共航空运输服务质量评定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公共航空运输服务质量评定
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation of public air transport service quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation of public air transport service quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C2420DCB907DE7B96A7229FEFEC1DD9C
+docidentifier:
+- content: GB/T 18360-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.50
+    text: Air transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 18360-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V50
+    text: 航空运输与地面设备综合
+  plannumber: GB/T 18360

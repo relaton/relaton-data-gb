@@ -1,0 +1,60 @@
+---
+id: GBT309862014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件机械性能  不锈钢螺栓、螺钉和螺柱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件机械性能  不锈钢螺栓、螺钉和螺柱
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical properties of fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical properties of fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27158C2C1CDD1FB03D9F7A246FBF5FF9
+docidentifier:
+- content: GB/T 3098.6-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2014'
+      content: GB/T 3098.6-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 3098

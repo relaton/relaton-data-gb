@@ -1,0 +1,60 @@
+---
+id: GBT606011997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 表面粗糙度比较样块  铸造表面
+  type: title-main
+- language: zh
+  script: Hans
+  content: 表面粗糙度比较样块  铸造表面
+  type: main
+- language: en
+  script: Latn
+  content: Roughness comparison specimens
+  type: title-main
+- language: en
+  script: Latn
+  content: Roughness comparison specimens
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C37374AAEC50930484083BB2D1D1E492
+docidentifier:
+- content: GB/T 6060.1-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.020'
+    text: Manufacturing forming processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1997'
+      content: GB/T 6060.1-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 6060

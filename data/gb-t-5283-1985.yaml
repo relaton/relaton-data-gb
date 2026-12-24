@@ -1,0 +1,59 @@
+---
+id: GBT52831985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 开槽沉头自攻螺钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 开槽沉头自攻螺钉
+  type: main
+- language: en
+  script: Latn
+  content: Slotted countersunk head tapping screws
+  type: title-main
+- language: en
+  script: Latn
+  content: Slotted countersunk head tapping screws
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1B78C6CE3E0835CE84368A78412ACCB4
+docidentifier:
+- content: GB/T 5283-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-08-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5283-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 5283

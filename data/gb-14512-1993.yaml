@@ -1,0 +1,59 @@
+---
+id: GB145121993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 1∶1000000地形图编绘规范及图式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 1∶1000000地形图编绘规范及图式
+  type: main
+- language: en
+  script: Latn
+  content: Compilation specifications andcartographic symbols for 1
+  type: title-main
+- language: en
+  script: Latn
+  content: Compilation specifications andcartographic symbols for 1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0C5A0884C86BE9A3FED3A085EBE1EB8A
+docidentifier:
+- content: GB 14512-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-07-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14512-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A79
+    text: 地图制印
+  plannumber: GB 14512

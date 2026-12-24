@@ -1,0 +1,59 @@
+---
+id: GB155791995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 弧焊设备安全要求  第1部分:焊接电源
+  type: title-main
+- language: zh
+  script: Hans
+  content: 弧焊设备安全要求  第1部分:焊接电源
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for arc welding equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for arc welding equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C31853720273C667E40160C593964F31
+docidentifier:
+- content: GB 15579-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 15579-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J64
+    text: 焊接与切割设备
+  plannumber: GB 15579

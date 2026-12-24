@@ -1,0 +1,59 @@
+---
+id: GB30531993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 血压计和血压表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 血压计和血压表
+  type: main
+- language: en
+  script: Latn
+  content: Sphygmomanometer
+  type: title-main
+- language: en
+  script: Latn
+  content: Sphygmomanometer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72F6787A2F09CC0B38DF5B84EFEB8149
+docidentifier:
+- content: GB 3053-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-10-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.20
+    text: Oxides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 3053-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C38
+    text: 普通诊察器械
+  plannumber: GB 3053

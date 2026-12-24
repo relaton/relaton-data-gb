@@ -1,0 +1,59 @@
+---
+id: GBT122372007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油、石化及相关工业用的钢制球阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油、石化及相关工业用的钢制球阀
+  type: main
+- language: en
+  script: Latn
+  content: Steel ball valves for petroleum
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel ball valves for petroleum
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0A79767DE442D499CB8C0C0F9D551464
+docidentifier:
+- content: GB/T 12237-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-04-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.060.10
+    text: Globe valves
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 12237-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J16
+    text: 阀门
+  plannumber: GB/T 12237

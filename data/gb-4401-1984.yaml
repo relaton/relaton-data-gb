@@ -1,0 +1,56 @@
+---
+id: GB44011984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手提式酸碱灭火器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手提式酸碱灭火器
+  type: main
+- language: en
+  script: Latn
+  content: Portable soda
+  type: title-main
+- language: en
+  script: Latn
+  content: Portable soda
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=895D14B593742C9C1B537CB406C7B99D
+docidentifier:
+- content: GB 4401-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-05-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 4401-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 4401

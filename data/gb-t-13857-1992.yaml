@@ -1,0 +1,61 @@
+---
+id: GBT138571992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微波通信系统远程监控设备技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微波通信系统远程监控设备技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specification for microwave communication system remote supervisory and
+    control equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for microwave communication system remote supervisory and
+    control equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E40B355AA7CF2A7793D33055BF382F67
+docidentifier:
+- content: GB/T 13857-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-10-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13857-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M34
+    text: 微波通信设备
+  plannumber: GB/T 13857

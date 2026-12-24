@@ -1,0 +1,70 @@
+---
+id: GBT308862014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 环形套筒窑
+  type: title-main
+- language: zh
+  script: Hans
+  content: 环形套筒窑
+  type: main
+- language: en
+  script: Latn
+  content: Annular shaft kiln
+  type: title-main
+- language: en
+  script: Latn
+  content: Annular shaft kiln
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=15225631565E30A4204DF2C2C99D25B3
+docidentifier:
+- content: GB/T 30886-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30886-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q99
+    text: 其他建材设备
+  plannumber: GB/T 30886

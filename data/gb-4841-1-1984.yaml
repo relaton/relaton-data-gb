@@ -1,0 +1,59 @@
+---
+id: GB484111984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 1/1染料染色标准深度色卡
+  type: title-main
+- language: zh
+  script: Hans
+  content: 1/1染料染色标准深度色卡
+  type: main
+- language: en
+  script: Latn
+  content: '1'
+  type: title-main
+- language: en
+  script: Latn
+  content: '1'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F240CD7B3A4A30714F52B217C64E5A21
+docidentifier:
+- content: GB 4841.1-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87-010
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1984'
+      content: GB 4841.1-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G55
+    text: 染料基础标准与通用方法
+  plannumber: GB 4841

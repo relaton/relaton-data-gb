@@ -1,0 +1,70 @@
+---
+id: GBT69962012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 透射式电视测试图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 透射式电视测试图
+  type: main
+- language: en
+  script: Latn
+  content: Test charts of transparencies for television
+  type: title-main
+- language: en
+  script: Latn
+  content: Test charts of transparencies for television
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=87A17E867D76F03EFC8F6539B2C755D1
+docidentifier:
+- content: GB/T 6996-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.100'
+    text: Electronic tubes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 6996-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L39
+    text: 其他电真空器件
+  plannumber: GB/T 6996

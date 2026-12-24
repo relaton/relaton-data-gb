@@ -1,0 +1,60 @@
+---
+id: GBT1135612008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带传动  V带轮(基准宽度制) 槽形检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带传动  V带轮(基准宽度制) 槽形检验
+  type: main
+- language: en
+  script: Latn
+  content: 'Belt drives '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Belt drives '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9E21452553BF731B18ED2213CA3C18A3
+docidentifier:
+- content: GB/T 11356.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 11356.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 11356

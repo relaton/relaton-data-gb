@@ -1,0 +1,59 @@
+---
+id: GB196952005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原产地域产品  秀油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原产地域产品  秀油
+  type: main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: title-main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F9DACD1811A241B3FF7E63A8E9B6F15D
+docidentifier:
+- content: GB 19695-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 19695-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G51
+    text: 涂料
+  plannumber: GB 19695

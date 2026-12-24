@@ -1,0 +1,61 @@
+---
+id: GBT258562010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 仅载货电梯制造与安装安全规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 仅载货电梯制造与安装安全规范
+  type: main
+- language: en
+  script: Latn
+  content: Safety rules for the construction and installation of accessible goods
+    only lifts
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety rules for the construction and installation of accessible goods
+    only lifts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A8B94290CC542F805265236586267FC8
+docidentifier:
+- content: GB/T 25856-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25856-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB/T 25856

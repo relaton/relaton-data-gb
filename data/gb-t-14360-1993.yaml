@@ -1,0 +1,59 @@
+---
+id: GBT143601993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固定弧形踏步铝质舷梯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固定弧形踏步铝质舷梯
+  type: main
+- language: en
+  script: Latn
+  content: Fixing arc step aluminium alloy accommodation ladders
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixing arc step aluminium alloy accommodation ladders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=21F79022EA6E2C8B2B97F94DF59E7B74
+docidentifier:
+- content: GB/T 14360-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-04-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14360-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U26
+    text: 舱面属具
+  plannumber: GB/T 14360

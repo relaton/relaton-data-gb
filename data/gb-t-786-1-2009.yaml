@@ -1,0 +1,70 @@
+---
+id: GBT78612009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 流体传动系统及元件图形符号和回路图  第1部分：用于常规用途和数据处理的图形符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 流体传动系统及元件图形符号和回路图  第1部分：用于常规用途和数据处理的图形符号
+  type: main
+- language: en
+  script: Latn
+  content: 'Fluid power systems and components '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fluid power systems and components '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EC51B6B76A69891BD713A7496A6FE269
+docidentifier:
+- content: GB/T 786.1-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.01;01.080.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2009'
+      content: GB/T 786.1-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 786

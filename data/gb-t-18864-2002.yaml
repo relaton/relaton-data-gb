@@ -1,0 +1,59 @@
+---
+id: GBT188642002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硫化橡胶  工业用抗静电和导电产品  电阻极限范围
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硫化橡胶  工业用抗静电和导电产品  电阻极限范围
+  type: main
+- language: en
+  script: Latn
+  content: Rubber
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8CCA83F4EFBC2AAF47D78E5E10B5914F
+docidentifier:
+- content: GB/T 18864-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-10-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18864-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G40
+    text: 橡胶制品综合
+  plannumber: GB/T 18864

@@ -1,0 +1,59 @@
+---
+id: GB163951996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大骨节病病区判定和划分标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大骨节病病区判定和划分标准
+  type: main
+- language: en
+  script: Latn
+  content: Criteria of decide and delimit of Kashin
+  type: title-main
+- language: en
+  script: Latn
+  content: Criteria of decide and delimit of Kashin
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DAFED4C573FBE9A8A16B0FD1422308A
+docidentifier:
+- content: GB 16395-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-05-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.020'
+    text: Medical sciences and health care facilities in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16395-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C61
+    text: 公害病诊断标准
+  plannumber: GB 16395

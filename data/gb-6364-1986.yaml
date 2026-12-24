@@ -1,0 +1,59 @@
+---
+id: GB63641986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航空无线电导航台站电磁环境要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航空无线电导航台站电磁环境要求
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic environment requirements for aero
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic environment requirements for aero
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=06B85927C23F6C864D257CF38A5BF896
+docidentifier:
+- content: GB 6364-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 6364-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M53
+    text: 雷达、导航设备与系统
+  plannumber: GB 6364

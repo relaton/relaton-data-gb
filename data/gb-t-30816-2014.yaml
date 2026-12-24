@@ -1,0 +1,70 @@
+---
+id: GBT308162014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工程用生物基复合材料术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工程用生物基复合材料术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for bio
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for bio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B7B38314911B10494AB4DD42209A26E
+docidentifier:
+- content: GB/T 30816-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.100.01
+    text: Materials for the reinforcement of composites in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30816-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E60
+    text: 石油产品添加剂综合
+  plannumber: GB/T 30816

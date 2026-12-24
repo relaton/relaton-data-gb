@@ -1,0 +1,73 @@
+---
+id: GBT50091992003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蔬菜中有机磷和氨基甲酸酯类农药残留量的快速检测
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蔬菜中有机磷和氨基甲酸酯类农药残留量的快速检测
+  type: main
+- language: en
+  script: Latn
+  content: Rapid determination fororganophosphate and carbamate pesticide residues
+    in vegetables
+  type: title-main
+- language: en
+  script: Latn
+  content: Rapid determination fororganophosphate and carbamate pesticide residues
+    in vegetables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A30A245E7C283F6D656CE3FD748A75CE
+docidentifier:
+- content: GB/T 5009.199-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 199
+      origyr: '2003'
+      content: GB/T 5009.199-2003
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB/T 5009

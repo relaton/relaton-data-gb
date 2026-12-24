@@ -1,0 +1,60 @@
+---
+id: GBT1627352002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 设备用图形符号  第5部分:塑料机械通用符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 设备用图形符号  第5部分:塑料机械通用符号
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols for use on equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for use on equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF557C9C58C33244A3AFA981C3E882A2
+docidentifier:
+- content: GB/T 16273.5-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2002'
+      content: GB/T 16273.5-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 16273

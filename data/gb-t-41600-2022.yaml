@@ -1,0 +1,70 @@
+---
+id: GBT416002022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车直线行驶稳定性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车直线行驶稳定性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Straight
+  type: title-main
+- language: en
+  script: Latn
+  content: Straight
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=832DA411C522E308B08304E54EF73133
+docidentifier:
+- content: GB/T 41600-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41600-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T23
+    text: 转向与操纵系统
+  plannumber: GB/T 41600

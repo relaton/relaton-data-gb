@@ -1,0 +1,70 @@
+---
+id: GBT2900562008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  控制技术
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  控制技术
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrotechnical terminology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrotechnical terminology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A4F0A15F9D6585508F1D8D046AF1302E
+docidentifier:
+- content: GB/T 2900.56-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40;01.040.25
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 56
+      origyr: '2008'
+      content: GB/T 2900.56-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2900

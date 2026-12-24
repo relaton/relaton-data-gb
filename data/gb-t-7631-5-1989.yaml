@@ -1,0 +1,60 @@
+---
+id: GBT763151989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 润滑剂和有关产品(L类)的分类  第5 部分:M组(金属加工)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 润滑剂和有关产品(L类)的分类  第5 部分:M组(金属加工)
+  type: main
+- language: en
+  script: Latn
+  content: 'Lubricants and related products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Lubricants and related products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=283653487D1C06C8F9DFB88B37FBE8CB
+docidentifier:
+- content: GB/T 7631.5-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1989'
+      content: GB/T 7631.5-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 7631

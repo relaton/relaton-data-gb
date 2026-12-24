@@ -1,0 +1,71 @@
+---
+id: GBT2212412008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 面向装备制造业  产品全生命周期工艺知识  第1部分：通用制造工艺分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 面向装备制造业  产品全生命周期工艺知识  第1部分：通用制造工艺分类
+  type: main
+- language: en
+  script: Latn
+  content: Equipment manufacturing oriented product life
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment manufacturing oriented product life
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CCED9A138883DF39495B1597B96994C8
+docidentifier:
+- content: GB/T 22124.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.020'
+    text: Manufacturing forming processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 22124.1-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J30
+    text: 加工工艺综合
+  plannumber: GB/T 22124

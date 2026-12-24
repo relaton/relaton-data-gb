@@ -1,0 +1,71 @@
+---
+id: GBT4516212024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 物流仓储设备  可靠性试验规范  第1部分：输送分拣设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 物流仓储设备  可靠性试验规范  第1部分：输送分拣设备
+  type: main
+- language: en
+  script: Latn
+  content: Warehouse logistics equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Warehouse logistics equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=55AD052B75366CC3355C7363971567D2
+docidentifier:
+- content: GB/T 45162.1-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.080'
+    text: Storage equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2024'
+      content: GB/T 45162.1-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J83
+    text: 仓储设备、装卸机械
+  plannumber: GB/T 45162

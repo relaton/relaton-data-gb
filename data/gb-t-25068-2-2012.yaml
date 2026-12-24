@@ -1,0 +1,60 @@
+---
+id: GBT2506822012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  安全技术  IT网络安全  第2部分：网络安全体系结构
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  安全技术  IT网络安全  第2部分：网络安全体系结构
+  type: main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A43E7F73F6686E8F5BABAC4532C3AAF0
+docidentifier:
+- content: GB/T 25068.2-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2012'
+      content: GB/T 25068.2-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L80
+    text: 数据加密
+  plannumber: GB/T 25068

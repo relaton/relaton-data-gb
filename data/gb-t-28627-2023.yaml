@@ -1,0 +1,70 @@
+---
+id: GBT286272023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 抹灰石膏
+  type: title-main
+- language: zh
+  script: Hans
+  content: 抹灰石膏
+  type: main
+- language: en
+  script: Latn
+  content: Gypsum plaster
+  type: title-main
+- language: en
+  script: Latn
+  content: Gypsum plaster
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6744E8BF01D3AC64982BAF740E62307E
+docidentifier:
+- content: GB/T 28627-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 28627-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q13
+    text: 混凝土、集料、灰浆、砂浆
+  plannumber: GB/T 28627

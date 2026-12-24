@@ -1,0 +1,60 @@
+---
+id: GBT534212006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可转位面铣刀 第1部分:套式面铣刀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可转位面铣刀 第1部分:套式面铣刀
+  type: main
+- language: en
+  script: Latn
+  content: 'Face milling cutter with indexable inserts '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Face milling cutter with indexable inserts '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F54DCAC8E5BA5976E1E9210FF5ABA0B8
+docidentifier:
+- content: GB/T 5342.1-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2006'
+      content: GB/T 5342.1-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 5342

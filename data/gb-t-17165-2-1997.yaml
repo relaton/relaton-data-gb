@@ -1,0 +1,60 @@
+---
+id: GBT1716521997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 模糊控制装置和系统  第2部分:模糊控制单元性能检测一般要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 模糊控制装置和系统  第2部分:模糊控制单元性能检测一般要求
+  type: main
+- language: en
+  script: Latn
+  content: Fuzzy controldevices and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Fuzzy controldevices and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9525F2A466B1873EE789E1199790B214
+docidentifier:
+- content: GB/T 17165.2-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1997'
+      content: GB/T 17165.2-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N17
+    text: 自动控制与遥控装置
+  plannumber: GB/T 17165

@@ -1,0 +1,56 @@
+---
+id: GB43951992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学泡沫灭火器用灭火剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学泡沫灭火器用灭火剂
+  type: main
+- language: en
+  script: Latn
+  content: Agent for chemical foam fire extinguishers
+  type: title-main
+- language: en
+  script: Latn
+  content: Agent for chemical foam fire extinguishers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D36CFEFD00A960217F5F0C351861E89A
+docidentifier:
+- content: GB 4395-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-06-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 4395-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 4395

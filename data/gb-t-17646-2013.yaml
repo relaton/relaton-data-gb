@@ -1,0 +1,59 @@
+---
+id: GBT176462013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小型风力发电机组  设计要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小型风力发电机组  设计要求
+  type: main
+- language: en
+  script: Latn
+  content: Design requirements for small wind turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: Design requirements for small wind turbines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA630646C86E9B41BB0D227331E860A9
+docidentifier:
+- content: GB/T 17646-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-03-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 17646-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F11
+    text: 风能
+  plannumber: GB/T 17646

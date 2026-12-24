@@ -1,0 +1,59 @@
+---
+id: GBT7541965
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽轮机  参数系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽轮机  参数系列
+  type: main
+- language: en
+  script: Latn
+  content: Specification for steam turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for steam turbines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43B9C5903B456A4FEBD8647B7D8CA4B1
+docidentifier:
+- content: GB/T 754-1965
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1965-11-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.040'
+    text: Gas and steam turbines. Steam engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1965'
+      content: GB/T 754-1965
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K54
+    text: 汽轮机及其辅助设备
+  plannumber: GB/T 754

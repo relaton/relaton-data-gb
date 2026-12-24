@@ -1,0 +1,59 @@
+---
+id: GBT176761999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然气汽车和液化石油气汽车  标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然气汽车和液化石油气汽车  标志
+  type: main
+- language: en
+  script: Latn
+  content: Natural gas vehicle and liquefied petroleumgas vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural gas vehicle and liquefied petroleumgas vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5C0540FFE35B7E07F950F20166D1A3E9
+docidentifier:
+- content: GB/T 17676-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-02-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17676-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 17676

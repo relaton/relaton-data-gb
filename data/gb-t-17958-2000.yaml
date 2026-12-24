@@ -1,0 +1,59 @@
+---
+id: GBT179582000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手持式机械作业防振要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手持式机械作业防振要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements for vibration hazards reduction ofhand
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for vibration hazards reduction ofhand
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=53E3A2DF0D13169ED79CC7136A1F632D
+docidentifier:
+- content: GB/T 17958-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 17958-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C71
+    text: 工业物理因素危害控制
+  plannumber: GB/T 17958

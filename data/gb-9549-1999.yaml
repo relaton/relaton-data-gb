@@ -1,0 +1,59 @@
+---
+id: GB95491999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 80%甲基对硫磷原药溶液
+  type: title-main
+- language: zh
+  script: Hans
+  content: 80%甲基对硫磷原药溶液
+  type: main
+- language: en
+  script: Latn
+  content: '80'
+  type: title-main
+- language: en
+  script: Latn
+  content: '80'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=23618A4E11A9F806E6D298A1AD372F12
+docidentifier:
+- content: GB 9549-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 9549-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB 9549

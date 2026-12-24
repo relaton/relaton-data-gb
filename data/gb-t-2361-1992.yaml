@@ -1,0 +1,59 @@
+---
+id: GBT23611992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 防锈油脂湿热试验法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 防锈油脂湿热试验法
+  type: main
+- language: en
+  script: Latn
+  content: Rust preventing oils and greases
+  type: title-main
+- language: en
+  script: Latn
+  content: Rust preventing oils and greases
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF79D2B6E8FCC6ED7E2990B879C01FA0
+docidentifier:
+- content: GB/T 2361-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-01-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 2361-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E41
+    text: 真空油脂、防锈油脂
+  plannumber: GB/T 2361

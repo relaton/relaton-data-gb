@@ -1,0 +1,60 @@
+---
+id: GBT2900602002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  电磁学
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  电磁学
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A68AA1C39B553809B77A3C291A1D6097
+docidentifier:
+- content: GB/T 2900.60-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-10-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.17
+    text: Metrology and measurement. Physical phenomena (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 60
+      origyr: '2002'
+      content: GB/T 2900.60-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2900

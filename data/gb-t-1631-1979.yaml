@@ -1,0 +1,59 @@
+---
+id: GBT16311979
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 离子交换树脂分类、命名及型号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 离子交换树脂分类、命名及型号
+  type: main
+- language: en
+  script: Latn
+  content: Classification
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=531B50EFAFF5FD0283C0754B070983B5
+docidentifier:
+- content: GB/T 1631-1979
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1979-09-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.100'
+    text: Products of the chemical industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1979'
+      content: GB/T 1631-1979
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G32
+    text: 合成树脂、塑料
+  plannumber: GB/T 1631

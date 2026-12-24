@@ -1,0 +1,71 @@
+---
+id: GBT3903182008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 鞋类  帮面试验方法  高温性能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 鞋类  帮面试验方法  高温性能
+  type: main
+- language: en
+  script: Latn
+  content: 'Footwear '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Footwear '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=42BB5B41150121BA771F41C3D7A289F3
+docidentifier:
+- content: GB/T 3903.18-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.060'
+    text: Footwear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 18
+      origyr: '2008'
+      content: GB/T 3903.18-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y78
+    text: 鞋、靴
+  plannumber: GB/T 3903

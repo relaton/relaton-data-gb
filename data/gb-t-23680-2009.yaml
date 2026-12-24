@@ -1,0 +1,70 @@
+---
+id: GBT236802009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 制冷剂用干燥剂的试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 制冷剂用干燥剂的试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Method of testing desiccants for refrigerant drying
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of testing desiccants for refrigerant drying
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C41F77499EBF6EEDF9CE0C4D4DEAE689
+docidentifier:
+- content: GB/T 23680-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.130.20
+    text: Commercial refrigerating appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23680-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB/T 23680

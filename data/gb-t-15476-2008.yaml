@@ -1,0 +1,59 @@
+---
+id: GBT154762008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 肾功能仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 肾功能仪
+  type: main
+- language: en
+  script: Latn
+  content: Kidney function instrument
+  type: title-main
+- language: en
+  script: Latn
+  content: Kidney function instrument
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12A0DF26C7FA8DBF06CF70C288C28AFB
+docidentifier:
+- content: GB/T 15476-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.120'
+    text: Nuclear energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 15476-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F87
+    text: 医用核仪器
+  plannumber: GB/T 15476

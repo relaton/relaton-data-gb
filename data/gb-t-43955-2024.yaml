@@ -1,0 +1,70 @@
+---
+id: GBT439552024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 棉及化纤纯纺、混纺纱线检验、标志与包装
+  type: title-main
+- language: zh
+  script: Hans
+  content: 棉及化纤纯纺、混纺纱线检验、标志与包装
+  type: main
+- language: en
+  script: Latn
+  content: Inspection
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=93776730B1F05E509F943002E4FFBF00
+docidentifier:
+- content: GB/T 43955-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 43955-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 43955

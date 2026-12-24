@@ -1,0 +1,59 @@
+---
+id: GBT193742003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 夏洛来种牛
+  type: title-main
+- language: zh
+  script: Hans
+  content: 夏洛来种牛
+  type: main
+- language: en
+  script: Latn
+  content: Charolais breeding stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Charolais breeding stock
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=439844C4A3213C9FDB80E57395F6F578
+docidentifier:
+- content: GB/T 19374-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19374-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B43
+    text: 家畜、家禽
+  plannumber: GB/T 19374

@@ -1,0 +1,60 @@
+---
+id: GBT3159332015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防安全工程  第3部分：火灾风险评估指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防安全工程  第3部分：火灾风险评估指南
+  type: main
+- language: en
+  script: Latn
+  content: Fire safety engineering
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire safety engineering
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=92D2E725E66ABC2482CE02EC1F4ADA85
+docidentifier:
+- content: GB/T 31593.3-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2015'
+      content: GB/T 31593.3-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C80
+    text: 消防综合
+  plannumber: GB/T 31593

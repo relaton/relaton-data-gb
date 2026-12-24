@@ -1,0 +1,70 @@
+---
+id: GBT1102682025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气绝缘材料 耐热性 第8部分：用固定时限法确定绝缘材料的耐热指数（TI和RTI）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气绝缘材料 耐热性 第8部分：用固定时限法确定绝缘材料的耐热指数（TI和RTI）
+  type: main
+- language: en
+  script: Latn
+  content: Electrical insulating materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical insulating materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C8034C45255B9D0809D5F6100445BA0C
+docidentifier:
+- content: GB/T 11026.8-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.99;29.035.01
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2025'
+      content: GB/T 11026.8-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 11026

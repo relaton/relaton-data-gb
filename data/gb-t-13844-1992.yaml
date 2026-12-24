@@ -1,0 +1,61 @@
+---
+id: GBT138441992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图形信息交换用矢量汉字  单线宋体字模集及数据集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图形信息交换用矢量汉字  单线宋体字模集及数据集
+  type: main
+- language: en
+  script: Latn
+  content: Vector Danxian Songti font set and data set of Chinese ideogram for graphics
+    information interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Vector Danxian Songti font set and data set of Chinese ideogram for graphics
+    information interchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=268213E54AE563C2A6DCDC60206EEC93
+docidentifier:
+- content: GB/T 13844-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13844-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 13844

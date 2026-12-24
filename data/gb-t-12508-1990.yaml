@@ -1,0 +1,59 @@
+---
+id: GBT125081990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光学识别用字母数字字符集  第二部分:OCR-B 字符集印刷图象的形状和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光学识别用字母数字字符集  第二部分:OCR-B 字符集印刷图象的形状和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Alphanumeric character sets for optical recognition
+  type: title-main
+- language: en
+  script: Latn
+  content: Alphanumeric character sets for optical recognition
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1595AF517AC62A52C98669EEDEBC2F9D
+docidentifier:
+- content: GB/T 12508-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-11-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12508-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 12508

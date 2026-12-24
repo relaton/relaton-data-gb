@@ -1,0 +1,71 @@
+---
+id: GBT4349312023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件 功率器件用碳化硅同质外延片缺陷的无损检测识别判据 第1部分：缺陷分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件 功率器件用碳化硅同质外延片缺陷的无损检测识别判据 第1部分：缺陷分类
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor device
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor device
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BAEC4E9BB04B168F727B86D5720341C1
+docidentifier:
+- content: GB/T 43493.1-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2023'
+      content: GB/T 43493.1-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L90
+    text: 电子技术专用材料
+  plannumber: GB/T 43493

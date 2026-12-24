@@ -1,0 +1,59 @@
+---
+id: GB32651995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内扣式消防接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内扣式消防接口
+  type: main
+- language: en
+  script: Latn
+  content: Fire protection snap connections
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire protection snap connections
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D100D4459B86E8D87CFBFD90846489A
+docidentifier:
+- content: GB 3265-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-02-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 3265-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 3265

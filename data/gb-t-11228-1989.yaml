@@ -1,0 +1,59 @@
+---
+id: GBT112281989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 住宅厨房及相关设备基本参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 住宅厨房及相关设备基本参数
+  type: main
+- language: en
+  script: Latn
+  content: Coordinating sizes of kitchen in dwellings with furniture and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Coordinating sizes of kitchen in dwellings with furniture and equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A290678A9D8F566A749B85C87E2E70D
+docidentifier:
+- content: GB/T 11228-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.040'
+    text: Kitchen equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11228-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P33
+    text: 居住与公共建筑工程
+  plannumber: GB/T 11228

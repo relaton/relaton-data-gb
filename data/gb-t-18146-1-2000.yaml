@@ -1,0 +1,60 @@
+---
+id: GBT1814612000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大麻纤维  第1部分:大麻精麻
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大麻纤维  第1部分:大麻精麻
+  type: main
+- language: en
+  script: Latn
+  content: Hemp fibre
+  type: title-main
+- language: en
+  script: Latn
+  content: Hemp fibre
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B214B9F8117102C6B1FFF5B32423EA8
+docidentifier:
+- content: GB/T 18146.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.060.10
+    text: Natural fibres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 18146.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B32
+    text: 纤维作物与产品
+  plannumber: GB/T 18146

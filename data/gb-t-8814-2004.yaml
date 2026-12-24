@@ -1,0 +1,59 @@
+---
+id: GBT88142004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 门、窗用未增塑聚氯乙烯(PVC-U)型材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 门、窗用未增塑聚氯乙烯(PVC-U)型材
+  type: main
+- language: en
+  script: Latn
+  content: Unplasticized polyvinyl chloride
+  type: title-main
+- language: en
+  script: Latn
+  content: Unplasticized polyvinyl chloride
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2B6195D3F6524842BEA2C7453EB3D790
+docidentifier:
+- content: GB/T 8814-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-03-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.01
+    text: Rubber and plastics products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 8814-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y28
+    text: 日用塑料制品
+  plannumber: GB/T 8814

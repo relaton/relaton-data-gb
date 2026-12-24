@@ -1,0 +1,72 @@
+---
+id: GB286702012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 制药机械（设备）实施药品生产质量管理规范的通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 制药机械（设备）实施药品生产质量管理规范的通则
+  type: main
+- language: en
+  script: Latn
+  content: General rule of pharmaceutical machinery conforming to good manufacturing
+    practice
+  type: title-main
+- language: en
+  script: Latn
+  content: General rule of pharmaceutical machinery conforming to good manufacturing
+    practice
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3C555F5B8385E4D610BC464481F95D14
+docidentifier:
+- content: GB 28670-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.120'
+    text: Pharmaceutics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB 28670-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C90
+    text: 制药、安全机械与设备综合
+  plannumber: GB 28670

@@ -1,0 +1,70 @@
+---
+id: GBT39961983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硅藻土隔热制品
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硅藻土隔热制品
+  type: main
+- language: en
+  script: Latn
+  content: Shaped thermal insulating products
+  type: title-main
+- language: en
+  script: Latn
+  content: Shaped thermal insulating products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8C1DEE4AF5B0220C3210DA2869D10D38
+docidentifier:
+- content: GB/T 3996-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-12-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.080'
+    text: Refractories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 3996-1983
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q45
+    text: 定型隔热耐火材料
+  plannumber: GB/T 3996

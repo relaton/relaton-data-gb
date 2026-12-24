@@ -1,0 +1,56 @@
+---
+id: GBT78981987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 杠杆式吨位天平
+  type: title-main
+- language: zh
+  script: Hans
+  content: 杠杆式吨位天平
+  type: main
+- language: en
+  script: Latn
+  content: Tonnage lever balance
+  type: title-main
+- language: en
+  script: Latn
+  content: Tonnage lever balance
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8A4B862560A31B1F9C8F36355B1C3A7
+docidentifier:
+- content: GB/T 7898-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-06-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7898-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N61
+    text: 实验室基础设备
+  plannumber: GB/T 7898

@@ -1,0 +1,59 @@
+---
+id: GBT266002011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 显微镜 光学显微术用浸液
+  type: title-main
+- language: zh
+  script: Hans
+  content: 显微镜 光学显微术用浸液
+  type: main
+- language: en
+  script: Latn
+  content: 'Microscopes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Microscopes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BF8922DCE97978A0B139AC1EAD9FEEA3
+docidentifier:
+- content: GB/T 26600-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-06-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26600-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N32
+    text: 放大镜与显微镜
+  plannumber: GB/T 26600

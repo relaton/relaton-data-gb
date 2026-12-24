@@ -1,0 +1,59 @@
+---
+id: GBT238092009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 应急导向系统  设置原则与要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 应急导向系统  设置原则与要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Safety way guidance systems '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety way guidance systems '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5D88A2BB902B1FF09C968C9411228DF6
+docidentifier:
+- content: GB/T 23809-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.01
+    text: Graphical symbols in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23809-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 23809

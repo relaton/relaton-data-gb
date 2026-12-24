@@ -1,0 +1,59 @@
+---
+id: GBT169561997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用集装箱绑扎件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用集装箱绑扎件
+  type: main
+- language: en
+  script: Latn
+  content: Container lashing fitting for ships
+  type: title-main
+- language: en
+  script: Latn
+  content: Container lashing fitting for ships
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F46F89EF8C47AD103C0E1C0B06987954
+docidentifier:
+- content: GB/T 16956-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-08-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16956-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U24
+    text: 船用装置
+  plannumber: GB/T 16956

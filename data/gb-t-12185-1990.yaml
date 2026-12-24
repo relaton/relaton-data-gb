@@ -1,0 +1,59 @@
+---
+id: GBT121851990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中波调幅广播激励器通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中波调幅广播激励器通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification for exciter used to MW AM broadcast transmitter
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for exciter used to MW AM broadcast transmitter
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=356E6EC4413954B7B75639857E708E9B
+docidentifier:
+- content: GB/T 12185-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-02-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12185-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB/T 12185

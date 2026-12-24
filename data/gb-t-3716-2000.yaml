@@ -1,0 +1,59 @@
+---
+id: GBT37162000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 托盘术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 托盘术语
+  type: main
+- language: en
+  script: Latn
+  content: Pallets for materials handling
+  type: title-main
+- language: en
+  script: Latn
+  content: Pallets for materials handling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A7956FD652A6635133254D46BCC3A06B
+docidentifier:
+- content: GB/T 3716-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 55.180.20
+    text: General purpose pallets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 3716-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A85
+    text: 集装箱、托盘、货架
+  plannumber: GB/T 3716

@@ -1,0 +1,72 @@
+---
+id: GBT356432017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光学遥感测绘卫星影像产品元数据
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光学遥感测绘卫星影像产品元数据
+  type: main
+- language: en
+  script: Latn
+  content: Metadata for imagery products of optical remote sensing satellite for surveying
+    and mapping
+  type: title-main
+- language: en
+  script: Latn
+  content: Metadata for imagery products of optical remote sensing satellite for surveying
+    and mapping
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=53866A39F6B6985405039EDF4795FF9F
+docidentifier:
+- content: GB/T 35643-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 35643-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A77
+    text: 摄影与遥感测绘
+  plannumber: GB/T 35643

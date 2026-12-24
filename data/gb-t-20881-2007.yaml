@@ -1,0 +1,59 @@
+---
+id: GBT208812007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低聚异麦芽糖
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低聚异麦芽糖
+  type: main
+- language: en
+  script: Latn
+  content: Isomaltooligosaccharide
+  type: title-main
+- language: en
+  script: Latn
+  content: Isomaltooligosaccharide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=504A847E422DC7036A22EFA3799A993B
+docidentifier:
+- content: GB/T 20881-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-02-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.180.20
+    text: Starch and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 20881-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X31
+    text: 制糖
+  plannumber: GB/T 20881

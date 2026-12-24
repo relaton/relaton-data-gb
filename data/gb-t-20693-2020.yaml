@@ -1,0 +1,59 @@
+---
+id: GBT206932020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 甲氨基阿维菌素苯甲酸盐原药
+  type: title-main
+- language: zh
+  script: Hans
+  content: 甲氨基阿维菌素苯甲酸盐原药
+  type: main
+- language: en
+  script: Latn
+  content: Emamectin benzoate technical material
+  type: title-main
+- language: en
+  script: Latn
+  content: Emamectin benzoate technical material
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F0CA567BA9E6DA600EE726F84BA17B5
+docidentifier:
+- content: GB/T 20693-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.100.10
+    text: Insecticides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 20693-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 20693

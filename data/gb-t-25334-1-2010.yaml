@@ -1,0 +1,71 @@
+---
+id: GBT2533412010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁道机车车体技术条件  第1部分：内燃机车车体
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁道机车车体技术条件  第1部分：内燃机车车体
+  type: main
+- language: en
+  script: Latn
+  content: 'Technical specification for railway locomotive car body '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Technical specification for railway locomotive car body '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5A1400380AD6F128A07DE12AF7C01342
+docidentifier:
+- content: GB/T 25334.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 25334.1-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S42
+    text: 内燃机车
+  plannumber: GB/T 25334

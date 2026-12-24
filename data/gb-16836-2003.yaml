@@ -1,0 +1,61 @@
+---
+id: GB168362003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 量度继电器和保护装置安全设计的一般要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 量度继电器和保护装置安全设计的一般要求
+  type: main
+- language: en
+  script: Latn
+  content: General requirements of safety design for measuring relays and protection
+    equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements of safety design for measuring relays and protection
+    equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7299A716C6C1758C9E36A7EC6A4348CF
+docidentifier:
+- content: GB 16836-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 16836-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K45
+    text: 继电保护及自动装置
+  plannumber: GB 16836

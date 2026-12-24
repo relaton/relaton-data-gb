@@ -1,0 +1,70 @@
+---
+id: GBT402282021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 服装配件和组件中部分化学物质控制指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 服装配件和组件中部分化学物质控制指南
+  type: main
+- language: en
+  script: Latn
+  content: Guide for the control of some chemicals in apparel accessories and components
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for the control of some chemicals in apparel accessories and components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5305B08138877309D40DC2C13858C9C4
+docidentifier:
+- content: GB/T 40228-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40228-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y75
+    text: 服装、鞋、帽综合
+  plannumber: GB/T 40228

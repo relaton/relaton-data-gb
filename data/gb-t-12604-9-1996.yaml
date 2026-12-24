@@ -1,0 +1,60 @@
+---
+id: GBT1260491996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无损检测术语  红外检测
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无损检测术语  红外检测
+  type: main
+- language: en
+  script: Latn
+  content: Terminology for nondestructive testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology for nondestructive testing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E66F7E267AA9BE936A5AAD55E7DB7E36
+docidentifier:
+- content: GB/T 12604.9-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '1996'
+      content: GB/T 12604.9-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 12604

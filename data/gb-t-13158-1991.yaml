@@ -1,0 +1,61 @@
+---
+id: GBT131581991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字交换机的时钟和同步设备进入数字网的兼容性测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字交换机的时钟和同步设备进入数字网的兼容性测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Compatibility test procedures of clock and synchronization equipment of
+    digital switch introducedinto digital network
+  type: title-main
+- language: en
+  script: Latn
+  content: Compatibility test procedures of clock and synchronization equipment of
+    digital switch introducedinto digital network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A256C0A51A59460D20750EA42509462B
+docidentifier:
+- content: GB/T 13158-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-09-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13158-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M13
+    text: 通信网结构
+  plannumber: GB/T 13158

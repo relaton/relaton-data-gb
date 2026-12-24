@@ -1,0 +1,60 @@
+---
+id: GBT1719252000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  计算机图形  与图形设备会话的接口技术(CGI)  功能说明  第5部分:输入和应答
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  计算机图形  与图形设备会话的接口技术(CGI)  功能说明  第5部分:输入和应答
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2D7D0F6365CC0D8351046D124D367E06
+docidentifier:
+- content: GB/T 17192.5-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.140'
+    text: Computer graphics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2000'
+      content: GB/T 17192.5-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L81
+    text: 计算机图形
+  plannumber: GB/T 17192

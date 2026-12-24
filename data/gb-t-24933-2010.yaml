@@ -1,0 +1,59 @@
+---
+id: GBT249332010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 全地形车  警示符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 全地形车  警示符号
+  type: main
+- language: en
+  script: Latn
+  content: Caution symbols for all
+  type: title-main
+- language: en
+  script: Latn
+  content: Caution symbols for all
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=019B84C170B6A72A05D75A5A9C9F354F
+docidentifier:
+- content: GB/T 24933-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-08-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 24933-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T04
+    text: 基础标准与通用方法
+  plannumber: GB/T 24933

@@ -1,0 +1,59 @@
+---
+id: GBT91612001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 关节轴承  杆端关节轴承
+  type: title-main
+- language: zh
+  script: Hans
+  content: 关节轴承  杆端关节轴承
+  type: main
+- language: en
+  script: Latn
+  content: Spherical plain bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Spherical plain bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=993AB4D3ECAA15B8E56ADCBD64C33EDF
+docidentifier:
+- content: GB/T 9161-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 9161-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 9161

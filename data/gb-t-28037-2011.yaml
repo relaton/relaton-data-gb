@@ -1,0 +1,59 @@
+---
+id: GBT280372011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  投影机通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  投影机通用规范
+  type: main
+- language: en
+  script: Latn
+  content: 'Information techology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information techology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=29683A1D9980B81A63AFF6023953CBAC
+docidentifier:
+- content: GB/T 28037-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-10-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.260'
+    text: Office machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 28037-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 28037

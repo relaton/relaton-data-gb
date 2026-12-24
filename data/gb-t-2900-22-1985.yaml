@@ -1,0 +1,57 @@
+---
+id: GBT2900221985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工名词术语  电焊机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工名词术语  电焊机
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=564C03505B084034DBE243E7556E1C27
+docidentifier:
+- content: GB/T 2900.22-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-05-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 22
+      origyr: '1985'
+      content: GB/T 2900.22-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2900

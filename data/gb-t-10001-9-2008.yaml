@@ -1,0 +1,71 @@
+---
+id: GBT1000192008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '标志用公共信息图形符号 第9部分: 无障碍设施符号'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '标志用公共信息图形符号 第9部分: 无障碍设施符号'
+  type: main
+- language: en
+  script: Latn
+  content: 'Public information graphical symbols for use on sign '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Public information graphical symbols for use on sign '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C27A7B1544E92916FFB580859C13DE11
+docidentifier:
+- content: GB/T 10001.9-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2008'
+      content: GB/T 10001.9-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 10001

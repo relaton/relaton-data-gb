@@ -1,0 +1,70 @@
+---
+id: GBT23491980
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压气动系统及元件  缸活塞行程系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压气动系统及元件  缸活塞行程系列
+  type: main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C95577AD3EA2E1A74B9308F1F658E34A
+docidentifier:
+- content: GB/T 2349-1980
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1980-12-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.100'
+    text: Fluid power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1980'
+      content: GB/T 2349-1980
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 2349

@@ -1,0 +1,59 @@
+---
+id: GBT27721999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 林木种子检验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 林木种子检验规程
+  type: main
+- language: en
+  script: Latn
+  content: Rules for forest tree seed testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules for forest tree seed testing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DBAFBBB1FD500BF53DA97F9D53993548
+docidentifier:
+- content: GB/T 2772-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 2772-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B61
+    text: 种子、苗木、苗圃
+  plannumber: GB/T 2772

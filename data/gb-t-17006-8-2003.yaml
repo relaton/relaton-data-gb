@@ -1,0 +1,60 @@
+---
+id: GBT1700682003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '医用成像部门的评价及例行试验  第2-9部分: 稳定性试验  间接透视和间接摄影X射线设备'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '医用成像部门的评价及例行试验  第2-9部分: 稳定性试验  间接透视和间接摄影X射线设备'
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation and routine testing in medical imaging departments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CF9F3A2FAB8E8D20B495E8E0CC82C6C1
+docidentifier:
+- content: GB/T 17006.8-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2003'
+      content: GB/T 17006.8-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C43
+    text: 医用射线设备
+  plannumber: GB/T 17006

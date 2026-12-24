@@ -1,0 +1,56 @@
+---
+id: GB153681994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手提式机械泡沫灭火器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手提式机械泡沫灭火器
+  type: main
+- language: en
+  script: Latn
+  content: Portable foam fire extinguishers
+  type: title-main
+- language: en
+  script: Latn
+  content: Portable foam fire extinguishers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=572062CDEE302F7A32A9B531819AAA9C
+docidentifier:
+- content: GB 15368-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15368-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 15368

@@ -1,0 +1,73 @@
+---
+id: GBT3024512013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业过程测量和控制系统用远程输入输出设备  第1部分：通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业过程测量和控制系统用远程输入输出设备  第1部分：通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Remote input and output instruments for industrial process measurement
+    and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Remote input and output instruments for industrial process measurement
+    and control systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE7A4FB6346C88DADA3E09555ED8E6C1
+docidentifier:
+- content: GB/T 30245.1-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2013'
+      content: GB/T 30245.1-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N18
+    text: 工业控制机与计算技术应用装置
+  plannumber: GB/T 30245

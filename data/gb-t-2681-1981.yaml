@@ -1,0 +1,59 @@
+---
+id: GBT26811981
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工成套装置中的导线颜色
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工成套装置中的导线颜色
+  type: main
+- language: en
+  script: Latn
+  content: Colours of insulated conductors used in electrical assembly devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Colours of insulated conductors used in electrical assembly devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD7F8FD1A30C420804E8E08E7D6F2BD2
+docidentifier:
+- content: GB/T 2681-1981
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-06-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1981'
+      content: GB/T 2681-1981
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2681

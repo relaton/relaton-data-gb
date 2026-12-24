@@ -1,0 +1,62 @@
+---
+id: GBT479831990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品应用环境条件  有气候防护场所固定使用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品应用环境条件  有气候防护场所固定使用
+  type: main
+- language: en
+  script: Latn
+  content: Environmental conditions existing in the application of electric and electronic
+    products
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental conditions existing in the application of electric and electronic
+    products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E450AD15CE4FE8E6F89BB2795A9B5693
+docidentifier:
+- content: GB/T 4798.3-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-11-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1990'
+      content: GB/T 4798.3-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 4798

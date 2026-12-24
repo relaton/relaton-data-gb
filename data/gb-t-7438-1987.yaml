@@ -1,0 +1,59 @@
+---
+id: GBT74381987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家通信网用户电报及低速数据编号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家通信网用户电报及低速数据编号
+  type: main
+- language: en
+  script: Latn
+  content: Numbering for telex and low speed data in national communication network
+  type: title-main
+- language: en
+  script: Latn
+  content: Numbering for telex and low speed data in national communication network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E84FA54AC7EF03FC3718C48AC749752A
+docidentifier:
+- content: GB/T 7438-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7438-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 7438

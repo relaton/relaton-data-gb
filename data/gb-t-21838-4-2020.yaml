@@ -1,0 +1,71 @@
+---
+id: GBT2183842020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属材料 硬度和材料参数的仪器化压入试验 第4部分:金属和非金属覆盖层的试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属材料 硬度和材料参数的仪器化压入试验 第4部分:金属和非金属覆盖层的试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Metallic materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallic materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D36DD13D09531512A6306FB78CF3555A
+docidentifier:
+- content: GB/T 21838.4-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2020'
+      content: GB/T 21838.4-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H22
+    text: 金属力学性能试验方法
+  plannumber: GB/T 21838

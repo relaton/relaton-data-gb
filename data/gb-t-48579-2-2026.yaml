@@ -1,0 +1,70 @@
+---
+id: GBT4857922026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航空器杠杆开关 性能要求 第2部分：Ⅲ类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航空器杠杆开关 性能要求 第2部分：Ⅲ类
+  type: main
+- language: en
+  script: Latn
+  content: Lever
+  type: title-main
+- language: en
+  script: Latn
+  content: Lever
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=544B28080E1B52B0F743AD65F29C6D1A
+docidentifier:
+- content: GB/T 48579.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/T 48579.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V 40
+  plannumber: GB/T 48579

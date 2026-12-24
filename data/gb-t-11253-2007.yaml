@@ -1,0 +1,59 @@
+---
+id: GBT112532007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 碳素结构钢冷轧薄钢板及钢带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 碳素结构钢冷轧薄钢板及钢带
+  type: main
+- language: en
+  script: Latn
+  content: Cold
+  type: title-main
+- language: en
+  script: Latn
+  content: Cold
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D585670D9622BD0A9EAC3E0C2DA69EC
+docidentifier:
+- content: GB/T 11253-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-10-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 11253-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 11253

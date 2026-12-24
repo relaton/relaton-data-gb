@@ -1,0 +1,59 @@
+---
+id: GBT248072009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容  电梯、自动扶梯和自动人行道的产品系列标准  发射
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容  电梯、自动扶梯和自动人行道的产品系列标准  发射
+  type: main
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A62847FA1D72164D3BE4B9C3919BE6D5
+docidentifier:
+- content: GB/T 24807-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-12-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24807-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB/T 24807

@@ -1,0 +1,60 @@
+---
+id: GBT1846022001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: IC卡预付费售电系统  第2部分:IC卡及其管理
+  type: title-main
+- language: zh
+  script: Hans
+  content: IC卡预付费售电系统  第2部分:IC卡及其管理
+  type: main
+- language: en
+  script: Latn
+  content: Pre
+  type: title-main
+- language: en
+  script: Latn
+  content: Pre
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0F9D152CD572ADEAF4B20171D1A5E820
+docidentifier:
+- content: GB/T 18460.2-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-10-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2001'
+      content: GB/T 18460.2-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 18460

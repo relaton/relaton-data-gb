@@ -1,0 +1,59 @@
+---
+id: GBT94111988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机载指点信标接收机性能要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机载指点信标接收机性能要求
+  type: main
+- language: en
+  script: Latn
+  content: Performance requirements for airborne marker beacon receiver
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance requirements for airborne marker beacon receiver
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7FBA482DD97FFE38AB47AFB65667A4B7
+docidentifier:
+- content: GB/T 9411-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9411-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M53
+    text: 雷达、导航设备与系统
+  plannumber: GB/T 9411

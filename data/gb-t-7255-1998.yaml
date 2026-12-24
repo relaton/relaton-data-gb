@@ -1,0 +1,59 @@
+---
+id: GBT72551998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 单边带电力线载波机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 单边带电力线载波机
+  type: main
+- language: en
+  script: Latn
+  content: Single sideband power
+  type: title-main
+- language: en
+  script: Latn
+  content: Single sideband power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F1BA21F65EE43EAB039470AF690E8911
+docidentifier:
+- content: GB/T 7255-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 7255-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M31
+    text: 载波通信设备
+  plannumber: GB/T 7255

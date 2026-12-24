@@ -1,0 +1,59 @@
+---
+id: GB19751980
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  琼胶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  琼胶
+  type: main
+- language: en
+  script: Latn
+  content: Food additive
+  type: title-main
+- language: en
+  script: Latn
+  content: Food additive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2D2F4D4B593DD4EB96EECF5FC20521AC
+docidentifier:
+- content: GB 1975-1980
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1980-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1980'
+      content: GB 1975-1980
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X41
+    text: 天然食品添加剂
+  plannumber: GB 1975

@@ -1,0 +1,60 @@
+---
+id: GBT2900151997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  变压器、互感器、调压器和电抗器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  变压器、互感器、调压器和电抗器
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC4A658E36B4D35B823835E83213FE85
+docidentifier:
+- content: GB/T 2900.15-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-07-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 15
+      origyr: '1997'
+      content: GB/T 2900.15-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 2900

@@ -1,0 +1,60 @@
+---
+id: GB1519312003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品安全性毒理学评价程序
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品安全性毒理学评价程序
+  type: main
+- language: en
+  script: Latn
+  content: Procedures for toxicological assessment of food
+  type: title-main
+- language: en
+  script: Latn
+  content: Procedures for toxicological assessment of food
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=311E20885A901BD92EDC3E87FDCDB817
+docidentifier:
+- content: GB 15193.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.100.30
+    text: Cheese
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB 15193.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J15
+    text: 管路附件
+  plannumber: GB 15193

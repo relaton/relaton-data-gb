@@ -1,0 +1,60 @@
+---
+id: GB1689562000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑物电气装置  第5部分:电气设备的选择和安装  第52章:布线系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑物电气装置  第5部分:电气设备的选择和安装  第52章:布线系统
+  type: main
+- language: en
+  script: Latn
+  content: Electrical installations of buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations of buildings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C460FDF2BB27C65E54CE11612EC3135F
+docidentifier:
+- content: GB 16895.6-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2000'
+      content: GB 16895.6-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q77
+    text: 建筑电器与防火器材设备
+  plannumber: GB 16895

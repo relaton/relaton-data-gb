@@ -1,0 +1,72 @@
+---
+id: GBT155122009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 评价企业节约钢铁材料技术导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 评价企业节约钢铁材料技术导则
+  type: main
+- language: en
+  script: Latn
+  content: Technical guides for evaluating the saving of iron and steel product in
+    enterprise
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical guides for evaluating the saving of iron and steel product in
+    enterprise
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=31C935A39CDEFA250E4372EA56992F16
+docidentifier:
+- content: GB/T 15512-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.020'
+    text: Production of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 15512-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H01
+    text: 技术管理
+  plannumber: GB/T 15512

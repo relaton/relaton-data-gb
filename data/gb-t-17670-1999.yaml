@@ -1,0 +1,58 @@
+---
+id: GBT176701999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然石材统一编号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然石材统一编号
+  type: main
+- language: en
+  script: Latn
+  content: Unified catologue for natural stone
+  type: title-main
+- language: en
+  script: Latn
+  content: Unified catologue for natural stone
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3E6C2BCBEA80040A33D0677CCB946E23
+docidentifier:
+- content: GB/T 17670-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-02-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17670-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q21
+    text: 石材制品
+  plannumber: GB/T 17670

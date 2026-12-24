@@ -1,0 +1,60 @@
+---
+id: GB703621997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 充气轮胎内胎  第2部分:摩托车轮胎内胎
+  type: title-main
+- language: zh
+  script: Hans
+  content: 充气轮胎内胎  第2部分:摩托车轮胎内胎
+  type: main
+- language: en
+  script: Latn
+  content: Inner tube of pneumatic tyres
+  type: title-main
+- language: en
+  script: Latn
+  content: Inner tube of pneumatic tyres
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=93997CD53596B0E76B12260F7F97B462
+docidentifier:
+- content: GB 7036.2-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-09-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1997'
+      content: GB 7036.2-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB 7036

@@ -1,0 +1,59 @@
+---
+id: GBT96361988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磁性氧化物制成的圆天线棒和扁天线棒
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磁性氧化物制成的圆天线棒和扁天线棒
+  type: main
+- language: en
+  script: Latn
+  content: Aerial rods and slabs made of magnetic oxides
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerial rods and slabs made of magnetic oxides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=562FC3F489B28F140C5A1705888D7F09
+docidentifier:
+- content: GB/T 9636-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.040.10
+    text: Insulating oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9636-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L19
+    text: 磁性元器件
+  plannumber: GB/T 9636

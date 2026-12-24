@@ -1,0 +1,70 @@
+---
+id: GBT77252022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 房间空气调节器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 房间空气调节器
+  type: main
+- language: en
+  script: Latn
+  content: Room air conditioner
+  type: title-main
+- language: en
+  script: Latn
+  content: Room air conditioner
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4B13FFDE2CA8FFA07793D01D5D543DC5
+docidentifier:
+- content: GB/T 7725-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 7725-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y61
+    text: 家用空调与冷藏器具
+  plannumber: GB/T 7725

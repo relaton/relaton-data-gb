@@ -1,0 +1,59 @@
+---
+id: GBT171071997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锻件用结构钢牌号和力学性能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锻件用结构钢牌号和力学性能
+  type: main
+- language: en
+  script: Latn
+  content: Structural steel grades and mechanical property for forgings
+  type: title-main
+- language: en
+  script: Latn
+  content: Structural steel grades and mechanical property for forgings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7123C2274047C8D0F75FFCE3CC212579
+docidentifier:
+- content: GB/T 17107-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.140'
+    text: Iron and steel products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 17107-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H40
+    text: 钢铁产品综合
+  plannumber: GB/T 17107

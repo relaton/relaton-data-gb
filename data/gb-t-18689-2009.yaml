@@ -1,0 +1,59 @@
+---
+id: GBT186892009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业灌溉设备  小型手动塑料阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业灌溉设备  小型手动塑料阀
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural irrigation equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural irrigation equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=506F3A42AC6B70FD3B2215C271151207
+docidentifier:
+- content: GB/T 18689-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.35
+    text: Irrigation and drainage equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 18689-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 18689

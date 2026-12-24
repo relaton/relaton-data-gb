@@ -1,0 +1,60 @@
+---
+id: GBT4857141999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装  运输包装件  倾翻试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装  运输包装件  倾翻试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=179FFF04CF2872DF08F76FBA5F6D197A
+docidentifier:
+- content: GB/T 4857.14-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 14
+      origyr: '1999'
+      content: GB/T 4857.14-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A83
+    text: 包装方法
+  plannumber: GB/T 4857

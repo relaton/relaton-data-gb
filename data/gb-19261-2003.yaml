@@ -1,0 +1,59 @@
+---
+id: GB192612003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 霓虹灯管的一般要求和安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 霓虹灯管的一般要求和安全要求
+  type: main
+- language: en
+  script: Latn
+  content: General and safety requirements of neon lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: General and safety requirements of neon lamps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC06F13488EC09BAF46507C8347BAE4C
+docidentifier:
+- content: GB 19261-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-08-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.30
+    text: Fluorescent lamps. Discharge lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19261-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K71
+    text: 电光源产品
+  plannumber: GB 19261

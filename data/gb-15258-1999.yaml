@@ -1,0 +1,56 @@
+---
+id: GB152581999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学品安全标签编写规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学品安全标签编写规定
+  type: main
+- language: en
+  script: Latn
+  content: General rules for preparation of precautionary label for industrial chemicals
+  type: title-main
+- language: en
+  script: Latn
+  content: General rules for preparation of precautionary label for industrial chemicals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E46A13FB1A6E5253AFD4B2A0EDE3657C
+docidentifier:
+- content: GB 15258-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-05-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 15258-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C65
+    text: 劳动安全技术综合
+  plannumber: GB 15258

@@ -1,0 +1,59 @@
+---
+id: GB71891994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品用石蜡
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品用石蜡
+  type: main
+- language: en
+  script: Latn
+  content: Paraffin wax used for food
+  type: title-main
+- language: en
+  script: Latn
+  content: Paraffin wax used for food
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=80C212CFFAD51F2990BF3F80DF0D75AC
+docidentifier:
+- content: GB 7189-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-08-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.140'
+    text: Waxes, bituminous materials and other petroleum products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 7189-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E42
+    text: 石油蜡
+  plannumber: GB 7189

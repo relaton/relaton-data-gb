@@ -1,0 +1,60 @@
+---
+id: GB448012001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  胭脂红
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  胭脂红
+  type: main
+- language: en
+  script: Latn
+  content: Food additive
+  type: title-main
+- language: en
+  script: Latn
+  content: Food additive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3FD4E9CD6DD4EF6BA613DC5E381E591B
+docidentifier:
+- content: GB 4480.1-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-10-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2001'
+      content: GB 4480.1-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X42
+    text: 合成食品添加剂
+  plannumber: GB 4480

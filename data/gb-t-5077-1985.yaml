@@ -1,0 +1,59 @@
+---
+id: GBT50771985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电容器和电阻器的最大外形尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电容器和电阻器的最大外形尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Maximum case dimensions for capacitors and resistors
+  type: title-main
+- language: en
+  script: Latn
+  content: Maximum case dimensions for capacitors and resistors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E0971615DE1388664B93CE7115E0AC22
+docidentifier:
+- content: GB/T 5077-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-04-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5077-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L10
+    text: 电子元件综合
+  plannumber: GB/T 5077

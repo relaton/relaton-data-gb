@@ -1,0 +1,59 @@
+---
+id: GBT158511995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  安全技术  带消息恢复的数字签名方案
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  安全技术  带消息恢复的数字签名方案
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D9EF189D1AE66456A352CF418E066C32
+docidentifier:
+- content: GB/T 15851-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15851-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L80
+    text: 数据加密
+  plannumber: GB/T 15851

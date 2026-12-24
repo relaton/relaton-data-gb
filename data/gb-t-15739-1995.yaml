@@ -1,0 +1,59 @@
+---
+id: GBT157391995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小型汽油机噪声限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小型汽油机噪声限值
+  type: main
+- language: en
+  script: Latn
+  content: Noise limitation of small gasoline engine
+  type: title-main
+- language: en
+  script: Latn
+  content: Noise limitation of small gasoline engine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=244FCEC0ACACAC13D8D27FE9F3438E38
+docidentifier:
+- content: GB/T 15739-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-11-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15739-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J91
+    text: 内燃机与附属装置
+  plannumber: GB/T 15739

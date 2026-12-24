@@ -1,0 +1,69 @@
+---
+id: GBT2916532023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气工业  玻璃纤维增强塑料管  第3部分：系统设计
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气工业  玻璃纤维增强塑料管  第3部分：系统设计
+  type: main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86B8A8063CB595C3D3D2320B21A81099
+docidentifier:
+- content: GB/T 29165.3-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.200;83.140.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2023'
+      content: GB/T 29165.3-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E 16; G 33
+  plannumber: GB/T 29165

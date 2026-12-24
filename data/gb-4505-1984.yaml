@@ -1,0 +1,59 @@
+---
+id: GB45051984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用诊断X线发生装置通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用诊断X线发生装置通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: The general specifications on medical diagnostic X
+  type: title-main
+- language: en
+  script: Latn
+  content: The general specifications on medical diagnostic X
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FBB2D2E63C4E6618F74D770D07F683BF
+docidentifier:
+- content: GB 4505-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-06-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 4505-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C43
+    text: 医用射线设备
+  plannumber: GB 4505

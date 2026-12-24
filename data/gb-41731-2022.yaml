@@ -1,0 +1,70 @@
+---
+id: GB417312022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用气胀式救生衣
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用气胀式救生衣
+  type: main
+- language: en
+  script: Latn
+  content: Marine inflatable lifejacket
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine inflatable lifejacket
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8C1A0578D0CB09211A280DF785D4A817
+docidentifier:
+- content: GB 41731-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB 41731-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U27
+    text: 救生设备
+  plannumber: GB 41731

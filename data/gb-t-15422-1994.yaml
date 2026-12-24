@@ -1,0 +1,59 @@
+---
+id: GBT154221994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国际贸易单证代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国际贸易单证代码
+  type: main
+- language: en
+  script: Latn
+  content: Codes for international trade document
+  type: title-main
+- language: en
+  script: Latn
+  content: Codes for international trade document
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C7CAF5B8D267D301E46E49A0A10584AF
+docidentifier:
+- content: GB/T 15422-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15422-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 15422

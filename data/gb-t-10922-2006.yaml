@@ -1,0 +1,59 @@
+---
+id: GBT109222006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 55°非密封管螺纹量规
+  type: title-main
+- language: zh
+  script: Hans
+  content: 55°非密封管螺纹量规
+  type: main
+- language: en
+  script: Latn
+  content: Gauges for pipe threads with 55 degree thread angle where pressure
+  type: title-main
+- language: en
+  script: Latn
+  content: Gauges for pipe threads with 55 degree thread angle where pressure
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FC955BC4CEBD963A4745B2C4F0598A9F
+docidentifier:
+- content: GB/T 10922-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-02-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.040.10
+    text: Metric screw threads
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 10922-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J42
+    text: 量具与量仪
+  plannumber: GB/T 10922

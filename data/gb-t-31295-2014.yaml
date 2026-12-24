@@ -1,0 +1,70 @@
+---
+id: GBT312952014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 风电叶片用芯材  弯曲载荷和压缩载荷下高温尺寸稳定性的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 风电叶片用芯材  弯曲载荷和压缩载荷下高温尺寸稳定性的测定
+  type: main
+- language: en
+  script: Latn
+  content: The core to wind turbine blade
+  type: title-main
+- language: en
+  script: Latn
+  content: The core to wind turbine blade
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AAA04E86AE15599CFD10EFAF8B201FBF
+docidentifier:
+- content: GB/T 31295-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.100.99
+    text: Other materials for the reinforcement of composites
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31295-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q23
+    text: 纤维增强复合材料
+  plannumber: GB/T 31295

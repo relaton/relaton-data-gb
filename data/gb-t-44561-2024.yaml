@@ -1,0 +1,70 @@
+---
+id: GBT445612024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气工业 常规陆上接收站液化天然气装卸臂的设计与测试
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气工业 常规陆上接收站液化天然气装卸臂的设计与测试
+  type: main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E13A2B17947448624822C0E640C02C8
+docidentifier:
+- content: GB/T 44561-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44561-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E24
+    text: 天然气
+  plannumber: GB/T 44561

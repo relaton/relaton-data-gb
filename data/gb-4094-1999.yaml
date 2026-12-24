@@ -1,0 +1,59 @@
+---
+id: GB40941999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车操纵件、指示器及信号装置的标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车操纵件、指示器及信号装置的标志
+  type: main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0842BD19A7E20FBE01B4333A5646DF22
+docidentifier:
+- content: GB 4094-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 4094-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T08
+    text: 标志、包装、运输、贮存
+  plannumber: GB 4094

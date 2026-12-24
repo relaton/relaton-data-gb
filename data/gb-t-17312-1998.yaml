@@ -1,0 +1,59 @@
+---
+id: GBT173121998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声级计的无规入射和扩散场校准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声级计的无规入射和扩散场校准
+  type: main
+- language: en
+  script: Latn
+  content: Random
+  type: title-main
+- language: en
+  script: Latn
+  content: Random
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF577049F8F2FA14538C6B49B305D282
+docidentifier:
+- content: GB/T 17312-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.140'
+    text: Special measuring equipment for use in telecommunications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17312-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L86
+    text: 通用电子测量仪器设备及系统
+  plannumber: GB/T 17312

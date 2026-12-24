@@ -1,0 +1,59 @@
+---
+id: GBT144981993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工程地质术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工程地质术语
+  type: main
+- language: en
+  script: Latn
+  content: Engineering geological terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Engineering geological terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ADA6F0F32CE09053B20F0B96133C31E4
+docidentifier:
+- content: GB/T 14498-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14498-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D04
+    text: 基础标准与通用方法
+  plannumber: GB/T 14498

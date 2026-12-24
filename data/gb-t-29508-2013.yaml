@@ -1,0 +1,70 @@
+---
+id: GBT295082013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 300mm 硅单晶切割片和磨削片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 300mm 硅单晶切割片和磨削片
+  type: main
+- language: en
+  script: Latn
+  content: 300mm monocrystalline silicon as cut slices and grinded slices
+  type: title-main
+- language: en
+  script: Latn
+  content: 300mm monocrystalline silicon as cut slices and grinded slices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D5C6272641522CD7C9FF291E97D48EB
+docidentifier:
+- content: GB/T 29508-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-05-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.045'
+    text: Semiconducting materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29508-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H82
+    text: 元素半导体材料
+  plannumber: GB/T 29508

@@ -1,0 +1,59 @@
+---
+id: GBT187752009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电梯、自动扶梯和自动人行道维修规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电梯、自动扶梯和自动人行道维修规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for the service of lifts
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for the service of lifts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C6A1FE703DD77227D97BD84B95DD30C1
+docidentifier:
+- content: GB/T 18775-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 18775-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB/T 18775

@@ -1,0 +1,59 @@
+---
+id: GBT185132001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国主要进口木材名称
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国主要进口木材名称
+  type: main
+- language: en
+  script: Latn
+  content: Names of Chinese main imported woods
+  type: title-main
+- language: en
+  script: Latn
+  content: Names of Chinese main imported woods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=491692A0374BE39AFD82139D394EBA18
+docidentifier:
+- content: GB/T 18513-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18513-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B60
+    text: 林业基础标准与通用方法
+  plannumber: GB/T 18513

@@ -1,0 +1,59 @@
+---
+id: GBT315592015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工具柄用1:10锥柄的弹簧夹头  弹簧夹头，锥柄座，螺母
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工具柄用1:10锥柄的弹簧夹头  弹簧夹头，锥柄座，螺母
+  type: main
+- language: en
+  script: Latn
+  content: Collets for tool holders with taper ratio 1
+  type: title-main
+- language: en
+  script: Latn
+  content: Collets for tool holders with taper ratio 1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A3840FCC3A91623F38924208EC0869F
+docidentifier:
+- content: GB/T 31559-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-05-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.060.20
+    text: Dividing and tool-workpiece holding devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31559-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J52
+    text: 机床辅具与附件
+  plannumber: GB/T 31559

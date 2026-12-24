@@ -1,0 +1,60 @@
+---
+id: GBT2537922010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机床通用部件  工件随行托板  第2部分：名义尺寸大于800mm的工件随行托板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机床通用部件  工件随行托板  第2部分：名义尺寸大于800mm的工件随行托板
+  type: main
+- language: en
+  script: Latn
+  content: 'Modular units for machine tools '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Modular units for machine tools '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DEC86C483A8263379910D7E0BD539EC7
+docidentifier:
+- content: GB/T 25379.2-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.060.20
+    text: Dividing and tool-workpiece holding devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2010'
+      content: GB/T 25379.2-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J51
+    text: 机床零部件
+  plannumber: GB/T 25379

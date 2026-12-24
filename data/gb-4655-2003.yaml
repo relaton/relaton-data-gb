@@ -1,0 +1,59 @@
+---
+id: GB46552003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶工业静电安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶工业静电安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety rules of static electricity in the rubber industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety rules of static electricity in the rubber industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=60A65AE5955C5E672541E492C1DF2C7B
+docidentifier:
+- content: GB 4655-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 4655-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 4655

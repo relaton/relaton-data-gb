@@ -1,0 +1,56 @@
+---
+id: GBT244662009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 健康信息学  电子健康记录体系架构需求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 健康信息学  电子健康记录体系架构需求
+  type: main
+- language: en
+  script: Latn
+  content: 'Health informatics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Health informatics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E44DC1AC12A6FAD6B1B15C52F62EE0D0
+docidentifier:
+- content: GB/T 24466-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24466-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C07
+    text: 电子计算机应用
+  plannumber: GB/T 24466

@@ -1,0 +1,59 @@
+---
+id: GBT159342008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电器附件  电线组件和互连电线组件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电器附件  电线组件和互连电线组件
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical accessories '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical accessories '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=914D4178AB6689416C20B181F5185427
+docidentifier:
+- content: GB/T 15934-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.10
+    text: Conduits for electrical purposes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 15934-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/T 15934

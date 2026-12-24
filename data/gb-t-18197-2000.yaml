@@ -1,0 +1,59 @@
+---
+id: GBT181972000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 放射性核素内污染人员医学处理规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 放射性核素内污染人员医学处理规范
+  type: main
+- language: en
+  script: Latn
+  content: Medical management standard for internal contamination of radionuclides
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical management standard for internal contamination of radionuclides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E50A4AE7697E239B2F75B262B4F85172
+docidentifier:
+- content: GB/T 18197-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-09-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.020'
+    text: Medical sciences and health care facilities in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18197-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C60
+    text: 职业病诊断标准
+  plannumber: GB/T 18197

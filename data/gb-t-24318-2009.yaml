@@ -1,0 +1,72 @@
+---
+id: GBT243182009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 杜马斯燃烧法测定饲料原料中总氮含量及粗蛋白质的计算
+  type: title-main
+- language: zh
+  script: Hans
+  content: 杜马斯燃烧法测定饲料原料中总氮含量及粗蛋白质的计算
+  type: main
+- language: en
+  script: Latn
+  content: Determination of total nitrogen content in animal feeding stuffs by combustion
+    according to the dumas principle and calculation of the crude protein content
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of total nitrogen content in animal feeding stuffs by combustion
+    according to the dumas principle and calculation of the crude protein content
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C4612751D537285FCE4DEC269116147
+docidentifier:
+- content: GB/T 24318-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24318-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B46
+    text: 畜禽饲料与添加剂
+  plannumber: GB/T 24318

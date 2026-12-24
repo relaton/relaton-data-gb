@@ -1,0 +1,59 @@
+---
+id: GB116431999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公民身份号码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公民身份号码
+  type: main
+- language: en
+  script: Latn
+  content: Citizen identification number
+  type: title-main
+- language: en
+  script: Latn
+  content: Citizen identification number
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=080D6FBF2BB468F9007657F26D60013E
+docidentifier:
+- content: GB 11643-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-01-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 11643-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB 11643

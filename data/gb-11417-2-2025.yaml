@@ -1,0 +1,71 @@
+---
+id: GB1141722025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 眼科光学 接触镜 第2部分：硬性接触镜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 眼科光学 接触镜 第2部分：硬性接触镜
+  type: main
+- language: en
+  script: Latn
+  content: Ophthalmic optics
+  type: title-main
+- language: en
+  script: Latn
+  content: Ophthalmic optics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FE3297BADAD6C99F06BDFBB4D10C52A3
+docidentifier:
+- content: GB 11417.2-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2025'
+      content: GB 11417.2-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C40
+    text: 医用光学仪器设备与内窥镜
+  plannumber: GB 11417

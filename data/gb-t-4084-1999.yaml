@@ -1,0 +1,59 @@
+---
+id: GBT40841999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自应力混凝土输水管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自应力混凝土输水管
+  type: main
+- language: en
+  script: Latn
+  content: Self
+  type: title-main
+- language: en
+  script: Latn
+  content: Self
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE9E916BD2C06B11FEABCBB032156F02
+docidentifier:
+- content: GB/T 4084-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-07-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 4084-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q14
+    text: 混凝土制品
+  plannumber: GB/T 4084

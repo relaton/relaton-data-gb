@@ -1,0 +1,70 @@
+---
+id: GBT377782019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 不锈钢激光焊接推荐工艺规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 不锈钢激光焊接推荐工艺规范
+  type: main
+- language: en
+  script: Latn
+  content: Recommended process for laser beam welding on stainless steels
+  type: title-main
+- language: en
+  script: Latn
+  content: Recommended process for laser beam welding on stainless steels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F67D588467822080F3BF4BB9BC82D3B
+docidentifier:
+- content: GB/T 37778-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.10
+    text: Welding processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37778-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 37778

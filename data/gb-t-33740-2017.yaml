@@ -1,0 +1,70 @@
+---
+id: GBT337402017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手机支付 基于2.45GHz RCC（限域通信）技术的非接触射频接口测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手机支付 基于2.45GHz RCC（限域通信）技术的非接触射频接口测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Mobile payment
+  type: title-main
+- language: en
+  script: Latn
+  content: Mobile payment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A98CD5DC2B67A44EDFBB66B3530FBE8
+docidentifier:
+- content: GB/T 33740-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.050.99
+    text: Other telecommunication terminal equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33740-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 33740

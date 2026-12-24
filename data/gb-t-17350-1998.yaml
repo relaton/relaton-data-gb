@@ -1,0 +1,59 @@
+---
+id: GBT173501998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 专用汽车和专用半挂车术语和代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 专用汽车和专用半挂车术语和代号
+  type: main
+- language: en
+  script: Latn
+  content: Terms and marks in special automobiles and semi
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms and marks in special automobiles and semi
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=586AA073E6257F0FD639835E12BF12F3
+docidentifier:
+- content: GB/T 17350-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17350-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T50
+    text: 专用汽车综合
+  plannumber: GB/T 17350

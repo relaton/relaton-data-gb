@@ -1,0 +1,59 @@
+---
+id: GBT138421992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 掺钕钇铝石榴石激光棒
+  type: title-main
+- language: zh
+  script: Hans
+  content: 掺钕钇铝石榴石激光棒
+  type: main
+- language: en
+  script: Latn
+  content: Neodymium
+  type: title-main
+- language: en
+  script: Latn
+  content: Neodymium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E064AFB445125186FBB036C6952F4E99
+docidentifier:
+- content: GB/T 13842-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13842-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L90
+    text: 电子技术专用材料
+  plannumber: GB/T 13842

@@ -1,0 +1,70 @@
+---
+id: GBT298002013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公路监控系统地图板装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公路监控系统地图板装置
+  type: main
+- language: en
+  script: Latn
+  content: Wallmap of highway traffic surveillance and control system
+  type: title-main
+- language: en
+  script: Latn
+  content: Wallmap of highway traffic surveillance and control system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2CAE437030612F408B51076E38D76444
+docidentifier:
+- content: GB/T 29800-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 93.080.30
+    text: Road equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29800-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R80
+    text: 交通管理综合
+  plannumber: GB/T 29800

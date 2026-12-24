@@ -1,0 +1,59 @@
+---
+id: GBT172301998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 放射性物质安全运输  货包的泄漏检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 放射性物质安全运输  货包的泄漏检验
+  type: main
+- language: en
+  script: Latn
+  content: Safe transport of radioactive material
+  type: title-main
+- language: en
+  script: Latn
+  content: Safe transport of radioactive material
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B699EDBCB9DC5CDF9A00CF5DECC50E04
+docidentifier:
+- content: GB/T 17230-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-02-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.30
+    text: Special wastes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17230-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 17230

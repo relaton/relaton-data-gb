@@ -1,0 +1,71 @@
+---
+id: GBT3585362026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航空航天等效术语表 第6部分：标准大气
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航空航天等效术语表 第6部分：标准大气
+  type: main
+- language: en
+  script: Latn
+  content: List of aerospace equivalent terms
+  type: title-main
+- language: en
+  script: Latn
+  content: List of aerospace equivalent terms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0F816D824A8A7B3823DBFCAD139B8630
+docidentifier:
+- content: GB/T 35853.6-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2026'
+      content: GB/T 35853.6-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V40
+    text: 电气系统与设备
+  plannumber: GB/T 35853

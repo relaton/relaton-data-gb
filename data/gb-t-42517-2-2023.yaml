@@ -1,0 +1,70 @@
+---
+id: GBT4251722023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 智能运输系统 智能驾驶电子道路图数据模型与表达 第2部分：开放道路
+  type: title-main
+- language: zh
+  script: Hans
+  content: 智能运输系统 智能驾驶电子道路图数据模型与表达 第2部分：开放道路
+  type: main
+- language: en
+  script: Latn
+  content: Intelligent transportation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transportation systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B13D586B81A0DEA179E02C8299ED4CB7
+docidentifier:
+- content: GB/T 42517.2-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.100.01;03.220.20
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2023'
+      content: GB/T 42517.2-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R04
+    text: 基础标准与通用方法
+  plannumber: GB/T 42517

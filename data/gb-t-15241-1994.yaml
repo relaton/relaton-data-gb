@@ -1,0 +1,59 @@
+---
+id: GBT152411994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人类工效学  与心理负荷相关的术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人类工效学  与心理负荷相关的术语
+  type: main
+- language: en
+  script: Latn
+  content: Ergonomic related to mental work
+  type: title-main
+- language: en
+  script: Latn
+  content: Ergonomic related to mental work
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=64F10B00377028F52B65E931AADBB052
+docidentifier:
+- content: GB/T 15241-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15241-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 15241

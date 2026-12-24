@@ -1,0 +1,59 @@
+---
+id: GBT94341988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 过电压保护气体放电管测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 过电压保护气体放电管测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measurement of gas discharge tubes for overvoltage protection
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement of gas discharge tubes for overvoltage protection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27C2DF968AF40D57DC8F7A647ED747C1
+docidentifier:
+- content: GB/T 9434-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.100'
+    text: Electronic tubes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9434-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L39
+    text: 其他电真空器件
+  plannumber: GB/T 9434

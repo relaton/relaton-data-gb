@@ -1,0 +1,59 @@
+---
+id: GBT97682000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轮胎使用与保养规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轮胎使用与保养规程
+  type: main
+- language: en
+  script: Latn
+  content: Regulation of application and maintenance of tyres
+  type: title-main
+- language: en
+  script: Latn
+  content: Regulation of application and maintenance of tyres
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D657ADF395135398D1CC81874C23F77E
+docidentifier:
+- content: GB/T 9768-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.01
+    text: Tyres in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 9768-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB/T 9768

@@ -1,0 +1,59 @@
+---
+id: GB58641993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内河助航标志的主要外形尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内河助航标志的主要外形尺寸
+  type: main
+- language: en
+  script: Latn
+  content: The main dimensions of aids to navigation on inland waterways
+  type: title-main
+- language: en
+  script: Latn
+  content: The main dimensions of aids to navigation on inland waterways
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8186570D37745AFA1A0F6C786B5FE416
+docidentifier:
+- content: GB 5864-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 5864-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R62
+    text: 航标产品
+  plannumber: GB 5864

@@ -1,0 +1,72 @@
+---
+id: GB475002026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 畜禽粪肥还田有害物质限量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 畜禽粪肥还田有害物质限量
+  type: main
+- language: en
+  script: Latn
+  content: Limits of hazardous substances for land application of livestock and poultry
+    manure fertilizer
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits of hazardous substances for land application of livestock and poultry
+    manure fertilizer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5CFB34ED6409F942E28C690E5FF8B139
+docidentifier:
+- content: GB 47500-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB 47500-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B40
+    text: 畜牧综合
+  plannumber: GB 47500

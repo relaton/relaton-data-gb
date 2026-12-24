@@ -1,0 +1,60 @@
+---
+id: GBT1803942003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容  环境  工厂低频传导骚扰的兼容水平
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容  环境  工厂低频传导骚扰的兼容水平
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C6156B2CB635680DF5074A5391D5BB0
+docidentifier:
+- content: GB/T 18039.4-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-02-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2003'
+      content: GB/T 18039.4-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 18039

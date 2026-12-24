@@ -1,0 +1,59 @@
+---
+id: GB48532008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品级白油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品级白油
+  type: main
+- language: en
+  script: Latn
+  content: Food grade white oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Food grade white oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=860D5F3F34543091137E2B1FE0A6CE55
+docidentifier:
+- content: GB 4853-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.140'
+    text: Waxes, bituminous materials and other petroleum products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 4853-2008
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E42
+    text: 石油蜡
+  plannumber: GB 4853

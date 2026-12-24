@@ -1,0 +1,60 @@
+---
+id: GBT1865742002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 远动设备及系统  第5部分:传输规约  第4篇:应用信息元素的定义和编码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 远动设备及系统  第5部分:传输规约  第4篇:应用信息元素的定义和编码
+  type: main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C59D7273506E7567E3107AE2E25A112C
+docidentifier:
+- content: GB/T 18657.4-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-02-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2002'
+      content: GB/T 18657.4-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 18657

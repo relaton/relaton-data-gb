@@ -1,0 +1,71 @@
+---
+id: GBT172156472021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电测量数据交换 DLMS/COSEM组件 第47部分：基于IP网络的DLMS/COSEM传输层
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电测量数据交换 DLMS/COSEM组件 第47部分：基于IP网络的DLMS/COSEM传输层
+  type: main
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F218827A65EF2E27F6588736700CCD9D
+docidentifier:
+- content: GB/T 17215.647-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 647
+      origyr: '2021'
+      content: GB/T 17215.647-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 17215

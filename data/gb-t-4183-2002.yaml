@@ -1,0 +1,58 @@
+---
+id: GBT41832002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钼钨合金丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钼钨合金丝
+  type: main
+- language: en
+  script: Latn
+  content: Molybdenum
+  type: title-main
+- language: en
+  script: Latn
+  content: Molybdenum
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F18D5F2C2639CA0942A9DF411E386D7
+docidentifier:
+- content: GB/T 4183-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31-030
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 4183-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L35
+    text: 电真空器件综合
+  plannumber: GB/T 4183

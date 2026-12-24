@@ -1,0 +1,59 @@
+---
+id: GBT101031988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用千斤索掣索器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用千斤索掣索器
+  type: main
+- language: en
+  script: Latn
+  content: Ships wire nippers for topping lifts
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships wire nippers for topping lifts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6FBD2098131D00A4CB1A40DDE6827338
+docidentifier:
+- content: GB/T 10103-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10103-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U24
+    text: 船用装置
+  plannumber: GB/T 10103

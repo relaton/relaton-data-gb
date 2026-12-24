@@ -1,0 +1,59 @@
+---
+id: GB179452000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防应急灯具
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防应急灯具
+  type: main
+- language: en
+  script: Latn
+  content: Fire emergency luminaries
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire emergency luminaries
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF833483B4393CF41FBAA1B69FC503A4
+docidentifier:
+- content: GB 17945-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 17945-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 17945

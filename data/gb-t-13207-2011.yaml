@@ -1,0 +1,59 @@
+---
+id: GBT132072011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 菠萝罐头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 菠萝罐头
+  type: main
+- language: en
+  script: Latn
+  content: Canned pineapple
+  type: title-main
+- language: en
+  script: Latn
+  content: Canned pineapple
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=49E4762FABCE281CDA213E9E0D0C68B5
+docidentifier:
+- content: GB/T 13207-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-09-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.10
+    text: Fruits and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 13207-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X74
+    text: 水果罐头
+  plannumber: GB/T 13207

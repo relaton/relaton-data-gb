@@ -1,0 +1,59 @@
+---
+id: GBT180982000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业炸药爆炸后有毒气体含量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业炸药爆炸后有毒气体含量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Determination of the toxic gases formed by detonation of industrial explosives
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of the toxic gases formed by detonation of industrial explosives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71885F0F6FC1C54EC348D03421940018
+docidentifier:
+- content: GB/T 18098-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-05-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18098-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G89
+    text: 火工产品
+  plannumber: GB/T 18098

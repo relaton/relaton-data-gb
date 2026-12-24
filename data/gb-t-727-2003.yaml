@@ -1,0 +1,59 @@
+---
+id: GBT7272003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 涡轮增压器  产品命名和型号编制方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 涡轮增压器  产品命名和型号编制方法
+  type: main
+- language: en
+  script: Latn
+  content: Turbocharger nomenclature and code
+  type: title-main
+- language: en
+  script: Latn
+  content: Turbocharger nomenclature and code
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B86F8203AE2D30FD59083C4A161F918
+docidentifier:
+- content: GB/T 727-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 727-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J91
+    text: 内燃机与附属装置
+  plannumber: GB/T 727

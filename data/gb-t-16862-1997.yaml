@@ -1,0 +1,59 @@
+---
+id: GBT168621997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 鲜食葡萄冷藏技术
+  type: title-main
+- language: zh
+  script: Hans
+  content: 鲜食葡萄冷藏技术
+  type: main
+- language: en
+  script: Latn
+  content: Table grape
+  type: title-main
+- language: en
+  script: Latn
+  content: Table grape
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D12F269ABB591413D78E63494BE7F190
+docidentifier:
+- content: GB/T 16862-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.01
+    text: Fruits, vegetables and derived products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16862-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B31
+    text: 爪果、蔬菜种植与产品
+  plannumber: GB/T 16862

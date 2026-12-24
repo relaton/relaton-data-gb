@@ -1,0 +1,73 @@
+---
+id: GBT4783812026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水轮发电机组运行状态评估技术导则 第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水轮发电机组运行状态评估技术导则 第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: Technical guide for operational condition assessment of hydraulic turbine
+    and generator sets
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical guide for operational condition assessment of hydraulic turbine
+    and generator sets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8344EA4FFA1B6108B56A88A6118F2488
+docidentifier:
+- content: GB/T 47838.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.40
+    text: Generating sets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 47838.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K52
+    text: 发电机组
+  plannumber: GB/T 47838

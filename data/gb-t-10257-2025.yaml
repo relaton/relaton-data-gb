@@ -1,0 +1,70 @@
+---
+id: GBT102572025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核仪器和核辐射探测器质量检验规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核仪器和核辐射探测器质量检验规则
+  type: main
+- language: en
+  script: Latn
+  content: Quality inspection rule for nuclear instrumentation and radiation detectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality inspection rule for nuclear instrumentation and radiation detectors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=08A86423B2F231DC0AE3EA55188F90EC
+docidentifier:
+- content: GB/T 10257-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 10257-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F80
+    text: 核仪器与核探测器综合
+  plannumber: GB/T 10257

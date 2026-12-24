@@ -1,0 +1,59 @@
+---
+id: GBT140881993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用卤代烷灭火系统技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用卤代烷灭火系统技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Marine halon fire extinguishing system
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine halon fire extinguishing system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B1CC199F7833CE1C48CEBDAEBAA9D392
+docidentifier:
+- content: GB/T 14088-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14088-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U50
+    text: 船舶管路附件综合
+  plannumber: GB/T 14088

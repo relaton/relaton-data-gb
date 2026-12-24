@@ -1,0 +1,60 @@
+---
+id: GBT894022002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸浆亮度(白度)试样的制备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸浆亮度(白度)试样的制备
+  type: main
+- language: en
+  script: Latn
+  content: Pulp
+  type: title-main
+- language: en
+  script: Latn
+  content: Pulp
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3AC757CFC0547B881FBCE7311474D863
+docidentifier:
+- content: GB/T 8940.2-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-10-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2002'
+      content: GB/T 8940.2-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y30
+    text: 造纸综合
+  plannumber: GB/T 8940

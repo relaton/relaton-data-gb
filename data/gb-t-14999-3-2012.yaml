@@ -1,0 +1,71 @@
+---
+id: GBT1499932012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高温合金试验方法  第3部分：棒材纵向断口检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高温合金试验方法  第3部分：棒材纵向断口检验
+  type: main
+- language: en
+  script: Latn
+  content: 'Test methods for superalloys '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test methods for superalloys '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=300A8B0D83D2F90999B4976951BEC099
+docidentifier:
+- content: GB/T 14999.3-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.99
+    text: Other iron and steel products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2012'
+      content: GB/T 14999.3-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H24
+    text: 金相检验方法
+  plannumber: GB/T 14999

@@ -1,0 +1,59 @@
+---
+id: GB130141991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢筋混凝土用余热处理钢筋
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢筋混凝土用余热处理钢筋
+  type: main
+- language: en
+  script: Latn
+  content: Remained heat treatment ribbed steel bars forthe reinforcement of concrete
+  type: title-main
+- language: en
+  script: Latn
+  content: Remained heat treatment ribbed steel bars forthe reinforcement of concrete
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F49E08CCBCB5B92DC26C3D608D21206A
+docidentifier:
+- content: GB 13014-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-06-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 13014-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB 13014

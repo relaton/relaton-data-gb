@@ -1,0 +1,59 @@
+---
+id: GBT39261983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中频设备额定电压
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中频设备额定电压
+  type: main
+- language: en
+  script: Latn
+  content: Rated voltage for medium frequency equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Rated voltage for medium frequency equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C182CE4B12A3AC596E3D4F0FC1156BA5
+docidentifier:
+- content: GB/T 3926-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 3926-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 3926

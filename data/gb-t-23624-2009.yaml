@@ -1,0 +1,70 @@
+---
+id: GBT236242009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玉米种子产地检疫规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玉米种子产地检疫规程
+  type: main
+- language: en
+  script: Latn
+  content: Quarantine protocols for maize seeds in places of production
+  type: title-main
+- language: en
+  script: Latn
+  content: Quarantine protocols for maize seeds in places of production
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C377FF973A1C6B285DEABAE47F1482C5
+docidentifier:
+- content: GB/T 23624-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23624-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B16
+    text: 植物检疫、病虫害防治
+  plannumber: GB/T 23624

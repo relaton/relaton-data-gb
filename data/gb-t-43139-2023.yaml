@@ -1,0 +1,72 @@
+---
+id: GBT431392023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸造铝合金液减压凝固试样密度检测
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸造铝合金液减压凝固试样密度检测
+  type: main
+- language: en
+  script: Latn
+  content: Density detecting method for vacuum solidified samples of casting aluminum
+    alloys  liquid
+  type: title-main
+- language: en
+  script: Latn
+  content: Density detecting method for vacuum solidified samples of casting aluminum
+    alloys  liquid
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=16BC0B4D9E67026448E2006E034BEF21
+docidentifier:
+- content: GB/T 43139-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 43139-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 43139

@@ -1,0 +1,59 @@
+---
+id: GB150261994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 飞机飞行训练器鉴定程序
+  type: title-main
+- language: zh
+  script: Hans
+  content: 飞机飞行训练器鉴定程序
+  type: main
+- language: en
+  script: Latn
+  content: Airplane flight training device qualification procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: Airplane flight training device qualification procedures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4C2CF7F54E1C1DFC143D43578C7ED410
+docidentifier:
+- content: GB 15026-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15026-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: V58
+    text: 飞行训练与设备
+  plannumber: GB 15026

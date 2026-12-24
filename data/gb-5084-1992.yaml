@@ -1,0 +1,59 @@
+---
+id: GB50841992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农田灌溉水质标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农田灌溉水质标准
+  type: main
+- language: en
+  script: Latn
+  content: Standards for irrigation water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Standards for irrigation water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4ABE4F2DEC030BDA41C2C1E8F9FB3EBD
+docidentifier:
+- content: GB 5084-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.10
+    text: Water of natural resources
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 5084-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z51
+    text: 专业环境质量标准
+  plannumber: GB 5084

@@ -1,0 +1,59 @@
+---
+id: GB190872003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原产地域产品  庆元香菇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原产地域产品  庆元香菇
+  type: main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: title-main
+- language: en
+  script: Latn
+  content: Product of designations of origin or geographical indication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D64A74AB49713E9FC781C607C0926924
+docidentifier:
+- content: GB 19087-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.080'
+    text: Fruits. Vegetables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19087-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B39
+    text: 其他经济作物
+  plannumber: GB 19087

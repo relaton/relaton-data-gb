@@ -1,0 +1,59 @@
+---
+id: GBT136741992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轻型燃气轮机燃料使用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轻型燃气轮机燃料使用规范
+  type: main
+- language: en
+  script: Latn
+  content: Applied specification of fuels for light weight gas turbine
+  type: title-main
+- language: en
+  script: Latn
+  content: Applied specification of fuels for light weight gas turbine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE7DEBDFA46F611055D69598A0693D1B
+docidentifier:
+- content: GB/T 13674-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-09-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.040'
+    text: Gas and steam turbines. Steam engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13674-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K56
+    text: 燃汽轮机及其辅助设备
+  plannumber: GB/T 13674

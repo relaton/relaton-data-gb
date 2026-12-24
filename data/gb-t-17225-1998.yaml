@@ -1,0 +1,61 @@
+---
+id: GBT172251998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中小学校教室采暖温度标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中小学校教室采暖温度标准
+  type: main
+- language: en
+  script: Latn
+  content: Standard of heating temperature for classroomof elementary and secondary
+    school
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard of heating temperature for classroomof elementary and secondary
+    school
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=50206D4CDE00CEA90DDAB83680999EF8
+docidentifier:
+- content: GB/T 17225-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-01-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.020'
+    text: Environmental protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17225-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C56
+    text: 学校卫生
+  plannumber: GB/T 17225

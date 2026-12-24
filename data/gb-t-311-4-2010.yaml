@@ -1,0 +1,71 @@
+---
+id: GBT31142010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 绝缘配合  第4部分：电网绝缘配合及其模拟的计算导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 绝缘配合  第4部分：电网绝缘配合及其模拟的计算导则
+  type: main
+- language: en
+  script: Latn
+  content: Insulation co
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulation co
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D51389C749BE5D1EA62DFC92C2001284
+docidentifier:
+- content: GB/T 311.4-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.01
+    text: Electrical insulation in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2010'
+      content: GB/T 311.4-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K48
+    text: 绝缘子
+  plannumber: GB/T 311

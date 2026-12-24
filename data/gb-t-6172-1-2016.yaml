@@ -1,0 +1,59 @@
+---
+id: GBT617212016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 六角薄螺母
+  type: title-main
+- language: zh
+  script: Hans
+  content: 六角薄螺母
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon thin nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon thin nuts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C269E83E64AF269E397B516573363313
+docidentifier:
+- content: GB/T 6172.1-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2016'
+      content: GB/T 6172.1-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J 13
+  plannumber: GB/T 6172

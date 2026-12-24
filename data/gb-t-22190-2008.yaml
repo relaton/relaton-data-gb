@@ -1,0 +1,59 @@
+---
+id: GBT221902008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶电气设备  专辑  电力推进系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶电气设备  专辑  电力推进系统
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical installations in ships '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical installations in ships '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B97EA23E92021FA11F1D3E59D6D81915
+docidentifier:
+- content: GB/T 22190-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22190-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U60
+    text: 船舶电气、观通、导航设备综合
+  plannumber: GB/T 22190

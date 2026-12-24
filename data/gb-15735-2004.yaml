@@ -1,0 +1,61 @@
+---
+id: GB157352004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属热处理生产过程安全卫生要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属热处理生产过程安全卫生要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements for the safety and health in production process of metal heat
+    treatment
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for the safety and health in production process of metal heat
+    treatment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ECD97DFF2C6787A5630441852E6BB227
+docidentifier:
+- content: GB 15735-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.200'
+    text: Heat treatment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 15735-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J36
+    text: 热处理
+  plannumber: GB 15735

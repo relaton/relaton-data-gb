@@ -1,0 +1,59 @@
+---
+id: GBT132731991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 植物、动物甲状腺中碘-131的分析方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 植物、动物甲状腺中碘-131的分析方法
+  type: main
+- language: en
+  script: Latn
+  content: Analytical method for 131I in plant and animal thyroid gland
+  type: title-main
+- language: en
+  script: Latn
+  content: Analytical method for 131I in plant and animal thyroid gland
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3FD14F9C73A2EB85D27553D62B301AB7
+docidentifier:
+- content: GB/T 13273-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13273-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z33
+    text: 放射性物质与放射强度分析测试方法
+  plannumber: GB/T 13273

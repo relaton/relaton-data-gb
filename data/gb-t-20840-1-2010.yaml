@@ -1,0 +1,60 @@
+---
+id: GBT2084012010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 互感器  第1部分：通用技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 互感器  第1部分：通用技术要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Instrument transformers '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Instrument transformers '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A40AEB77EBAB85616E49BD48E25C0C44
+docidentifier:
+- content: GB/T 20840.1-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2010'
+      content: GB/T 20840.1-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 20840

@@ -1,0 +1,59 @@
+---
+id: GBT78942001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水轮发电机基本技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水轮发电机基本技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Fundamental technical specifications for hydro generators
+  type: title-main
+- language: en
+  script: Latn
+  content: Fundamental technical specifications for hydro generators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B279D27C977124DDCA6AA3509BFFE242
+docidentifier:
+- content: GB/T 7894-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.20
+    text: Generators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 7894-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K21
+    text: 同步电机
+  plannumber: GB/T 7894

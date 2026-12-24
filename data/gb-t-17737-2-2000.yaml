@@ -1,0 +1,60 @@
+---
+id: GBT1773722000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 射频电缆  第2部分:聚四氟乙烯(PTFE)绝缘半硬射频同轴电缆分规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 射频电缆  第2部分:聚四氟乙烯(PTFE)绝缘半硬射频同轴电缆分规范
+  type: main
+- language: en
+  script: Latn
+  content: Radio
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EA104685A189EF29C6C9C57516D58804
+docidentifier:
+- content: GB/T 17737.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 17737.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L26
+    text: 波导同轴元件及附件
+  plannumber: GB/T 17737

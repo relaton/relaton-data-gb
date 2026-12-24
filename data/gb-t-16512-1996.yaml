@@ -1,0 +1,59 @@
+---
+id: GBT165121996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 抑制射频干扰固定电感器  第1部分  总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 抑制射频干扰固定电感器  第1部分  总规范
+  type: main
+- language: en
+  script: Latn
+  content: Fixed inductors for radio interference suppression
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed inductors for radio interference suppression
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=38497819EF49910FDAD09EF74A273386
+docidentifier:
+- content: GB/T 16512-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16512-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L19
+    text: 磁性元器件
+  plannumber: GB/T 16512

@@ -1,0 +1,71 @@
+---
+id: GBT483363042026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 星闪无线通信系统 第304部分：基础服务层 5G蜂窝网络融合
+  type: title-main
+- language: zh
+  script: Hans
+  content: 星闪无线通信系统 第304部分：基础服务层 5G蜂窝网络融合
+  type: main
+- language: en
+  script: Latn
+  content: Sparklink wireless communication system
+  type: title-main
+- language: en
+  script: Latn
+  content: Sparklink wireless communication system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DB12B6606839AB5F0C89B5E2FF72781
+docidentifier:
+- content: GB/T 48336.304-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 304
+      origyr: '2026'
+      content: GB/T 48336.304-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 48336

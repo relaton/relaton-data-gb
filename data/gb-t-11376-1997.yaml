@@ -1,0 +1,59 @@
+---
+id: GBT113761997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属的磷酸盐转化膜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属的磷酸盐转化膜
+  type: main
+- language: en
+  script: Latn
+  content: Phosphate conversion coatings for metals
+  type: title-main
+- language: en
+  script: Latn
+  content: Phosphate conversion coatings for metals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7365E555C3A752B389E27A705E78B815
+docidentifier:
+- content: GB/T 11376-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-07-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.40
+    text: Metallic coatings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 11376-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A29
+    text: 材料防护
+  plannumber: GB/T 11376

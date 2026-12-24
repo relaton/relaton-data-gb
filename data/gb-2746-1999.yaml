@@ -1,0 +1,59 @@
+---
+id: GB27461999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 酸牛乳
+  type: title-main
+- language: zh
+  script: Hans
+  content: 酸牛乳
+  type: main
+- language: en
+  script: Latn
+  content: Yoghurt
+  type: title-main
+- language: en
+  script: Latn
+  content: Yoghurt
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F429A48BC119E398DD059DCD17B82016
+docidentifier:
+- content: GB 2746-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 2746-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X16
+    text: 乳与乳制品
+  plannumber: GB 2746

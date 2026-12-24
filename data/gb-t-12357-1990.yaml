@@ -1,0 +1,59 @@
+---
+id: GBT123571990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通信用多模光纤系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通信用多模光纤系列
+  type: main
+- language: en
+  script: Latn
+  content: The series of multimode optical fibres for telecommunication
+  type: title-main
+- language: en
+  script: Latn
+  content: The series of multimode optical fibres for telecommunication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=144E980F6EA932CD5C2571BB6B2B5130
+docidentifier:
+- content: GB/T 12357-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-06-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.180'
+    text: Fibre optic communications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12357-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 12357

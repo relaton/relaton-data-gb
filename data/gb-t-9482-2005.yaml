@@ -1,0 +1,72 @@
+---
+id: GBT94822005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业机械和设备  散装物料机械装载尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业机械和设备  散装物料机械装载尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural machines implements and equipment Dimensions for mechanical
+    loading with bulk goods
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural machines implements and equipment Dimensions for mechanical
+    loading with bulk goods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BBCDA4CC20341DCD6F7B4ABE33AF750C
+docidentifier:
+- content: GB/T 9482-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.060'
+    text: Agricultural machines, implements and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 9482-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 9482

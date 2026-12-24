@@ -1,0 +1,70 @@
+---
+id: GBT260522010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金管状焊条
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金管状焊条
+  type: main
+- language: en
+  script: Latn
+  content: Tubular welding rods of tungsten carbide
+  type: title-main
+- language: en
+  script: Latn
+  content: Tubular welding rods of tungsten carbide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D9BDE9476AFBA09418ED97CBD2600118
+docidentifier:
+- content: GB/T 26052-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26052-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H72
+    text: 粉末冶金材料与制品
+  plannumber: GB/T 26052

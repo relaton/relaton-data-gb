@@ -1,0 +1,59 @@
+---
+id: GB137461992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铅作业安全卫生规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铅作业安全卫生规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety and hygiene code for working with lead
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety and hygiene code for working with lead
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6481E78F3B8FAA0C326CF80AAB790FA9
+docidentifier:
+- content: GB 13746-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13746-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C72
+    text: 生产环境安全卫生设施
+  plannumber: GB 13746

@@ -1,0 +1,62 @@
+---
+id: GB933111988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压0.6/1 kV及以下船用电力电缆和电线  一般规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压0.6/1 kV及以下船用电力电缆和电线  一般规定
+  type: main
+- language: en
+  script: Latn
+  content: Shipboard power cables and wires of rated voltages up to and including
+    0
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipboard power cables and wires of rated voltages up to and including
+    0
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FFA8B703C1EC5BDD5E2E23466335346C
+docidentifier:
+- content: GB 9331.1-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.060'
+    text: Electrical wires and cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1988'
+      content: GB 9331.1-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB 9331

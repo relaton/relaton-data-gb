@@ -1,0 +1,59 @@
+---
+id: GBT26131989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: DDZ-Ⅲ系列电动单元组合仪表工作信号
+  type: title-main
+- language: zh
+  script: Hans
+  content: DDZ-Ⅲ系列电动单元组合仪表工作信号
+  type: main
+- language: en
+  script: Latn
+  content: DDZ
+  type: title-main
+- language: en
+  script: Latn
+  content: DDZ
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=305EA23F5B8C81B8D6B3F0F9105EA3AD
+docidentifier:
+- content: GB/T 2613-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 2613-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N15
+    text: 调节仪表
+  plannumber: GB/T 2613

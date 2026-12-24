@@ -1,0 +1,59 @@
+---
+id: GBT15152002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锰矿石  磷含量的测定  磷钼蓝分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锰矿石  磷含量的测定  磷钼蓝分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Manganese ores
+  type: title-main
+- language: en
+  script: Latn
+  content: Manganese ores
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=906E7328AF1D9C92BBCE6EAA02125FC7
+docidentifier:
+- content: GB/T 1515-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.060.20
+    text: Manganese ores
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 1515-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D32
+    text: 锰矿
+  plannumber: GB/T 1515

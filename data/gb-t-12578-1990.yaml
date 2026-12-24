@@ -1,0 +1,59 @@
+---
+id: GBT125781990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 润滑油流动性测定法 (U 形管法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 润滑油流动性测定法 (U 形管法)
+  type: main
+- language: en
+  script: Latn
+  content: Lubricating oils
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricating oils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C26D56BC928F9530A1BC5E36128DE68C
+docidentifier:
+- content: GB/T 12578-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12578-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 12578

@@ -1,0 +1,59 @@
+---
+id: GB43021984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 救生圈
+  type: title-main
+- language: zh
+  script: Hans
+  content: 救生圈
+  type: main
+- language: en
+  script: Latn
+  content: Life buoys
+  type: title-main
+- language: en
+  script: Latn
+  content: Life buoys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8113429C52636E71DB70A9C7C73BFB23
+docidentifier:
+- content: GB 4302-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-04-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 4302-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U27
+    text: 救生设备
+  plannumber: GB 4302

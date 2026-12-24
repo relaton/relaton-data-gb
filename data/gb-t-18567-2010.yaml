@@ -1,0 +1,69 @@
+---
+id: GBT185672010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高速公路隧道监控系统模式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高速公路隧道监控系统模式
+  type: main
+- language: en
+  script: Latn
+  content: Surveillance and control system configuration for freeway tunnel
+  type: title-main
+- language: en
+  script: Latn
+  content: Surveillance and control system configuration for freeway tunnel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B3077794A91348D8B950C7AD3E0F5FD3
+docidentifier:
+- content: GB/T 18567-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20;93.080.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 18567-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R87
+    text: 交通控制系统
+  plannumber: GB/T 18567

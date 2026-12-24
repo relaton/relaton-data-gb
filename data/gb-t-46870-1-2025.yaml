@@ -1,0 +1,71 @@
+---
+id: GBT4687012025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 二氧化碳捕集 第1部分:电厂燃烧后CO2捕集性能评估方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 二氧化碳捕集 第1部分:电厂燃烧后CO2捕集性能评估方法
+  type: main
+- language: en
+  script: Latn
+  content: Carbon dioxide capture
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbon dioxide capture
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=76BED50C09CFDDE1B1FCBB6CD0818372
+docidentifier:
+- content: GB/T 46870.1-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2025'
+      content: GB/T 46870.1-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z05
+    text: 污染控制技术规范
+  plannumber: GB/T 46870

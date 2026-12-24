@@ -1,0 +1,56 @@
+---
+id: GBT75512008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 称重传感器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 称重传感器
+  type: main
+- language: en
+  script: Latn
+  content: Load cells
+  type: title-main
+- language: en
+  script: Latn
+  content: Load cells
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4ACEE4BB9DAE8B17B1BBEDA77F343BDB
+docidentifier:
+- content: GB/T 7551-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 7551-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N13
+    text: 机械量仪表、自动秤重装置与其他检测仪表
+  plannumber: GB/T 7551

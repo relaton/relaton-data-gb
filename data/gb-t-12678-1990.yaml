@@ -1,0 +1,59 @@
+---
+id: GBT126781990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车可靠性行驶试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车可靠性行驶试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Reliability running test method for automobiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability running test method for automobiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B06AF06CA59F1F365A60EDCE2AE22B3C
+docidentifier:
+- content: GB/T 12678-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12678-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T04
+    text: 基础标准与通用方法
+  plannumber: GB/T 12678

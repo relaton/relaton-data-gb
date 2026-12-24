@@ -1,0 +1,59 @@
+---
+id: GBT117901996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 设备及管道保冷技术通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 设备及管道保冷技术通则
+  type: main
+- language: en
+  script: Latn
+  content: General principles for low
+  type: title-main
+- language: en
+  script: Latn
+  content: General principles for low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=70667B6A4827F1A7AF6D9C75112F45C3
+docidentifier:
+- content: GB/T 11790-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-11-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 11790-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F04
+    text: 基础标准与通用方法
+  plannumber: GB/T 11790

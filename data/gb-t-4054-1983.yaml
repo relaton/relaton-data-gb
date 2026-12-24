@@ -1,0 +1,58 @@
+---
+id: GBT40541983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 涂料涂覆标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 涂料涂覆标记
+  type: main
+- language: en
+  script: Latn
+  content: Representation of coating
+  type: title-main
+- language: en
+  script: Latn
+  content: Representation of coating
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5E4E908779E9ECFDD0C53905B14272F1
+docidentifier:
+- content: GB/T 4054-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87-010
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 4054-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A29
+    text: 材料防护
+  plannumber: GB/T 4054

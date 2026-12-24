@@ -1,0 +1,59 @@
+---
+id: GBT141121993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体集成电路  塑料双列封装冲制型引线框架规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体集成电路  塑料双列封装冲制型引线框架规范
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor integrated circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor integrated circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07E130E18EE6C30CB37249885A72DF3A
+docidentifier:
+- content: GB/T 14112-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14112-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L55
+    text: 微电路综合
+  plannumber: GB/T 14112

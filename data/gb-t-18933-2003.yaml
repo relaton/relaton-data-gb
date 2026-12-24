@@ -1,0 +1,59 @@
+---
+id: GBT189332003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国际货物销售合同报文(XML格式)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国际货物销售合同报文(XML格式)
+  type: main
+- language: en
+  script: Latn
+  content: Sales contract message of international trade
+  type: title-main
+- language: en
+  script: Latn
+  content: Sales contract message of international trade
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=42B7A9DD961066D240A9043AC3353549
+docidentifier:
+- content: GB/T 18933-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-01-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 18933-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L73
+    text: 信息处理系统设计与文件编制
+  plannumber: GB/T 18933

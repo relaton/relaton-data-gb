@@ -1,0 +1,71 @@
+---
+id: GBT1819102004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锡精矿化学分析方法  硫量的测定  高频红外吸收法和燃烧-碘酸钾滴定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锡精矿化学分析方法  硫量的测定  高频红外吸收法和燃烧-碘酸钾滴定法
+  type: main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of tin concentrates
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of tin concentrates
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=816EFA649A067099B1CCC65A3944C39B
+docidentifier:
+- content: GB/T 1819.10-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.060'
+    text: Metalliferous minerals and their concentrates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2004'
+      content: GB/T 1819.10-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D41
+    text: 轻金属矿
+  plannumber: GB/T 1819

@@ -1,0 +1,59 @@
+---
+id: GBT85902001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 推土机  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 推土机  术语
+  type: main
+- language: en
+  script: Latn
+  content: Tractor
+  type: title-main
+- language: en
+  script: Latn
+  content: Tractor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D2E3BDE7AA49E3625D19753068165112
+docidentifier:
+- content: GB/T 8590-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-05-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 8590-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 8590

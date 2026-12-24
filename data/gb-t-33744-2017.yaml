@@ -1,0 +1,70 @@
+---
+id: GBT337442017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地震应急避难场所 运行管理指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地震应急避难场所 运行管理指南
+  type: main
+- language: en
+  script: Latn
+  content: Emergency shelter for earthquake disasters
+  type: title-main
+- language: en
+  script: Latn
+  content: Emergency shelter for earthquake disasters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7727685F7E44BCAFA7DD71108C90C814
+docidentifier:
+- content: GB/T 33744-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.120.25
+    text: Seismic and vibration protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33744-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P15
+    text: 工程抗震
+  plannumber: GB/T 33744

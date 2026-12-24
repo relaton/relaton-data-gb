@@ -1,0 +1,71 @@
+---
+id: GBT2789452012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然气　在一定不确定度下用气相色谱法测定组成　第5部分：实验室和在线工艺系统中用三根色谱柱测定氮、二氧化碳和C1至C5及C6+的烃类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然气　在一定不确定度下用气相色谱法测定组成　第5部分：实验室和在线工艺系统中用三根色谱柱测定氮、二氧化碳和C1至C5及C6+的烃类
+  type: main
+- language: en
+  script: Latn
+  content: 'Natural gas '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Natural gas '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C79AA81747582BEF8188700B76310503
+docidentifier:
+- content: GB/T 27894.5-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2012'
+      content: GB/T 27894.5-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E24
+    text: 天然气
+  plannumber: GB/T 27894

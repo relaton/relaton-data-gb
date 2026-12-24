@@ -1,0 +1,70 @@
+---
+id: GBT80231987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液体石油产品粘度温度计算图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液体石油产品粘度温度计算图
+  type: main
+- language: en
+  script: Latn
+  content: Liquid petroleum products
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquid petroleum products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5827E0A1B711ED5F809D60FF486F2338
+docidentifier:
+- content: GB/T 8023-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-07-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 8023-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 8023

@@ -1,0 +1,60 @@
+---
+id: GBT1860522001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然气中硫化氢含量的测定  第2部分:醋酸铅反应速率单光路检测法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然气中硫化氢含量的测定  第2部分:醋酸铅反应速率单光路检测法
+  type: main
+- language: en
+  script: Latn
+  content: Natural gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural gas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=75B4B61FDB5A0AC0CC760DFE87F7236C
+docidentifier:
+- content: GB/T 18605.2-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2001'
+      content: GB/T 18605.2-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E24
+    text: 天然气
+  plannumber: GB/T 18605

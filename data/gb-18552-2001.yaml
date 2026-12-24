@@ -1,0 +1,59 @@
+---
+id: GB185522001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车间空气中钽及其氧化物职业接触限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车间空气中钽及其氧化物职业接触限值
+  type: main
+- language: en
+  script: Latn
+  content: Occupational exposure limit for tantalum and its oxide in the air of workplace
+  type: title-main
+- language: en
+  script: Latn
+  content: Occupational exposure limit for tantalum and its oxide in the air of workplace
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AACFC0CCA18DDA08C0C49315C14F8FD6
+docidentifier:
+- content: GB 18552-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18552-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C52
+    text: 劳动卫生
+  plannumber: GB 18552

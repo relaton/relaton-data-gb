@@ -1,0 +1,59 @@
+---
+id: GBT157611995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 2×600MW压水堆核电厂核岛系统设计建造规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 2×600MW压水堆核电厂核岛系统设计建造规范
+  type: main
+- language: en
+  script: Latn
+  content: Design and construction rulesfor nuclear island systems of 2
+  type: title-main
+- language: en
+  script: Latn
+  content: Design and construction rulesfor nuclear island systems of 2
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=03FC35004A57E3589FD607FE166521E5
+docidentifier:
+- content: GB/T 15761-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15761-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F63
+    text: 动力堆
+  plannumber: GB/T 15761

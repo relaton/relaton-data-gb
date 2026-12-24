@@ -1,0 +1,60 @@
+---
+id: GBT191312005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 未漂浸渍绝缘纸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 未漂浸渍绝缘纸
+  type: main
+- language: en
+  script: Latn
+  content: Unbleached impregnating insulating paper
+  type: title-main
+- language: en
+  script: Latn
+  content: Unbleached impregnating insulating paper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07B47C0B86950254403C8A9304CA1697
+docidentifier:
+- content: GB/T 1913.1-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2005'
+      content: GB/T 1913.1-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y32
+    text: 纸
+  plannumber: GB/T 1913

@@ -1,0 +1,60 @@
+---
+id: GBT87942000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 弹性圆柱销  卷制  标准型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 弹性圆柱销  卷制  标准型
+  type: main
+- language: en
+  script: Latn
+  content: Spring
+  type: title-main
+- language: en
+  script: Latn
+  content: Spring
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A15C91D99DF719960EEA3DC4CE6020A
+docidentifier:
+- content: GB/T 879.4-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.50
+    text: Pins, nails
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2000'
+      content: GB/T 879.4-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 879

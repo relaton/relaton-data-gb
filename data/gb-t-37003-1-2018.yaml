@@ -1,0 +1,71 @@
+---
+id: GBT3700312018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 文献管理 采用PDF的工程文档格式 第1部分:PDF1.6(PDF/E-1)的使用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 文献管理 采用PDF的工程文档格式 第1部分:PDF1.6(PDF/E-1)的使用
+  type: main
+- language: en
+  script: Latn
+  content: Document management
+  type: title-main
+- language: en
+  script: Latn
+  content: Document management
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A8B14D6F8EE2AA637AE5AC543C98E808
+docidentifier:
+- content: GB/T 37003.1-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.080'
+    text: Document imaging applications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2018'
+      content: GB/T 37003.1-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/T 37003

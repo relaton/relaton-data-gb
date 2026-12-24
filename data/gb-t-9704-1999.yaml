@@ -1,0 +1,59 @@
+---
+id: GBT97041999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家行政机关公文格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家行政机关公文格式
+  type: main
+- language: en
+  script: Latn
+  content: Layout key for official document of administration
+  type: title-main
+- language: en
+  script: Latn
+  content: Layout key for official document of administration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E046D99982563D323E48BB035F33DA2F
+docidentifier:
+- content: GB/T 9704-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 9704-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A13
+    text: 文件格式
+  plannumber: GB/T 9704

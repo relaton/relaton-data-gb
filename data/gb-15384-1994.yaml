@@ -1,0 +1,59 @@
+---
+id: GB153841994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气瓶型号命名方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气瓶型号命名方法
+  type: main
+- language: en
+  script: Latn
+  content: Designation for gas cylinders
+  type: title-main
+- language: en
+  script: Latn
+  content: Designation for gas cylinders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AFE9B2681B9B8D52D56C9BDC7324B0AC
+docidentifier:
+- content: GB 15384-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15384-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J76
+    text: 气体分离与液化设备
+  plannumber: GB 15384

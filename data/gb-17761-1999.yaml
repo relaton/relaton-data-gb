@@ -1,0 +1,59 @@
+---
+id: GB177611999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动自行车通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动自行车通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Electric bicycles
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric bicycles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E7E8B517A939588D183B5F00F0AC7C40
+docidentifier:
+- content: GB 17761-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 17761-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y14
+    text: 自行车
+  plannumber: GB 17761

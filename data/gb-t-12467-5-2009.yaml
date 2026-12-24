@@ -1,0 +1,60 @@
+---
+id: GBT1246752009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属材料熔焊质量要求  第5部分：满足质量要求应依据的标准文件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属材料熔焊质量要求  第5部分：满足质量要求应依据的标准文件
+  type: main
+- language: en
+  script: Latn
+  content: 'Quality requirements for fusion welding of metallic materials '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Quality requirements for fusion welding of metallic materials '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DF252CBA22A70CCE778E28A67DF9F81B
+docidentifier:
+- content: GB/T 12467.5-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2009'
+      content: GB/T 12467.5-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 12467

@@ -1,0 +1,72 @@
+---
+id: GBT176292010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国际贸易用电子数据交换协议样本
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国际贸易用电子数据交换协议样本
+  type: main
+- language: en
+  script: Latn
+  content: Model interchange agreement for the international commercial use of electronic
+    data interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Model interchange agreement for the international commercial use of electronic
+    data interchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4AF7FF968C1D13D14F8D79708E1B1C40
+docidentifier:
+- content: GB/T 17629-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.100.20
+    text: Trade. Commercial function. Marketing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 17629-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A10
+    text: 商业、贸易、合同
+  plannumber: GB/T 17629

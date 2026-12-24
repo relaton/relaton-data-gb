@@ -1,0 +1,59 @@
+---
+id: GBT71611987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 非密封放射性物质  识别和证书
+  type: title-main
+- language: zh
+  script: Hans
+  content: 非密封放射性物质  识别和证书
+  type: main
+- language: en
+  script: Latn
+  content: Unsealed radioactive substances
+  type: title-main
+- language: en
+  script: Latn
+  content: Unsealed radioactive substances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8E45254EC036B0050BB018284A4C5B37
+docidentifier:
+- content: GB/T 7161-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-01-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7161-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F04
+    text: 基础标准与通用方法
+  plannumber: GB/T 7161

@@ -1,0 +1,59 @@
+---
+id: GBT150292009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 剑麻白棕绳
+  type: title-main
+- language: zh
+  script: Hans
+  content: 剑麻白棕绳
+  type: main
+- language: en
+  script: Latn
+  content: White sisal rope
+  type: title-main
+- language: en
+  script: Latn
+  content: White sisal rope
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=26DAF3981BB6B3F3F263D98A3D53A6B5
+docidentifier:
+- content: GB/T 15029-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.50
+    text: Ropes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 15029-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W58
+    text: 线 、带、绳
+  plannumber: GB/T 15029

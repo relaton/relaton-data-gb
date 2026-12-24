@@ -1,0 +1,60 @@
+---
+id: GBT1660812003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 有质量评定的有或无基础机电继电器  第1部分:总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 有质量评定的有或无基础机电继电器  第1部分:总规范
+  type: main
+- language: en
+  script: Latn
+  content: Electromechanical elementary all
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromechanical elementary all
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BB0CC6E6B6782BB2DD2795ACC22180F1
+docidentifier:
+- content: GB/T 16608.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 16608.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L25
+    text: 继电器、斩波器
+  plannumber: GB/T 16608

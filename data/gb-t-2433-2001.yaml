@@ -1,0 +1,59 @@
+---
+id: GBT24332001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 添加剂和含添加剂润滑油硫酸盐灰分测定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 添加剂和含添加剂润滑油硫酸盐灰分测定法
+  type: main
+- language: en
+  script: Latn
+  content: Petroleum products
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72DA4CC65015AE3D662E62FB5EDC243F
+docidentifier:
+- content: GB/T 2433-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 2433-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E60
+    text: 石油产品添加剂综合
+  plannumber: GB/T 2433

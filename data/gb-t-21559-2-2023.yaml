@@ -1,0 +1,71 @@
+---
+id: GBT2155922023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚动轴承  直线运动滚动支承  第2部分：额定静载荷
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚动轴承  直线运动滚动支承  第2部分：额定静载荷
+  type: main
+- language: en
+  script: Latn
+  content: Rolling bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B9CB7B5AA12CBFE89302A6AB788F051
+docidentifier:
+- content: GB/T 21559.2-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2023'
+      content: GB/T 21559.2-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 21559

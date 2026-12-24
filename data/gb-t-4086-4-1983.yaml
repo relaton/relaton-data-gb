@@ -1,0 +1,60 @@
+---
+id: GBT408641983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 统计分布数值表  F分布
+  type: title-main
+- language: zh
+  script: Hans
+  content: 统计分布数值表  F分布
+  type: main
+- language: en
+  script: Latn
+  content: Tables for statistical distributions
+  type: title-main
+- language: en
+  script: Latn
+  content: Tables for statistical distributions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3B46F3B7BC0314BE1BB319AC8EF46A1F
+docidentifier:
+- content: GB/T 4086.4-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.020'
+    text: Mathematics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1983'
+      content: GB/T 4086.4-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 4086

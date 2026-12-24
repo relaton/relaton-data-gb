@@ -1,0 +1,59 @@
+---
+id: GBT154801995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品用振动台、冲击台、碰撞台台面安装尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品用振动台、冲击台、碰撞台台面安装尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Series of mounting sizes for vibration
+  type: title-main
+- language: en
+  script: Latn
+  content: Series of mounting sizes for vibration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86B9AC3A975AE2B0E77899186B4D6F90
+docidentifier:
+- content: GB/T 15480-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15480-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 15480

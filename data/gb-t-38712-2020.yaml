@@ -1,0 +1,70 @@
+---
+id: GBT387122020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 超薄玻璃导热系数试验方法 热流法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 超薄玻璃导热系数试验方法 热流法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for thermal conductivity of ultrathin glass
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for thermal conductivity of ultrathin glass
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=855E0113BD6CDE091D4A202BF598F3B9
+docidentifier:
+- content: GB/T 38712-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.01
+    text: Glass in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38712-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q34
+    text: 工业技术玻璃
+  plannumber: GB/T 38712

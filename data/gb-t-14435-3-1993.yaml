@@ -1,0 +1,57 @@
+---
+id: GBT1443531993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卫星广播业务和地面业务间的频率共用  11.7～12.2 GHz和12.5～12.75 GHz卫星广播业务(电视)和地面广播业务(电视)及地面无线电中继系统间的频率共用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卫星广播业务和地面业务间的频率共用  11.7～12.2 GHz和12.5～12.75 GHz卫星广播业务(电视)和地面广播业务(电视)及地面无线电中继系统间的频率共用
+  type: main
+- language: en
+  script: Latn
+  content: Frequencysharing between the broadcasting
+  type: title-main
+- language: en
+  script: Latn
+  content: Frequencysharing between the broadcasting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=89B3A85F40D62D2538C4257C7533DF8D
+docidentifier:
+- content: GB/T 14435.3-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1993'
+      content: GB/T 14435.3-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 14435

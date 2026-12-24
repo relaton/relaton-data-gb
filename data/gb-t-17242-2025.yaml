@@ -1,0 +1,70 @@
+---
+id: GBT172422025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 投诉处理规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 投诉处理规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for complaints handling
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for complaints handling
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E34A0F8A90EC4D64343AB30D6AE5F9DC
+docidentifier:
+- content: GB/T 17242-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.080.01
+    text: Services in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 17242-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A01
+    text: 技术管理
+  plannumber: GB/T 17242

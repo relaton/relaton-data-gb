@@ -1,0 +1,62 @@
+---
+id: GB1948412004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 800 MHzCDMA 数字蜂窝移动通信系统 电磁兼容性要求和测量方法  第1部分:移动台及其辅助设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 800 MHzCDMA 数字蜂窝移动通信系统 电磁兼容性要求和测量方法  第1部分:移动台及其辅助设备
+  type: main
+- language: en
+  script: Latn
+  content: Requirement and measurement methods of electromagnetic compatibility for
+    800 MHz CDMA digital cellular telecommunications system
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirement and measurement methods of electromagnetic compatibility for
+    800 MHz CDMA digital cellular telecommunications system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C74AFACA623C58942B5E229C362B9D79
+docidentifier:
+- content: GB 19484.1-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-03-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2004'
+      content: GB 19484.1-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB 19484

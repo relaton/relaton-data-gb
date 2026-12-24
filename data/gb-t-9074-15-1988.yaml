@@ -1,0 +1,60 @@
+---
+id: GBT9074151988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 六角头螺栓和弹簧垫圈组合件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 六角头螺栓和弹簧垫圈组合件
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon head bolt and single coil spring lock washer assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon head bolt and single coil spring lock washer assemblies
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DFFC5CC5436D9902056EF7EE951FFD9B
+docidentifier:
+- content: GB/T 9074.15-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-04-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.060'
+    text: Fasteners
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 15
+      origyr: '1988'
+      content: GB/T 9074.15-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 9074

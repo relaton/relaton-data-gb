@@ -1,0 +1,59 @@
+---
+id: GBT38981983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航海磁罗经名词、术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航海磁罗经名词、术语
+  type: main
+- language: en
+  script: Latn
+  content: Magnetic compasses for sea navigation
+  type: title-main
+- language: en
+  script: Latn
+  content: Magnetic compasses for sea navigation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F8784543A39092F2A93D1CFCB5499E37
+docidentifier:
+- content: GB/T 3898-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-10-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 3898-1983
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U63
+    text: 船用照明与其他电器
+  plannumber: GB/T 3898

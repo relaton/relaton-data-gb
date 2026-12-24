@@ -1,0 +1,62 @@
+---
+id: GB1202142004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动洗衣机能耗限定值及能源效率等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动洗衣机能耗限定值及能源效率等级
+  type: main
+- language: en
+  script: Latn
+  content: The maximum allowable values of theenergy consumption and energy efficiency
+    grade for household electric washing machines
+  type: title-main
+- language: en
+  script: Latn
+  content: The maximum allowable values of theenergy consumption and energy efficiency
+    grade for household electric washing machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C12C7BB93A8CC67BD5E6F0272D1B586
+docidentifier:
+- content: GB 12021.4-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-10-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2004'
+      content: GB 12021.4-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 12021

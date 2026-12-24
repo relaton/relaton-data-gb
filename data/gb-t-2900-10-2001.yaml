@@ -1,0 +1,60 @@
+---
+id: GBT2900102001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  电缆
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical vocabulary
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0A7341775163CDE2ECD1F7A2472CA8D9
+docidentifier:
+- content: GB/T 2900.10-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2001'
+      content: GB/T 2900.10-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2900

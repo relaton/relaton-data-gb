@@ -1,0 +1,71 @@
+---
+id: GBT1585652023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 六角凸缘自钻自攻螺钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 六角凸缘自钻自攻螺钉
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon washer head drilling screws with tapping screw thread
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon washer head drilling screws with tapping screw thread
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07F3EBB0E6C41D28133D11834523D7E3
+docidentifier:
+- content: GB/T 15856.5-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2023'
+      content: GB/T 15856.5-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 15856

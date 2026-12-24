@@ -1,0 +1,70 @@
+---
+id: GBT220272025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热塑性弹性体 命名和缩略语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热塑性弹性体 命名和缩略语
+  type: main
+- language: en
+  script: Latn
+  content: Thermoplastic elastomers
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermoplastic elastomers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A0DA573C5B0FB215F90DEFD480AF766
+docidentifier:
+- content: GB/T 22027-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 22027-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G34
+    text: 合成橡胶基础标准与通用方法
+  plannumber: GB/T 22027

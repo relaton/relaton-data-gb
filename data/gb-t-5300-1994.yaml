@@ -1,0 +1,59 @@
+---
+id: GBT53001994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 70mm，65mm，35mm和16mm电影影片接头的尺寸和位置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 70mm，65mm，35mm和16mm电影影片接头的尺寸和位置
+  type: main
+- language: en
+  script: Latn
+  content: Splices for use on 70mm
+  type: title-main
+- language: en
+  script: Latn
+  content: Splices for use on 70mm
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E6D232A64E462B161A798C357B4B4E7B
+docidentifier:
+- content: GB/T 5300-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 5300-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A15
+    text: 电影与摄影技术
+  plannumber: GB/T 5300

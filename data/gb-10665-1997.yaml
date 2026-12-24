@@ -1,0 +1,59 @@
+---
+id: GB106651997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 碳化钙(电石)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 碳化钙(电石)
+  type: main
+- language: en
+  script: Latn
+  content: Calcium carbide
+  type: title-main
+- language: en
+  script: Latn
+  content: Calcium carbide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F7C08AB5FAC5EB5A05E91BBD1BFEEE3
+docidentifier:
+- content: GB 10665-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.20
+    text: Halogenated hydrocarbons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 10665-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G16
+    text: 基本有机化工原料
+  plannumber: GB 10665

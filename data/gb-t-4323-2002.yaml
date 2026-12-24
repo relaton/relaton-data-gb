@@ -1,0 +1,59 @@
+---
+id: GBT43232002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 弹性套柱销联轴器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 弹性套柱销联轴器
+  type: main
+- language: en
+  script: Latn
+  content: Pin coupling with elastic sleeve
+  type: title-main
+- language: en
+  script: Latn
+  content: Pin coupling with elastic sleeve
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=84524EEE459ABABC3CA25780136D4D49
+docidentifier:
+- content: GB/T 4323-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.20
+    text: Couplings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 4323-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J19
+    text: 联轴器、制动器与变速器
+  plannumber: GB/T 4323

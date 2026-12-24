@@ -1,0 +1,59 @@
+---
+id: GBT236792009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集装箱  机械箱封
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集装箱  机械箱封
+  type: main
+- language: en
+  script: Latn
+  content: 'Freight containers '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Freight containers '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C882439C9E5AE41BA4482B8D58C4DD07
+docidentifier:
+- content: GB/T 23679-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 55.180.99
+    text: Other standards related to freight distribution of goods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23679-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A85
+    text: 集装箱、托盘、货架
+  plannumber: GB/T 23679

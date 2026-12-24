@@ -1,0 +1,70 @@
+---
+id: GBT470932026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 氧化铝纤维化学分析方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 氧化铝纤维化学分析方法
+  type: main
+- language: en
+  script: Latn
+  content: Chemical analysis methods of alumina fiber
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical analysis methods of alumina fiber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5A1D83A2F5465606B5306B1AC7152B99
+docidentifier:
+- content: GB/T 47093-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.100.10
+    text: Textile glass materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47093-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q36
+    text: 玻璃纤维
+  plannumber: GB/T 47093

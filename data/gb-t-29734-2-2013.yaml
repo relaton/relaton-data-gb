@@ -1,0 +1,71 @@
+---
+id: GBT2973422013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑用节能门窗  第2部分：铝塑复合门窗
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑用节能门窗  第2部分：铝塑复合门窗
+  type: main
+- language: en
+  script: Latn
+  content: Energy
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DD7D624D63CE5B814ED6300EA39CD762
+docidentifier:
+- content: GB/T 29734.2-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.060.50
+    text: Doors and windows
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2013'
+      content: GB/T 29734.2-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P32
+    text: 建筑构造与装饰工程
+  plannumber: GB/T 29734

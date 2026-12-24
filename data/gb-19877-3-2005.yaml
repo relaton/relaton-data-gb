@@ -1,0 +1,71 @@
+---
+id: GB1987732005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 特种香皂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 特种香皂
+  type: main
+- language: en
+  script: Latn
+  content: Special Toilet Soaps
+  type: title-main
+- language: en
+  script: Latn
+  content: Special Toilet Soaps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=203AC110FF5DA9E728E61112E2536498
+docidentifier:
+- content: GB 19877.3-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.100'
+    text: Products of the chemical industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2005'
+      content: GB 19877.3-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y43
+    text: 牙膏、肥皂、洗涤剂
+  plannumber: GB 19877

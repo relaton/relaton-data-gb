@@ -1,0 +1,60 @@
+---
+id: GBT1317071991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 反射式电视测试图  棋盘格测试图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 反射式电视测试图  棋盘格测试图
+  type: main
+- language: en
+  script: Latn
+  content: Test charts of reflection for television
+  type: title-main
+- language: en
+  script: Latn
+  content: Test charts of reflection for television
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0177C291DCD9D219942BDE101ECA20D7
+docidentifier:
+- content: GB/T 13170.7-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-09-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1991'
+      content: GB/T 13170.7-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L38
+    text: 电子束管
+  plannumber: GB/T 13170

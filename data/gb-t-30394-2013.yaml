@@ -1,0 +1,70 @@
+---
+id: GBT303942013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 草品种命名规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 草品种命名规则
+  type: main
+- language: en
+  script: Latn
+  content: Nomenclature principle of herbage variety
+  type: title-main
+- language: en
+  script: Latn
+  content: Nomenclature principle of herbage variety
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F62DFBEB48B3C87DEEAAF46089860E2
+docidentifier:
+- content: GB/T 30394-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30394-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B25
+    text: 饲料作物
+  plannumber: GB/T 30394

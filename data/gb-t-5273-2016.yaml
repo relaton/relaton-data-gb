@@ -1,0 +1,59 @@
+---
+id: GBT52732016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压电器端子尺寸标准化
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压电器端子尺寸标准化
+  type: main
+- language: en
+  script: Latn
+  content: Dimensional standardisation of terminals for high
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensional standardisation of terminals for high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FC39FFB3ECA12B2BBA981F4BAF2FEE0D
+docidentifier:
+- content: GB/T 5273-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 5273-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB/T 5273

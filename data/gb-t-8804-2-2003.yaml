@@ -1,0 +1,60 @@
+---
+id: GBT880422003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '热塑性塑料管材  拉伸性能测定  第2部分: 硬聚氯乙烯(PVC-U)、氯化聚氯乙烯(PVC-C)和高抗冲聚氯乙烯(PVC-HI)管材'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '热塑性塑料管材  拉伸性能测定  第2部分: 硬聚氯乙烯(PVC-U)、氯化聚氯乙烯(PVC-C)和高抗冲聚氯乙烯(PVC-HI)管材'
+  type: main
+- language: en
+  script: Latn
+  content: Thermoplastic pipes
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermoplastic pipes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86F328A06211103853540A751C18961C
+docidentifier:
+- content: GB/T 8804.2-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2003'
+      content: GB/T 8804.2-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G33
+    text: 塑料型材
+  plannumber: GB/T 8804

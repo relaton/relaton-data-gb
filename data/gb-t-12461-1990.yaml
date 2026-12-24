@@ -1,0 +1,59 @@
+---
+id: GBT124611990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国海洋调查船代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国海洋调查船代码
+  type: main
+- language: en
+  script: Latn
+  content: Chinese oceanographic research vessel codes
+  type: title-main
+- language: en
+  script: Latn
+  content: Chinese oceanographic research vessel codes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C2556C3E355AE04B15C98EF97A55C146
+docidentifier:
+- content: GB/T 12461-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-08-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12461-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 12461

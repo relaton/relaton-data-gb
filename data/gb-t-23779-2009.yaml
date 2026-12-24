@@ -1,0 +1,56 @@
+---
+id: GBT237792009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 预包装食品中的致敏原成分
+  type: title-main
+- language: zh
+  script: Hans
+  content: 预包装食品中的致敏原成分
+  type: main
+- language: en
+  script: Latn
+  content: Allergenic ingredients in prepackaged foods
+  type: title-main
+- language: en
+  script: Latn
+  content: Allergenic ingredients in prepackaged foods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1B0197CA35896B5679E28D5EBC325CC9
+docidentifier:
+- content: GB/T 23779-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23779-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X10
+    text: 食品加工与制品综合
+  plannumber: GB/T 23779

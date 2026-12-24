@@ -1,0 +1,59 @@
+---
+id: GBT177811999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 技术能量系统  基本概念
+  type: title-main
+- language: zh
+  script: Hans
+  content: 技术能量系统  基本概念
+  type: main
+- language: en
+  script: Latn
+  content: Technical energy systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical energy systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C6121D6CA9F6796359E588E0D375D674
+docidentifier:
+- content: GB/T 17781-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-06-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17781-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB/T 17781

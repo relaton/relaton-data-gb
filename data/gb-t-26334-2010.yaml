@@ -1,0 +1,59 @@
+---
+id: GBT263342010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 膜式燃气表安装配件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 膜式燃气表安装配件
+  type: main
+- language: en
+  script: Latn
+  content: Fittings for installation of diaphragm gas meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Fittings for installation of diaphragm gas meters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D4575C428646B608AAAB5AB390F9886
+docidentifier:
+- content: GB/T 26334-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26334-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N12
+    text: 流量与物位仪表
+  plannumber: GB/T 26334

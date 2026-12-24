@@ -1,0 +1,60 @@
+---
+id: GBT4706652003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  步行控制的电动草坪松土机和松砂机的专用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  步行控制的电动草坪松土机和松砂机的专用要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=20754153B7E3E9D2F8F61736DDA979DB
+docidentifier:
+- content: GB/T 4706.65-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.70
+    text: Horticultural equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 65
+      origyr: '2003'
+      content: GB/T 4706.65-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K64
+    text: 电动工具
+  plannumber: GB/T 4706

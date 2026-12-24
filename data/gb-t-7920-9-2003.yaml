@@ -1,0 +1,60 @@
+---
+id: GBT792092003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土方机械  平地机  术语和商业规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土方机械  平地机  术语和商业规格
+  type: main
+- language: en
+  script: Latn
+  content: Earth
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=94E84F346A4E1BF95744A756AB7BB7F0
+docidentifier:
+- content: GB/T 7920.9-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.53
+    text: Materials handling equipment (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2003'
+      content: GB/T 7920.9-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P95
+    text: 施工机械设备综合
+  plannumber: GB/T 7920

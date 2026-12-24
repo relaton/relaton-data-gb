@@ -1,0 +1,60 @@
+---
+id: GBT472852000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '电气简图用图形符号  第5部分: 半导体管和电子管'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '电气简图用图形符号  第5部分: 半导体管和电子管'
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E18F17DD15023A2BEC1CE4D3E9AF397C
+docidentifier:
+- content: GB/T 4728.5-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-05-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2000'
+      content: GB/T 4728.5-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 4728

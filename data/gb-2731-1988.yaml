@@ -1,0 +1,56 @@
+---
+id: GB27311988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 火腿卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 火腿卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard of chinese ham
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard of chinese ham
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5781FB977851FEA035ED287201D41AAD
+docidentifier:
+- content: GB 2731-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-09-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 2731-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 2731

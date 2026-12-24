@@ -1,0 +1,59 @@
+---
+id: GBT97141988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理  互换计测磁带用的76mm中心孔通用带盘和盘芯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理  互换计测磁带用的76mm中心孔通用带盘和盘芯
+  type: main
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=40B385C5592D4A751B5807AB122B7650
+docidentifier:
+- content: GB/T 9714-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-09-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.220.20
+    text: Magnetic storage devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9714-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 9714

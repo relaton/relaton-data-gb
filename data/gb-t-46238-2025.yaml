@@ -1,0 +1,70 @@
+---
+id: GBT462382025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 淡水水下搜救机器人通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 淡水水下搜救机器人通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification for under
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for under
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0766B1242359BBCA76F055D1D352F5C0
+docidentifier:
+- content: GB/T 46238-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 46238-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R50
+    text: 救助、打捞与潜水综合
+  plannumber: GB/T 46238

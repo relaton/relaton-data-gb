@@ -1,0 +1,59 @@
+---
+id: GBT2751993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚动轴承与轴和外壳的配合
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚动轴承与轴和外壳的配合
+  type: main
+- language: en
+  script: Latn
+  content: Shaft and housing fits for rolling bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Shaft and housing fits for rolling bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0EF034A87A3DA52AF69A0D86B7C92E49
+docidentifier:
+- content: GB/T 275-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 275-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 275

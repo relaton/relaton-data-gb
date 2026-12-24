@@ -1,0 +1,62 @@
+---
+id: GBT385442020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 行政许可申请与受理规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 行政许可申请与受理规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for application and acceptance of administrative license
+    items
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for application and acceptance of administrative license
+    items
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=57EC047D1D070AA52C641F6691EF0D92
+docidentifier:
+- content: GB/T 38544-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.03
+    text: Services. Company organization, management and quality. Administration.
+      Transport. Sociology. (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38544-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A16
+    text: 服务标准
+  plannumber: GB/T 38544

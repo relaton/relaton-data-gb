@@ -1,0 +1,59 @@
+---
+id: GBT251372010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钛及钛合金锻件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钛及钛合金锻件
+  type: main
+- language: en
+  script: Latn
+  content: Titanium and titanium alloy forgings
+  type: title-main
+- language: en
+  script: Latn
+  content: Titanium and titanium alloy forgings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=11A3A37E40FCCE492C02581DA9D14DC7
+docidentifier:
+- content: GB/T 25137-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.020'
+    text: Manufacturing forming processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25137-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J32
+    text: 锻压
+  plannumber: GB/T 25137

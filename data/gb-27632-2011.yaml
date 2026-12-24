@@ -1,0 +1,59 @@
+---
+id: GB276322011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶制品工业污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶制品工业污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard of pollutants for rubber products industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard of pollutants for rubber products industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=455852C7C16E47D4C19702F4694B859E
+docidentifier:
+- content: GB 27632-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB 27632-2011
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 27632

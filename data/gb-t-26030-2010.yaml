@@ -1,0 +1,59 @@
+---
+id: GBT260302010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镍及镍合金锻件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镍及镍合金锻件
+  type: main
+- language: en
+  script: Latn
+  content: Nickel and nickel alloys forgings
+  type: title-main
+- language: en
+  script: Latn
+  content: Nickel and nickel alloys forgings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A120C980E43879BCAAE1A45DEFA70DBA
+docidentifier:
+- content: GB/T 26030-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26030-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 26030

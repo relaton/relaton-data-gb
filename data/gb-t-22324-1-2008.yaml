@@ -1,0 +1,60 @@
+---
+id: GBT2232412008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 藏红花  第1部分：规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 藏红花  第1部分：规格
+  type: main
+- language: en
+  script: Latn
+  content: 'Saffron '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Saffron '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BFD561E45ABA43FC7DAA365A551E56E3
+docidentifier:
+- content: GB/T 22324.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 22324.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X66
+    text: 调味品
+  plannumber: GB/T 22324

@@ -1,0 +1,68 @@
+---
+id: GB47061082012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  第2部分：电热地毯和安装在可移动地板覆盖物下方的用于加热房间的电热装置的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的安全  第2部分：电热地毯和安装在可移动地板覆盖物下方的用于加热房间的电热装置的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=89001CBEA38D4ACF66F53FF902647AE0
+docidentifier:
+- content: GB 4706.108-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 108
+      origyr: '2012'
+      content: GB 4706.108-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y63
+    text: 家用电热器具
+  plannumber: GB 4706

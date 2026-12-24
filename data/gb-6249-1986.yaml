@@ -1,0 +1,59 @@
+---
+id: GB62491986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂环境辐射防护规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂环境辐射防护规定
+  type: main
+- language: en
+  script: Latn
+  content: Regulations for environmental rediation protection of nuclear power plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Regulations for environmental rediation protection of nuclear power plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1198607BB8BCEEB87CC198045E1C686A
+docidentifier:
+- content: GB 6249-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-04-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 6249-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z50
+    text: 大气、水、土壤环境质量标准
+  plannumber: GB 6249

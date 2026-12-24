@@ -1,0 +1,59 @@
+---
+id: GBT3931994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 日用安全火柴
+  type: title-main
+- language: zh
+  script: Hans
+  content: 日用安全火柴
+  type: main
+- language: en
+  script: Latn
+  content: Daily used safety matches
+  type: title-main
+- language: en
+  script: Latn
+  content: Daily used safety matches
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63F4901F056D7781F72ED8CD82898779
+docidentifier:
+- content: GB/T 393-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 393-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y44
+    text: 其他日用化工品
+  plannumber: GB/T 393

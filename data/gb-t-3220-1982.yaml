@@ -1,0 +1,59 @@
+---
+id: GBT32201982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集装箱吊具的尺寸和起重量系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集装箱吊具的尺寸和起重量系列
+  type: main
+- language: en
+  script: Latn
+  content: Dimensional and capacity series for freight container spreader
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensional and capacity series for freight container spreader
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=689816DE8729621D384BC0E2711738C9
+docidentifier:
+- content: GB/T 3220-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-10-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.30
+    text: Accessories for lifting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3220-1982
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A85
+    text: 集装箱、托盘、货架
+  plannumber: GB/T 3220

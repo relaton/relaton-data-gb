@@ -1,0 +1,71 @@
+---
+id: GBT150921012020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 器具开关  第1-1部分：机械开关要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 器具开关  第1-1部分：机械开关要求
+  type: main
+- language: en
+  script: Latn
+  content: Switches for appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Switches for appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0A3F2D39C5E88457D2FC6C8A1EFEA5E4
+docidentifier:
+- content: GB/T 15092.101-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 101
+      origyr: '2020'
+      content: GB/T 15092.101-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K64
+    text: 电动工具
+  plannumber: GB/T 15092

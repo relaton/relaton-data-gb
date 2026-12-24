@@ -1,0 +1,59 @@
+---
+id: GBT156701995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农药登记毒理学试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农药登记毒理学试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Toxicological test methods of pesticides for registration
+  type: title-main
+- language: en
+  script: Latn
+  content: Toxicological test methods of pesticides for registration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3AAB336664C8911CBDBE17E44AF23D53
+docidentifier:
+- content: GB/T 15670-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-08-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15670-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B17
+    text: 农药管理与使用方法
+  plannumber: GB/T 15670

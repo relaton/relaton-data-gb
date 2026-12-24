@@ -1,0 +1,70 @@
+---
+id: GBT378172019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基于风险评估的海上设施结构物校验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基于风险评估的海上设施结构物校验
+  type: main
+- language: en
+  script: Latn
+  content: Risk based verification of offshore structures
+  type: title-main
+- language: en
+  script: Latn
+  content: Risk based verification of offshore structures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CB87EDA0A5232C01A65C5C86C4D30CCA
+docidentifier:
+- content: GB/T 37817-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37817-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U17
+    text: 海洋平台总体
+  plannumber: GB/T 37817

@@ -1,0 +1,59 @@
+---
+id: GBT100521996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 施工升降机分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 施工升降机分类
+  type: main
+- language: en
+  script: Latn
+  content: Building hoist
+  type: title-main
+- language: en
+  script: Latn
+  content: Building hoist
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C264C01A48D7288BEFB2A18076AF861C
+docidentifier:
+- content: GB/T 10052-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.020'
+    text: Lifting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 10052-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 10052

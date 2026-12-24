@@ -1,0 +1,60 @@
+---
+id: GBT1459841993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气继电器  第十四部分:电气继电器触点的寿命试验  触点负载的优先值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气继电器  第十四部分:电气继电器触点的寿命试验  触点负载的优先值
+  type: main
+- language: en
+  script: Latn
+  content: Electrical relays
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical relays
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=773F016B607BE74D7E7935473A0F0198
+docidentifier:
+- content: GB/T 14598.4-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-09-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1993'
+      content: GB/T 14598.4-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L25
+    text: 继电器、斩波器
+  plannumber: GB/T 14598

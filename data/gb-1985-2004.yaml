@@ -1,0 +1,59 @@
+---
+id: GB19852004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压交流隔离开关和接地开关
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压交流隔离开关和接地开关
+  type: main
+- language: en
+  script: Latn
+  content: High
+  type: title-main
+- language: en
+  script: Latn
+  content: High
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1856FDF203DBF8091B444F3ED099FE59
+docidentifier:
+- content: GB 1985-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 1985-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB 1985

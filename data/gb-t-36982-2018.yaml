@@ -1,0 +1,72 @@
+---
+id: GBT369822018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 节目分配网络ASI数字光端机接口技术要求和测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 节目分配网络ASI数字光端机接口技术要求和测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Interface technical requirements and measurement methods of the digital
+    optical line terminal used in program distribution network
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface technical requirements and measurement methods of the digital
+    optical line terminal used in program distribution network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5B93800F2861C04FE9467CC566E7DFB
+docidentifier:
+- content: GB/T 36982-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.99
+    text: Other audio, video and audiovisual equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 36982-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M64
+    text: 节目传输系统接口
+  plannumber: GB/T 36982

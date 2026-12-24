@@ -1,0 +1,71 @@
+---
+id: GBT2054322011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金融服务  国际银行账号（IBAN） 第2部分：注册机构的角色和职责
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金融服务  国际银行账号（IBAN） 第2部分：注册机构的角色和职责
+  type: main
+- language: en
+  script: Latn
+  content: 'Financial services '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Financial services '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=83A194F9BC79D8FED619FE79916F0BFF
+docidentifier:
+- content: GB/T 20543.2-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2011'
+      content: GB/T 20543.2-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A11
+    text: 金融、保险
+  plannumber: GB/T 20543

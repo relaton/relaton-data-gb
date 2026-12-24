@@ -1,0 +1,56 @@
+---
+id: GBT176222008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带电作业用绝缘手套
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带电作业用绝缘手套
+  type: main
+- language: en
+  script: Latn
+  content: 'Live working '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Live working '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DE15BD65C2292CE28F88A79CB9E03722
+docidentifier:
+- content: GB/T 17622-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 17622-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 17622

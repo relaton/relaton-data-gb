@@ -1,0 +1,59 @@
+---
+id: GB130131991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢筋混凝土用热轧光圆钢筋
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢筋混凝土用热轧光圆钢筋
+  type: main
+- language: en
+  script: Latn
+  content: Hot rolled plain steel bars for the reinforcement of concrete
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot rolled plain steel bars for the reinforcement of concrete
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72D2EC103D2F9DCCD4E202ADAD27F48B
+docidentifier:
+- content: GB 13013-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-06-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 13013-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB 13013

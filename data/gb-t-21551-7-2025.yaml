@@ -1,0 +1,73 @@
+---
+id: GBT2155172025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的抗菌、除菌、净化功能 第7部分：电坐便器便座的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器的抗菌、除菌、净化功能 第7部分：电坐便器便座的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Antimicrobial and cleaning function of household and similar electrical
+    appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Antimicrobial and cleaning function of household and similar electrical
+    appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=74708A332231613026B96FBF20F0C84A
+docidentifier:
+- content: GB/T 21551.7-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.180'
+    text: Miscellaneous domestic and commercial equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2025'
+      content: GB/T 21551.7-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y62
+    text: 家用清洁、整容器具
+  plannumber: GB/T 21551

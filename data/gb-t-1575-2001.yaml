@@ -1,0 +1,59 @@
+---
+id: GBT15752001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 褐煤的苯萃取物产率测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 褐煤的苯萃取物产率测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of yield of benzene
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of yield of benzene
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CFB4AF8AAA9FE4CC5061CD12D07C098D
+docidentifier:
+- content: GB/T 1575-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 1575-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D21
+    text: 煤炭分析方法
+  plannumber: GB/T 1575

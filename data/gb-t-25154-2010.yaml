@@ -1,0 +1,69 @@
+---
+id: GBT251542010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电容法液相微量水分仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电容法液相微量水分仪
+  type: main
+- language: en
+  script: Latn
+  content: Capacitive liquid moisture detector
+  type: title-main
+- language: en
+  script: Latn
+  content: Capacitive liquid moisture detector
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2D4F7A633D26E437353101BB2D20B02E
+docidentifier:
+- content: GB/T 25154-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.120;17.040.30;25.040.40
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25154-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G98
+    text: 化工专用仪器仪表
+  plannumber: GB/T 25154

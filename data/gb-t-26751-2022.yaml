@@ -1,0 +1,72 @@
+---
+id: GBT267512022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于水泥和混凝土中的粒化电炉磷渣粉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于水泥和混凝土中的粒化电炉磷渣粉
+  type: main
+- language: en
+  script: Latn
+  content: Ground granulated electirc furnace phosphorous slag powder used for cement
+    and concrete
+  type: title-main
+- language: en
+  script: Latn
+  content: Ground granulated electirc furnace phosphorous slag powder used for cement
+    and concrete
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F2E4A33F13AE21452E7F301B138D1D93
+docidentifier:
+- content: GB/T 26751-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 26751-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q12
+    text: 水泥混合材与外加剂
+  plannumber: GB/T 26751

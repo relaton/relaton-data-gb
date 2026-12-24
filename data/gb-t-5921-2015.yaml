@@ -1,0 +1,59 @@
+---
+id: GBT59212015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车和挂车  气压制动系  部件上接口的识别标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车和挂车  气压制动系  部件上接口的识别标记
+  type: main
+- language: en
+  script: Latn
+  content: Motor vehicles and towed vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Motor vehicles and towed vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=28197A8A69CF412D7B62E5995EAD940E
+docidentifier:
+- content: GB/T 5921-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-09-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 5921-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T24
+    text: 制动系统
+  plannumber: GB/T 5921

@@ -1,0 +1,59 @@
+---
+id: GBT133221991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属覆盖层  低氢脆镉钛电镀层
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属覆盖层  低氢脆镉钛电镀层
+  type: main
+- language: en
+  script: Latn
+  content: Metallic coating
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallic coating
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7A7B1F3252E57C56C275F859BC3A6D9
+docidentifier:
+- content: GB/T 13322-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.40
+    text: Metallic coatings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13322-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A29
+    text: 材料防护
+  plannumber: GB/T 13322

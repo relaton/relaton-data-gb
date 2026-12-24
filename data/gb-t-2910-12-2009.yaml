@@ -1,0 +1,71 @@
+---
+id: GBT2910122009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织品  定量化学分析  第12部分：聚丙烯腈纤维、某些改性聚丙烯腈纤维、某些含氯纤维或某些弹性纤维与某些其他纤维的混合物（二甲基甲酰胺法）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织品  定量化学分析  第12部分：聚丙烯腈纤维、某些改性聚丙烯腈纤维、某些含氯纤维或某些弹性纤维与某些其他纤维的混合物（二甲基甲酰胺法）
+  type: main
+- language: en
+  script: Latn
+  content: 'Textiles '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Textiles '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0CEF11B6FC2D079793AD3AC93B1B99F0
+docidentifier:
+- content: GB/T 2910.12-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2009'
+      content: GB/T 2910.12-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W04
+    text: 基础标准与通用方法
+  plannumber: GB/T 2910

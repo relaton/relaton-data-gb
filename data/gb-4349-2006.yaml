@@ -1,0 +1,59 @@
+---
+id: GB43492006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂 丁酸乙酯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂 丁酸乙酯
+  type: main
+- language: en
+  script: Latn
+  content: 'Food additive '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Food additive '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA85EEB49D686574FA8A7D45D12B5827
+docidentifier:
+- content: GB 4349-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB 4349-2006
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X44
+    text: 食用香料
+  plannumber: GB 4349

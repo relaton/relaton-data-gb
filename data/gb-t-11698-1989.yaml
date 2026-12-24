@@ -1,0 +1,59 @@
+---
+id: GBT116981989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用法兰连接金属阀门的结构长度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用法兰连接金属阀门的结构长度
+  type: main
+- language: en
+  script: Latn
+  content: Metal valves for use in marine flanged pipe systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Metal valves for use in marine flanged pipe systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1753F5F67FE9740C36E75B70BC955323
+docidentifier:
+- content: GB/T 11698-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-10-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.30
+    text: Piping systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11698-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U50
+    text: 船舶管路附件综合
+  plannumber: GB/T 11698

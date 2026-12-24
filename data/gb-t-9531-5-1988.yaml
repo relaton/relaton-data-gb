@@ -1,0 +1,57 @@
+---
+id: GBT953151988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: D 类瓷件技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: D 类瓷件技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specification for ceramic parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for ceramic parts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5E4B1A05E9556B7666FC3A0B2F9B6C9C
+docidentifier:
+- content: GB/T 9531.5-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1988'
+      content: GB/T 9531.5-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 9531

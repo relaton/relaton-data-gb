@@ -1,0 +1,71 @@
+---
+id: GB1617112024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 炼焦化学工业大气污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 炼焦化学工业大气污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutants for coking chemical industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutants for coking chemical industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F7EA3370EF016688420ABB40F13DE188
+docidentifier:
+- content: GB 16171.1-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2024'
+      content: GB 16171.1-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 16171

@@ -1,0 +1,70 @@
+---
+id: GBT457572025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钕铁硼复合颗粒料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钕铁硼复合颗粒料
+  type: main
+- language: en
+  script: Latn
+  content: Polymer
+  type: title-main
+- language: en
+  script: Latn
+  content: Polymer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=489F39331D58B5CA59A54C6FC8DEFAE5
+docidentifier:
+- content: GB/T 45757-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.99
+    text: Other non-ferrous metals and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45757-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H65
+    text: 稀土金属及其合金
+  plannumber: GB/T 45757

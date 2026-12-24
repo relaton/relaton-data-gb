@@ -1,0 +1,70 @@
+---
+id: GBT211042007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 动物源性饲料中反刍动物源性成分(牛、羊、鹿)定性检测方法 PCR方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 动物源性饲料中反刍动物源性成分(牛、羊、鹿)定性检测方法 PCR方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Identification of Ruminantia derived material '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Identification of Ruminantia derived material '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3BA654712F7C0CFA92395211FB6FA79E
+docidentifier:
+- content: GB/T 21104-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-10-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21104-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B46
+    text: 畜禽饲料与添加剂
+  plannumber: GB/T 21104

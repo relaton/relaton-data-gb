@@ -1,0 +1,59 @@
+---
+id: GBT385602020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业机器人的通用驱动模块接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业机器人的通用驱动模块接口
+  type: main
+- language: en
+  script: Latn
+  content: Interface of universal driver module for industrial robots
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface of universal driver module for industrial robots
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=808ACC3D1777B5E4E9EB3D3F4F028C89
+docidentifier:
+- content: GB/T 38560-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38560-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J28
+    text: 自动化物流装置
+  plannumber: GB/T 38560

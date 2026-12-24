@@ -1,0 +1,56 @@
+---
+id: GB286632012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 炼铁工业大气污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 炼铁工业大气污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutants for iron smelt industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutants for iron smelt industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3022D400B08CCB0C49EC07A250304D42
+docidentifier:
+- content: GB 28663-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB 28663-2012
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 28663

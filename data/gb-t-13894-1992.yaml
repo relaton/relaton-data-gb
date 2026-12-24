@@ -1,0 +1,59 @@
+---
+id: GBT138941992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油和液体石油产品液位测量法(手工法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油和液体石油产品液位测量法(手工法)
+  type: main
+- language: en
+  script: Latn
+  content: Petroleum and liquid petroleum products
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and liquid petroleum products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=367FD4D8B423C637CBD2BA5EDE5A5DB3
+docidentifier:
+- content: GB/T 13894-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13894-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 13894

@@ -1,0 +1,59 @@
+---
+id: GBT57211993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶密封制品标志、包装、运输、贮存的一般规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶密封制品标志、包装、运输、贮存的一般规定
+  type: main
+- language: en
+  script: Latn
+  content: General rules of identification
+  type: title-main
+- language: en
+  script: Latn
+  content: General rules of identification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=35C93A18FBC2A6AE6F79F67C04EC35DA
+docidentifier:
+- content: GB/T 5721-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.140'
+    text: Seals, glands
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 5721-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G43
+    text: 橡胶密封件
+  plannumber: GB/T 5721

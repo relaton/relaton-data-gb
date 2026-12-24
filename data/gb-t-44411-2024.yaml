@@ -1,0 +1,72 @@
+---
+id: GBT444112024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机动车检验设备及场地附着系数检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机动车检验设备及场地附着系数检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Testing methods of adhesion coefficient for motor vehicle inspection equipment
+    and sites
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing methods of adhesion coefficient for motor vehicle inspection equipment
+    and sites
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B6590E57566B4C7F54E49C85D7E0160
+docidentifier:
+- content: GB/T 44411-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44411-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R86
+    text: 交通安全检测器材
+  plannumber: GB/T 44411

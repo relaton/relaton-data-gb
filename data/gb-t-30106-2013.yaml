@@ -1,0 +1,59 @@
+---
+id: GBT301062013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钟表  防水手表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钟表  防水手表
+  type: main
+- language: en
+  script: Latn
+  content: Horology
+  type: title-main
+- language: en
+  script: Latn
+  content: Horology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=66FAB2EE90E611F0E1787FDABDC48376
+docidentifier:
+- content: GB/T 30106-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 39.040.10
+    text: Watches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30106-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y11
+    text: 钟表
+  plannumber: GB/T 30106

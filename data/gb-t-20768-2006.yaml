@@ -1,0 +1,67 @@
+---
+id: GBT207682006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 鱼和虾中有毒生物胺的测定 液相色谱-紫外检测法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 鱼和虾中有毒生物胺的测定 液相色谱-紫外检测法
+  type: main
+- language: en
+  script: Latn
+  content: 'Method for the determination of biogenic amines in fish and shrimp '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Method for the determination of biogenic amines in fish and shrimp '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=79B15F4B34F2A4554D5F8C207EBE6750
+docidentifier:
+- content: GB/T 20768-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20768-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X04
+    text: 基础标准与通用方法
+  plannumber: GB/T 20768

@@ -1,0 +1,59 @@
+---
+id: GBT149571994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 熔化焊用钢丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 熔化焊用钢丝
+  type: main
+- language: en
+  script: Latn
+  content: Steel wires for melt welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel wires for melt welding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A3A2E45594BE140829A3E01CC21AD16
+docidentifier:
+- content: GB/T 14957-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-06-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 14957-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB/T 14957

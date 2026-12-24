@@ -1,0 +1,59 @@
+---
+id: GBT83492000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属封闭母线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属封闭母线
+  type: main
+- language: en
+  script: Latn
+  content: Metal
+  type: title-main
+- language: en
+  script: Latn
+  content: Metal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EF63CBEBBB340E8146E897FE4D8DB00B
+docidentifier:
+- content: GB/T 8349-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 8349-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K11
+    text: 裸电线
+  plannumber: GB/T 8349

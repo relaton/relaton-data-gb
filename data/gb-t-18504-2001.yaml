@@ -1,0 +1,59 @@
+---
+id: GBT185042001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 管形荧光灯和其他放电灯线路用电容器性能要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 管形荧光灯和其他放电灯线路用电容器性能要求
+  type: main
+- language: en
+  script: Latn
+  content: Capacitors for use in tubular fluorescent and other discharge lamp circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Capacitors for use in tubular fluorescent and other discharge lamp circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BB8A742EDF69FBACFD7E5950829BFA20
+docidentifier:
+- content: GB/T 18504-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.30
+    text: Fluorescent lamps. Discharge lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18504-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K71
+    text: 电光源产品
+  plannumber: GB/T 18504

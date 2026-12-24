@@ -1,0 +1,70 @@
+---
+id: GBT279772022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水泥生产电能能效测试及计算方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水泥生产电能能效测试及计算方法
+  type: main
+- language: en
+  script: Latn
+  content: Test and calculation methods of electricity efficiency in cement production
+  type: title-main
+- language: en
+  script: Latn
+  content: Test and calculation methods of electricity efficiency in cement production
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B02403C38BC1932659742147F404499
+docidentifier:
+- content: GB/T 27977-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 27977-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q11
+    text: 水泥
+  plannumber: GB/T 27977

@@ -1,0 +1,59 @@
+---
+id: GBT168031997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 采暖、通风、空调、净化设备  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 采暖、通风、空调、净化设备  术语
+  type: main
+- language: en
+  script: Latn
+  content: Equipment of heating
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment of heating
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7E9B4EB6DB270E8B1C3204E29EF5D900
+docidentifier:
+- content: GB/T 16803-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.01
+    text: Installations in buildings in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16803-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P45
+    text: 供热、供气、空调及制冷工程综合
+  plannumber: GB/T 16803

@@ -1,0 +1,57 @@
+---
+id: GBT1685512008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械安全  控制系统有关安全部件  第1部分：设计通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械安全  控制系统有关安全部件  第1部分：设计通则
+  type: main
+- language: en
+  script: Latn
+  content: 'Safety of machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety of machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3A6E77F4F58880BF10802A722659B98C
+docidentifier:
+- content: GB/T 16855.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 16855.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/T 16855

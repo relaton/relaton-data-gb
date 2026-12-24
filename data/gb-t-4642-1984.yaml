@@ -1,0 +1,59 @@
+---
+id: GBT46421984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 16mm电影摄影机片窗在胶片上所形成的影象位置和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 16mm电影摄影机片窗在胶片上所形成的影象位置和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Image produced by 16mm motion
+  type: title-main
+- language: en
+  script: Latn
+  content: Image produced by 16mm motion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=10AA011B3EAF01D1CB53E41F8306E12C
+docidentifier:
+- content: GB/T 4642-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-08-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4642-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A15
+    text: 电影与摄影技术
+  plannumber: GB/T 4642

@@ -1,0 +1,67 @@
+---
+id: GBT295272013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通用粉体加工设备图形标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通用粉体加工设备图形标记
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols for common used equipments of powder processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for common used equipments of powder processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E282D134AC159CC61AA7C34EAA65B0F7
+docidentifier:
+- content: GB/T 29527-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29527-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A28
+    text: 筛分、筛板与筛网
+  plannumber: GB/T 29527

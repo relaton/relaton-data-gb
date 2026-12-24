@@ -1,0 +1,71 @@
+---
+id: GB440722024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 经济作物种子 第2部分：油料类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 经济作物种子 第2部分：油料类
+  type: main
+- language: en
+  script: Latn
+  content: Seed of economic crops
+  type: title-main
+- language: en
+  script: Latn
+  content: Seed of economic crops
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B3CDE778CFC56F4644F47E88D97FB934
+docidentifier:
+- content: GB 4407.2-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2024'
+      content: GB 4407.2-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B33
+    text: 油料作物与产品
+  plannumber: GB 4407

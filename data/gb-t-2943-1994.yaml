@@ -1,0 +1,59 @@
+---
+id: GBT29431994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 胶粘剂术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 胶粘剂术语
+  type: main
+- language: en
+  script: Latn
+  content: Terms of adhesive
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms of adhesive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6240EC8AA391162B793CEFFAB3613C5B
+docidentifier:
+- content: GB/T 2943-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 2943-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G38
+    text: 胶粘剂基础标准与通用方法
+  plannumber: GB/T 2943

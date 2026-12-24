@@ -1,0 +1,70 @@
+---
+id: GBT136512009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航空翻新轮胎
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航空翻新轮胎
+  type: main
+- language: en
+  script: Latn
+  content: Retreaded aircraft tyres
+  type: title-main
+- language: en
+  script: Latn
+  content: Retreaded aircraft tyres
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=043B5F29A4EA90ED0E2F489B150E4D82
+docidentifier:
+- content: GB/T 13651-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.20
+    text: Aircraft tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 13651-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB/T 13651

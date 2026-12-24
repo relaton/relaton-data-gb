@@ -1,0 +1,59 @@
+---
+id: GB97651997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轮胎气门嘴螺纹
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轮胎气门嘴螺纹
+  type: main
+- language: en
+  script: Latn
+  content: Tyre valve threads
+  type: title-main
+- language: en
+  script: Latn
+  content: Tyre valve threads
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6495DD4DCA763960FD799539A617F591
+docidentifier:
+- content: GB 9765-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-10-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 9765-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB 9765

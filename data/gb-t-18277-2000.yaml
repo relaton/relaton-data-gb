@@ -1,0 +1,59 @@
+---
+id: GBT182772000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公路收费制式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公路收费制式
+  type: main
+- language: en
+  script: Latn
+  content: Highway toll collection mode
+  type: title-main
+- language: en
+  script: Latn
+  content: Highway toll collection mode
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3EDE13F07485CEFEE87536ACC79B8E5B
+docidentifier:
+- content: GB/T 18277-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18277-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R87
+    text: 交通控制系统
+  plannumber: GB/T 18277

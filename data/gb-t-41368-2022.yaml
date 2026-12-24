@@ -1,0 +1,70 @@
+---
+id: GBT413682022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水文自动测报系统技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水文自动测报系统技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for hydrological data auto
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for hydrological data auto
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E88B772467FCB84119914407F69AD5A2
+docidentifier:
+- content: GB/T 41368-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41368-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A40
+    text: 基础学科综合
+  plannumber: GB/T 41368

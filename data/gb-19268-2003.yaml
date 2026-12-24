@@ -1,0 +1,56 @@
+---
+id: GB192682003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固体氰化物包装
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固体氰化物包装
+  type: main
+- language: en
+  script: Latn
+  content: Solid cyanide packange
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid cyanide packange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A3749ACF052EA5929344C9426E203717
+docidentifier:
+- content: GB 19268-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-08-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19268-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB 19268

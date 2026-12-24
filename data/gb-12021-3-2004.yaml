@@ -1,0 +1,62 @@
+---
+id: GB1202132004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 房间空气调节器能效限定值及能源效率等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 房间空气调节器能效限定值及能源效率等级
+  type: main
+- language: en
+  script: Latn
+  content: The minimum allowable values ofthe energy efficiency and energy efficiency
+    grades for room air conditioners
+  type: title-main
+- language: en
+  script: Latn
+  content: The minimum allowable values ofthe energy efficiency and energy efficiency
+    grades for room air conditioners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=69B243CB1FEA1ABD7D8E675E77CC50E4
+docidentifier:
+- content: GB 12021.3-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-08-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2004'
+      content: GB 12021.3-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 12021

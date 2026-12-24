@@ -1,0 +1,59 @@
+---
+id: GBT50512000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 刨花铺装机通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 刨花铺装机通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General technical conditions for the particle forming machine
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical conditions for the particle forming machine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EDAD47506CAD83D95F3B9349437EB554
+docidentifier:
+- content: GB/T 5051-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.120.10
+    text: Woodworking machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 5051-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B97
+    text: 锯材、人造板机械与设备
+  plannumber: GB/T 5051

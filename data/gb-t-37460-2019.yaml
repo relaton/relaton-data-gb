@@ -1,0 +1,70 @@
+---
+id: GBT374602019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 琥珀 鉴定与分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 琥珀 鉴定与分类
+  type: main
+- language: en
+  script: Latn
+  content: Amber
+  type: title-main
+- language: en
+  script: Latn
+  content: Amber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=111282BE01626DF3FD7D8E3BA1FC6938
+docidentifier:
+- content: GB/T 37460-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-05-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '39.060'
+    text: Jewellery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37460-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D59
+    text: 其他非金属矿
+  plannumber: GB/T 37460

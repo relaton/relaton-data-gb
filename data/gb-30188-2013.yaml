@@ -1,0 +1,70 @@
+---
+id: GB301882013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电焊条生产行业防尘防毒技术规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电焊条生产行业防尘防毒技术规程
+  type: main
+- language: en
+  script: Latn
+  content: Code of dust and poison control for welding electrodes production
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of dust and poison control for welding electrodes production
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=748D466599741AF5CFE2E44FF8648EC4
+docidentifier:
+- content: GB 30188-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB 30188-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C70
+    text: 工业防尘防毒技术
+  plannumber: GB 30188

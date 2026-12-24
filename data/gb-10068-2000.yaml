@@ -1,0 +1,59 @@
+---
+id: GB100682000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轴中心高为56 mm及以上电机的机械振动  振动的测量、评定及限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轴中心高为56 mm及以上电机的机械振动  振动的测量、评定及限值
+  type: main
+- language: en
+  script: Latn
+  content: Mechanicalvibration of certain machines with shaft heights 56 mm and higher
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanicalvibration of certain machines with shaft heights 56 mm and higher
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=22DCEB8AA3C61AA19212035ABEBA035E
+docidentifier:
+- content: GB 10068-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 10068-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K20
+    text: 旋转电机综合
+  plannumber: GB 10068

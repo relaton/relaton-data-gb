@@ -1,0 +1,60 @@
+---
+id: GBT1931412003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小艇  艇体结构和构件尺寸  第1部分:材料:热固性树脂、玻璃纤维增强塑料、基准层合板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小艇  艇体结构和构件尺寸  第1部分:材料:热固性树脂、玻璃纤维增强塑料、基准层合板
+  type: main
+- language: en
+  script: Latn
+  content: Small craft
+  type: title-main
+- language: en
+  script: Latn
+  content: Small craft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D2E94C15E0E7A193D84CD6C3929C3C91
+docidentifier:
+- content: GB/T 19314.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 19314.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U37
+    text: 小型船专用装备
+  plannumber: GB/T 19314

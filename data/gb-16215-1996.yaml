@@ -1,0 +1,59 @@
+---
+id: GB162151996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车间空气中邻苯二甲酸酐卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车间空气中邻苯二甲酸酐卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Health standard for phthalic anhydride in the air of workplace
+  type: title-main
+- language: en
+  script: Latn
+  content: Health standard for phthalic anhydride in the air of workplace
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=413D9F0118CFE522B2AF7F10BBFA3D5D
+docidentifier:
+- content: GB 16215-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16215-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C52
+    text: 劳动卫生
+  plannumber: GB 16215

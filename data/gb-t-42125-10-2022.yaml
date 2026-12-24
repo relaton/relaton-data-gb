@@ -1,0 +1,70 @@
+---
+id: GBT42125102022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 测量、控制和实验室用电气设备的安全要求 第10部分：绝缘电阻测量和介电强度试验设备的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 测量、控制和实验室用电气设备的安全要求 第10部分：绝缘电阻测量和介电强度试验设备的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FC2A14BFEC7F92E5F88C7DBD60E45283
+docidentifier:
+- content: GB/T 42125.10-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 19.080;71.040.10
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2022'
+      content: GB/T 42125.10-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N20
+    text: 电工仪器、仪表综合
+  plannumber: GB/T 42125

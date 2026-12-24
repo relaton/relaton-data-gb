@@ -1,0 +1,56 @@
+---
+id: GBT30391994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石棉水泥输水管及其接头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石棉水泥输水管及其接头
+  type: main
+- language: en
+  script: Latn
+  content: Asbestos
+  type: title-main
+- language: en
+  script: Latn
+  content: Asbestos
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9D3B5A8357F2342C4E2D3CDFDD2386E
+docidentifier:
+- content: GB/T 3039-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 3039-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q14
+    text: 混凝土制品
+  plannumber: GB/T 3039

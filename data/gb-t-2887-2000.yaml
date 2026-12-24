@@ -1,0 +1,59 @@
+---
+id: GBT28872000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子计算机场地通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子计算机场地通用规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for electronic computer field
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for electronic computer field
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9D731E9CBBDD4DB7FAD9D2AB017990D4
+docidentifier:
+- content: GB/T 2887-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.040.20
+    text: Buildings for commerce and industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 2887-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P34
+    text: 工业建筑工程
+  plannumber: GB/T 2887

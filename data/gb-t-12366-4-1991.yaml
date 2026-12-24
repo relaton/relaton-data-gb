@@ -1,0 +1,60 @@
+---
+id: GBT1236641991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 综合标准化工作导则  标准综合体规划编制方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 综合标准化工作导则  标准综合体规划编制方法
+  type: main
+- language: en
+  script: Latn
+  content: Guideline for the work of complex standardization
+  type: title-main
+- language: en
+  script: Latn
+  content: Guideline for the work of complex standardization
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8FAE4508E1339A26B76EA5CA45D5F969
+docidentifier:
+- content: GB/T 12366.4-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1991'
+      content: GB/T 12366.4-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 12366

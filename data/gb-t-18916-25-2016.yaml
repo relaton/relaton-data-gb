@@ -1,0 +1,71 @@
+---
+id: GBT18916252016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 取水定额  第25部分：粘胶纤维产品
+  type: title-main
+- language: zh
+  script: Hans
+  content: 取水定额  第25部分：粘胶纤维产品
+  type: main
+- language: en
+  script: Latn
+  content: Norm of water intake
+  type: title-main
+- language: en
+  script: Latn
+  content: Norm of water intake
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F76F67E0C65DB29DB2B0B272D6FC114
+docidentifier:
+- content: GB/T 18916.25-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.25
+    text: Water for industrial use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 25
+      origyr: '2016'
+      content: GB/T 18916.25-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P41
+    text: 室外给水、排水工程
+  plannumber: GB/T 18916

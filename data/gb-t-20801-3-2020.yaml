@@ -1,0 +1,71 @@
+---
+id: GBT2080132020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压力管道规范 工业管道 第3部分：设计和计算
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压力管道规范 工业管道 第3部分：设计和计算
+  type: main
+- language: en
+  script: Latn
+  content: Pressure pipng code
+  type: title-main
+- language: en
+  script: Latn
+  content: Pressure pipng code
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=925E5270CF4DB21E8A886B381D4B74E3
+docidentifier:
+- content: GB/T 20801.3-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.040'
+    text: Pipeline components and pipelines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2020'
+      content: GB/T 20801.3-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB/T 20801

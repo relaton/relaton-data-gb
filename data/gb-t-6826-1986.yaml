@@ -1,0 +1,59 @@
+---
+id: GBT68261986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 选矿机械主参数系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 选矿机械主参数系列
+  type: main
+- language: en
+  script: Latn
+  content: Main technical data series for mineral processingmachinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Main technical data series for mineral processingmachinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=00B7B6DF691C8E869CCF5BFA2C5928FD
+docidentifier:
+- content: GB/T 6826-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.120'
+    text: Equipment for processing of minerals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6826-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D96
+    text: 洗选设备
+  plannumber: GB/T 6826

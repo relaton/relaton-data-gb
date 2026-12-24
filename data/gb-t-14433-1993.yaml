@@ -1,0 +1,59 @@
+---
+id: GBT144331993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 彩色电视广播覆盖网技术规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 彩色电视广播覆盖网技术规定
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications for coverage networks of colour TV broadcasting
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications for coverage networks of colour TV broadcasting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3FACE9E6B6499FFF9037F335D6375CB
+docidentifier:
+- content: GB/T 14433-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14433-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M60
+    text: 广播、电视网综合
+  plannumber: GB/T 14433

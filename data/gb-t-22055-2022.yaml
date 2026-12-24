@@ -1,0 +1,70 @@
+---
+id: GBT220552022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 显微镜 成像部件的连接尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 显微镜 成像部件的连接尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Microscopes
+  type: title-main
+- language: en
+  script: Latn
+  content: Microscopes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65A3EF5A3D99785A081BBB726100352F
+docidentifier:
+- content: GB/T 22055-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 22055-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N32
+    text: 放大镜与显微镜
+  plannumber: GB/T 22055

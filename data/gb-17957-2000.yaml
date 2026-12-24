@@ -1,0 +1,56 @@
+---
+id: GB179572000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气动工具一般安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气动工具一般安全要求
+  type: main
+- language: en
+  script: Latn
+  content: General safety requirements for pneumatic tools
+  type: title-main
+- language: en
+  script: Latn
+  content: General safety requirements for pneumatic tools
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A7B3D53888C0CC441C03141BB0DD7C2
+docidentifier:
+- content: GB 17957-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 17957-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C68
+    text: 生产设备安全技术
+  plannumber: GB 17957

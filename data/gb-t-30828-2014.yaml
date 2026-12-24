@@ -1,0 +1,59 @@
+---
+id: GBT308282014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 预应力混凝土用中强度钢丝
+  type: title-main
+- language: zh
+  script: Hans
+  content: 预应力混凝土用中强度钢丝
+  type: main
+- language: en
+  script: Latn
+  content: Middle strength steel wire for prestressed concrete
+  type: title-main
+- language: en
+  script: Latn
+  content: Middle strength steel wire for prestressed concrete
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0985EC9283BE8F8458ED6C6C6970C0B4
+docidentifier:
+- content: GB/T 30828-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.15
+    text: Steels for reinforcement of concrete
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30828-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H49
+    text: 钢丝、钢丝绳
+  plannumber: GB/T 30828

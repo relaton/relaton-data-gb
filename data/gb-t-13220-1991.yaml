@@ -1,0 +1,59 @@
+---
+id: GBT132201991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 细粉末粒度分布的测定  声波筛分法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 细粉末粒度分布的测定  声波筛分法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of particle size distribution of fine powder
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of particle size distribution of fine powder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4706017FCA89F1704F0B8B8205224111
+docidentifier:
+- content: GB/T 13220-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-10-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.20
+    text: Non-destructive testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13220-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H21
+    text: 金属物理性能试验方法
+  plannumber: GB/T 13220

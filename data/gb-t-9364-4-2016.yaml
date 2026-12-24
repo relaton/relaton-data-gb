@@ -1,0 +1,60 @@
+---
+id: GBT936442016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小型熔断器  第4部分：通用模件熔断体(UMF)   穿孔式和表面贴装式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小型熔断器  第4部分：通用模件熔断体(UMF)   穿孔式和表面贴装式
+  type: main
+- language: en
+  script: Latn
+  content: Miniature fuses
+  type: title-main
+- language: en
+  script: Latn
+  content: Miniature fuses
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ACA35D45C80CAC6345CE43A84C360FFA
+docidentifier:
+- content: GB/T 9364.4-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2016'
+      content: GB/T 9364.4-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB/T 9364

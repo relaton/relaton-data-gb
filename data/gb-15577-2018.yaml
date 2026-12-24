@@ -1,0 +1,69 @@
+---
+id: GB155772018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粉尘防爆安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粉尘防爆安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety regulations for dust explosion prevention and protection
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety regulations for dust explosion prevention and protection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FAAB87ED78F8CA2A1EF4D75F731602A3
+docidentifier:
+- content: GB 15577-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.23'
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB 15577-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C67
+    text: 工厂防火防爆安全技术
+  plannumber: GB 15577

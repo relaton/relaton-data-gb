@@ -1,0 +1,59 @@
+---
+id: GBT259762010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶和海上技术  救生设备示位灯  产品的试验、检查和标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶和海上技术  救生设备示位灯  产品的试验、检查和标志
+  type: main
+- language: en
+  script: Latn
+  content: 'Ship and marine technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ship and marine technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D5FE0A810CC8B574C48E67278C4E0C1
+docidentifier:
+- content: GB/T 25976-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25976-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U63
+    text: 船用照明与其他电器
+  plannumber: GB/T 25976

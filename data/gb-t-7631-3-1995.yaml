@@ -1,0 +1,60 @@
+---
+id: GBT763131995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内燃机油分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内燃机油分类
+  type: main
+- language: en
+  script: Latn
+  content: Classification of internal combustion engine oils
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of internal combustion engine oils
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A269398B7187C31DAA2B0532324AF8C9
+docidentifier:
+- content: GB/T 7631.3-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1995'
+      content: GB/T 7631.3-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E30
+    text: 石油产品综合
+  plannumber: GB/T 7631

@@ -1,0 +1,71 @@
+---
+id: GBT288522008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '矿用窄轨车辆  第2部分: 翻斗式矿车'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '矿用窄轨车辆  第2部分: 翻斗式矿车'
+  type: main
+- language: en
+  script: Latn
+  content: 'Narrow gauge mine cars '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Narrow gauge mine cars '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=45665811E2A3FC64C43CAF21B035AA8C
+docidentifier:
+- content: GB/T 2885.2-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 73.100.40
+    text: Haulage and hoisting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2008'
+      content: GB/T 2885.2-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D93
+    text: 提升、贮运设备
+  plannumber: GB/T 2885

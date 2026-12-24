@@ -1,0 +1,59 @@
+---
+id: GBT185152001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 旋切机结构安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 旋切机结构安全
+  type: main
+- language: en
+  script: Latn
+  content: The veneer lathe safety for construction
+  type: title-main
+- language: en
+  script: Latn
+  content: The veneer lathe safety for construction
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CF16765788153FF343F4137DFBA16543
+docidentifier:
+- content: GB/T 18515-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.120.01
+    text: Woodworking equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18515-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B97
+    text: 锯材、人造板机械与设备
+  plannumber: GB/T 18515

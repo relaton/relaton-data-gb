@@ -1,0 +1,59 @@
+---
+id: GB1541984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 枕木
+  type: title-main
+- language: zh
+  script: Hans
+  content: 枕木
+  type: main
+- language: en
+  script: Latn
+  content: Sleeper
+  type: title-main
+- language: en
+  script: Latn
+  content: Sleeper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4BEAB8E6A3DE5391B3484F5D38B1DD21
+docidentifier:
+- content: GB 154-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.080'
+    text: Rails and railway components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 154-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B69
+    text: 木材加工材
+  plannumber: GB 154

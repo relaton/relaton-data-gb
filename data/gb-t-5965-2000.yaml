@@ -1,0 +1,59 @@
+---
+id: GBT59652000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件  集成电路  第2部分:数字集成电路  第一篇  双极型单片数字集成电路门电路(不包括自由逻辑阵列) 空白详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件  集成电路  第2部分:数字集成电路  第一篇  双极型单片数字集成电路门电路(不包括自由逻辑阵列) 空白详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D517BACF6FB071129EB9F9FB1ACE4D08
+docidentifier:
+- content: GB/T 5965-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 5965-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 5965

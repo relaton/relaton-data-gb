@@ -1,0 +1,59 @@
+---
+id: GB184572001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 制造医疗器械用不锈钢针管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 制造医疗器械用不锈钢针管
+  type: main
+- language: en
+  script: Latn
+  content: Stainless steel needle tubing for manufactureof medical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Stainless steel needle tubing for manufactureof medical devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=00DAC50A586D3031E08B99BCD95725A9
+docidentifier:
+- content: GB 18457-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18457-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C31
+    text: 一般与显微外科器械
+  plannumber: GB 18457

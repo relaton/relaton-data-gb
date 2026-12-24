@@ -1,0 +1,72 @@
+---
+id: GB216682008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 危险货物运输车辆结构要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 危险货物运输车辆结构要求
+  type: main
+- language: en
+  script: Latn
+  content: Provisions of vehicles for the carriage of dangerous goods with regard
+    to their specific constructional features
+  type: title-main
+- language: en
+  script: Latn
+  content: Provisions of vehicles for the carriage of dangerous goods with regard
+    to their specific constructional features
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F6FDCDB19E6AD0AA4C5FC48322701A6
+docidentifier:
+- content: GB 21668-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 21668-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T59
+    text: 其他专用汽车
+  plannumber: GB 21668

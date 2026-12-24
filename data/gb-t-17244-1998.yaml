@@ -1,0 +1,59 @@
+---
+id: GBT172441998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热环境  根据WBGT指数(湿球黑球温度)对作业人员热负荷的评价
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热环境  根据WBGT指数(湿球黑球温度)对作业人员热负荷的评价
+  type: main
+- language: en
+  script: Latn
+  content: Hot environments
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot environments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=73071B1F263C5DAF511844EEEA83DEFD
+docidentifier:
+- content: GB/T 17244-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17244-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 17244

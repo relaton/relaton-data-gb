@@ -1,0 +1,60 @@
+---
+id: GB7000172003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 限制表面温度灯具安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 限制表面温度灯具安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for luminaries with limited surface temperatures
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for luminaries with limited surface temperatures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5658E2DB99075E633E8B7790DA14CE08
+docidentifier:
+- content: GB 7000.17-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.40
+    text: Luminaires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 17
+      origyr: '2003'
+      content: GB 7000.17-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K72
+    text: 一般灯具
+  plannumber: GB 7000

@@ -1,0 +1,58 @@
+---
+id: GBT322012015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气体流量计
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气体流量计
+  type: main
+- language: en
+  script: Latn
+  content: Gas meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas meters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D5F7D4AC0EFB6BE1CC38C72DE215D521
+docidentifier:
+- content: GB/T 32201-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.120.10;75.180.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32201-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N12
+    text: 流量与物位仪表
+  plannumber: GB/T 32201

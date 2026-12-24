@@ -1,0 +1,57 @@
+---
+id: GBT3367111986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路机车名词术语  蒸汽机车术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路机车名词术语  蒸汽机车术语
+  type: main
+- language: en
+  script: Latn
+  content: Glossary of terms for railway locomotive
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of terms for railway locomotive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=93D4501D33E7B84681F12D109D68DE37
+docidentifier:
+- content: GB/T 3367.11-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-03-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '1986'
+      content: GB/T 3367.11-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S40
+    text: 机车综合
+  plannumber: GB/T 3367

@@ -1,0 +1,70 @@
+---
+id: GBT385782020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水产源致敏性蛋白快速检测  毛细管电泳法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水产源致敏性蛋白快速检测  毛细管电泳法
+  type: main
+- language: en
+  script: Latn
+  content: Rapid determination of the allergenic protein from aquatic animals origin
+  type: title-main
+- language: en
+  script: Latn
+  content: Rapid determination of the allergenic protein from aquatic animals origin
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8761B049D498E1F021B6B6FB02D7645E
+docidentifier:
+- content: GB/T 38578-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.080'
+    text: Biology. Botany. Zoology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38578-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A21
+    text: 环境条件与通用试验方法
+  plannumber: GB/T 38578

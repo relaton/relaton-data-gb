@@ -1,0 +1,59 @@
+---
+id: GBT124071990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 干部职务级别代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 干部职务级别代码
+  type: main
+- language: en
+  script: Latn
+  content: Codes for cadres positions classes
+  type: title-main
+- language: en
+  script: Latn
+  content: Codes for cadres positions classes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=11EE833E15AF4B5DFF96AF26B6A2CD86
+docidentifier:
+- content: GB/T 12407-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-07-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12407-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 12407

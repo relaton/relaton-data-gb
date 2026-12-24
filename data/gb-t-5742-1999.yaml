@@ -1,0 +1,59 @@
+---
+id: GBT57421999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用饮水舱注入接头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用饮水舱注入接头
+  type: main
+- language: en
+  script: Latn
+  content: Filling connection for drinking water tanks on ships
+  type: title-main
+- language: en
+  script: Latn
+  content: Filling connection for drinking water tanks on ships
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=763FFEE2D18E4AB8E4C1D8722FAFF52A
+docidentifier:
+- content: GB/T 5742-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.30
+    text: Piping systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 5742-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U55
+    text: 船用管件
+  plannumber: GB/T 5742

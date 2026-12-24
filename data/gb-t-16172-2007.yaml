@@ -1,0 +1,70 @@
+---
+id: GBT161722007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑材料热释放速率试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑材料热释放速率试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for heat release rate of building materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for heat release rate of building materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D412A95F7D4EF561F9AC9F6C5522EE9
+docidentifier:
+- content: GB/T 16172-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 16172-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C80
+    text: 消防综合
+  plannumber: GB/T 16172

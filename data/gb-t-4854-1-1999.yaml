@@ -1,0 +1,60 @@
+---
+id: GBT485411999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  校准测听设备的基准零级  第1部分:压耳式耳机纯音基准等效阈声压级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  校准测听设备的基准零级  第1部分:压耳式耳机纯音基准等效阈声压级
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DBE50A4903EA985F0BBB5F4335DD545D
+docidentifier:
+- content: GB/T 4854.1-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-12-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1999'
+      content: GB/T 4854.1-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A42
+    text: 物理学与力学
+  plannumber: GB/T 4854

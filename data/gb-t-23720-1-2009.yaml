@@ -1,0 +1,59 @@
+---
+id: GBT2372012009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机  司机培训  第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机  司机培训  第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65A42A7DC1C063C9AE126CF2B83D8C3A
+docidentifier:
+- content: GB/T 23720.1-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20;03.100.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2009'
+      content: GB/T 23720.1-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 23720

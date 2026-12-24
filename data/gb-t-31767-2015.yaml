@@ -1,0 +1,59 @@
+---
+id: GBT317672015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 飞机管道和管路  V型卡箍连接凸缘的轮廓尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 飞机管道和管路  V型卡箍连接凸缘的轮廓尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Aircraft ducting and piping
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft ducting and piping
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A45DED9752B0F323DDD7FE53E000C369
+docidentifier:
+- content: GB/T 31767-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31767-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V39
+    text: 燃油系统及其附件
+  plannumber: GB/T 31767

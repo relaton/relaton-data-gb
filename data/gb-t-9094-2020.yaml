@@ -1,0 +1,70 @@
+---
+id: GBT90942020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 流体传动系统及元件  缸安装尺寸和安装型式代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 流体传动系统及元件  缸安装尺寸和安装型式代号
+  type: main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=05FC7A471D50FB9602DFBF25CD08302A
+docidentifier:
+- content: GB/T 9094-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.20
+    text: Cylinders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 9094-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 9094

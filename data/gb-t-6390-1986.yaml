@@ -1,0 +1,59 @@
+---
+id: GBT63901986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地质图用色标准  比例尺1∶500000～1∶1000000
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地质图用色标准  比例尺1∶500000～1∶1000000
+  type: main
+- language: en
+  script: Latn
+  content: Colour standard for use in the geological map
+  type: title-main
+- language: en
+  script: Latn
+  content: Colour standard for use in the geological map
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=47B87FE737C42B993B3F0AB27699E11A
+docidentifier:
+- content: GB/T 6390-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-05-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6390-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A79
+    text: 地图制印
+  plannumber: GB/T 6390

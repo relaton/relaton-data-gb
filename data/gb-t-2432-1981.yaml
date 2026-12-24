@@ -1,0 +1,59 @@
+---
+id: GBT24321981
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽油中四乙基铅含量测定法 (络合滴定法)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽油中四乙基铅含量测定法 (络合滴定法)
+  type: main
+- language: en
+  script: Latn
+  content: Gasoline
+  type: title-main
+- language: en
+  script: Latn
+  content: Gasoline
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EEECA3CBCA76A7F322590C449BB696A5
+docidentifier:
+- content: GB/T 2432-1981
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-02-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1981'
+      content: GB/T 2432-1981
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E31
+    text: 燃料油
+  plannumber: GB/T 2432

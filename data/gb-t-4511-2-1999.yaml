@@ -1,0 +1,60 @@
+---
+id: GBT451121999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焦炭落下强度测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焦炭落下强度测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Coke
+  type: title-main
+- language: en
+  script: Latn
+  content: Coke
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6072F0E52383A38EBE7E88B8B116B49A
+docidentifier:
+- content: GB/T 4511.2-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.10
+    text: Solid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1999'
+      content: GB/T 4511.2-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H32
+    text: 焦炭
+  plannumber: GB/T 4511

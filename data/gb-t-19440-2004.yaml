@@ -1,0 +1,59 @@
+---
+id: GBT194402004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 禽流感病毒NASBA检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 禽流感病毒NASBA检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Protocol of detecting avian influenza virus using NASBA
+  type: title-main
+- language: en
+  script: Latn
+  content: Protocol of detecting avian influenza virus using NASBA
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E7CB53C11EE374E65674AEFD256017D0
+docidentifier:
+- content: GB/T 19440-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.220'
+    text: Veterinary medicine
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 19440-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B41
+    text: 动物检疫、兽医与疫病防治
+  plannumber: GB/T 19440

@@ -1,0 +1,59 @@
+---
+id: GBT47411999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 陶瓷材料抗弯曲强度试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 陶瓷材料抗弯曲强度试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Standard test method for bending strength of ceramic materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard test method for bending strength of ceramic materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=29A0304ECCF2C560BCA0EC0E387451EF
+docidentifier:
+- content: GB/T 4741-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.060.20
+    text: Ceramic products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 4741-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y24
+    text: 日用陶瓷制品
+  plannumber: GB/T 4741

@@ -1,0 +1,71 @@
+---
+id: GBT3908512026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶与海洋技术 船用雷达反射器 第1部分：被动型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶与海洋技术 船用雷达反射器 第1部分：被动型
+  type: main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AEBB5B54B3729D93CDFA559EC2327D00
+docidentifier:
+- content: GB/T 39085.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 39085.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U65
+    text: 导航设备
+  plannumber: GB/T 39085

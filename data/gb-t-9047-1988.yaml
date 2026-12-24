@@ -1,0 +1,59 @@
+---
+id: GBT90471988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 70mm电影发行拷贝上六轨磁性声迹的位置和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 70mm电影发行拷贝上六轨磁性声迹的位置和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Six
+  type: title-main
+- language: en
+  script: Latn
+  content: Six
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=527123FDF054CA70942BE68785F6EB95
+docidentifier:
+- content: GB/T 9047-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-04-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9047-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A15
+    text: 电影与摄影技术
+  plannumber: GB/T 9047

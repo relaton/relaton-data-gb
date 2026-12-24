@@ -1,0 +1,59 @@
+---
+id: GBT115791989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轻量型锚
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轻量型锚
+  type: main
+- language: en
+  script: Latn
+  content: Light weight type anchors
+  type: title-main
+- language: en
+  script: Latn
+  content: Light weight type anchors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=70FD5451F389DB6F70C9F56B935E8BEA
+docidentifier:
+- content: GB/T 11579-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11579-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U21
+    text: 系泊设备
+  plannumber: GB/T 11579

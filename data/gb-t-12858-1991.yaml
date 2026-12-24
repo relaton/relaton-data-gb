@@ -1,0 +1,59 @@
+---
+id: GBT128581991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地面无线电导航设备环境要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地面无线电导航设备环境要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Environment requirements and testmethods for ground radio
+  type: title-main
+- language: en
+  script: Latn
+  content: Environment requirements and testmethods for ground radio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=40ACB1FD982E6956E1A5559D2F055838
+docidentifier:
+- content: GB/T 12858-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-04-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12858-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M50
+    text: 雷达、导航、遥控、遥测、天线综合
+  plannumber: GB/T 12858

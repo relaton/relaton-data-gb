@@ -1,0 +1,72 @@
+---
+id: GBT402142021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 流程工业中电气和仪器仪表工程的文件种类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 流程工业中电气和仪器仪表工程的文件种类
+  type: main
+- language: en
+  script: Latn
+  content: Document kinds for electrical and instrumentation projects in the process
+    industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Document kinds for electrical and instrumentation projects in the process
+    industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E411D2DAFEA4026B7B2F77339E5B692
+docidentifier:
+- content: GB/T 40214-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 40214-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N15
+    text: 调节仪表
+  plannumber: GB/T 40214

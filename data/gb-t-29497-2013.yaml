@@ -1,0 +1,58 @@
+---
+id: GBT294972013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高沸点芳烃溶剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高沸点芳烃溶剂
+  type: main
+- language: en
+  script: Latn
+  content: High
+  type: title-main
+- language: en
+  script: Latn
+  content: High
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=625EEE6D10E413C44BC99E12CA3025EB
+docidentifier:
+- content: GB/T 29497-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-05-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.140;75.100
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29497-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E33
+    text: 溶剂油
+  plannumber: GB/T 29497

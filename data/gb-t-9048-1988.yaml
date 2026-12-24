@@ -1,0 +1,70 @@
+---
+id: GBT90481988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 65mm和70mm电影摄影机片窗所形成的影像和70mm电影拷贝最大可放映画面的位置和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 65mm和70mm电影摄影机片窗所形成的影像和70mm电影拷贝最大可放映画面的位置和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Image area produced by 65mm and 70mm motion
+  type: title-main
+- language: en
+  script: Latn
+  content: Image area produced by 65mm and 70mm motion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=050529AA79C519D4352AB33612CBEB7D
+docidentifier:
+- content: GB/T 9048-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9048-1988
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A15
+    text: 电影与摄影技术
+  plannumber: GB/T 9048

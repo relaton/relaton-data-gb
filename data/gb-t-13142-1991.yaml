@@ -1,0 +1,61 @@
+---
+id: GBT131421991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 书目信息交换用拉丁字母代码字符扩充集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 书目信息交换用拉丁字母代码字符扩充集
+  type: main
+- language: en
+  script: Latn
+  content: Extension of the Latin alphabet coded character set for bibliographic information
+    interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Extension of the Latin alphabet coded character set for bibliographic information
+    interchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CE51D6E001DEEE35158318D0002E0CF2
+docidentifier:
+- content: GB/T 13142-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-08-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13142-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 13142

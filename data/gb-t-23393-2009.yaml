@@ -1,0 +1,70 @@
+---
+id: GBT233932009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 设施园艺工程术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 设施园艺工程术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of protected horticultural engineering
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of protected horticultural engineering
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A9367FDFAC015EFF7D837D3CDB690699
+docidentifier:
+- content: GB/T 23393-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23393-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 23393

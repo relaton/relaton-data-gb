@@ -1,0 +1,70 @@
+---
+id: GBT218342008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中低合金钢  多元素成分分布的测定  金属原位统计分布分析法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中低合金钢  多元素成分分布的测定  金属原位统计分布分析法
+  type: main
+- language: en
+  script: Latn
+  content: 'Medium and low alloy steel '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Medium and low alloy steel '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8CD34883E85B689E104E3E4EEE865F53
+docidentifier:
+- content: GB/T 21834-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.080.20
+    text: Steels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21834-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 21834

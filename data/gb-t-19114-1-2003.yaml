@@ -1,0 +1,60 @@
+---
+id: GBT1911412003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化系统与集成  工业制造管理数据  第1部分:综述
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化系统与集成  工业制造管理数据  第1部分:综述
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C0E022C9F953D3EC9810925E3955534
+docidentifier:
+- content: GB/T 19114.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 19114.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 19114

@@ -1,0 +1,59 @@
+---
+id: GBT214022008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业灌溉设备 水头控制器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业灌溉设备 水头控制器
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural irrigation equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural irrigation equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A36107C41302F69AFEFB91BD451B1593
+docidentifier:
+- content: GB/T 21402-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-02-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.35
+    text: Irrigation and drainage equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21402-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 21402

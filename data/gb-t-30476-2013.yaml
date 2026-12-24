@@ -1,0 +1,59 @@
+---
+id: GBT304762013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木工机床  链式单轴榫槽机  术语和精度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木工机床  链式单轴榫槽机  术语和精度
+  type: main
+- language: en
+  script: Latn
+  content: Woodworking machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Woodworking machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=27735A7DE1DB24AA4672121D631A1465
+docidentifier:
+- content: GB/T 30476-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.120.10
+    text: Woodworking machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30476-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J65
+    text: 木工机床及机用工具
+  plannumber: GB/T 30476

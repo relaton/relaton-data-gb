@@ -1,0 +1,70 @@
+---
+id: GBT391262020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 室内绿色装饰装修选材评价体系
+  type: title-main
+- language: zh
+  script: Hans
+  content: 室内绿色装饰装修选材评价体系
+  type: main
+- language: en
+  script: Latn
+  content: Assesment system for interior green decorating material selection
+  type: title-main
+- language: en
+  script: Latn
+  content: Assesment system for interior green decorating material selection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33D0D0C74C1E7275B29E2C3D7E59A0E3
+docidentifier:
+- content: GB/T 39126-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.180'
+    text: Interior finishing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39126-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P32
+    text: 建筑构造与装饰工程
+  plannumber: GB/T 39126

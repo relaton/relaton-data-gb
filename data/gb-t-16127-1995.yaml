@@ -1,0 +1,59 @@
+---
+id: GBT161271995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 居室空气中甲醛的卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 居室空气中甲醛的卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for formaldehyde in indoor air of house
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for formaldehyde in indoor air of house
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F0D69461CAC383B96152401891D71D5
+docidentifier:
+- content: GB/T 16127-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 16127-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB/T 16127

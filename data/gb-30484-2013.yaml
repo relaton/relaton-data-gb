@@ -1,0 +1,59 @@
+---
+id: GB304842013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电池工业污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电池工业污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard of pollutants for battery industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard of pollutants for battery industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A1DB3928F59AA1E90BEA76A0B4B5FD8B
+docidentifier:
+- content: GB 30484-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB 30484-2013
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 30484

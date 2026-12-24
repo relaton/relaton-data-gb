@@ -1,0 +1,59 @@
+---
+id: GBT338911996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁电压电陶瓷词汇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁电压电陶瓷词汇
+  type: main
+- language: en
+  script: Latn
+  content: Vocabulary for ferroelectric and piezoelectric ceramics
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary for ferroelectric and piezoelectric ceramics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63709169DBFCBBB800C86352B61033AF
+docidentifier:
+- content: GB/T 3389.1-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31-030
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1996'
+      content: GB/T 3389.1-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L90
+    text: 电子技术专用材料
+  plannumber: GB/T 3389

@@ -1,0 +1,59 @@
+---
+id: GBT166111996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数传电台通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数传电台通用规范
+  type: main
+- language: en
+  script: Latn
+  content: Generic specification for data transceiver
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification for data transceiver
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=08EC9218B424D6DBB03A8165000F6D6D
+docidentifier:
+- content: GB/T 16611-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.01
+    text: Radiocommunications in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16611-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 16611

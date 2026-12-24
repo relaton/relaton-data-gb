@@ -1,0 +1,72 @@
+---
+id: GBT258382010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂安全级电阻温度探测器的质量鉴定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂安全级电阻温度探测器的质量鉴定
+  type: main
+- language: en
+  script: Latn
+  content: Qualification of safety class resistance temperature detectors for nuclear
+    power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Qualification of safety class resistance temperature detectors for nuclear
+    power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5DD5AB719CDFC1CDD5B394E62E344AE
+docidentifier:
+- content: GB/T 25838-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25838-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F65
+    text: 核电厂核岛
+  plannumber: GB/T 25838

@@ -1,0 +1,59 @@
+---
+id: GBT302152013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 飞机电磁继电器和接触器通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 飞机电磁继电器和接触器通用要求
+  type: main
+- language: en
+  script: Latn
+  content: General requirements for electromagnetic relays and contactors of aircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements for electromagnetic relays and contactors of aircraft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=30872D73A34651AB7B81337379962285
+docidentifier:
+- content: GB/T 30215-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30215-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V40
+    text: 电气系统与设备
+  plannumber: GB/T 30215

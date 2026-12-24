@@ -1,0 +1,71 @@
+---
+id: GB3098122025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 涂料中有害物质限量 第2部分：工业涂料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 涂料中有害物质限量 第2部分：工业涂料
+  type: main
+- language: en
+  script: Latn
+  content: Limit of harmful substances of coatings
+  type: title-main
+- language: en
+  script: Latn
+  content: Limit of harmful substances of coatings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=279C2038FF38D417DBD2AC18E3B1BF6F
+docidentifier:
+- content: GB 30981.2-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-05-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2025'
+      content: GB 30981.2-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G51
+    text: 涂料
+  plannumber: GB 30981

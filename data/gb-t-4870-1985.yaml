@@ -1,0 +1,59 @@
+---
+id: GBT48701985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 普通平板玻璃尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 普通平板玻璃尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Sheet glass dimension series
+  type: title-main
+- language: en
+  script: Latn
+  content: Sheet glass dimension series
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=86A90498452B9B7B66D25CD8E5B55AFE
+docidentifier:
+- content: GB/T 4870-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-01-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.040'
+    text: Glass
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 4870-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q33
+    text: 建筑玻璃
+  plannumber: GB/T 4870

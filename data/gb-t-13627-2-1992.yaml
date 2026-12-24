@@ -1,0 +1,59 @@
+---
+id: GBT1362721992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂事故监测仪表准则  仪表准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂事故监测仪表准则  仪表准则
+  type: main
+- language: en
+  script: Latn
+  content: Criteria for accident monitoring instrumentations in nuclear power generating
+    stations
+  type: title-main
+- language: en
+  script: Latn
+  content: Criteria for accident monitoring instrumentations in nuclear power generating
+    stations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C12995C4F91BCB50E348C0755E27F3CA
+docidentifier:
+- content: GB/T 13627.2-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1992'
+      content: GB/T 13627.2-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F82
+    text: 堆用核仪器
+  plannumber: GB/T 13627

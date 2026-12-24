@@ -1,0 +1,59 @@
+---
+id: GB105012000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 多菌灵原药
+  type: title-main
+- language: zh
+  script: Hans
+  content: 多菌灵原药
+  type: main
+- language: en
+  script: Latn
+  content: Carbendazim technical
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbendazim technical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8FF50066CA9D3610611B04644945A16
+docidentifier:
+- content: GB 10501-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 10501-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB 10501

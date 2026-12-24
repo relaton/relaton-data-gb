@@ -1,0 +1,71 @@
+---
+id: GBT42151922025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '电力自动化通信网络和系统 第9-2部分: 特定通信服务映射（SCSM） 基于ISO/IEC 8802-3的采样值'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '电力自动化通信网络和系统 第9-2部分: 特定通信服务映射（SCSM） 基于ISO/IEC 8802-3的采样值'
+  type: main
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-main
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2DA3BA31C49F7E8334BF678FAF79169A
+docidentifier:
+- content: GB/T 42151.92-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 92
+      origyr: '2025'
+      content: GB/T 42151.92-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/T 42151

@@ -1,0 +1,70 @@
+---
+id: GBT375312019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 跨座式单轨交通单开道岔
+  type: title-main
+- language: zh
+  script: Hans
+  content: 跨座式单轨交通单开道岔
+  type: main
+- language: en
+  script: Latn
+  content: Single turnout for straddle monorail transit
+  type: title-main
+- language: en
+  script: Latn
+  content: Single turnout for straddle monorail transit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=220D92B60AF4CE470B966EDC552CD36A
+docidentifier:
+- content: GB/T 37531-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '45.080'
+    text: Rails and railway components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37531-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q84
+    text: 城市交通设施
+  plannumber: GB/T 37531

@@ -1,0 +1,59 @@
+---
+id: GBT144991993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地球物理勘查技术符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地球物理勘查技术符号
+  type: main
+- language: en
+  script: Latn
+  content: Technical symbols for use in geophysical exploration
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical symbols for use in geophysical exploration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D0884490FE095851957250C3E2C7D005
+docidentifier:
+- content: GB/T 14499-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14499-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D10
+    text: 地质矿产勘察与开发综合
+  plannumber: GB/T 14499

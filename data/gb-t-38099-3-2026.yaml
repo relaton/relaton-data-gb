@@ -1,0 +1,70 @@
+---
+id: GBT3809932026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 废弃电器电子产品处理要求 第3部分：服务器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 废弃电器电子产品处理要求 第3部分：服务器
+  type: main
+- language: en
+  script: Latn
+  content: Requirements of treatment for waste electrical and electronic product
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements of treatment for waste electrical and electronic product
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=036B417B0593FA30C031DE4A7C017049
+docidentifier:
+- content: GB/T 38099.3-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.020.01
+    text: Environment and environmental protection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2026'
+      content: GB/T 38099.3-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z 01
+  plannumber: GB/T 38099

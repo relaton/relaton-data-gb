@@ -1,0 +1,59 @@
+---
+id: GBT22921997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焦化产品甲苯不溶物含量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焦化产品甲苯不溶物含量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Coking products
+  type: title-main
+- language: en
+  script: Latn
+  content: Coking products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A2AA3EBF79D52282D7B18E65C7DF36E2
+docidentifier:
+- content: GB/T 2292-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.15
+    text: Aromatic hydrocarbons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 2292-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G18
+    text: 煤焦油加工产品
+  plannumber: GB/T 2292

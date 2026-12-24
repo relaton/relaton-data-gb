@@ -1,0 +1,59 @@
+---
+id: GBT186752002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 植物保护机械  农业喷雾机  总残留液量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 植物保护机械  农业喷雾机  总残留液量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Equipment for crop protection
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment for crop protection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=77E69446DA0CC46773B3397398EE74B5
+docidentifier:
+- content: GB/T 18675-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.40
+    text: Plant care equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18675-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 18675

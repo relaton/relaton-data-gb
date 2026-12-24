@@ -1,0 +1,56 @@
+---
+id: GBT118532003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 莫氏与公制圆锥量规
+  type: title-main
+- language: zh
+  script: Hans
+  content: 莫氏与公制圆锥量规
+  type: main
+- language: en
+  script: Latn
+  content: Gauges of Morse tapers and metric tapers
+  type: title-main
+- language: en
+  script: Latn
+  content: Gauges of Morse tapers and metric tapers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1FB83294FF7D6F239C26C4BD9142CED2
+docidentifier:
+- content: GB/T 11853-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 11853-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J42
+    text: 量具与量仪
+  plannumber: GB/T 11853

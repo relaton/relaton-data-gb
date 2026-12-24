@@ -1,0 +1,59 @@
+---
+id: GBT153961994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 射频电缆和连接器用六角和正方形压模腔体、压头、标准规、外导体压接套和中心接触件压接导线筒的尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 射频电缆和连接器用六角和正方形压模腔体、压头、标准规、外导体压接套和中心接触件压接导线筒的尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions for hexagonal and square crimping
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions for hexagonal and square crimping
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C86EFDF986ECEBB0450ED5B075A14190
+docidentifier:
+- content: GB/T 15396-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.10
+    text: Conduits for electrical purposes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15396-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L91
+    text: 电子设备用导线、电缆
+  plannumber: GB/T 15396

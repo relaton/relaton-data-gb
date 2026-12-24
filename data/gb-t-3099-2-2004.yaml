@@ -1,0 +1,60 @@
+---
+id: GBT309922004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件术语  盲铆钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件术语  盲铆钉
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F2B2CA46ADBB434B39B355500F7F0D56
+docidentifier:
+- content: GB/T 3099.2-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.40
+    text: Rivets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2004'
+      content: GB/T 3099.2-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 3099

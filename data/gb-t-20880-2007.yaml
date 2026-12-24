@@ -1,0 +1,59 @@
+---
+id: GBT208802007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食用葡萄糖
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食用葡萄糖
+  type: main
+- language: en
+  script: Latn
+  content: Edible glucose
+  type: title-main
+- language: en
+  script: Latn
+  content: Edible glucose
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D84B4870C65E618FB0731C3D3E1C733
+docidentifier:
+- content: GB/T 20880-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-02-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.180.20
+    text: Starch and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 20880-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X31
+    text: 制糖
+  plannumber: GB/T 20880

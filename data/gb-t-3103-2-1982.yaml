@@ -1,0 +1,60 @@
+---
+id: GBT310321982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件公差  用于精密机械的螺栓、螺钉和螺母
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件公差  用于精密机械的螺栓、螺钉和螺母
+  type: main
+- language: en
+  script: Latn
+  content: Tolerances for fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Tolerances for fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EC5E2D37024E8EFA8A02EBE7B9E6DC20
+docidentifier:
+- content: GB/T 3103.2-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.060'
+    text: Fasteners
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1982'
+      content: GB/T 3103.2-1982
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 3103

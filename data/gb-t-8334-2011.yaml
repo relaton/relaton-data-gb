@@ -1,0 +1,70 @@
+---
+id: GBT83342011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液化石油气钢瓶定期检验与评定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液化石油气钢瓶定期检验与评定
+  type: main
+- language: en
+  script: Latn
+  content: Periodic inspection and evaluation of liquefied petroleum steel gas cylinders
+  type: title-main
+- language: en
+  script: Latn
+  content: Periodic inspection and evaluation of liquefied petroleum steel gas cylinders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=00E192B46B1E70A9C5BB4AF30A1036D3
+docidentifier:
+- content: GB/T 8334-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-11-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 8334-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB/T 8334

@@ -1,0 +1,59 @@
+---
+id: GBT95451988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 棉纺机械工作宽度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 棉纺机械工作宽度
+  type: main
+- language: en
+  script: Latn
+  content: Cotton spinning machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Cotton spinning machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EE70AD48FFA9B5C3409E30146A07971F
+docidentifier:
+- content: GB/T 9545-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-07-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.10
+    text: Spinning, twisting and texturing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9545-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W93
+    text: 纺部机械与器具
+  plannumber: GB/T 9545

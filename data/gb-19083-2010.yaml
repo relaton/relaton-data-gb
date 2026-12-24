@@ -1,0 +1,70 @@
+---
+id: GB190832010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用防护口罩技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用防护口罩技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for protective face mask for medical use
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for protective face mask for medical use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1738BD9CCF76E55F81A5B0E9ED4D4EFA
+docidentifier:
+- content: GB 19083-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.100'
+    text: Laboratory medicine
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB 19083-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C44
+    text: 医用化验设备
+  plannumber: GB 19083

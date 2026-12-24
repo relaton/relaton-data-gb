@@ -1,0 +1,59 @@
+---
+id: GBT307192014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液氢车辆燃料加注系统接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液氢车辆燃料加注系统接口
+  type: main
+- language: en
+  script: Latn
+  content: Liquid hydrogen land vehicle fuelling system interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquid hydrogen land vehicle fuelling system interface
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5E7F8C2AE20E69AD5CF69AAC5FD83AA7
+docidentifier:
+- content: GB/T 30719-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-03-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30719-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F19
+    text: 新能源及其他
+  plannumber: GB/T 30719

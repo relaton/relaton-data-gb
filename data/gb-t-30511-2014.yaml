@@ -1,0 +1,59 @@
+---
+id: GBT305112014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车用角灯配光性能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车用角灯配光性能
+  type: main
+- language: en
+  script: Latn
+  content: Photometric characteristics ofcornering lamps for motor vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Photometric characteristics ofcornering lamps for motor vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=166B91DEE91DCA9024306E7D21699EC9
+docidentifier:
+- content: GB/T 30511-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30511-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T38
+    text: 照明与信号设备
+  plannumber: GB/T 30511

@@ -1,0 +1,69 @@
+---
+id: GBT459322025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压直流开关设备和控制设备标准的共用技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压直流开关设备和控制设备标准的共用技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Common specifications for high
+  type: title-main
+- language: en
+  script: Latn
+  content: Common specifications for high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B3FE76FC0FC4247DD42BC7A08C93562A
+docidentifier:
+- content: GB/T 45932-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45932-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K 43
+  plannumber: GB/T 45932

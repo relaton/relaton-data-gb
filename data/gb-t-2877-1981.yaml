@@ -1,0 +1,59 @@
+---
+id: GBT28771981
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 二通插装式液压阀安装连接尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 二通插装式液压阀安装连接尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C765766A88EEB55E08A2ADF647B89B56
+docidentifier:
+- content: GB/T 2877-1981
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-01-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.060'
+    text: Valves
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1981'
+      content: GB/T 2877-1981
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 2877

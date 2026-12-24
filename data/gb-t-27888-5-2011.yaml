@@ -1,0 +1,60 @@
+---
+id: GBT2788852011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '船舶与海上技术   船舶与海上结构物的排水系统  第5部分: 甲板、货舱和泳池的排水'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '船舶与海上技术   船舶与海上结构物的排水系统  第5部分: 甲板、货舱和泳池的排水'
+  type: main
+- language: en
+  script: Latn
+  content: 'Ships and marine technology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ships and marine technology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CAFB4A336EA718B85164157E33CEE3A7
+docidentifier:
+- content: GB/T 27888.5-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.30
+    text: Piping systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2011'
+      content: GB/T 27888.5-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U50
+    text: 船舶管路附件综合
+  plannumber: GB/T 27888

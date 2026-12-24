@@ -1,0 +1,59 @@
+---
+id: GBT56121985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸铁牌号表示方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸铁牌号表示方法
+  type: main
+- language: en
+  script: Latn
+  content: Code for representing cast iron
+  type: title-main
+- language: en
+  script: Latn
+  content: Code for representing cast iron
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CA60E61C9CCB8EFB494CDF9F24CFA3BB
+docidentifier:
+- content: GB/T 5612-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-11-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.080.10
+    text: Irons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5612-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H41
+    text: 生铁
+  plannumber: GB/T 5612

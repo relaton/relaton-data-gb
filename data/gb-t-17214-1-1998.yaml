@@ -1,0 +1,60 @@
+---
+id: GBT1721411998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业过程测量和控制装置工作条件  第1部分:气候条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业过程测量和控制装置工作条件  第1部分:气候条件
+  type: main
+- language: en
+  script: Latn
+  content: Industrial
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=41D3E35BD3A068171EA398D2D4DF6B87
+docidentifier:
+- content: GB/T 17214.1-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-01-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1998'
+      content: GB/T 17214.1-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 17214

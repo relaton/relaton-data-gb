@@ -1,0 +1,60 @@
+---
+id: GBT11313242013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '射频连接器  第24部分: 75Ω电缆分配系统用螺纹连接射频同轴连接器（F型）分规范'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '射频连接器  第24部分: 75Ω电缆分配系统用螺纹连接射频同轴连接器（F型）分规范'
+  type: main
+- language: en
+  script: Latn
+  content: Radio frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio frequency connectors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07735FB8AFBD67239F79E9AE108D455F
+docidentifier:
+- content: GB/T 11313.24-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 24
+      origyr: '2013'
+      content: GB/T 11313.24-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 11313

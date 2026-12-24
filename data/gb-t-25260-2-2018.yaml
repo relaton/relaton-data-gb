@@ -1,0 +1,71 @@
+---
+id: GBT2526022018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 合成胶乳 第2部分：羧基丁腈胶乳（XNBRL）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 合成胶乳 第2部分：羧基丁腈胶乳（XNBRL）
+  type: main
+- language: en
+  script: Latn
+  content: Synthetic rubber latex
+  type: title-main
+- language: en
+  script: Latn
+  content: Synthetic rubber latex
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7EF927F1874F717EFD29DB8C9C0EAF3D
+docidentifier:
+- content: GB/T 25260.2-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2018'
+      content: GB/T 25260.2-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G35
+    text: 合成橡胶
+  plannumber: GB/T 25260

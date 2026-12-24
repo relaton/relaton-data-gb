@@ -1,0 +1,72 @@
+---
+id: GBT332002016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 社会治安综合治理  综治中心建设与管理规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 社会治安综合治理  综治中心建设与管理规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification of constraction and management for comprehensive management
+    of public security center
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of constraction and management for comprehensive management
+    of public security center
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3E1CD4CA0F0BAD8DD6DBFAFCADDF5EF1
+docidentifier:
+- content: GB/T 33200-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.080'
+    text: Services
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 33200-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A90
+    text: 社会公共安全综合
+  plannumber: GB/T 33200

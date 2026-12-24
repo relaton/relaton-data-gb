@@ -1,0 +1,59 @@
+---
+id: GB131321991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息交换用汉字编码字符集  第五辅助集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息交换用汉字编码字符集  第五辅助集
+  type: main
+- language: en
+  script: Latn
+  content: Code of Chinese ideogram set for information interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of Chinese ideogram set for information interchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43940AB260CD2B6A681CD030CFC77FB9
+docidentifier:
+- content: GB 13132-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-08-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 13132-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB 13132

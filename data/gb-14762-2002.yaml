@@ -1,0 +1,59 @@
+---
+id: GB147622002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车用点燃式发动机及装用点燃式发动机汽车  排气污染物排放限值及测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车用点燃式发动机及装用点燃式发动机汽车  排气污染物排放限值及测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for exhaust pollutants from positive ignition
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for exhaust pollutants from positive ignition
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=393C405C1502AC9A6C9721C842E1CD6F
+docidentifier:
+- content: GB 14762-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-11-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB 14762-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z64
+    text: 流动污染源排放标准
+  plannumber: GB 14762

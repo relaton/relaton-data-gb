@@ -1,0 +1,59 @@
+---
+id: GB19851989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 交流高压隔离开关和接地开关
+  type: title-main
+- language: zh
+  script: Hans
+  content: 交流高压隔离开关和接地开关
+  type: main
+- language: en
+  script: Latn
+  content: Alternating  current  high
+  type: title-main
+- language: en
+  script: Latn
+  content: Alternating  current  high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1E564F6C1539A185A1D37695417F6EB0
+docidentifier:
+- content: GB 1985-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1980-07-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 1985-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K43
+    text: 高压开关设备
+  plannumber: GB 1985

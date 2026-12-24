@@ -1,0 +1,59 @@
+---
+id: GB66752003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家玩具安全技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家玩具安全技术规范
+  type: main
+- language: en
+  script: Latn
+  content: National safety technical code for toys
+  type: title-main
+- language: en
+  script: Latn
+  content: National safety technical code for toys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2EDB11A762388CF86E2F1900422FE34A
+docidentifier:
+- content: GB 6675-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.200.50
+    text: Toys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 6675-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y57
+    text: 玩具
+  plannumber: GB 6675

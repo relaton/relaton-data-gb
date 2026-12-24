@@ -1,0 +1,59 @@
+---
+id: GBT140381993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气缸气口螺纹
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气缸气口螺纹
+  type: main
+- language: en
+  script: Latn
+  content: Pneumatic fluid power
+  type: title-main
+- language: en
+  script: Latn
+  content: Pneumatic fluid power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D0DC55388FF1E3275440A8B20384C647
+docidentifier:
+- content: GB/T 14038-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.20
+    text: Cylinders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14038-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 14038

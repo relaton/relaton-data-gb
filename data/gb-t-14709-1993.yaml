@@ -1,0 +1,59 @@
+---
+id: GBT147091993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 挠性印制电路用涂胶聚酰亚胺薄膜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 挠性印制电路用涂胶聚酰亚胺薄膜
+  type: main
+- language: en
+  script: Latn
+  content: Adhesive coated polyimide film for flexible printed circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Adhesive coated polyimide film for flexible printed circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F99C40DE24B441294AFE87742A500A3
+docidentifier:
+- content: GB/T 14709-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-11-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14709-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 14709

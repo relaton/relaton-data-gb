@@ -1,0 +1,58 @@
+---
+id: GB158421995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 移动通信设备安全要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 移动通信设备安全要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Mobile radio equipment safety requirements and testing methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Mobile radio equipment safety requirements and testing methods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0097194F4CEA51106F6D46BC686FDC63
+docidentifier:
+- content: GB 15842-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.50
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 15842-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 15842

@@ -1,0 +1,60 @@
+---
+id: GBT1985612005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 雷电防护 通信线路 第1部分：光缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 雷电防护 通信线路 第1部分：光缆
+  type: main
+- language: en
+  script: Latn
+  content: Lightning protection
+  type: title-main
+- language: en
+  script: Latn
+  content: Lightning protection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=319254D660CA54E8A2B558D5DA1C0BEA
+docidentifier:
+- content: GB/T 19856.1-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2005'
+      content: GB/T 19856.1-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M42
+    text: 通信线路设备
+  plannumber: GB/T 19856

@@ -1,0 +1,70 @@
+---
+id: GBT317612015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铜氨（胺）季铵盐（ACQ）防腐剂加压处理木材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铜氨（胺）季铵盐（ACQ）防腐剂加压处理木材
+  type: main
+- language: en
+  script: Latn
+  content: 'Alkaline copper quat '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Alkaline copper quat '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A4F73CE53F66022925960251818346B2
+docidentifier:
+- content: GB/T 31761-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-07-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.020'
+    text: Farming and forestry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31761-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B71
+    text: 木材竹材防腐
+  plannumber: GB/T 31761

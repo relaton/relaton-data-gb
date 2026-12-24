@@ -1,0 +1,59 @@
+---
+id: GBT385592020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业机器人力控制技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业机器人力控制技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification of industrial robots force control
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of industrial robots force control
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=004217B1243703FE52A96ABD139C7B5C
+docidentifier:
+- content: GB/T 38559-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38559-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J28
+    text: 自动化物流装置
+  plannumber: GB/T 38559

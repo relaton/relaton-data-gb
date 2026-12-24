@@ -1,0 +1,61 @@
+---
+id: GBT68791995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 2048kbit/s 30路脉码调制复用设备技术要求和测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 2048kbit/s 30路脉码调制复用设备技术要求和测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Performance andtest methods of the 30 channels pulse code modulation multiplex
+    equipment at 2048 kbit
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance andtest methods of the 30 channels pulse code modulation multiplex
+    equipment at 2048 kbit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1335B989824E865C1B3387A61D62C2E5
+docidentifier:
+- content: GB/T 6879-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 6879-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M38
+    text: 数字通信设备
+  plannumber: GB/T 6879

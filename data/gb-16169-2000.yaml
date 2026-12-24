@@ -1,0 +1,59 @@
+---
+id: GB161692000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轻便摩托车噪声限值及测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轻便摩托车噪声限值及测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Limits and measurement of noise emitted by mopeds
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and measurement of noise emitted by mopeds
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F9C56C70FB516EA25BA4506589F406E6
+docidentifier:
+- content: GB 16169-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-03-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 16169-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T80
+    text: 摩托车综合
+  plannumber: GB 16169

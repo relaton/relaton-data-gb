@@ -1,0 +1,59 @@
+---
+id: GBT104332002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电弧螺柱焊用圆柱头焊钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电弧螺柱焊用圆柱头焊钉
+  type: main
+- language: en
+  script: Latn
+  content: Cheese head studs for arc stud welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Cheese head studs for arc stud welding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1E262473FB85D80587E46DA57ECAF095
+docidentifier:
+- content: GB/T 10433-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 10433-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 10433

@@ -1,0 +1,59 @@
+---
+id: GBT187192002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热喷涂  术语、分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热喷涂  术语、分类
+  type: main
+- language: en
+  script: Latn
+  content: Thermal spraying
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal spraying
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3E2332C736BFFB61DD633957573F37AE
+docidentifier:
+- content: GB/T 18719-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-05-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.20
+    text: Surface treatment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18719-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A29
+    text: 材料防护
+  plannumber: GB/T 18719

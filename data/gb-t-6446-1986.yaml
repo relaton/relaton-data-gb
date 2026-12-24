@@ -1,0 +1,59 @@
+---
+id: GBT64461986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 飞机噪声测量用频率计权(D-计权)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 飞机噪声测量用频率计权(D-计权)
+  type: main
+- language: en
+  script: Latn
+  content: 'Frequency weighting for the measurement of aircraft noise '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Frequency weighting for the measurement of aircraft noise '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=929F85E66DCF9D7B4455ED51E868F569
+docidentifier:
+- content: GB/T 6446-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6446-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N65
+    text: 声学仪器与测震仪
+  plannumber: GB/T 6446

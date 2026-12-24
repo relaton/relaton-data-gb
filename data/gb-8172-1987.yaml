@@ -1,0 +1,59 @@
+---
+id: GB81721987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城镇垃圾农用控制标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城镇垃圾农用控制标准
+  type: main
+- language: en
+  script: Latn
+  content: Control standards for urban wastes for agricultural use
+  type: title-main
+- language: en
+  script: Latn
+  content: Control standards for urban wastes for agricultural use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=267256D9F9850EAAFF59C57FE39E65A6
+docidentifier:
+- content: GB 8172-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.030'
+    text: Wastes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 8172-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z68
+    text: 城市生活污染源控制标准
+  plannumber: GB 8172

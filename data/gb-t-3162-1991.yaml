@@ -1,0 +1,59 @@
+---
+id: GBT31621991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滑动轴承薄壁轴瓦尺寸、结构要素与公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滑动轴承薄壁轴瓦尺寸、结构要素与公差
+  type: main
+- language: en
+  script: Latn
+  content: Plain bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Plain bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01B518CC8B9D7453DF97B0619331F4B0
+docidentifier:
+- content: GB/T 3162-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-04-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 3162-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J12
+    text: 滑动轴承
+  plannumber: GB/T 3162

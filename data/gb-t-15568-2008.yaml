@@ -1,0 +1,59 @@
+---
+id: GBT155682008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通用型片状模塑料(SMC)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通用型片状模塑料(SMC)
+  type: main
+- language: en
+  script: Latn
+  content: Sheet molding compound
+  type: title-main
+- language: en
+  script: Latn
+  content: Sheet molding compound
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=20A970DC1ABF2FCCBF8705AB040117C1
+docidentifier:
+- content: GB/T 15568-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.120'
+    text: Reinforced plastics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 15568-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q23
+    text: 纤维增强复合材料
+  plannumber: GB/T 15568

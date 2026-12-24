@@ -1,0 +1,59 @@
+---
+id: GBT152251994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑幕墙物理性能分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑幕墙物理性能分级
+  type: main
+- language: en
+  script: Latn
+  content: Graduation of physical performances for building curtain walls
+  type: title-main
+- language: en
+  script: Latn
+  content: Graduation of physical performances for building curtain walls
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC5DE32D4F1525836751529092545AF1
+docidentifier:
+- content: GB/T 15225-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.200'
+    text: Construction technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15225-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P32
+    text: 建筑构造与装饰工程
+  plannumber: GB/T 15225

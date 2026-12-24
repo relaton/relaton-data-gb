@@ -1,0 +1,60 @@
+---
+id: GBT2512342015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力牵引  轨道机车车辆和公路车辆用旋转电机  第4部分：与电子变流器相连的永磁同步电机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力牵引  轨道机车车辆和公路车辆用旋转电机  第4部分：与电子变流器相连的永磁同步电机
+  type: main
+- language: en
+  script: Latn
+  content: Electric traction
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric traction
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D308EF2BCD7FC28C7194567826808DDE
+docidentifier:
+- content: GB/T 25123.4-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2015'
+      content: GB/T 25123.4-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S35
+    text: 牵引电气设备
+  plannumber: GB/T 25123

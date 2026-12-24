@@ -1,0 +1,60 @@
+---
+id: GBT612822007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 角度铣刀  第2部分：对称双角铣刀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 角度铣刀  第2部分：对称双角铣刀
+  type: main
+- language: en
+  script: Latn
+  content: 'Angle milling cutter '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Angle milling cutter '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2CDE5C28C3D518EC5A449508751751DB
+docidentifier:
+- content: GB/T 6128.2-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2007'
+      content: GB/T 6128.2-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 6128

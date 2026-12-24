@@ -1,0 +1,72 @@
+---
+id: GB178962012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 管形荧光灯镇流器能效限定值及能效等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 管形荧光灯镇流器能效限定值及能效等级
+  type: main
+- language: en
+  script: Latn
+  content: Minimum allowable values of the energy efficiency and the energy efficiency
+    grades of ballasts for tubular fluorescent lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum allowable values of the energy efficiency and the energy efficiency
+    grades of ballasts for tubular fluorescent lamps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0C3D4E4CE75360322AEE7E63ED3F7711
+docidentifier:
+- content: GB 17896-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-05-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB 17896-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 17896

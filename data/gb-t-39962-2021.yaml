@@ -1,0 +1,70 @@
+---
+id: GBT399622021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压铸机  能效限定值及能效等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压铸机  能效限定值及能效等级
+  type: main
+- language: en
+  script: Latn
+  content: Die casting machine
+  type: title-main
+- language: en
+  script: Latn
+  content: Die casting machine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8B3F676DDD55C83C8E4076472657C178
+docidentifier:
+- content: GB/T 39962-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.30
+    text: Moulding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 39962-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J61
+    text: 铸造设备
+  plannumber: GB/T 39962

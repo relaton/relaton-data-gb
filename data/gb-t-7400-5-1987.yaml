@@ -1,0 +1,60 @@
+---
+id: GBT740051987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 广播电视名词术语  声音广播  通用部分
+  type: title-main
+- language: zh
+  script: Hans
+  content: 广播电视名词术语  声音广播  通用部分
+  type: main
+- language: en
+  script: Latn
+  content: Broadcasting and television terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Broadcasting and television terminology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=64ED648E0CFF54DE7B4C241322CCA0AE
+docidentifier:
+- content: GB/T 7400.5-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1987'
+      content: GB/T 7400.5-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M04
+    text: 基础标准和通用方法
+  plannumber: GB/T 7400

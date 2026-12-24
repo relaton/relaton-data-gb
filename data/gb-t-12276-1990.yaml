@@ -1,0 +1,59 @@
+---
+id: GBT122761990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用固定电阻器  第七部分:分规范  各电阻器不可单独测量的固定电阻网络 (可供认证用)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用固定电阻器  第七部分:分规范  各电阻器不可单独测量的固定电阻网络 (可供认证用)
+  type: main
+- language: en
+  script: Latn
+  content: Fixed resistors for use in electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed resistors for use in electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=92CD0F8965D2A9FE87D8A9F4C4201A88
+docidentifier:
+- content: GB/T 12276-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-03-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.040.10
+    text: Fixed resistors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12276-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L13
+    text: 电阻器
+  plannumber: GB/T 12276

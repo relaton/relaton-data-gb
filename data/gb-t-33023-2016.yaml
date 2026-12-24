@@ -1,0 +1,69 @@
+---
+id: GBT330232016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木材构造术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木材构造术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology relating to wood structure
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology relating to wood structure
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58B53B095A9060F4588AC0C2AAB4159F
+docidentifier:
+- content: GB/T 33023-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.010'
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 33023-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B69
+    text: 木材加工材
+  plannumber: GB/T 33023

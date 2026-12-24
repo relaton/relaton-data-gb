@@ -1,0 +1,59 @@
+---
+id: GBT111391989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 馏分燃料十六烷指数计算法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 馏分燃料十六烷指数计算法
+  type: main
+- language: en
+  script: Latn
+  content: Distillate fuels
+  type: title-main
+- language: en
+  script: Latn
+  content: Distillate fuels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63DEB8C4C090CFEEF67E3CF649E32C00
+docidentifier:
+- content: GB/T 11139-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.160'
+    text: Fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11139-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E31
+    text: 燃料油
+  plannumber: GB/T 11139

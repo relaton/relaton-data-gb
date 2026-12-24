@@ -1,0 +1,59 @@
+---
+id: GBT13321991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 载货汽车定型试验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 载货汽车定型试验规程
+  type: main
+- language: en
+  script: Latn
+  content: Trucks
+  type: title-main
+- language: en
+  script: Latn
+  content: Trucks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ABA0DA930808552195A27CDF060ABC51
+docidentifier:
+- content: GB/T 1332-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-07-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 1332-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T43
+    text: 载货汽车
+  plannumber: GB/T 1332

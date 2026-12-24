@@ -1,0 +1,59 @@
+---
+id: GBT134921992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 各色汽车用面漆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 各色汽车用面漆
+  type: main
+- language: en
+  script: Latn
+  content: Finishes for automobiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Finishes for automobiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BD9541F1DD0916C1D3D3566D475072FF
+docidentifier:
+- content: GB/T 13492-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '81.040'
+    text: Glass
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13492-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G51
+    text: 涂料
+  plannumber: GB/T 13492

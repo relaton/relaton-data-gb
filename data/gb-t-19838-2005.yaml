@@ -1,0 +1,70 @@
+---
+id: GBT198382005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水产品危害分析与关键控制点(HACCP)体系及其应用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水产品危害分析与关键控制点(HACCP)体系及其应用指南
+  type: main
+- language: en
+  script: Latn
+  content: Hazard Analysis and Critical Control Point
+  type: title-main
+- language: en
+  script: Latn
+  content: Hazard Analysis and Critical Control Point
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3D4307A91A3EB91E2FDA7DB1D91079B2
+docidentifier:
+- content: GB/T 19838-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.30
+    text: Fish and fishery products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19838-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B50
+    text: 水产、渔业综合
+  plannumber: GB/T 19838

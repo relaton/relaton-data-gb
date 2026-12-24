@@ -1,0 +1,70 @@
+---
+id: GBT382132019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀 大气腐蚀引起的材料中金属流失速率的测定和评估程序
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀 大气腐蚀引起的材料中金属流失速率的测定和评估程序
+  type: main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D260B481C7B8578AB7BFA67944E81F25
+docidentifier:
+- content: GB/T 38213-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38213-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H25
+    text: 金属化学性能试验方法
+  plannumber: GB/T 38213

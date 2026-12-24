@@ -1,0 +1,70 @@
+---
+id: GBT194972004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业车辆  牵引车上钩型机械连接装置  试验方法和要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业车辆  牵引车上钩型机械连接装置  试验方法和要求
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=35D6A827A0DB944D1574FDA29E86E94E
+docidentifier:
+- content: GB/T 19497-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 19497-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T62
+    text: 液压悬挂系统
+  plannumber: GB/T 19497

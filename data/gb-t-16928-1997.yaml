@@ -1,0 +1,59 @@
+---
+id: GBT169281997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装材料试验方法  透湿率
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装材料试验方法  透湿率
+  type: main
+- language: en
+  script: Latn
+  content: Test method for vapor transmission rate of packaging materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for vapor transmission rate of packaging materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F0F236C4BF02CF66EA98217E4AF669A
+docidentifier:
+- content: GB/T 16928-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-07-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.040'
+    text: Packaging materials and accessories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16928-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A83
+    text: 包装方法
+  plannumber: GB/T 16928

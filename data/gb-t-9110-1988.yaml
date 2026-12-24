@@ -1,0 +1,59 @@
+---
+id: GBT91101988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原油立式金属罐计量  油量计量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原油立式金属罐计量  油量计量方法
+  type: main
+- language: en
+  script: Latn
+  content: Crude oil vertical metal tank measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Crude oil vertical metal tank measurement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=889A4F8186C5871630045923A19F1B2D
+docidentifier:
+- content: GB/T 9110-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-04-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9110-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 9110

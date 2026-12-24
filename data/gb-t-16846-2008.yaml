@@ -1,0 +1,61 @@
+---
+id: GBT168462008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用超声诊断设备声输出公布要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用超声诊断设备声输出公布要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirement for the declaration of the acoustic output of medical diagnostic
+    ultrasonic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirement for the declaration of the acoustic output of medical diagnostic
+    ultrasonic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EA48DA3676616345112C972A9070B598
+docidentifier:
+- content: GB/T 16846-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 16846-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C41
+    text: 医用超声、激光、高频仪器设备
+  plannumber: GB/T 16846

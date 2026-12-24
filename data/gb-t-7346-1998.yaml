@@ -1,0 +1,59 @@
+---
+id: GBT73461998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 控制电机基本外形结构型式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 控制电机基本外形结构型式
+  type: main
+- language: en
+  script: Latn
+  content: Basic outline constructional type for controlmotors and feedback components
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic outline constructional type for controlmotors and feedback components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=721F093DB2B42DC86096E2EF602B2703
+docidentifier:
+- content: GB/T 7346-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-01-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 7346-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L33
+    text: 电子设备专用微特电机
+  plannumber: GB/T 7346

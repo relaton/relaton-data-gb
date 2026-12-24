@@ -1,0 +1,56 @@
+---
+id: GBT298382013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 燃料电池  模块
+  type: title-main
+- language: zh
+  script: Hans
+  content: 燃料电池  模块
+  type: main
+- language: en
+  script: Latn
+  content: Fuel cell modules
+  type: title-main
+- language: en
+  script: Latn
+  content: Fuel cell modules
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=46DE3B7483041516477AEA64CF2E8368
+docidentifier:
+- content: GB/T 29838-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29838-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F19
+    text: 新能源及其他
+  plannumber: GB/T 29838

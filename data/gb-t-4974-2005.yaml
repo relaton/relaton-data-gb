@@ -1,0 +1,59 @@
+---
+id: GBT49742005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空压机、凿岩机械与气动工具  优先压力
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空压机、凿岩机械与气动工具  优先压力
+  type: main
+- language: en
+  script: Latn
+  content: Compressors
+  type: title-main
+- language: en
+  script: Latn
+  content: Compressors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EEEB5E41465F8425F1688C718ED240A6
+docidentifier:
+- content: GB/T 4974-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 4974-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J84
+    text: 凿岩机械
+  plannumber: GB/T 4974

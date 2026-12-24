@@ -1,0 +1,59 @@
+---
+id: GB187962005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蜂蜜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蜂蜜
+  type: main
+- language: en
+  script: Latn
+  content: Honey
+  type: title-main
+- language: en
+  script: Latn
+  content: Honey
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=75F002FB45DAA43592F5E2E316D3E5C3
+docidentifier:
+- content: GB 18796-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.180.10
+    text: Sugar and sugar products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 18796-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X31
+    text: 制糖
+  plannumber: GB 18796

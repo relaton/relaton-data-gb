@@ -1,0 +1,59 @@
+---
+id: GB1404871998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  辅助电器  第1部分:铜导体的接线端子排
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压开关设备和控制设备  辅助电器  第1部分:铜导体的接线端子排
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=60FD46748100A031517AA2C13A063FE2
+docidentifier:
+- content: GB 14048.7-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1998'
+      content: GB 14048.7-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB 14048

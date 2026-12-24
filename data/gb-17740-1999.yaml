@@ -1,0 +1,59 @@
+---
+id: GB177401999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地震震级的规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地震震级的规定
+  type: main
+- language: en
+  script: Latn
+  content: General ruler for earthquake magnitude
+  type: title-main
+- language: en
+  script: Latn
+  content: General ruler for earthquake magnitude
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4056CAC2E30930CFE47A42C84575D10F
+docidentifier:
+- content: GB 17740-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-04-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.120.25
+    text: Seismic and vibration protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 17740-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: P15
+    text: 工程抗震
+  plannumber: GB 17740

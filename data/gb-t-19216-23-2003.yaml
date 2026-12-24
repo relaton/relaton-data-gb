@@ -1,0 +1,60 @@
+---
+id: GBT19216232003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '在火焰条件下电缆或光缆的线路完整性试验  第23部分: 试验步骤和要求  数据电缆'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '在火焰条件下电缆或光缆的线路完整性试验  第23部分: 试验步骤和要求  数据电缆'
+  type: main
+- language: en
+  script: Latn
+  content: Tests for electric cables under fire conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: Tests for electric cables under fire conditions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58F33BCB119C2B8693E1680DFC63F376
+docidentifier:
+- content: GB/T 19216.23-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 23
+      origyr: '2003'
+      content: GB/T 19216.23-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 19216

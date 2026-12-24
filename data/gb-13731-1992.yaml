@@ -1,0 +1,58 @@
+---
+id: GB137311992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 药用明胶硬胶囊
+  type: title-main
+- language: zh
+  script: Hans
+  content: 药用明胶硬胶囊
+  type: main
+- language: en
+  script: Latn
+  content: Hard gelatin capsule for medicine
+  type: title-main
+- language: en
+  script: Latn
+  content: Hard gelatin capsule for medicine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=85BB0D9F301859D32D1425FDB5EE1998
+docidentifier:
+- content: GB 13731-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-10-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.120-30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13731-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C08
+    text: 标志、包装、运输、贮存
+  plannumber: GB 13731

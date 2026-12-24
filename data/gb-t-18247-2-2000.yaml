@@ -1,0 +1,60 @@
+---
+id: GBT1824722000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 主要花卉产品等级  第2部分:盆花
+  type: title-main
+- language: zh
+  script: Hans
+  content: 主要花卉产品等级  第2部分:盆花
+  type: main
+- language: en
+  script: Latn
+  content: Product grade for major ornamental plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Product grade for major ornamental plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=36A8A2A5363702B4FA2F82FCC6F7AF3D
+docidentifier:
+- content: GB/T 18247.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-11-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 18247.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B62
+    text: 观赏植物
+  plannumber: GB/T 18247

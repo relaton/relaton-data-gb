@@ -1,0 +1,70 @@
+---
+id: GBT4818812026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光伏系统用额定电压1.5kV直流电缆 第1部分：铜导体电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光伏系统用额定电压1.5kV直流电缆 第1部分：铜导体电缆
+  type: main
+- language: en
+  script: Latn
+  content: Electric cables for photovoltaic systems with a voltage rating of 1
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric cables for photovoltaic systems with a voltage rating of 1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F4569218830DFF40305270A1BE5DECC6
+docidentifier:
+- content: GB/T 48188.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 48188.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K 13
+  plannumber: GB/T 48188

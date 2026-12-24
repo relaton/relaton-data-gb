@@ -1,0 +1,70 @@
+---
+id: GB81592011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 矿用一氧化碳过滤式自救器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 矿用一氧化碳过滤式自救器
+  type: main
+- language: en
+  script: Latn
+  content: Mines filter self
+  type: title-main
+- language: en
+  script: Latn
+  content: Mines filter self
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=938022EA0E22D1AD15AB2F9F5C36FBB8
+docidentifier:
+- content: GB 8159-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.30
+    text: Respiratory protective devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB 8159-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 8159

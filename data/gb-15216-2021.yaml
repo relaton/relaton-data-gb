@@ -1,0 +1,70 @@
+---
+id: GB152162021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 全球海上遇险和安全系统     搜救雷达应答器性能和测试要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 全球海上遇险和安全系统     搜救雷达应答器性能和测试要求
+  type: main
+- language: en
+  script: Latn
+  content: Global maritime distress and safety system
+  type: title-main
+- language: en
+  script: Latn
+  content: Global maritime distress and safety system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ADD7546B04FC385D773C20C2950247CD
+docidentifier:
+- content: GB 15216-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-08-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB 15216-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R28
+    text: 船舶通信、导航设备的管理、使用及维修
+  plannumber: GB 15216

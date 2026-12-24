@@ -1,0 +1,59 @@
+---
+id: GBT100161988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 林木种子贮藏
+  type: title-main
+- language: zh
+  script: Hans
+  content: 林木种子贮藏
+  type: main
+- language: en
+  script: Latn
+  content: Tree seed storage
+  type: title-main
+- language: en
+  script: Latn
+  content: Tree seed storage
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F01D59D4974F6F0E9BC0779A2DC6989
+docidentifier:
+- content: GB/T 10016-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.40
+    text: Landscaping and silviculture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10016-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B61
+    text: 种子、苗木、苗圃
+  plannumber: GB/T 10016

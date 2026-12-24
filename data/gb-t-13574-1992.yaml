@@ -1,0 +1,59 @@
+---
+id: GBT135741992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属切削机床  静刚度检验通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属切削机床  静刚度检验通则
+  type: main
+- language: en
+  script: Latn
+  content: Metal
+  type: title-main
+- language: en
+  script: Latn
+  content: Metal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5B2A0DC4927ADCC09231D243A1FD1322
+docidentifier:
+- content: GB/T 13574-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.080'
+    text: Machine tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13574-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J50
+    text: 机床综合
+  plannumber: GB/T 13574

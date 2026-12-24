@@ -1,0 +1,60 @@
+---
+id: GB700012002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灯具一般安全要求与试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灯具一般安全要求与试验
+  type: main
+- language: en
+  script: Latn
+  content: General safety requirements and tests for luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: General safety requirements and tests for luminaires
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9E7D65C9124B849DCFA6011653EAAF42
+docidentifier:
+- content: GB 7000.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-11-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.01
+    text: Lamps in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB 7000.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K72
+    text: 一般灯具
+  plannumber: GB 7000

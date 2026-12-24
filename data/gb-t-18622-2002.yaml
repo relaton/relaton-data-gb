@@ -1,0 +1,59 @@
+---
+id: GBT186222002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 温室结构设计荷载
+  type: title-main
+- language: zh
+  script: Hans
+  content: 温室结构设计荷载
+  type: main
+- language: en
+  script: Latn
+  content: Greenhouse structure design load
+  type: title-main
+- language: en
+  script: Latn
+  content: Greenhouse structure design load
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=80ED3A4C776BBE892F0BDBBAB8122C29
+docidentifier:
+- content: GB/T 18622-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-01-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.040.30
+    text: Greenhouses and other installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18622-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P85
+    text: 农牧、农垦工程
+  plannumber: GB/T 18622

@@ -1,0 +1,61 @@
+---
+id: GBT153091994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶货舱温湿度仪技术要求及试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶货舱温湿度仪技术要求及试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements and testing methods for temperature and humidity
+    instruments for cargo hold of vessel
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements and testing methods for temperature and humidity
+    instruments for cargo hold of vessel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D5B0A6498D0A2BCAE7E890B3470C230
+docidentifier:
+- content: GB/T 15309-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15309-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N11
+    text: 温度与压力仪表
+  plannumber: GB/T 15309

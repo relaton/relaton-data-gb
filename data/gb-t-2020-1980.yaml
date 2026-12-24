@@ -1,0 +1,59 @@
+---
+id: GBT20201980
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理交换用9磁道12.7毫米宽32行/毫米记录磁带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理交换用9磁道12.7毫米宽32行/毫米记录磁带
+  type: main
+- language: en
+  script: Latn
+  content: Recording magnetic tape with 9 magnetic tracks
+  type: title-main
+- language: en
+  script: Latn
+  content: Recording magnetic tape with 9 magnetic tracks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE24F2B7CF686A92E3A5A3A2BD2E01E9
+docidentifier:
+- content: GB/T 2020-1980
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1980-09-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.220.20
+    text: Magnetic storage devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1980'
+      content: GB/T 2020-1980
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 2020

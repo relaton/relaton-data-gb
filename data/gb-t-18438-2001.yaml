@@ -1,0 +1,59 @@
+---
+id: GBT184382001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 港口起重机  验收试验规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 港口起重机  验收试验规则
+  type: main
+- language: en
+  script: Latn
+  content: Harbour crane
+  type: title-main
+- language: en
+  script: Latn
+  content: Harbour crane
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A22CD43488037DEC007C0AC17258D140
+docidentifier:
+- content: GB/T 18438-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18438-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R46
+    text: 港口装卸机械及属具
+  plannumber: GB/T 18438

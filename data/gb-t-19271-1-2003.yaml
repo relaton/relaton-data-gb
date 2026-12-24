@@ -1,0 +1,60 @@
+---
+id: GBT1927112003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 雷电电磁脉冲的防护  第1部分:通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 雷电电磁脉冲的防护  第1部分:通则
+  type: main
+- language: en
+  script: Latn
+  content: Protection against lightning electromagnetic impulse
+  type: title-main
+- language: en
+  script: Latn
+  content: Protection against lightning electromagnetic impulse
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65FD8C36A2A480A6B30AAC24158BDDB8
+docidentifier:
+- content: GB/T 19271.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 19271.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/T 19271

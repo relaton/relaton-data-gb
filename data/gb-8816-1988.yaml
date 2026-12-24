@@ -1,0 +1,59 @@
+---
+id: GB88161988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  异构化乳糖液
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  异构化乳糖液
+  type: main
+- language: en
+  script: Latn
+  content: Food additive
+  type: title-main
+- language: en
+  script: Latn
+  content: Food additive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0ADB2333BB3FE5C324DC0C1639D69AE2
+docidentifier:
+- content: GB 8816-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 8816-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X41
+    text: 天然食品添加剂
+  plannumber: GB 8816

@@ -1,0 +1,60 @@
+---
+id: GBT1149711989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体集成电路CMOS电路系列和品种  54/74 HC 系列的品种
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体集成电路CMOS电路系列和品种  54/74 HC 系列的品种
+  type: main
+- language: en
+  script: Latn
+  content: Series and products for CMOS semiconductor integrated circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Series and products for CMOS semiconductor integrated circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8BC60B9E293E1086B734D40502C4676A
+docidentifier:
+- content: GB/T 11497.1-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1989'
+      content: GB/T 11497.1-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 11497

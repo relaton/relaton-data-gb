@@ -1,0 +1,59 @@
+---
+id: GBT68651986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 语种熟练程度代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 语种熟练程度代码
+  type: main
+- language: en
+  script: Latn
+  content: Codes for levels of mastering foreign and national languages
+  type: title-main
+- language: en
+  script: Latn
+  content: Codes for levels of mastering foreign and national languages
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AB7FBC7B7753EE413CDC129BCD2D72F4
+docidentifier:
+- content: GB/T 6865-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-09-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6865-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 6865

@@ -1,0 +1,60 @@
+---
+id: GBT1963912014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通用阀控式铅酸蓄电池  第1部分：技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通用阀控式铅酸蓄电池  第1部分：技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General purpose valve
+  type: title-main
+- language: en
+  script: Latn
+  content: General purpose valve
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0DCE94B37E344FA871790A2787CC6DD9
+docidentifier:
+- content: GB/T 19639.1-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2014'
+      content: GB/T 19639.1-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K84
+    text: 蓄电能装置
+  plannumber: GB/T 19639

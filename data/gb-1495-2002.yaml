@@ -1,0 +1,61 @@
+---
+id: GB14952002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车加速行驶车外噪声限值及测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车加速行驶车外噪声限值及测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for noise emitted by accelerating motor
+    vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for noise emitted by accelerating motor
+    vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7012FD9275A2600D696B2D95DC724D55
+docidentifier:
+- content: GB 1495-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-01-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB 1495-2002
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB 1495

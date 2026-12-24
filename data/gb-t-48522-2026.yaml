@@ -1,0 +1,69 @@
+---
+id: GBT485222026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钛及钛合金连续油管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钛及钛合金连续油管
+  type: main
+- language: en
+  script: Latn
+  content: Titanium and titanium alloy coiled tubing
+  type: title-main
+- language: en
+  script: Latn
+  content: Titanium and titanium alloy coiled tubing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C83AE3179CF331AB878D21EACBE0B3B2
+docidentifier:
+- content: GB/T 48522-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 48522-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E 92
+  plannumber: GB/T 48522

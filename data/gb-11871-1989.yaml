@@ -1,0 +1,59 @@
+---
+id: GB118711989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用柴油机辐射的空气噪声限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用柴油机辐射的空气噪声限值
+  type: main
+- language: en
+  script: Latn
+  content: Limits of airborne noise emitted by marine diesel engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits of airborne noise emitted by marine diesel engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=029D69CF64737664759303A0510DD88B
+docidentifier:
+- content: GB 11871-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11871-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U44
+    text: 船用内燃机
+  plannumber: GB 11871

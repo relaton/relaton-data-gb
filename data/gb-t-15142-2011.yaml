@@ -1,0 +1,59 @@
+---
+id: GBT151422011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 含碱性或其它非酸性电解质的蓄电池和蓄电池组  方形排气式镉镍单体蓄电池
+  type: title-main
+- language: zh
+  script: Hans
+  content: 含碱性或其它非酸性电解质的蓄电池和蓄电池组  方形排气式镉镍单体蓄电池
+  type: main
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non
+  type: title-main
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DADFF637A37AA9E1F5F43DFDBA754EE8
+docidentifier:
+- content: GB/T 15142-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.01
+    text: Galvanic cells and batteries in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 15142-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K82
+    text: 化学电源
+  plannumber: GB/T 15142

@@ -1,0 +1,56 @@
+---
+id: GB123491990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业企业厂界噪声测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业企业厂界噪声测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Method of measuring noise at boundary of industrial enterprises
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of measuring noise at boundary of industrial enterprises
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1A33678BE074B69BD19EB0C3E4DE4F33
+docidentifier:
+- content: GB 12349-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-05-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12349-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB 12349

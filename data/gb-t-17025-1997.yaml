@@ -1,0 +1,59 @@
+---
+id: GBT170251997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用电位器  第4部分:分规范  单圈旋转功率电位器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用电位器  第4部分:分规范  单圈旋转功率电位器
+  type: main
+- language: en
+  script: Latn
+  content: Potentiometers for use in electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Potentiometers for use in electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7AA7B3C052E0EF4C6660D287B4D017B1
+docidentifier:
+- content: GB/T 17025-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-10-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.040.20
+    text: Potentiometers, variable resistors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 17025-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L14
+    text: 电位器
+  plannumber: GB/T 17025

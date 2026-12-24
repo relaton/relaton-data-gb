@@ -1,0 +1,58 @@
+---
+id: GBT211902007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸、纸板和瓦楞纸板  压力试验仪的描述与校准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸、纸板和瓦楞纸板  压力试验仪的描述与校准
+  type: main
+- language: en
+  script: Latn
+  content: Paper
+  type: title-main
+- language: en
+  script: Latn
+  content: Paper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2BDDDA9D216192D7A866769650F7BA88
+docidentifier:
+- content: GB/T 21190-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 19.060;85.100
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21190-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N72
+    text: 非金属材料试验机
+  plannumber: GB/T 21190

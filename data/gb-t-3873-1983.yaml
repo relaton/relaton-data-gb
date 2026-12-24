@@ -1,0 +1,70 @@
+---
+id: GBT38731983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通信设备产品包装通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通信设备产品包装通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specifications for products packaging of communication equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: General specifications for products packaging of communication equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9623E945A5EACEED36E6F97F55B3425
+docidentifier:
+- content: GB/T 3873-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1983'
+      content: GB/T 3873-1983
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 3873

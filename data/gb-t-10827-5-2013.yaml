@@ -1,0 +1,60 @@
+---
+id: GBT1082752013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业车辆  安全要求和验证  第5部分：步行式车辆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业车辆  安全要求和验证  第5部分：步行式车辆
+  type: main
+- language: en
+  script: Latn
+  content: Industrial trucks
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial trucks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=09D1E9743C0AF76AACEFE40C93F87514
+docidentifier:
+- content: GB/T 10827.5-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.060'
+    text: Industrial trucks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2013'
+      content: GB/T 10827.5-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J83
+    text: 仓储设备、装卸机械
+  plannumber: GB/T 10827

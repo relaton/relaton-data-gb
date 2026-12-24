@@ -1,0 +1,59 @@
+---
+id: GB15762001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业锅炉水质
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业锅炉水质
+  type: main
+- language: en
+  script: Latn
+  content: Water quality for industrial boilers
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality for industrial boilers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=159E295C46A0B481A32D7761941FFEB7
+docidentifier:
+- content: GB 1576-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.25
+    text: Water for industrial use
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 1576-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z50
+    text: 大气、水、土壤环境质量标准
+  plannumber: GB 1576

@@ -1,0 +1,59 @@
+---
+id: GBT192732003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 企业标准体系  评价与改进
+  type: title-main
+- language: zh
+  script: Hans
+  content: 企业标准体系  评价与改进
+  type: main
+- language: en
+  script: Latn
+  content: Enterprise standard system
+  type: title-main
+- language: en
+  script: Latn
+  content: Enterprise standard system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65617D3F03C648A641031C09FCAC9642
+docidentifier:
+- content: GB/T 19273-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19273-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 19273

@@ -1,0 +1,70 @@
+---
+id: GB68572008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: pH 基准试剂  邻苯二甲酸氢钾
+  type: title-main
+- language: zh
+  script: Hans
+  content: pH 基准试剂  邻苯二甲酸氢钾
+  type: main
+- language: en
+  script: Latn
+  content: 'pH primary reagent '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'pH primary reagent '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CC8AB6F82B8770B4D5ECEF2EA1292D3E
+docidentifier:
+- content: GB 6857-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 6857-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G61
+    text: 基准试剂
+  plannumber: GB 6857

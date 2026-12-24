@@ -1,0 +1,59 @@
+---
+id: GB12071997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电压互感器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电压互感器
+  type: main
+- language: en
+  script: Latn
+  content: Voltage transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Voltage transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A3CB5A9AC8911CD6BD1C8D7059C94687
+docidentifier:
+- content: GB 1207-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-07-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 1207-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB 1207

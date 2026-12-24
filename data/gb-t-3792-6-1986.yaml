@@ -1,0 +1,60 @@
+---
+id: GBT379261986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地图资料著录规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地图资料著录规则
+  type: main
+- language: en
+  script: Latn
+  content: Bibliographical description for cartographic materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Bibliographical description for cartographic materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5B13BA8044BDFCD4FAAB0408875539E0
+docidentifier:
+- content: GB/T 3792.6-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-06-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '1986'
+      content: GB/T 3792.6-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/T 3792

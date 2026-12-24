@@ -1,0 +1,56 @@
+---
+id: GBT134091992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶起居处所空气调节与通风设计参数和计算方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶起居处所空气调节与通风设计参数和计算方法
+  type: main
+- language: en
+  script: Latn
+  content: Air
+  type: title-main
+- language: en
+  script: Latn
+  content: Air
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=98156A2DDED28643F2DE29E2A1B776B9
+docidentifier:
+- content: GB/T 13409-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-03-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.90
+    text: Marine ventilation, air conditioning and heating systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13409-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 13409

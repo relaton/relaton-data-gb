@@ -1,0 +1,58 @@
+---
+id: GBT32611993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理用办公机器和打印机使用的编织打印色带的宽度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理用办公机器和打印机使用的编织打印色带的宽度
+  type: main
+- language: en
+  script: Latn
+  content: Office machines andprinting machines used for information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Office machines andprinting machines used for information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C0D78B849F0AED680F8F95E133D0F2BF
+docidentifier:
+- content: GB/T 3261-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-11-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.260.10
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 3261-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 3261

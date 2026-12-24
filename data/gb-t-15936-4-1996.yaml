@@ -1,0 +1,60 @@
+---
+id: GBT1593641996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理  文本与办公系统  办公文件体系结构(ODA)和交换格式  第四部分:文件轮廓
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理  文本与办公系统  办公文件体系结构(ODA)和交换格式  第四部分:文件轮廓
+  type: main
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD94807F3131CAC7B7540235F964A334
+docidentifier:
+- content: GB/T 15936.4-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1996'
+      content: GB/T 15936.4-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L76
+    text: 文本准备与交换
+  plannumber: GB/T 15936

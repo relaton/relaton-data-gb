@@ -1,0 +1,59 @@
+---
+id: GBT122232005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 部分回转阀门驱动装置的连接
+  type: title-main
+- language: zh
+  script: Hans
+  content: 部分回转阀门驱动装置的连接
+  type: main
+- language: en
+  script: Latn
+  content: Part
+  type: title-main
+- language: en
+  script: Latn
+  content: Part
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F4C845ED2776EA4C7A2FA02DB390EB9
+docidentifier:
+- content: GB/T 12223-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-02-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.060.01
+    text: Valves in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 12223-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J16
+    text: 阀门
+  plannumber: GB/T 12223

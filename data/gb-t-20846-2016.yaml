@@ -1,0 +1,70 @@
+---
+id: GBT208462016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 造船  厨房和具有烹调设备的配餐室的通风及空气处理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 造船  厨房和具有烹调设备的配餐室的通风及空气处理
+  type: main
+- language: en
+  script: Latn
+  content: Shipbuilding
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipbuilding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=09093520A59D28DA8772BB8AC8255615
+docidentifier:
+- content: GB/T 20846-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.90
+    text: Marine ventilation, air conditioning and heating systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 20846-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U13
+    text: 海洋交通运输船总体
+  plannumber: GB/T 20846

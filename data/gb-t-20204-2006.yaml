@@ -1,0 +1,72 @@
+---
+id: GBT202042006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水利水文自动化系统设备检验测试通用技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水利水文自动化系统设备检验测试通用技术规范
+  type: main
+- language: en
+  script: Latn
+  content: General testing specification of automatic system equipment for water resources
+    and hydrology
+  type: title-main
+- language: en
+  script: Latn
+  content: General testing specification of automatic system equipment for water resources
+    and hydrology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2BA19156CEC2295A7195801B135FA4B6
+docidentifier:
+- content: GB/T 20204-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-02-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20204-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N93
+    text: 水文与水利仪器
+  plannumber: GB/T 20204

@@ -1,0 +1,60 @@
+---
+id: GBT2089532007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小艇  稳性和浮性的评定与分类 第3部分：艇体长度小于6m的艇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小艇  稳性和浮性的评定与分类 第3部分：艇体长度小于6m的艇
+  type: main
+- language: en
+  script: Latn
+  content: 'Small craft '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Small craft '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1A3FA160466EE4426D92D727866E9DDF
+docidentifier:
+- content: GB/T 20895.3-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2007'
+      content: GB/T 20895.3-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U18
+    text: 小型船总体
+  plannumber: GB/T 20895

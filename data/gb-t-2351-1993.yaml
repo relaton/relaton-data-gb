@@ -1,0 +1,59 @@
+---
+id: GBT23511993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压气动系统用硬管外径和软管内径
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压气动系统用硬管外径和软管内径
+  type: main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3B34AA0224F907D4750C1CA0703E2BC9
+docidentifier:
+- content: GB/T 2351-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1980-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.100'
+    text: Fluid power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 2351-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 2351

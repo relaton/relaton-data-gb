@@ -1,0 +1,69 @@
+---
+id: GBT104792009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铝制铁道罐车
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铝制铁道罐车
+  type: main
+- language: en
+  script: Latn
+  content: Aluminum rail tank cars
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminum rail tank cars
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E74C4216F1779AF51AF656DB3EA23E35
+docidentifier:
+- content: GB/T 10479-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 45.060.20;55.140;71.120
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 10479-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G93
+    text: 化工设备
+  plannumber: GB/T 10479

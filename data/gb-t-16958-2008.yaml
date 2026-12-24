@@ -1,0 +1,59 @@
+---
+id: GBT169582008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装用双向拉伸聚酯薄膜
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装用双向拉伸聚酯薄膜
+  type: main
+- language: en
+  script: Latn
+  content: Biaxially oriented polyester film for package
+  type: title-main
+- language: en
+  script: Latn
+  content: Biaxially oriented polyester film for package
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=365FA2432C4420709E87E2267426D4A0
+docidentifier:
+- content: GB/T 16958-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.040'
+    text: Packaging materials and accessories
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 16958-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 16958

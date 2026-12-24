@@ -1,0 +1,60 @@
+---
+id: GBT373031992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车和挂车的术语及其定义  车辆尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车和挂车的术语及其定义  车辆尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Motor vehicles and towed vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Motor vehicles and towed vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C0421BE5501F0EBEC1C9AAE68BCA1FF6
+docidentifier:
+- content: GB/T 3730.3-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1992'
+      content: GB/T 3730.3-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T04
+    text: 基础标准与通用方法
+  plannumber: GB/T 3730

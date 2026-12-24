@@ -1,0 +1,60 @@
+---
+id: GBT1798612000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 房产测量规范  第1单元:房产测量规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 房产测量规范  第1单元:房产测量规定
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for estate surveying
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for estate surveying
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B230F002EE8A568698F4EB67956ED39
+docidentifier:
+- content: GB/T 17986.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-02-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB/T 17986.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A78
+    text: 精密工程与地籍测绘
+  plannumber: GB/T 17986

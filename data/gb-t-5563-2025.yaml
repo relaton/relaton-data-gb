@@ -1,0 +1,70 @@
+---
+id: GBT55632025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶和塑料软管及软管组合件  静液压试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶和塑料软管及软管组合件  静液压试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Rubber and plastics hoses and hose assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber and plastics hoses and hose assemblies
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F59D8865E5895DE414794F482CB5C588
+docidentifier:
+- content: GB/T 5563-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.70
+    text: Hoses and hose assemblies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 5563-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/T 5563

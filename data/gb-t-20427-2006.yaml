@@ -1,0 +1,59 @@
+---
+id: GBT204272006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可调高度测微仪及其垫高块
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可调高度测微仪及其垫高块
+  type: main
+- language: en
+  script: Latn
+  content: Height setting micrometers and riser blocks
+  type: title-main
+- language: en
+  script: Latn
+  content: Height setting micrometers and riser blocks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A323F3F83BBCECBC8CAD83FC4AB947F6
+docidentifier:
+- content: GB/T 20427-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-07-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20427-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J42
+    text: 量具与量仪
+  plannumber: GB/T 20427

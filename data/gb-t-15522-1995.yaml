@@ -1,0 +1,59 @@
+---
+id: GBT155221995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: VHS型12.65 mm螺旋扫描盒式录像系统的调频音频记录
+  type: title-main
+- language: zh
+  script: Hans
+  content: VHS型12.65 mm螺旋扫描盒式录像系统的调频音频记录
+  type: main
+- language: en
+  script: Latn
+  content: FM audio recording of helical
+  type: title-main
+- language: en
+  script: Latn
+  content: FM audio recording of helical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5230972540F1323C56548CC9CF8BA691
+docidentifier:
+- content: GB/T 15522-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-04-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15522-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M71
+    text: 录制设备
+  plannumber: GB/T 15522

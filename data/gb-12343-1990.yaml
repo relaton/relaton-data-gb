@@ -1,0 +1,59 @@
+---
+id: GB123431990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 1∶25000、1∶50000地形图编绘规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 1∶25000、1∶50000地形图编绘规范
+  type: main
+- language: en
+  script: Latn
+  content: Compilation specifications for 1
+  type: title-main
+- language: en
+  script: Latn
+  content: Compilation specifications for 1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D2629371BA1D0EDDC47644C51D0B2F3C
+docidentifier:
+- content: GB 12343-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-06-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12343-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A79
+    text: 地图制印
+  plannumber: GB 12343

@@ -1,0 +1,60 @@
+---
+id: GBT1938212003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  圆柱形条筒  第1部分:主要尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  圆柱形条筒  第1部分:主要尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8BC7CA13F691FE175F1B47A8B495CDF4
+docidentifier:
+- content: GB/T 19382.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.10
+    text: Spinning, twisting and texturing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 19382.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 19382

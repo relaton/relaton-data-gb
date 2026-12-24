@@ -1,0 +1,56 @@
+---
+id: GBT20311994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用消防接头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用消防接头
+  type: main
+- language: en
+  script: Latn
+  content: Marine fire
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine fire
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=193CC02A4901A01414BDEA36E2867139
+docidentifier:
+- content: GB/T 2031-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 2031-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U55
+    text: 船用管件
+  plannumber: GB/T 2031

@@ -1,0 +1,70 @@
+---
+id: GB35652005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自行车安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自行车安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for bicycles
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for bicycles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F8194F9434803DB2AC097678AEC965E7
+docidentifier:
+- content: GB 3565-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-05-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.150'
+    text: Cycles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 3565-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y14
+    text: 自行车
+  plannumber: GB 3565

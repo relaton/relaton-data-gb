@@ -1,0 +1,59 @@
+---
+id: GBT114901989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 彩色显像管管基尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 彩色显像管管基尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions of base for colour picture tube
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of base for colour picture tube
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1374A7561F4564DA5F8140D1D2198E65
+docidentifier:
+- content: GB/T 11490-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.100'
+    text: Electronic tubes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11490-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L38
+    text: 电子束管
+  plannumber: GB/T 11490

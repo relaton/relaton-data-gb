@@ -1,0 +1,70 @@
+---
+id: GBT244602009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 太阳能光伏照明装置总技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 太阳能光伏照明装置总技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Generic technical specificationg of solar photovoltaic
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic technical specificationg of solar photovoltaic
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BBF1F130CAB2EE69CF8261D357ED4024
+docidentifier:
+- content: GB/T 24460-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.140'
+    text: Lamps and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24460-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K70
+    text: 电气照明综合
+  plannumber: GB/T 24460

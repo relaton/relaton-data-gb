@@ -1,0 +1,59 @@
+---
+id: GBT124401990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 炸药猛度试验  铅柱压缩法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 炸药猛度试验  铅柱压缩法
+  type: main
+- language: en
+  script: Latn
+  content: Explosive
+  type: title-main
+- language: en
+  script: Latn
+  content: Explosive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B1F790F78B98414F942040CB76F145D1
+docidentifier:
+- content: GB/T 12440-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-07-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12440-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G89
+    text: 火工产品
+  plannumber: GB/T 12440

@@ -1,0 +1,70 @@
+---
+id: GBT436342024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 法医学 尸体检验职业防护指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 法医学 尸体检验职业防护指南
+  type: main
+- language: en
+  script: Latn
+  content: Forensic medicine
+  type: title-main
+- language: en
+  script: Latn
+  content: Forensic medicine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=870170A1977479675505232FB5C37C23
+docidentifier:
+- content: GB/T 43634-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 43634-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C06
+    text: 法医
+  plannumber: GB/T 43634

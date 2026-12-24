@@ -1,0 +1,59 @@
+---
+id: GBT39762002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 学校课桌椅功能尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 学校课桌椅功能尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Functional sizes of chairs and desks for educational institutions
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional sizes of chairs and desks for educational institutions
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=46C99D22F18599CCB867201B72DA2DA5
+docidentifier:
+- content: GB/T 3976-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-05-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 3976-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C56
+    text: 学校卫生
+  plannumber: GB/T 3976

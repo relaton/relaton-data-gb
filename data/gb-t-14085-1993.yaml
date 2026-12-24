@@ -1,0 +1,59 @@
+---
+id: GBT140851993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理系统  计算机系统配置图符号及约定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理系统  计算机系统配置图符号及约定
+  type: main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DB0D4B1FE3E33B26AFB515AA3C2DE55
+docidentifier:
+- content: GB/T 14085-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.160'
+    text: Microprocessor systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14085-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L77
+    text: 软件工程
+  plannumber: GB/T 14085

@@ -1,0 +1,59 @@
+---
+id: GB119592008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  香叶(精)油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  香叶(精)油
+  type: main
+- language: en
+  script: Latn
+  content: 'Food additive '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Food additive '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=50CF270F89EE108DDC64F7F33C847CFF
+docidentifier:
+- content: GB 11959-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 11959-2008
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X44
+    text: 食用香料
+  plannumber: GB 11959

@@ -1,0 +1,72 @@
+---
+id: GBT457362025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航天器姿态和轨道控制系统稳定运行要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航天器姿态和轨道控制系统稳定运行要求
+  type: main
+- language: en
+  script: Latn
+  content: Stable operation requirements for  spacecraft attitude and orbit control
+    system
+  type: title-main
+- language: en
+  script: Latn
+  content: Stable operation requirements for  spacecraft attitude and orbit control
+    system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CBBC808626A2DA8AA23D7EC04727C595
+docidentifier:
+- content: GB/T 45736-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-05-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45736-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V73
+    text: 航天器控制导引系统
+  plannumber: GB/T 45736

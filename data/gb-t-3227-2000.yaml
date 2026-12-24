@@ -1,0 +1,59 @@
+---
+id: GBT32272000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 螺栓螺母用装配工具  机动套筒工具的传动四方
+  type: title-main
+- language: zh
+  script: Hans
+  content: 螺栓螺母用装配工具  机动套筒工具的传动四方
+  type: main
+- language: en
+  script: Latn
+  content: Assembly tools for screws and nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Assembly tools for screws and nuts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC75A3A3C550332A215D58774E2761D3
+docidentifier:
+- content: GB/T 3227-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.01
+    text: Hand-held tools in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 3227-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J48
+    text: 气动工具
+  plannumber: GB/T 3227

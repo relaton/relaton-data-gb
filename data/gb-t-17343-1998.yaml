@@ -1,0 +1,59 @@
+---
+id: GBT173431998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装容器  方桶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装容器  方桶
+  type: main
+- language: en
+  script: Latn
+  content: Packing containers
+  type: title-main
+- language: en
+  script: Latn
+  content: Packing containers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F0CB018E4215D211C7E866B6889A8CBD
+docidentifier:
+- content: GB/T 17343-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.140'
+    text: Barrels. Drums. Canisters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17343-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 17343

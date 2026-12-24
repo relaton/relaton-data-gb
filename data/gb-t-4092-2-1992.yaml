@@ -1,0 +1,60 @@
+---
+id: GBT409221992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 程序设计语言COBOL  核心模块
+  type: title-main
+- language: zh
+  script: Hans
+  content: 程序设计语言COBOL  核心模块
+  type: main
+- language: en
+  script: Latn
+  content: Programming language COBOL
+  type: title-main
+- language: en
+  script: Latn
+  content: Programming language COBOL
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7CB2CC2EC70158D98A4C1008B3F22DC8
+docidentifier:
+- content: GB/T 4092.2-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-10-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.060'
+    text: Languages used in information technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1992'
+      content: GB/T 4092.2-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L74
+    text: 程序语言
+  plannumber: GB/T 4092

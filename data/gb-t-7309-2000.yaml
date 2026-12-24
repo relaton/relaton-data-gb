@@ -1,0 +1,59 @@
+---
+id: GBT73092000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 盒式录音磁带通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 盒式录音磁带通用规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification for audio cassettes
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for audio cassettes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=067A7CA849A38A39E16DCA2E034D34C9
+docidentifier:
+- content: GB/T 7309-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.30
+    text: Audio systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 7309-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G83
+    text: 磁记录材料
+  plannumber: GB/T 7309

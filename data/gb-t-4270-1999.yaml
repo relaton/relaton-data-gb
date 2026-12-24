@@ -1,0 +1,61 @@
+---
+id: GBT42701999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 技术文件用热工图形符号与文字代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 技术文件用热工图形符号与文字代号
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols and letter codes for thermal engineering in the technical
+    documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols and letter codes for thermal engineering in the technical
+    documentation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0ED2C34EDA750FCA56346F0E00C177B2
+docidentifier:
+- content: GB/T 4270-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 4270-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F04
+    text: 基础标准与通用方法
+  plannumber: GB/T 4270

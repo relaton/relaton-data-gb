@@ -1,0 +1,59 @@
+---
+id: GBT14731988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铅及铅锑合金棒
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铅及铅锑合金棒
+  type: main
+- language: en
+  script: Latn
+  content: Lead and lead
+  type: title-main
+- language: en
+  script: Latn
+  content: Lead and lead
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=89C0DB8BDF17BD12B2BFD15337E49E2D
+docidentifier:
+- content: GB/T 1473-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 1473-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 1473

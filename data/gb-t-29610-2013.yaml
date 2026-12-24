@@ -1,0 +1,70 @@
+---
+id: GBT296102013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶制品  多溴联苯和多溴二苯醚的测定  气相色谱-质谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶制品  多溴联苯和多溴二苯醚的测定  气相色谱-质谱法
+  type: main
+- language: en
+  script: Latn
+  content: 'Rubber products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rubber products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0C0C28B32319B17D008FDC1D396B3B3B
+docidentifier:
+- content: GB/T 29610-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29610-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G40
+    text: 橡胶制品综合
+  plannumber: GB/T 29610

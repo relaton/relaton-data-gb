@@ -1,0 +1,70 @@
+---
+id: GB27142003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 酱腌菜卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 酱腌菜卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for preserved vegetables
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for preserved vegetables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A0F7131320D0D686EF2976251D6D144
+docidentifier:
+- content: GB 2714-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.020'
+    text: Processes in the food industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 2714-2003
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 2714

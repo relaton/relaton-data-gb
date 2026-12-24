@@ -1,0 +1,61 @@
+---
+id: GBT95411988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 在普通电话交换网和点对点二线租用电话型电路上使用标准化的回波抵消技术的2400比特/ 秒双工调制解调器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 在普通电话交换网和点对点二线租用电话型电路上使用标准化的回波抵消技术的2400比特/ 秒双工调制解调器
+  type: main
+- language: en
+  script: Latn
+  content: 2400 bits per second duplex modem using the echo cancellation technique
+    standardized for use on the general switched telephone network and on point
+  type: title-main
+- language: en
+  script: Latn
+  content: 2400 bits per second duplex modem using the echo cancellation technique
+    standardized for use on the general switched telephone network and on point
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1660BFA6564446D9030B8D0146AC0CAE
+docidentifier:
+- content: GB/T 9541-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9541-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M32
+    text: 数据通信设备
+  plannumber: GB/T 9541

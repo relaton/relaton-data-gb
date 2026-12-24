@@ -1,0 +1,72 @@
+---
+id: GBT418232022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂安全重要物项用焊接材料质量管理规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂安全重要物项用焊接材料质量管理规范
+  type: main
+- language: en
+  script: Latn
+  content: Quality management specification of welding materials for items important
+    to safety in nuclear power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality management specification of welding materials for items important
+    to safety in nuclear power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F80308D888D86AE818328BC8D627C007
+docidentifier:
+- content: GB/T 41823-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41823-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F69
+    text: 核反应堆与核电厂核岛设备
+  plannumber: GB/T 41823

@@ -1,0 +1,59 @@
+---
+id: GB129431991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 苹果无病毒母本树和苗木检疫规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 苹果无病毒母本树和苗木检疫规程
+  type: main
+- language: en
+  script: Latn
+  content: Plant quarantine rules for mother tree and seedling of virus
+  type: title-main
+- language: en
+  script: Latn
+  content: Plant quarantine rules for mother tree and seedling of virus
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AEBC0FB379DA0B98214425AB78EAB197
+docidentifier:
+- content: GB 12943-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-06-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 12943-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B16
+    text: 植物检疫、病虫害防治
+  plannumber: GB 12943

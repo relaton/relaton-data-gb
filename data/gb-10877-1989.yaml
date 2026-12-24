@@ -1,0 +1,59 @@
+---
+id: GB108771989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 氧气瓶阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 氧气瓶阀
+  type: main
+- language: en
+  script: Latn
+  content: Valves for oxygen cylinders
+  type: title-main
+- language: en
+  script: Latn
+  content: Valves for oxygen cylinders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BBA67EF49F446EC32F869DDF757A9493
+docidentifier:
+- content: GB 10877-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 10877-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB 10877

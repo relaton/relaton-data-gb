@@ -1,0 +1,72 @@
+---
+id: GBT142682008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家基本比例尺地形图更新规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家基本比例尺地形图更新规范
+  type: main
+- language: en
+  script: Latn
+  content: Revision specifications for the national fundamental scale topographic
+    maps
+  type: title-main
+- language: en
+  script: Latn
+  content: Revision specifications for the national fundamental scale topographic
+    maps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EB46E115F467C49D441A0B75F6C113C2
+docidentifier:
+- content: GB/T 14268-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 14268-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A75
+    text: 测绘综合
+  plannumber: GB/T 14268

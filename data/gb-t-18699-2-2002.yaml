@@ -1,0 +1,60 @@
+---
+id: GBT1869922002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  隔声罩的隔声性能测定  第2部分:现场测量(验收和验证用)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  隔声罩的隔声性能测定  第2部分:现场测量(验收和验证用)
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BF9F11D3B5C35919391CC93723634FA7
+docidentifier:
+- content: GB/T 18699.2-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2002'
+      content: GB/T 18699.2-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB/T 18699

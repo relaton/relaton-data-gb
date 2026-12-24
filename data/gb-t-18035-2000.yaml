@@ -1,0 +1,59 @@
+---
+id: GBT180352000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 贵金属及其合金牌号表示方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 贵金属及其合金牌号表示方法
+  type: main
+- language: en
+  script: Latn
+  content: Precious metals and its alloys designation system
+  type: title-main
+- language: en
+  script: Latn
+  content: Precious metals and its alloys designation system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71117113A73ECF74CA5FF50AE87109B4
+docidentifier:
+- content: GB/T 18035-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.120'
+    text: Non-ferrous metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18035-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H68
+    text: 贵金属及其合金
+  plannumber: GB/T 18035

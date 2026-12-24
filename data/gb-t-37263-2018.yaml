@@ -1,0 +1,70 @@
+---
+id: GBT372632018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高密度聚乙烯外护管聚氨酯发泡预制直埋保温钢塑复合管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高密度聚乙烯外护管聚氨酯发泡预制直埋保温钢塑复合管
+  type: main
+- language: en
+  script: Latn
+  content: Prefabricated directly buried insulating plastic
+  type: title-main
+- language: en
+  script: Latn
+  content: Prefabricated directly buried insulating plastic
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DD2D1DBED8610F36D2A6CF79134D324C
+docidentifier:
+- content: GB/T 37263-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.10
+    text: Central heating systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 37263-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P46
+    text: 供热、采暖工程
+  plannumber: GB/T 37263

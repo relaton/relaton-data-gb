@@ -1,0 +1,70 @@
+---
+id: GBT305032014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用制氮装置通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用制氮装置通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification for marine nitrogen gas generator
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for marine nitrogen gas generator
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB0C3198FBA1B5CBE3E3CA4756763DEF
+docidentifier:
+- content: GB/T 30503-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30503-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U42
+    text: 机舱设备
+  plannumber: GB/T 30503

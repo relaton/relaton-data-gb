@@ -1,0 +1,71 @@
+---
+id: GBT2011132008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气绝缘系统  热评定规程  第3部分：包封线圈模型的特殊要求  散绕绕组电气绝缘系统(EIS)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气绝缘系统  热评定规程  第3部分：包封线圈模型的特殊要求  散绕绕组电气绝缘系统(EIS)
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical insulation systems '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical insulation systems '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AFE7DA5E93E7E4A57AC9D0A867375F58
+docidentifier:
+- content: GB/T 20111.3-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2008'
+      content: GB/T 20111.3-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 20111

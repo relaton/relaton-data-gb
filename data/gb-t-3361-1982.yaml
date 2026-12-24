@@ -1,0 +1,67 @@
+---
+id: GBT33611982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数据的统计处理和解释  在成对观测值情形下两个均值的比较
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数据的统计处理和解释  在成对观测值情形下两个均值的比较
+  type: main
+- language: en
+  script: Latn
+  content: Statistical interpretation of data
+  type: title-main
+- language: en
+  script: Latn
+  content: Statistical interpretation of data
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7BDB89832F39116A50145655EC436691
+docidentifier:
+- content: GB/T 3361-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3361-1982
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 3361

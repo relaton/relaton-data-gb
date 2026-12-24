@@ -1,0 +1,59 @@
+---
+id: GBT92181988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 35mm电影放映片夹  尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 35mm电影放映片夹  尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Reels for 35mm motion picture projectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Reels for 35mm motion picture projectors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C82A10119376507C869730AA78AF801F
+docidentifier:
+- content: GB/T 9218-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9218-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N42
+    text: 放映设备及其配件
+  plannumber: GB/T 9218

@@ -1,0 +1,71 @@
+---
+id: GBT18802222019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压电涌保护器  第22部分：电信和信号网络的电涌保护器  选择和使用导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压电涌保护器  第22部分：电信和信号网络的电涌保护器  选择和使用导则
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7965C2EB8CA565A898514803560372E6
+docidentifier:
+- content: GB/T 18802.22-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 22
+      origyr: '2019'
+      content: GB/T 18802.22-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/T 18802

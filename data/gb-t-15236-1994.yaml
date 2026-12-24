@@ -1,0 +1,59 @@
+---
+id: GBT152361994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 职业安全卫生术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 职业安全卫生术语
+  type: main
+- language: en
+  script: Latn
+  content: Terms of occupational safety and health
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms of occupational safety and health
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1B3D1BA4ED5AAED07D4993651CAAE50F
+docidentifier:
+- content: GB/T 15236-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-10-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15236-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C65
+    text: 劳动安全技术综合
+  plannumber: GB/T 15236

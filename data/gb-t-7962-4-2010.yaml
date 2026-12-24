@@ -1,0 +1,71 @@
+---
+id: GBT796242010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无色光学玻璃测试方法  第4部分：折射率温度系数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无色光学玻璃测试方法  第4部分：折射率温度系数
+  type: main
+- language: en
+  script: Latn
+  content: 'Test methods of colourless optical glass '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test methods of colourless optical glass '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ADE4460E1D2AC3A8004D05CB3E12F4B1
+docidentifier:
+- content: GB/T 7962.4-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.01
+    text: Glass in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2010'
+      content: GB/T 7962.4-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N05
+    text: 仪器、仪表用材料和元件
+  plannumber: GB/T 7962

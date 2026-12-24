@@ -1,0 +1,60 @@
+---
+id: GBT94411985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 螺钉用十字槽
+  type: title-main
+- language: zh
+  script: Hans
+  content: 螺钉用十字槽
+  type: main
+- language: en
+  script: Latn
+  content: Cross recesses for screws
+  type: title-main
+- language: en
+  script: Latn
+  content: Cross recesses for screws
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8F19D6D72A3749748F5ABC0B75B5A654
+docidentifier:
+- content: GB/T 944.1-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-08-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1985'
+      content: GB/T 944.1-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J05
+    text: 结构要素
+  plannumber: GB/T 944

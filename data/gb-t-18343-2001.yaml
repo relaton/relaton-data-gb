@@ -1,0 +1,56 @@
+---
+id: GBT183432001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车盘式制动器修理技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车盘式制动器修理技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specification for automobile disk brakes being overhauled
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for automobile disk brakes being overhauled
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD42255C13193506748FD0DF40AEC2CF
+docidentifier:
+- content: GB/T 18343-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18343-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R16
+    text: 公路车辆使用、维护与修理
+  plannumber: GB/T 18343

@@ -1,0 +1,71 @@
+---
+id: GBT2424221986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品基本环境试验规程  温度(低温、高温)和振动 (正弦) 综合试验导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品基本环境试验规程  温度(低温、高温)和振动 (正弦) 综合试验导则
+  type: main
+- language: en
+  script: Latn
+  content: Basic environmental testing procedures for electric and electronic products
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic environmental testing procedures for electric and electronic products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2493E95C677469A21D745162F8D5F5AC
+docidentifier:
+- content: GB/T 2424.22-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 22
+      origyr: '1986'
+      content: GB/T 2424.22-1986
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2424

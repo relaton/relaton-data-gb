@@ -1,0 +1,60 @@
+---
+id: GBT27322006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚动轴承  推力轴承  外形尺寸总方案
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚动轴承  推力轴承  外形尺寸总方案
+  type: main
+- language: en
+  script: Latn
+  content: 'Rolling bearings '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rolling bearings '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=04E495F88EA31B78E5102EEC48B4C076
+docidentifier:
+- content: GB/T 273.2-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-01-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2006'
+      content: GB/T 273.2-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 273

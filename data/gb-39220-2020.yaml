@@ -1,0 +1,61 @@
+---
+id: GB392202020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 直流输电工程合成电场限值及其监测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 直流输电工程合成电场限值及其监测方法
+  type: main
+- language: en
+  script: Latn
+  content: Limits and monitoring methods of total electric field of DC transmission
+    project
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and monitoring methods of total electric field of DC transmission
+    project
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=069CD10A1BB9AD71FA8F635ED89A06D8
+docidentifier:
+- content: GB 39220-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-10-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB 39220-2020
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F73
+    text: 环境幅射防护与核医学防护
+  plannumber: GB 39220

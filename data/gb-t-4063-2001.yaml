@@ -1,0 +1,59 @@
+---
+id: GBT40632001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蒸汽机车用煤技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蒸汽机车用煤技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Specifications of coals for steam locomotive
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications of coals for steam locomotive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A5FBD952A89F14DAFF0BF13902DF14DB
+docidentifier:
+- content: GB/T 4063-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-03-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 4063-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D22
+    text: 车船、煤气用煤
+  plannumber: GB/T 4063

@@ -1,0 +1,59 @@
+---
+id: GBT182882000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蜂窝电话用金属氢化物镍电池总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蜂窝电话用金属氢化物镍电池总规范
+  type: main
+- language: en
+  script: Latn
+  content: General specification of nickel
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification of nickel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A6D27FC6BC4990B647A245B0B6F33D2
+docidentifier:
+- content: GB/T 18288-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.30
+    text: Alkaline secondary cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18288-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K82
+    text: 化学电源
+  plannumber: GB/T 18288

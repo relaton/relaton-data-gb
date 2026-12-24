@@ -1,0 +1,59 @@
+---
+id: GBT291222012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 摩托车和轻便摩托车防篡改
+  type: title-main
+- language: zh
+  script: Hans
+  content: 摩托车和轻便摩托车防篡改
+  type: main
+- language: en
+  script: Latn
+  content: Anti
+  type: title-main
+- language: en
+  script: Latn
+  content: Anti
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CF198BD46AED53828B328DE1AC403447
+docidentifier:
+- content: GB/T 29122-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 29122-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T80
+    text: 摩托车综合
+  plannumber: GB/T 29122

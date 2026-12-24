@@ -1,0 +1,61 @@
+---
+id: GBT154411995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  急性毒性的测定  发光细菌法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  急性毒性的测定  发光细菌法
+  type: main
+- language: en
+  script: Latn
+  content: Method by use of photobalteria for detecting the acute toxicity of water
+    quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Method by use of photobalteria for detecting the acute toxicity of water
+    quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CF2E75792CF341FCD45F2613140293D1
+docidentifier:
+- content: GB/T 15441-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.01
+    text: Water quality in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15441-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z15
+    text: 大气环境有毒害物质分析方法
+  plannumber: GB/T 15441

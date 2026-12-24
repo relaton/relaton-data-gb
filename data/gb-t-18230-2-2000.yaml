@@ -1,0 +1,60 @@
+---
+id: GBT1823022000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 栓接结构用大六角头螺栓  短螺纹长度  C级  8.8和10.9级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 栓接结构用大六角头螺栓  短螺纹长度  C级  8.8和10.9级
+  type: main
+- language: en
+  script: Latn
+  content: Hexagon bolts forhigh
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon bolts forhigh
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=11B7ABFF9B3925709F8A8BAEE0B91CFB
+docidentifier:
+- content: GB/T 18230.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 18230.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 18230

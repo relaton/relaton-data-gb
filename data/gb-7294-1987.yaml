@@ -1,0 +1,59 @@
+---
+id: GB72941987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饲料添加剂  维生素 K3 (亚硫酸氢钠甲萘醌)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饲料添加剂  维生素 K3 (亚硫酸氢钠甲萘醌)
+  type: main
+- language: en
+  script: Latn
+  content: Feed additive
+  type: title-main
+- language: en
+  script: Latn
+  content: Feed additive
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=93E23D248832553946B06D0F97FCB4F2
+docidentifier:
+- content: GB 7294-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-02-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 7294-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B46
+    text: 畜禽饲料与添加剂
+  plannumber: GB 7294

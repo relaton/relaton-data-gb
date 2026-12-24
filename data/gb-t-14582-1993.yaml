@@ -1,0 +1,59 @@
+---
+id: GBT145821993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 环境空气中氡的标准测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 环境空气中氡的标准测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Standard methods for radon measurement in environ
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard methods for radon measurement in environ
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6196DC7E6BE0EB3B7C1126F0F674B133
+docidentifier:
+- content: GB/T 14582-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14582-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z33
+    text: 放射性物质与放射强度分析测试方法
+  plannumber: GB/T 14582

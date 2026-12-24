@@ -1,0 +1,71 @@
+---
+id: GBT2886912012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 软磁材料制成的磁心  测量方法  第1部分：通用规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 软磁材料制成的磁心  测量方法  第1部分：通用规范
+  type: main
+- language: en
+  script: Latn
+  content: 'Cores made of soft magnetic materials '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cores made of soft magnetic materials '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E2B985B60F659EFB5DB99C88B94D76B8
+docidentifier:
+- content: GB/T 28869.1-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2012'
+      content: GB/T 28869.1-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L19
+    text: 磁性元器件
+  plannumber: GB/T 28869

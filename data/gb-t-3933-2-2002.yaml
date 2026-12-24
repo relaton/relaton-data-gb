@@ -1,0 +1,60 @@
+---
+id: GBT393322002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 升降台铣床检验条件  精度检验  第2部分:卧式铣床
+  type: title-main
+- language: zh
+  script: Hans
+  content: 升降台铣床检验条件  精度检验  第2部分:卧式铣床
+  type: main
+- language: en
+  script: Latn
+  content: Test conditions for milling machines with table of variable height
+  type: title-main
+- language: en
+  script: Latn
+  content: Test conditions for milling machines with table of variable height
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CCC87421CC4A9179B803E362FB0DDEBE
+docidentifier:
+- content: GB/T 3933.2-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.20
+    text: Boring and milling machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2002'
+      content: GB/T 3933.2-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J54
+    text: 钻、镗、铣床
+  plannumber: GB/T 3933

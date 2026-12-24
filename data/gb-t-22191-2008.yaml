@@ -1,0 +1,59 @@
+---
+id: GBT221912008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶电气设备  设备  灯具和附件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶电气设备  设备  灯具和附件
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical installations in ships '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical installations in ships '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1456B9D85F06B2F9AD1FCA6BD01B4289
+docidentifier:
+- content: GB/T 22191-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22191-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U60
+    text: 船舶电气、观通、导航设备综合
+  plannumber: GB/T 22191

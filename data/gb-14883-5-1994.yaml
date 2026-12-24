@@ -1,0 +1,60 @@
+---
+id: GB1488351994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品中放射性物质检验  钋-210的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品中放射性物质检验  钋-210的测定
+  type: main
+- language: en
+  script: Latn
+  content: Examination of radioactive materials for foods
+  type: title-main
+- language: en
+  script: Latn
+  content: Examination of radioactive materials for foods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0591864D6BE3F899C83AED1C49A2FA5B
+docidentifier:
+- content: GB 14883.5-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-02-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1994'
+      content: GB 14883.5-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 14883

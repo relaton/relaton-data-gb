@@ -1,0 +1,59 @@
+---
+id: GBT186852002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 搓、滚制普通螺纹前的毛坯直径
+  type: title-main
+- language: zh
+  script: Hans
+  content: 搓、滚制普通螺纹前的毛坯直径
+  type: main
+- language: en
+  script: Latn
+  content: The bar diameters for rolling general purpose metric screw threads
+  type: title-main
+- language: en
+  script: Latn
+  content: The bar diameters for rolling general purpose metric screw threads
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=92F5F7A869677F099036A7CCE11B8710
+docidentifier:
+- content: GB/T 18685-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.040.01
+    text: Screw threads in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18685-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 18685

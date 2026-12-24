@@ -1,0 +1,58 @@
+---
+id: GBT214092008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玻璃设备、管道和管件  检验、安装和使用的一般规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玻璃设备、管道和管件  检验、安装和使用的一般规则
+  type: main
+- language: en
+  script: Latn
+  content: Glass plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Glass plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90D86AC59C49B2A60B743EB32B89097A
+docidentifier:
+- content: GB/T 21409-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-02-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.30;71.120
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21409-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G94
+    text: 非金属化工机械设备
+  plannumber: GB/T 21409

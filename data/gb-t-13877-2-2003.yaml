@@ -1,0 +1,60 @@
+---
+id: GBT1387722003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '农林拖拉机和自走式机械封闭驾驶室  第2部分: 采暖、通风和空调系统试验方法和性能要求'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '农林拖拉机和自走式机械封闭驾驶室  第2部分: 采暖、通风和空调系统试验方法和性能要求'
+  type: main
+- language: en
+  script: Latn
+  content: Tractors and self
+  type: title-main
+- language: en
+  script: Latn
+  content: Tractors and self
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4AB20E50B7BFAEFEFFB7457644A5F8A6
+docidentifier:
+- content: GB/T 13877.2-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2003'
+      content: GB/T 13877.2-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T69
+    text: 驾驶室与其他
+  plannumber: GB/T 13877

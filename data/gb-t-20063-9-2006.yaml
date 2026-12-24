@@ -1,0 +1,71 @@
+---
+id: GBT2006392006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 简图用图形符号  第9部分：泵、压缩机与鼓风机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 简图用图形符号  第9部分：泵、压缩机与鼓风机
+  type: main
+- language: en
+  script: Latn
+  content: 'Graphical symbols for diagrams '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Graphical symbols for diagrams '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=45DEEFA6FC19D1150713D7210D832829
+docidentifier:
+- content: GB/T 20063.9-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-02-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.080'
+    text: Graphical symbols
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2006'
+      content: GB/T 20063.9-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 20063

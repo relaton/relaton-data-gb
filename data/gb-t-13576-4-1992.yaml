@@ -1,0 +1,60 @@
+---
+id: GBT1357641992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锯齿形(3°，30°)螺纹  公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锯齿形(3°，30°)螺纹  公差
+  type: main
+- language: en
+  script: Latn
+  content: Buttress threads with 3 and 30 degrees flank angle
+  type: title-main
+- language: en
+  script: Latn
+  content: Buttress threads with 3 and 30 degrees flank angle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F902992C32425AE67AE1B493BC76D63
+docidentifier:
+- content: GB/T 13576.4-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.040'
+    text: Screw threads
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1992'
+      content: GB/T 13576.4-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 13576

@@ -1,0 +1,70 @@
+---
+id: GBT2900752008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工术语  数字录音和录像
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工术语  数字录音和录像
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrotechnical terminology '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrotechnical terminology '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=016703F932CD7FA1F4638F3486F94CE4
+docidentifier:
+- content: GB/T 2900.75-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.33;33.160.01
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 75
+      origyr: '2008'
+      content: GB/T 2900.75-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M70
+    text: 广播、电视设备综合
+  plannumber: GB/T 2900

@@ -1,0 +1,59 @@
+---
+id: GBT73621987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 全挂牵引车和货车的制动及电路连接位置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 全挂牵引车和货车的制动及电路连接位置
+  type: main
+- language: en
+  script: Latn
+  content: Brake and electrical connection locations of truck andtrailer
+  type: title-main
+- language: en
+  script: Latn
+  content: Brake and electrical connection locations of truck andtrailer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3DE5B23B632DA7BD1A3A6280B2F8E365
+docidentifier:
+- content: GB/T 7362-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7362-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T45
+    text: 牵引汽车
+  plannumber: GB/T 7362

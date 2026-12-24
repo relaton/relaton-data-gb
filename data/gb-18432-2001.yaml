@@ -1,0 +1,59 @@
+---
+id: GB184322001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用航空地面事故等级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用航空地面事故等级
+  type: main
+- language: en
+  script: Latn
+  content: Classification for ground accidents of civil aviation
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification for ground accidents of civil aviation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3E29AE20263152F20BA70903843ABE58
+docidentifier:
+- content: GB 18432-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.200'
+    text: Accident and disaster control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18432-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: V09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 18432

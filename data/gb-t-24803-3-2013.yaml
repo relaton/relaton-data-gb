@@ -1,0 +1,60 @@
+---
+id: GBT2480332013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电梯安全要求  第3部分：电梯、电梯部件和电梯功能符合性评价的前提条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电梯安全要求  第3部分：电梯、电梯部件和电梯功能符合性评价的前提条件
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for lifts
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for lifts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=53F845121D050C0E3C4D7012B9482B6C
+docidentifier:
+- content: GB/T 24803.3-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2013'
+      content: GB/T 24803.3-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB/T 24803

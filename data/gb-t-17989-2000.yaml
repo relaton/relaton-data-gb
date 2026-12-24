@@ -1,0 +1,59 @@
+---
+id: GBT179892000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 控制图  通则和导引
+  type: title-main
+- language: zh
+  script: Hans
+  content: 控制图  通则和导引
+  type: main
+- language: en
+  script: Latn
+  content: Control chart
+  type: title-main
+- language: en
+  script: Latn
+  content: Control chart
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B4710AA87C31CCE59B4AEF03FC561056
+docidentifier:
+- content: GB/T 17989-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 17989-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 17989

@@ -1,0 +1,59 @@
+---
+id: GBT157591995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人体模板设计和使用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人体模板设计和使用要求
+  type: main
+- language: en
+  script: Latn
+  content: Design and requirements for the templates of human body
+  type: title-main
+- language: en
+  script: Latn
+  content: Design and requirements for the templates of human body
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FF39A602179E578571E47E951A5217EA
+docidentifier:
+- content: GB/T 15759-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-11-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15759-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/T 15759

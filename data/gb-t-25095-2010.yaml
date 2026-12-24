@@ -1,0 +1,70 @@
+---
+id: GBT250952010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 架空输电线路运行状态监测系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 架空输电线路运行状态监测系统
+  type: main
+- language: en
+  script: Latn
+  content: Monitoring system of operating status for overhead transmission lines
+  type: title-main
+- language: en
+  script: Latn
+  content: Monitoring system of operating status for overhead transmission lines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3075F38C460FFD350FF118D8D39B8D8C
+docidentifier:
+- content: GB/T 25095-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25095-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F23
+    text: 电站、电力系统运行检修
+  plannumber: GB/T 25095

@@ -1,0 +1,70 @@
+---
+id: GBT76662005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 传感器命名法及代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 传感器命名法及代号
+  type: main
+- language: en
+  script: Latn
+  content: Nomenclature and code for transducers
+  type: title-main
+- language: en
+  script: Latn
+  content: Nomenclature and code for transducers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F9839EDC14950D9730D042E628F117B
+docidentifier:
+- content: GB/T 7666-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 7666-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N05
+    text: 仪器、仪表用材料和元件
+  plannumber: GB/T 7666

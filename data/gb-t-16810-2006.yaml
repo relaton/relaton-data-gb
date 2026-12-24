@@ -1,0 +1,59 @@
+---
+id: GBT168102006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 保险柜耐火性能要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 保险柜耐火性能要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Tests and requirements for fire resistance of record protection containers
+  type: title-main
+- language: en
+  script: Latn
+  content: Tests and requirements for fire resistance of record protection containers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7468C63A22D1A9440C974A9C62F42E49
+docidentifier:
+- content: GB/T 16810-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-03-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 16810-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C82
+    text: 防火技术
+  plannumber: GB/T 16810

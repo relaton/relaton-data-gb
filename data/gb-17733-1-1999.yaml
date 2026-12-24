@@ -1,0 +1,61 @@
+---
+id: GB1773311999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地名标牌  城乡
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地名标牌  城乡
+  type: main
+- language: en
+  script: Latn
+  content: Place name plates
+  type: title-main
+- language: en
+  script: Latn
+  content: Place name plates
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14C792F19A6D94B1F051D9862E2C70E8
+docidentifier:
+- content: GB 17733.1-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-04-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.03
+    text: Services. Company organization, management and quality. Administration.
+      Transport. Sociology. (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1999'
+      content: GB 17733.1-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: P50
+    text: 城乡规划
+  plannumber: GB 17733

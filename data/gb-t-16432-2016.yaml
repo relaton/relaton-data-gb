@@ -1,0 +1,70 @@
+---
+id: GBT164322016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 康复辅助器具  分类和术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 康复辅助器具  分类和术语
+  type: main
+- language: en
+  script: Latn
+  content: Assistive products for persons with disability
+  type: title-main
+- language: en
+  script: Latn
+  content: Assistive products for persons with disability
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=17F06232216BE5DB5A52FEE67E141F4F
+docidentifier:
+- content: GB/T 16432-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.180'
+    text: Aids for disabled or handicapped persons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 16432-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C05
+    text: 医学
+  plannumber: GB/T 16432

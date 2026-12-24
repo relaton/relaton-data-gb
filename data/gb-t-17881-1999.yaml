@@ -1,0 +1,61 @@
+---
+id: GBT178811999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 广播电视光缆干线同步数字体系(SDH)传输接口技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 广播电视光缆干线同步数字体系(SDH)传输接口技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications of SDH transmission interface for broadcasting
+    and television optical backbone network
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications of SDH transmission interface for broadcasting
+    and television optical backbone network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A39844DF9919E56123E3B3CA6460893
+docidentifier:
+- content: GB/T 17881-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17881-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 17881

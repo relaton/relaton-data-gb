@@ -1,0 +1,59 @@
+---
+id: GB57681999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路交通标志和标线
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路交通标志和标线
+  type: main
+- language: en
+  script: Latn
+  content: Road traffic signs and markings
+  type: title-main
+- language: en
+  script: Latn
+  content: Road traffic signs and markings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A009EE301906F810B586264BDA029FD3
+docidentifier:
+- content: GB 5768-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 5768-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R80
+    text: 交通管理综合
+  plannumber: GB 5768

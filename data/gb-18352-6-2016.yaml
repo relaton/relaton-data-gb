@@ -1,0 +1,59 @@
+---
+id: GB1835262016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轻型汽车污染物排放限值及测量方法（中国第六阶段）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轻型汽车污染物排放限值及测量方法（中国第六阶段）
+  type: main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for emissions from light
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for emissions from light
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3DC70C7430636A500474F608CAC13299
+docidentifier:
+- content: GB 18352.6-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-12-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2016'
+      content: GB 18352.6-2016
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: 13.040.50
+  plannumber: GB 18352

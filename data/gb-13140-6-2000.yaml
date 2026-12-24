@@ -1,0 +1,60 @@
+---
+id: GB1314062000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途低压电路用的连接器件  第2部分:端子或连接器件用(端接和/或分接)接线盒的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途低压电路用的连接器件  第2部分:端子或连接器件用(端接和/或分接)接线盒的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Connecting devices for low
+  type: title-main
+- language: en
+  script: Latn
+  content: Connecting devices for low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C7ABE797627DFC511C73696DAF1401E
+docidentifier:
+- content: GB 13140.6-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.20
+    text: Connecting devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2000'
+      content: GB 13140.6-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB 13140

@@ -1,0 +1,59 @@
+---
+id: GBT132471991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁合金产品粒度的取样和检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁合金产品粒度的取样和检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Ferroalloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferroalloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ECBC02BCC80637E666217828C43F9086
+docidentifier:
+- content: GB/T 13247-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-11-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13247-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 13247

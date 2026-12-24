@@ -1,0 +1,71 @@
+---
+id: GBT434112014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属材料 肖氏硬度试验  第1部分：试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属材料 肖氏硬度试验  第1部分：试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Metallic materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallic materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=67DF05BE8ABDE8A99F07FF80F70D92EC
+docidentifier:
+- content: GB/T 4341.1-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2014'
+      content: GB/T 4341.1-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H22
+    text: 金属力学性能试验方法
+  plannumber: GB/T 4341

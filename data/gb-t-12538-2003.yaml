@@ -1,0 +1,59 @@
+---
+id: GBT125382003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 两轴道路车辆  重心位置的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 两轴道路车辆  重心位置的测定
+  type: main
+- language: en
+  script: Latn
+  content: Road vehicles with two axles
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles with two axles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=553359B711F6C57D16866C70D0C0E067
+docidentifier:
+- content: GB/T 12538-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 12538-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T40
+    text: 汽车综合
+  plannumber: GB/T 12538

@@ -1,0 +1,59 @@
+---
+id: GBT191842003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水斗式水轮机空蚀评定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水斗式水轮机空蚀评定
+  type: main
+- language: en
+  script: Latn
+  content: Cavitation pitting evaluation in Pelton turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: Cavitation pitting evaluation in Pelton turbines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9B912B10246AB92428D3122CA9BA97EB
+docidentifier:
+- content: GB/T 19184-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19184-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K55
+    text: 水轮机及其辅助设备
+  plannumber: GB/T 19184

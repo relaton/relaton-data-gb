@@ -1,0 +1,60 @@
+---
+id: GB440711996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 经济作物种子  纤维类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 经济作物种子  纤维类
+  type: main
+- language: en
+  script: Latn
+  content: Seeds of economic crops
+  type: title-main
+- language: en
+  script: Latn
+  content: Seeds of economic crops
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=77F6EECDDECDE2C6E2976087BBF70C30
+docidentifier:
+- content: GB 4407.1-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1996'
+      content: GB 4407.1-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B30
+    text: 经济作物综合
+  plannumber: GB 4407

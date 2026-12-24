@@ -1,0 +1,60 @@
+---
+id: GBT1448022015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无损检测仪器  涡流检测设备  第2部分：探头性能和检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无损检测仪器  涡流检测设备  第2部分：探头性能和检验
+  type: main
+- language: en
+  script: Latn
+  content: Non
+  type: title-main
+- language: en
+  script: Latn
+  content: Non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90BCCCF6157EE79238F5E6E266CC68CE
+docidentifier:
+- content: GB/T 14480.2-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2015'
+      content: GB/T 14480.2-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N78
+    text: Ｘ射线、磁粉、荧光及其他探伤仪器
+  plannumber: GB/T 14480

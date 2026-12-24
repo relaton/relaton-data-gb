@@ -1,0 +1,59 @@
+---
+id: GBT184442001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 已加工安全照相胶片贮存
+  type: title-main
+- language: zh
+  script: Hans
+  content: 已加工安全照相胶片贮存
+  type: main
+- language: en
+  script: Latn
+  content: Photography
+  type: title-main
+- language: en
+  script: Latn
+  content: Photography
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=222CD1D5BDAFD7ADAE2AAACB484734EB
+docidentifier:
+- content: GB/T 18444-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-09-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18444-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G80
+    text: 感光材料基础标准与通用方法
+  plannumber: GB/T 18444

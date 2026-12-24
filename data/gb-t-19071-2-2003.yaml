@@ -1,0 +1,60 @@
+---
+id: GBT1907122003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '风力发电机组  异步发电机  第2部分: 试验方法'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '风力发电机组  异步发电机  第2部分: 试验方法'
+  type: main
+- language: en
+  script: Latn
+  content: Asynchronous generator forwind turbine generator systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Asynchronous generator forwind turbine generator systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A74DED78D1467FC3B1A3EA0D7BEE9E3
+docidentifier:
+- content: GB/T 19071.2-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2003'
+      content: GB/T 19071.2-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F11
+    text: 风能
+  plannumber: GB/T 19071

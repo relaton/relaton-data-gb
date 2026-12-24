@@ -1,0 +1,56 @@
+---
+id: GB30961993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城市区域环境噪声标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城市区域环境噪声标准
+  type: main
+- language: en
+  script: Latn
+  content: Standard of environmental noise of urban area
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard of environmental noise of urban area
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0935990CAF9D2383A515B90748EF9FE7
+docidentifier:
+- content: GB 3096-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-09-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 3096-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z67
+    text: 物理污染控制标准
+  plannumber: GB 3096

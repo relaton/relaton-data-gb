@@ -1,0 +1,59 @@
+---
+id: GBT37771996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶用炭黑标准分类命名系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶用炭黑标准分类命名系统
+  type: main
+- language: en
+  script: Latn
+  content: Standard classification system for carbon blacks used in rubber products
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard classification system for carbon blacks used in rubber products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E66D6F31F99C9A28F3D530C3FF0F9EDD
+docidentifier:
+- content: GB/T 3777-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-10-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.040.20
+    text: Rubber compounding ingredients
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 3777-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G49
+    text: 炭黑
+  plannumber: GB/T 3777

@@ -1,0 +1,59 @@
+---
+id: GB102052001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磷酸一铵、磷酸二铵
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磷酸一铵、磷酸二铵
+  type: main
+- language: en
+  script: Latn
+  content: Monoammonium phosphate and diammonium phosphate
+  type: title-main
+- language: en
+  script: Latn
+  content: Monoammonium phosphate and diammonium phosphate
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E87EC4C6F9BF4714D2B7D3CBA1114384
+docidentifier:
+- content: GB 10205-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 10205-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G21
+    text: 化肥、化学土壤调理剂
+  plannumber: GB 10205

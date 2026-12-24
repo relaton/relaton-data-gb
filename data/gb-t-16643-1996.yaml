@@ -1,0 +1,59 @@
+---
+id: GBT166431996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚动轴承  滚针和推力圆柱滚子组合轴承  外形尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚动轴承  滚针和推力圆柱滚子组合轴承  外形尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Rolling bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=808784A27BC76258B2FD2531C7E7CD73
+docidentifier:
+- content: GB/T 16643-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16643-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 16643

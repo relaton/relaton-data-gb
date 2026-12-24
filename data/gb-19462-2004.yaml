@@ -1,0 +1,70 @@
+---
+id: GB194622004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 复印机械环境保护要求  静电复印机环境保护要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 复印机械环境保护要求  静电复印机环境保护要求
+  type: main
+- language: en
+  script: Latn
+  content: Environment protect requirements of copying mchines
+  type: title-main
+- language: en
+  script: Latn
+  content: Environment protect requirements of copying mchines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E43C71C0E203BA1F83986B38BF19CF70
+docidentifier:
+- content: GB 19462-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.100.01
+    text: Graphic technology in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 19462-2004
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: N47
+    text: 缩微复印机械
+  plannumber: GB 19462

@@ -1,0 +1,59 @@
+---
+id: GBT75741987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理交换用磁带标号和文卷结构
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理交换用磁带标号和文卷结构
+  type: main
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=217A297F84C5F5866A2D711136EE615A
+docidentifier:
+- content: GB/T 7574-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.220.20
+    text: Magnetic storage devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7574-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L75
+    text: 标号和文卷结构
+  plannumber: GB/T 7574

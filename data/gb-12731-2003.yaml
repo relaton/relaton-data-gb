@@ -1,0 +1,59 @@
+---
+id: GB127312003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 阻燃V带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 阻燃V带
+  type: main
+- language: en
+  script: Latn
+  content: Fire
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD74990F257346823F4CE63741B24376
+docidentifier:
+- content: GB 12731-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 12731-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB 12731

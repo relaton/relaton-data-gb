@@ -1,0 +1,71 @@
+---
+id: GBT1491422019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海洋观测规范 第 2 部分:海滨观测
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海洋观测规范 第 2 部分:海滨观测
+  type: main
+- language: en
+  script: Latn
+  content: The specification for marine observation
+  type: title-main
+- language: en
+  script: Latn
+  content: The specification for marine observation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F8927B290745336329854190DAB8F8A6
+docidentifier:
+- content: GB/T 14914.2-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2019'
+      content: GB/T 14914.2-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A45
+    text: 海洋学
+  plannumber: GB/T 14914

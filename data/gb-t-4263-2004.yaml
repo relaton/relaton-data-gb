@@ -1,0 +1,59 @@
+---
+id: GBT42632004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带整体导柱的直柄90°锥面锪钻
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带整体导柱的直柄90°锥面锪钻
+  type: main
+- language: en
+  script: Latn
+  content: Countersinks
+  type: title-main
+- language: en
+  script: Latn
+  content: Countersinks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=60BAFC4E26195347FAB9259BE90794A2
+docidentifier:
+- content: GB/T 4263-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.30
+    text: Drills, countersinks, reamers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 4263-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 4263

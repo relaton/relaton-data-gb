@@ -1,0 +1,59 @@
+---
+id: GBT93621988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于工业过程控制  实时FORTRAN
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于工业过程控制  实时FORTRAN
+  type: main
+- language: en
+  script: Latn
+  content: Industrial real
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial real
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6FDEDBE51F19D000FA71D68F421D071E
+docidentifier:
+- content: GB/T 9362-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9362-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L74
+    text: 程序语言
+  plannumber: GB/T 9362

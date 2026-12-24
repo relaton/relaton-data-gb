@@ -1,0 +1,71 @@
+---
+id: GBT2063232022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气用钢纸  第3部分：平板钢纸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气用钢纸  第3部分：平板钢纸
+  type: main
+- language: en
+  script: Latn
+  content: Vulcanized fibre for electrical purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Vulcanized fibre for electrical purposes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=48D59E360DA48A0CC36B24E3BF62B380
+docidentifier:
+- content: GB/T 20632.3-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.035.10
+    text: Paper and board insulating materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2022'
+      content: GB/T 20632.3-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 20632

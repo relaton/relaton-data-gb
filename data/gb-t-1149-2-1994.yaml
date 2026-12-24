@@ -1,0 +1,60 @@
+---
+id: GBT114921994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内燃机活塞环  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内燃机活塞环  术语
+  type: main
+- language: en
+  script: Latn
+  content: Internal combustion engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Internal combustion engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E0172E7A7C57C2712BBD5C6059C61FFA
+docidentifier:
+- content: GB/T 1149.2-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1994'
+      content: GB/T 1149.2-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J92
+    text: 机体与运动件
+  plannumber: GB/T 1149

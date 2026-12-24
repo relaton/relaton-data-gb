@@ -1,0 +1,70 @@
+---
+id: GBT312592014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热棒式管架
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热棒式管架
+  type: main
+- language: en
+  script: Latn
+  content: Pipe supports with thermoprobe
+  type: title-main
+- language: en
+  script: Latn
+  content: Pipe supports with thermoprobe
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=42F20470FD5D02BE6C2F1309EA2A4904
+docidentifier:
+- content: GB/T 31259-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '93.010'
+    text: Civil engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 31259-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P22
+    text: 地基、基础工程
+  plannumber: GB/T 31259

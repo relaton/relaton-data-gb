@@ -1,0 +1,59 @@
+---
+id: GBT134061992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 吊艇架装置技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 吊艇架装置技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirement for lifeboat davit installation
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirement for lifeboat davit installation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0D697779FE59D8F1803E4EF8B52E7887
+docidentifier:
+- content: GB/T 13406-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-03-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.40
+    text: Lifting and cargo handling equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13406-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U27
+    text: 救生设备
+  plannumber: GB/T 13406

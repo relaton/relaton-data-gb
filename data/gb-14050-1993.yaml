@@ -1,0 +1,59 @@
+---
+id: GB140501993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 系统接地的型式及安全技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 系统接地的型式及安全技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Types and safety technical requirements of system earthing
+  type: title-main
+- language: en
+  script: Latn
+  content: Types and safety technical requirements of system earthing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=89CAA4A31C634D5E390B7E3970183E8D
+docidentifier:
+- content: GB 14050-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14050-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 14050

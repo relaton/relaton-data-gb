@@ -1,0 +1,59 @@
+---
+id: GBT127272002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂  安全系统电气设备  质量鉴定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂  安全系统电气设备  质量鉴定
+  type: main
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33A086F168DDD0BC6B0F2F7FB548AE0F
+docidentifier:
+- content: GB/T 12727-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 12727-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F83
+    text: 反应堆、核电厂安全配电设备
+  plannumber: GB/T 12727

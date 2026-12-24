@@ -1,0 +1,59 @@
+---
+id: GBT150481994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质泡沫塑料压缩蠕变试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质泡沫塑料压缩蠕变试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Cellular plastics
+  type: title-main
+- language: en
+  script: Latn
+  content: Cellular plastics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F223FAF16D007E95D83EACA331FC9BF4
+docidentifier:
+- content: GB/T 15048-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.100'
+    text: Cellular materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15048-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G32
+    text: 合成树脂、塑料
+  plannumber: GB/T 15048

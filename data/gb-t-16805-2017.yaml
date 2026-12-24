@@ -1,0 +1,70 @@
+---
+id: GBT168052017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 输送石油天然气及高挥发性液体钢质管道压力试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 输送石油天然气及高挥发性液体钢质管道压力试验
+  type: main
+- language: en
+  script: Latn
+  content: The pressure testing of steel pipelines for the transportation of petroleum
+  type: title-main
+- language: en
+  script: Latn
+  content: The pressure testing of steel pipelines for the transportation of petroleum
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3E0E11F0B595640B7C121E44D50064FD
+docidentifier:
+- content: GB/T 16805-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.040'
+    text: Pipeline components and pipelines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 16805-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P94
+    text: 金属设备与工艺管道安装工程
+  plannumber: GB/T 16805

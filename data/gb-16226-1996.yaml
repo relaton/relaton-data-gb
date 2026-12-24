@@ -1,0 +1,59 @@
+---
+id: GB162261996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车间空气中石灰石粉尘卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车间空气中石灰石粉尘卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Health standard for limestone dust in theair of workplace
+  type: title-main
+- language: en
+  script: Latn
+  content: Health standard for limestone dust in theair of workplace
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=908D9D2C5CF20AC763182E571871065D
+docidentifier:
+- content: GB 16226-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-04-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16226-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C52
+    text: 劳动卫生
+  plannumber: GB 16226

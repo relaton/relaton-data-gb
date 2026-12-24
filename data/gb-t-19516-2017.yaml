@@ -1,0 +1,70 @@
+---
+id: GBT195162017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高速公路有线紧急电话系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高速公路有线紧急电话系统
+  type: main
+- language: en
+  script: Latn
+  content: Wired
+  type: title-main
+- language: en
+  script: Latn
+  content: Wired
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8929ACEA922516EBEB0F8AF0E724E17
+docidentifier:
+- content: GB/T 19516-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.040'
+    text: Telecommunication systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 19516-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M40
+    text: 电话通信设备
+  plannumber: GB/T 19516

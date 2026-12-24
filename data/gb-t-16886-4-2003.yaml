@@ -1,0 +1,60 @@
+---
+id: GBT1688642003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '医疗器械生物学评价  第4部分: 与血液相互作用试验选择'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '医疗器械生物学评价  第4部分: 与血液相互作用试验选择'
+  type: main
+- language: en
+  script: Latn
+  content: Biological evaluation of medical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Biological evaluation of medical devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F94268D1321E69520CFE1AF68D71C34
+docidentifier:
+- content: GB/T 16886.4-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-03-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2003'
+      content: GB/T 16886.4-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 16886

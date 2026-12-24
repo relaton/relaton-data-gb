@@ -1,0 +1,70 @@
+---
+id: GBT224102008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包装  危险货物运输包装  塑料相容性试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包装  危险货物运输包装  塑料相容性试验
+  type: main
+- language: en
+  script: Latn
+  content: 'Packaging '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Packaging '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=23A1846038A6B914FD9D6E6C4AB17FAA
+docidentifier:
+- content: GB/T 22410-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22410-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C66
+    text: 安全控制技术
+  plannumber: GB/T 22410

@@ -1,0 +1,70 @@
+---
+id: GBT78612021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 流体传动系统及元件  图形符号和回路图  第1部分：图形符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 流体传动系统及元件  图形符号和回路图  第1部分：图形符号
+  type: main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F8C586CCEA3FE73C84306C2A6F5D8F8C
+docidentifier:
+- content: GB/T 786.1-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.01;01.080.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2021'
+      content: GB/T 786.1-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 786

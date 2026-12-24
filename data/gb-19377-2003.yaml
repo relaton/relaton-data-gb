@@ -1,0 +1,59 @@
+---
+id: GB193772003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然草地退化、沙化、盐渍化的分级指标
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然草地退化、沙化、盐渍化的分级指标
+  type: main
+- language: en
+  script: Latn
+  content: Parameters for degradation
+  type: title-main
+- language: en
+  script: Latn
+  content: Parameters for degradation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5F1960D0692A36C09136E04E6DE60B4E
+docidentifier:
+- content: GB 19377-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19377-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B11
+    text: 土壤、水土保持
+  plannumber: GB 19377

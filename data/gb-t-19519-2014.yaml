@@ -1,0 +1,59 @@
+---
+id: GBT195192014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 架空线路绝缘子  标称电压高于1 000 V交流系统用悬垂和耐张复合绝缘子  定义、试验方法及接收准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 架空线路绝缘子  标称电压高于1 000 V交流系统用悬垂和耐张复合绝缘子  定义、试验方法及接收准则
+  type: main
+- language: en
+  script: Latn
+  content: Insulators for overhead lines
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulators for overhead lines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DAB4D7986BBE131E432CA4882D100638
+docidentifier:
+- content: GB/T 19519-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-06-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 19519-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K48
+    text: 绝缘子
+  plannumber: GB/T 19519

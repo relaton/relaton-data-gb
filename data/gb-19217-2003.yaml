@@ -1,0 +1,59 @@
+---
+id: GB192172003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗废物转运车技术要求(试行)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗废物转运车技术要求(试行)
+  type: main
+- language: en
+  script: Latn
+  content: Technical standard for medical waste transport vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical standard for medical waste transport vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DAA6E982F97EAE8D7E9736030195714A
+docidentifier:
+- content: GB 19217-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.01
+    text: Wastes in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19217-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z64
+    text: 流动污染源排放标准
+  plannumber: GB 19217

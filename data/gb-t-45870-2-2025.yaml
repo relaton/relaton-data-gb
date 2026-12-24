@@ -1,0 +1,71 @@
+---
+id: GBT4587022025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 弹簧 测量和试验参数 第2部分：冷成形圆柱螺旋拉伸弹簧
+  type: title-main
+- language: zh
+  script: Hans
+  content: 弹簧 测量和试验参数 第2部分：冷成形圆柱螺旋拉伸弹簧
+  type: main
+- language: en
+  script: Latn
+  content: Springs
+  type: title-main
+- language: en
+  script: Latn
+  content: Springs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=20EEA71600849801FF3E783EF8413583
+docidentifier:
+- content: GB/T 45870.2-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.160'
+    text: Springs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2025'
+      content: GB/T 45870.2-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J26
+    text: 弹簧
+  plannumber: GB/T 45870

@@ -1,0 +1,59 @@
+---
+id: GB182452000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烟草加工系统  粉尘防爆安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烟草加工系统  粉尘防爆安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety regulation for dust explosion intobacco processing system
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety regulation for dust explosion intobacco processing system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6FF8D944184233C79485B294E91D353D
+docidentifier:
+- content: GB 18245-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.230'
+    text: Explosion protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18245-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C67
+    text: 工厂防火防爆安全技术
+  plannumber: GB 18245

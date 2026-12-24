@@ -1,0 +1,71 @@
+---
+id: GBT2661052014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 承压设备系统基于风险的检验实施导则  第5部分：失效后果定量分析方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 承压设备系统基于风险的检验实施导则  第5部分：失效后果定量分析方法
+  type: main
+- language: en
+  script: Latn
+  content: Guideline for implementation of risk
+  type: title-main
+- language: en
+  script: Latn
+  content: Guideline for implementation of risk
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A84E4B50A2D46BB33750BB1AF84F170F
+docidentifier:
+- content: GB/T 26610.5-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2014'
+      content: GB/T 26610.5-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB/T 26610

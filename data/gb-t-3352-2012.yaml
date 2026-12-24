@@ -1,0 +1,59 @@
+---
+id: GBT33522012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人造石英晶体  规范与使用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人造石英晶体  规范与使用指南
+  type: main
+- language: en
+  script: Latn
+  content: 'Synthetic quartz crystal '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Synthetic quartz crystal '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A59D091C5B269CD4CF515F2047EBFE52
+docidentifier:
+- content: GB/T 3352-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 3352-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L21
+    text: 石英晶体、压电元件
+  plannumber: GB/T 3352

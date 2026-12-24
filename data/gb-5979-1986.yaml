@@ -1,0 +1,70 @@
+---
+id: GB59791986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海洋船舶噪声级规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海洋船舶噪声级规定
+  type: main
+- language: en
+  script: Latn
+  content: Regulation on noise levels on board sea
+  type: title-main
+- language: en
+  script: Latn
+  content: Regulation on noise levels on board sea
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B26089549C08CFE097337B01ED45B63C
+docidentifier:
+- content: GB 5979-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 5979-1986
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB 5979

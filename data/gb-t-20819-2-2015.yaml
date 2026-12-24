@@ -1,0 +1,71 @@
+---
+id: GBT2081922015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业过程控制系统用模拟信号调节器  第2部分：检查和例行试验导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业过程控制系统用模拟信号调节器  第2部分：检查和例行试验导则
+  type: main
+- language: en
+  script: Latn
+  content: Controllers with analogue signals for use in industrial
+  type: title-main
+- language: en
+  script: Latn
+  content: Controllers with analogue signals for use in industrial
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=054948403EF6F70495070A7F5228A1EE
+docidentifier:
+- content: GB/T 20819.2-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2015'
+      content: GB/T 20819.2-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N18
+    text: 工业控制机与计算技术应用装置
+  plannumber: GB/T 20819

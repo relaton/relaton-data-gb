@@ -1,0 +1,59 @@
+---
+id: GB108271999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机动工业车辆  安全规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机动工业车辆  安全规范
+  type: main
+- language: en
+  script: Latn
+  content: Powered industrial trucks
+  type: title-main
+- language: en
+  script: Latn
+  content: Powered industrial trucks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DE985B7523433863605E0D5DC93BBB23
+docidentifier:
+- content: GB 10827-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.060'
+    text: Industrial trucks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 10827-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J83
+    text: 仓储设备、装卸机械
+  plannumber: GB 10827

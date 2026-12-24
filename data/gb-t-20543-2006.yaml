@@ -1,0 +1,59 @@
+---
+id: GBT205432006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 银行业务和相关金融服务  国际银行帐号 （IBAN)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 银行业务和相关金融服务  国际银行帐号 （IBAN)
+  type: main
+- language: en
+  script: Latn
+  content: 'Banking and related financial services '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Banking and related financial services '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=10F7CCB81E75D47DE0D40FFBDC921E48
+docidentifier:
+- content: GB/T 20543-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-09-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20543-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A11
+    text: 金融、保险
+  plannumber: GB/T 20543

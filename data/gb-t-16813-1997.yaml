@@ -1,0 +1,61 @@
+---
+id: GBT168131997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无线电寻呼系统与公用电话自动交换网的接口技术要求及测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无线电寻呼系统与公用电话自动交换网的接口技术要求及测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Technical specifications and test methods of the interface of radio paging
+    system and PSTN
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specifications and test methods of the interface of radio paging
+    system and PSTN
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3909F9746467761DF142018102E0F19D
+docidentifier:
+- content: GB/T 16813-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16813-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M14
+    text: 通信网传输系统接口
+  plannumber: GB/T 16813

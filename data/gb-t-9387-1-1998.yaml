@@ -1,0 +1,60 @@
+---
+id: GBT938711998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  基本参考模型  第1部分:基本模型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  开放系统互连  基本参考模型  第1部分:基本模型
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A4585359DE474E5465D222DB14F90585
+docidentifier:
+- content: GB/T 9387.1-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-02-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1998'
+      content: GB/T 9387.1-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L79
+    text: 计算机开放与系统互连
+  plannumber: GB/T 9387

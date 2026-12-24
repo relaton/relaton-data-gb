@@ -1,0 +1,59 @@
+---
+id: GBT261252011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子电气产品  六种限用物质（铅、汞、镉、六价铬、多溴联苯和多溴二苯醚）的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子电气产品  六种限用物质（铅、汞、镉、六价铬、多溴联苯和多溴二苯醚）的测定
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical and electronic products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical and electronic products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=226880C3DF533874B8531C25B4D13E67
+docidentifier:
+- content: GB/T 26125-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26125-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L10
+    text: 电子元件综合
+  plannumber: GB/T 26125

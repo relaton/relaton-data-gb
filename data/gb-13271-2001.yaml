@@ -1,0 +1,59 @@
+---
+id: GB132712001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锅炉大气污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锅炉大气污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutants for coal
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutants for coal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=52DA457798B1D5B5D89D9F6C8BB83303
+docidentifier:
+- content: GB 13271-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 13271-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 13271

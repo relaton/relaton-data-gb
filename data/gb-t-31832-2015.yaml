@@ -1,0 +1,70 @@
+---
+id: GBT318322015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: LED城市道路照明应用技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: LED城市道路照明应用技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirement for application of LED road lighting
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirement for application of LED road lighting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=60A56B002EED37AD3536F9ADF968A393
+docidentifier:
+- content: GB/T 31832-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.060.10
+    text: Walls. Partitions. Façades
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31832-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P32
+    text: 建筑构造与装饰工程
+  plannumber: GB/T 31832

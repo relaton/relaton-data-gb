@@ -1,0 +1,59 @@
+---
+id: GBT130741991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 血液净化术语  血液透析和血液滤过
+  type: title-main
+- language: zh
+  script: Hans
+  content: 血液净化术语  血液透析和血液滤过
+  type: main
+- language: en
+  script: Latn
+  content: Terms of blood purification
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms of blood purification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65FDDC2B30FB0C263D2AA5B51663336D
+docidentifier:
+- content: GB/T 13074-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13074-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C45
+    text: 体外循环、人工脏器、假体装置
+  plannumber: GB/T 13074

@@ -1,0 +1,59 @@
+---
+id: GB18922007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂 硫酸钙
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂 硫酸钙
+  type: main
+- language: en
+  script: Latn
+  content: 'Food additive '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Food additive '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A3BD335C67459E91898F8E438593D959
+docidentifier:
+- content: GB 1892-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-10-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB 1892-2007
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X42
+    text: 合成食品添加剂
+  plannumber: GB 1892

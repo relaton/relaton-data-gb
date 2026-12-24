@@ -1,0 +1,70 @@
+---
+id: GBT277942011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力电缆用承插式混凝土导管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力电缆用承插式混凝土导管
+  type: main
+- language: en
+  script: Latn
+  content: Socket type concrete conduits for electric cable
+  type: title-main
+- language: en
+  script: Latn
+  content: Socket type concrete conduits for electric cable
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58E4ED7D67A26B6ECD1B2817426FCD89
+docidentifier:
+- content: GB/T 27794-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 27794-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q14
+    text: 混凝土制品
+  plannumber: GB/T 27794

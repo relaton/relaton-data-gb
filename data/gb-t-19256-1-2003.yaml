@@ -1,0 +1,60 @@
+---
+id: GBT1925612003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 基于XML的电子商务  第1部分:技术体系结构
+  type: title-main
+- language: zh
+  script: Hans
+  content: 基于XML的电子商务  第1部分:技术体系结构
+  type: main
+- language: en
+  script: Latn
+  content: Electronic business XML
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic business XML
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=278AD93F790F6DDA372125A5DA762A1C
+docidentifier:
+- content: GB/T 19256.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-07-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.01
+    text: Application of information technology in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 19256.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 19256

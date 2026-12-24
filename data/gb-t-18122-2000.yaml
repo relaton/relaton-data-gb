@@ -1,0 +1,59 @@
+---
+id: GBT181222000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 视听设备和系统  标牌  电源标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 视听设备和系统  标牌  电源标志
+  type: main
+- language: en
+  script: Latn
+  content: Audio visual equipment and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Audio visual equipment and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BEDE4C90F0FC716F079C6BA2ABB4823B
+docidentifier:
+- content: GB/T 18122-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-06-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.20
+    text: Radio receivers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18122-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB/T 18122

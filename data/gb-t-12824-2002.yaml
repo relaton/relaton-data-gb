@@ -1,0 +1,59 @@
+---
+id: GBT128242002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 苯乙烯-丁二烯橡胶(SBR)1502
+  type: title-main
+- language: zh
+  script: Hans
+  content: 苯乙烯-丁二烯橡胶(SBR)1502
+  type: main
+- language: en
+  script: Latn
+  content: Rubber
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=39EACDC0F8415BF14BEBE44B8554E57A
+docidentifier:
+- content: GB/T 12824-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-10-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 12824-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G35
+    text: 合成橡胶
+  plannumber: GB/T 12824

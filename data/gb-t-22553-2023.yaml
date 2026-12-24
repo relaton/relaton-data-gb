@@ -1,0 +1,70 @@
+---
+id: GBT225532023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 利用重复性、再现性和正确度的估计值评定测量不确定度的指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 利用重复性、再现性和正确度的估计值评定测量不确定度的指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidance for the use of repeatability
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance for the use of repeatability
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=20395E1E160BA26E65F7F185191F059A
+docidentifier:
+- content: GB/T 22553-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 22553-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 22553

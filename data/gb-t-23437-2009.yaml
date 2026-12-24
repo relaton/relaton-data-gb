@@ -1,0 +1,59 @@
+---
+id: GBT234372009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车上光蜡
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车上光蜡
+  type: main
+- language: en
+  script: Latn
+  content: Polish for automobiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Polish for automobiles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B736124BB99E4A71E23A2697E5B6D76C
+docidentifier:
+- content: GB/T 23437-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23437-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R16
+    text: 公路车辆使用、维护与修理
+  plannumber: GB/T 23437

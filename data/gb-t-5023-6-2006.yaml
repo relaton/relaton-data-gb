@@ -1,0 +1,62 @@
+---
+id: GBT502362006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压450/750V及以下聚氯乙烯绝缘电缆  第6部分:电梯电缆和挠性连接用电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压450/750V及以下聚氯乙烯绝缘电缆  第6部分:电梯电缆和挠性连接用电缆
+  type: main
+- language: en
+  script: Latn
+  content: Polyvinyl chloride insulated cables of rated voltages up to and including
+    450
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyvinyl chloride insulated cables of rated voltages up to and including
+    450
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6024978E4E4E395BC9BDACCD909A4B7B
+docidentifier:
+- content: GB/T 5023.6-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-04-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2006'
+      content: GB/T 5023.6-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 5023

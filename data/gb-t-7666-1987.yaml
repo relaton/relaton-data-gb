@@ -1,0 +1,59 @@
+---
+id: GBT76661987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 传感器命名方法及代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 传感器命名方法及代号
+  type: main
+- language: en
+  script: Latn
+  content: Nomenclature and code for transducers
+  type: title-main
+- language: en
+  script: Latn
+  content: Nomenclature and code for transducers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B604BB1C943A3B10365A210B42CA59D1
+docidentifier:
+- content: GB/T 7666-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-04-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7666-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N05
+    text: 仪器、仪表用材料和元件
+  plannumber: GB/T 7666

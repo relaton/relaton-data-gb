@@ -1,0 +1,59 @@
+---
+id: GBT184722001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字编码彩色电视系统用测试信号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字编码彩色电视系统用测试信号
+  type: main
+- language: en
+  script: Latn
+  content: Test signals for digitally encoded colour television system
+  type: title-main
+- language: en
+  script: Latn
+  content: Test signals for digitally encoded colour television system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4D8474EA921058B90A935EC359566CE2
+docidentifier:
+- content: GB/T 18472-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-10-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18472-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M61
+    text: 广播、电视系统
+  plannumber: GB/T 18472

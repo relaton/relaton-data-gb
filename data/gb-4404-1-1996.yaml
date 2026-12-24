@@ -1,0 +1,60 @@
+---
+id: GB440411996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粮食作物种子  禾谷类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粮食作物种子  禾谷类
+  type: main
+- language: en
+  script: Latn
+  content: Seeds of food crops
+  type: title-main
+- language: en
+  script: Latn
+  content: Seeds of food crops
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C8E8E7E8F6C42DC0DF5FDAC966A2D148
+docidentifier:
+- content: GB 4404.1-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1996'
+      content: GB 4404.1-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B00
+    text: 标准化、质量管理
+  plannumber: GB 4404

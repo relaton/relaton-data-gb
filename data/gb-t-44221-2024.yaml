@@ -1,0 +1,70 @@
+---
+id: GBT442212024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光学系统波前像差的测定  夏克-哈特曼光电测量法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光学系统波前像差的测定  夏克-哈特曼光电测量法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of wavefront aberration in optical systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of wavefront aberration in optical systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E18BC1D5FB3D1D2D17B98CEA90D2BAD8
+docidentifier:
+- content: GB/T 44221-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-07-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.180.99
+    text: Other standards related to optics and optical measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44221-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L50
+    text: 光电子器件综合
+  plannumber: GB/T 44221

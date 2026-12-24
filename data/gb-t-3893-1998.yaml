@@ -1,0 +1,59 @@
+---
+id: GBT38931998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 造船及海上结构物  甲板机械  术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 造船及海上结构物  甲板机械  术语
+  type: main
+- language: en
+  script: Latn
+  content: Shipbuilding and marine structures
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipbuilding and marine structures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DED5B0FDFCB4F7A3D83BE5A67D262D8
+docidentifier:
+- content: GB/T 3893-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.40
+    text: Lifting and cargo handling equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 3893-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U22
+    text: 甲板机械
+  plannumber: GB/T 3893

@@ -1,0 +1,59 @@
+---
+id: GB190532003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 殡仪场所致病菌安全限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 殡仪场所致病菌安全限值
+  type: main
+- language: en
+  script: Latn
+  content: Safety limits of pathogenic bacteria for funeral and interment place
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety limits of pathogenic bacteria for funeral and interment place
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=379DF00C21D0A8A4D45822C17B116F57
+docidentifier:
+- content: GB 19053-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.020'
+    text: Environmental protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19053-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C57
+    text: 放射卫生防护
+  plannumber: GB 19053

@@ -1,0 +1,60 @@
+---
+id: GBT941482001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 设备维修性导则  第九部分:维修性评价的统计方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 设备维修性导则  第九部分:维修性评价的统计方法
+  type: main
+- language: en
+  script: Latn
+  content: Guide on maintainabilityof equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide on maintainabilityof equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=585AFFAF36C2E07243AF91FD890EC308
+docidentifier:
+- content: GB/T 9414.8-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-03-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2001'
+      content: GB/T 9414.8-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L05
+    text: 可靠性和可维护性
+  plannumber: GB/T 9414

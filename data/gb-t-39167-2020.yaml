@@ -1,0 +1,72 @@
+---
+id: GBT391672020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电阻点焊及凸焊接头的拉伸剪切试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电阻点焊及凸焊接头的拉伸剪切试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method of tensile shear for resistance spot and embossed projection
+    welds
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method of tensile shear for resistance spot and embossed projection
+    welds
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B78F463A9B2967BE63BCB2B76276B5A
+docidentifier:
+- content: GB/T 39167-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39167-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 39167

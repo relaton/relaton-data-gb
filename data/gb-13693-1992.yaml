@@ -1,0 +1,59 @@
+---
+id: GB136931992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路硅酸盐水泥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路硅酸盐水泥
+  type: main
+- language: en
+  script: Latn
+  content: Portland cement for road
+  type: title-main
+- language: en
+  script: Latn
+  content: Portland cement for road
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F3F5F62FD772915A52F98426E4E97444
+docidentifier:
+- content: GB 13693-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-09-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13693-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q11
+    text: 水泥
+  plannumber: GB 13693

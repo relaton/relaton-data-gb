@@ -1,0 +1,60 @@
+---
+id: GBT192621988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业糠醛试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业糠醛试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Technical furfural test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical furfural test methods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=85DF4134C183FA7101FBFFDC9BA6A238
+docidentifier:
+- content: GB/T 1926.2-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.80
+    text: Aldehydes and ketones
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1988'
+      content: GB/T 1926.2-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B72
+    text: 林产化工原料
+  plannumber: GB/T 1926

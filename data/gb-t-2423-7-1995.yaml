@@ -1,0 +1,60 @@
+---
+id: GBT242371995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品环境试验  第二部分:试验方法  试验Ec和导则:倾跌与翻倒 (主要用于设备型样品)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品环境试验  第二部分:试验方法  试验Ec和导则:倾跌与翻倒 (主要用于设备型样品)
+  type: main
+- language: en
+  script: Latn
+  content: Environmental testing for electric and electronic products
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental testing for electric and electronic products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0748352202BF7B1B3D97F0918D14CF6E
+docidentifier:
+- content: GB/T 2423.7-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1995'
+      content: GB/T 2423.7-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 2423

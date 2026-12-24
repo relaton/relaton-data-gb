@@ -1,0 +1,60 @@
+---
+id: GBT268941981
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 寿命试验和加速寿命试验的最好线性无偏估计法(用于威布尔分布)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 寿命试验和加速寿命试验的最好线性无偏估计法(用于威布尔分布)
+  type: main
+- language: en
+  script: Latn
+  content: Life test and acceleration life test
+  type: title-main
+- language: en
+  script: Latn
+  content: Life test and acceleration life test
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CC915A80A129E06B14A00C6043ECCB7E
+docidentifier:
+- content: GB/T 2689.4-1981
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-06-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1981'
+      content: GB/T 2689.4-1981
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L05
+    text: 可靠性和可维护性
+  plannumber: GB/T 2689

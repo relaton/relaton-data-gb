@@ -1,0 +1,59 @@
+---
+id: GBT244792009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 火灾情况下的电梯特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 火灾情况下的电梯特性
+  type: main
+- language: en
+  script: Latn
+  content: Behaviour of lifts in the event of fire
+  type: title-main
+- language: en
+  script: Latn
+  content: Behaviour of lifts in the event of fire
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8CD76028C04C2C7A09262ED6F4888A75
+docidentifier:
+- content: GB/T 24479-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24479-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB/T 24479

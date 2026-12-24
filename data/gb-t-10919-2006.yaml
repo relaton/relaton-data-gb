@@ -1,0 +1,59 @@
+---
+id: GBT109192006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 矩形花键量规
+  type: title-main
+- language: zh
+  script: Hans
+  content: 矩形花键量规
+  type: main
+- language: en
+  script: Latn
+  content: Gauges for straight
+  type: title-main
+- language: en
+  script: Latn
+  content: Gauges for straight
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1397608C16CAA926B81DBBF8B7B95826
+docidentifier:
+- content: GB/T 10919-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-02-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.120.30
+    text: Keys and keyways, splines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 10919-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J42
+    text: 量具与量仪
+  plannumber: GB/T 10919

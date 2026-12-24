@@ -1,0 +1,59 @@
+---
+id: GBT199902005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土壤耕作机械 土壤工作部件固定螺栓
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土壤耕作机械 土壤工作部件固定螺栓
+  type: main
+- language: en
+  script: Latn
+  content: Equipment for working the soil
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment for working the soil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=08E9CF7CD8344BC8523E150CBDDC0877
+docidentifier:
+- content: GB/T 19990-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19990-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 19990

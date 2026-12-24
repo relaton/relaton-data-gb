@@ -1,0 +1,59 @@
+---
+id: GBT175631998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可程控测量设备标准数字接口的标准代码、格式、协议和公共命令
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可程控测量设备标准数字接口的标准代码、格式、协议和公共命令
+  type: main
+- language: en
+  script: Latn
+  content: Standard codes
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard codes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=51D7462ADD405749B045F9167349F48A
+docidentifier:
+- content: GB/T 17563-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17563-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N20
+    text: 电工仪器、仪表综合
+  plannumber: GB/T 17563

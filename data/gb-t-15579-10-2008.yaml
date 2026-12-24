@@ -1,0 +1,60 @@
+---
+id: GBT15579102008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 弧焊设备  第10部分：电磁兼容性(EMC)要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 弧焊设备  第10部分：电磁兼容性(EMC)要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Arc welding equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Arc welding equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5DC81DFF9B3F5C7B5630F4052CDE0C68
+docidentifier:
+- content: GB/T 15579.10-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 10
+      origyr: '2008'
+      content: GB/T 15579.10-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J64
+    text: 焊接与切割设备
+  plannumber: GB/T 15579

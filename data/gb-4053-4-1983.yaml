@@ -1,0 +1,57 @@
+---
+id: GB405341983
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固定式工业钢平台
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固定式工业钢平台
+  type: main
+- language: en
+  script: Latn
+  content: Fixed steel industrial platform
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed steel industrial platform
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CAD9B23DCEC74860BD4B032B4910812D
+docidentifier:
+- content: GB 4053.4-1983
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1983-12-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '1983'
+      content: GB 4053.4-1983
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C72
+    text: 生产环境安全卫生设施
+  plannumber: GB 4053

@@ -1,0 +1,59 @@
+---
+id: GB153651994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 摩托车操纵件、指示器及信号装置的图形符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 摩托车操纵件、指示器及信号装置的图形符号
+  type: main
+- language: en
+  script: Latn
+  content: Symbols for controls
+  type: title-main
+- language: en
+  script: Latn
+  content: Symbols for controls
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E1BF1DA879234F4C9D34E0E0AEBA9ABE
+docidentifier:
+- content: GB 15365-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15365-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T84
+    text: 转向与操纵系统
+  plannumber: GB 15365

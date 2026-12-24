@@ -1,0 +1,71 @@
+---
+id: GB2197672012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑火灾逃生避难器材  第7部分：过滤式消防自救呼吸器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑火灾逃生避难器材  第7部分：过滤式消防自救呼吸器
+  type: main
+- language: en
+  script: Latn
+  content: 'Escape apparatus for building fire '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Escape apparatus for building fire '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=965321827BB11757B7B5E63EA91E47E7
+docidentifier:
+- content: GB 21976.7-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2012'
+      content: GB 21976.7-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C85
+    text: 消防救生、辅助工具
+  plannumber: GB 21976

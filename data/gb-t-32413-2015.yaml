@@ -1,0 +1,70 @@
+---
+id: GBT324132015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 网络游戏外挂防治
+  type: title-main
+- language: zh
+  script: Hans
+  content: 网络游戏外挂防治
+  type: main
+- language: en
+  script: Latn
+  content: Online game cheating program prevention and control
+  type: title-main
+- language: en
+  script: Latn
+  content: Online game cheating program prevention and control
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E7DE416F59A8537EB4A9D91332D602A9
+docidentifier:
+- content: GB/T 32413-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32413-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L66
+    text: 受计算机控制的电子器具
+  plannumber: GB/T 32413

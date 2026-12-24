@@ -1,0 +1,72 @@
+---
+id: GBT250032010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: VHF/UHF频段无线电监测站电磁环境保护要求和测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: VHF/UHF频段无线电监测站电磁环境保护要求和测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic environment protection requirements and measurement methods
+    for VHF
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic environment protection requirements and measurement methods
+    for VHF
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=320702C7BAFB276C837DB291470B0281
+docidentifier:
+- content: GB/T 25003-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25003-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/T 25003

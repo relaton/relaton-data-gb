@@ -1,0 +1,70 @@
+---
+id: GBT248692010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 主要沙生草种子质量分级及检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 主要沙生草种子质量分级及检验
+  type: main
+- language: en
+  script: Latn
+  content: Quality grading and testing for main sandy forage seed
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality grading and testing for main sandy forage seed
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5ABE5BD20931857AEA3304A68279DC06
+docidentifier:
+- content: GB/T 24869-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 24869-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B21
+    text: 种籽与育种
+  plannumber: GB/T 24869

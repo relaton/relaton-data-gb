@@ -1,0 +1,71 @@
+---
+id: GBT3666862019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 游乐设施状态监测与故障诊断  第6部分：运行参数监测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 游乐设施状态监测与故障诊断  第6部分：运行参数监测方法
+  type: main
+- language: en
+  script: Latn
+  content: Condition monitoring and fault diagnostics of amusement device
+  type: title-main
+- language: en
+  script: Latn
+  content: Condition monitoring and fault diagnostics of amusement device
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=56D6E808F719D076E75978B5E606D140
+docidentifier:
+- content: GB/T 36668.6-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.200.40
+    text: Playgrounds
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2019'
+      content: GB/T 36668.6-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y57
+    text: 玩具
+  plannumber: GB/T 36668

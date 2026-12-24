@@ -1,0 +1,59 @@
+---
+id: GBT187312002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 干线公路定位规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 干线公路定位规则
+  type: main
+- language: en
+  script: Latn
+  content: Rules for locating highway of trunk
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules for locating highway of trunk
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C51266F67F177B05E992310AF1AEF4ED
+docidentifier:
+- content: GB/T 18731-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-05-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18731-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R07
+    text: 电子计算机应用
+  plannumber: GB/T 18731

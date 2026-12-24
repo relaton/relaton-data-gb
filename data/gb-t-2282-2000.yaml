@@ -1,0 +1,59 @@
+---
+id: GBT22822000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焦化轻油类产品馏程的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焦化轻油类产品馏程的测定
+  type: main
+- language: en
+  script: Latn
+  content: Coking light oil products
+  type: title-main
+- language: en
+  script: Latn
+  content: Coking light oil products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0F66C3923029B1F1E5DE8960EBF7536E
+docidentifier:
+- content: GB/T 2282-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.90
+    text: Phenols
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 2282-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G17
+    text: 一般有机化工原料
+  plannumber: GB/T 2282

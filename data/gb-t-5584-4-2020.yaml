@@ -1,0 +1,71 @@
+---
+id: GBT558442020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工用铜、铝及其合金扁线  第4部分：铜带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工用铜、铝及其合金扁线  第4部分：铜带
+  type: main
+- language: en
+  script: Latn
+  content: Rectangular copper or aluminium and its alloy wires for electrical purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Rectangular copper or aluminium and its alloy wires for electrical purposes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=21B26D10C0B6F22E67E627DD55D4E508
+docidentifier:
+- content: GB/T 5584.4-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2020'
+      content: GB/T 5584.4-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K11
+    text: 裸电线
+  plannumber: GB/T 5584

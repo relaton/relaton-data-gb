@@ -1,0 +1,60 @@
+---
+id: GBT1459812002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气继电器  第23部分:触点性能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气继电器  第23部分:触点性能
+  type: main
+- language: en
+  script: Latn
+  content: Electrical relays
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical relays
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC32D6B14E96A52914F5B719F4FADEE9
+docidentifier:
+- content: GB/T 14598.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 14598.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L25
+    text: 继电器、斩波器
+  plannumber: GB/T 14598

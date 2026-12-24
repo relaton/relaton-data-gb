@@ -1,0 +1,59 @@
+---
+id: GBT102171988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工控制设备造型设计导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工控制设备造型设计导则
+  type: main
+- language: en
+  script: Latn
+  content: The design guide of the outline and structurefor the electric control equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: The design guide of the outline and structurefor the electric control equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7A6AF5525E7120044783DA2152023C47
+docidentifier:
+- content: GB/T 10217-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-12-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 10217-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/T 10217

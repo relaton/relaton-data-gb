@@ -1,0 +1,71 @@
+---
+id: GBT4783740122026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制电路板及其他互连结构用材料 第4-12部分：多层印制电路板用粘结片 无卤多官能环氧E玻纤布粘结片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制电路板及其他互连结构用材料 第4-12部分：多层印制电路板用粘结片 无卤多官能环氧E玻纤布粘结片
+  type: main
+- language: en
+  script: Latn
+  content: Materials for printed circuit boards and other interconnecting structures
+  type: title-main
+- language: en
+  script: Latn
+  content: Materials for printed circuit boards and other interconnecting structures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B15738D1843E9F210C50EF56D5EFAB6E
+docidentifier:
+- content: GB/T 47837.4012-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4012
+      origyr: '2026'
+      content: GB/T 47837.4012-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 47837

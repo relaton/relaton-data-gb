@@ -1,0 +1,59 @@
+---
+id: GBT40671999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属材料电阻温度特征参数的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属材料电阻温度特征参数的测定
+  type: main
+- language: en
+  script: Latn
+  content: Testing method for electrical resistance
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing method for electrical resistance
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B543F74C4F212828198E48C7AA71D65D
+docidentifier:
+- content: GB/T 4067-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.01
+    text: Testing of metals in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 4067-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H21
+    text: 金属物理性能试验方法
+  plannumber: GB/T 4067

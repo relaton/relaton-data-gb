@@ -1,0 +1,70 @@
+---
+id: GBT32642013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 单张纸平版印刷机  四开及对开幅面
+  type: title-main
+- language: zh
+  script: Hans
+  content: 单张纸平版印刷机  四开及对开幅面
+  type: main
+- language: en
+  script: Latn
+  content: Sheet
+  type: title-main
+- language: en
+  script: Latn
+  content: Sheet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=915F1E6E75BEA3394AE93652D80CF6AB
+docidentifier:
+- content: GB/T 3264-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 3264-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J87
+    text: 印刷机械
+  plannumber: GB/T 3264

@@ -1,0 +1,59 @@
+---
+id: GBT143681993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  标准超声功率源
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  标准超声功率源
+  type: main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A51CEE983CE780FA1EFCA07832206BAA
+docidentifier:
+- content: GB/T 14368-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.140'
+    text: Acoustics and acoustic measurements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14368-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/T 14368

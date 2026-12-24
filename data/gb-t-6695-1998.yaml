@@ -1,0 +1,59 @@
+---
+id: GBT66951998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 20%氰戊菊酯乳油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 20%氰戊菊酯乳油
+  type: main
+- language: en
+  script: Latn
+  content: '20'
+  type: title-main
+- language: en
+  script: Latn
+  content: '20'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=42C62A4C34B07BD7144E267B324280E5
+docidentifier:
+- content: GB/T 6695-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 6695-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 6695

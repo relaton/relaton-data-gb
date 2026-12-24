@@ -1,0 +1,71 @@
+---
+id: GBT4376722024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船载岸电受电设备 第2部分：高压岸电箱（柜）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船载岸电受电设备 第2部分：高压岸电箱（柜）
+  type: main
+- language: en
+  script: Latn
+  content: Shipboard shore power receiving equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipboard shore power receiving equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2DBB8D1FC34A3FBB14D226D15BF97C19
+docidentifier:
+- content: GB/T 43767.2-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2024'
+      content: GB/T 43767.2-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U61
+    text: 船用发电、变电与配电设备
+  plannumber: GB/T 43767

@@ -1,0 +1,59 @@
+---
+id: GBT195502004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  织造前经纱准备机械  左右侧定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  织造前经纱准备机械  左右侧定义
+  type: main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EB925D6E15A253AC95714C8548555EB8
+docidentifier:
+- content: GB/T 19550-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.01
+    text: Textile machinery in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 19550-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 19550

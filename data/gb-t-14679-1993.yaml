@@ -1,0 +1,59 @@
+---
+id: GBT146791993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空气质量  氨的测定  次氯酸钠-水杨酸分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空气质量  氨的测定  次氯酸钠-水杨酸分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Air quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Air quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D873110DE27D21E61680463A8ADFA312
+docidentifier:
+- content: GB/T 14679-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-09-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14679-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z15
+    text: 大气环境有毒害物质分析方法
+  plannumber: GB/T 14679

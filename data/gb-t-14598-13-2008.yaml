@@ -1,0 +1,71 @@
+---
+id: GBT14598132008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气继电器  第22-1部分：量度继电器和保护装置的电气骚扰试验  1 MHz脉冲群抗扰度试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气继电器  第22-1部分：量度继电器和保护装置的电气骚扰试验  1 MHz脉冲群抗扰度试验
+  type: main
+- language: en
+  script: Latn
+  content: 'Electrical relays '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical relays '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=38AF045DCAD16987988BC2186AAA8FB1
+docidentifier:
+- content: GB/T 14598.13-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '2008'
+      content: GB/T 14598.13-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K45
+    text: 继电保护及自动装置
+  plannumber: GB/T 14598

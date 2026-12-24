@@ -1,0 +1,56 @@
+---
+id: GBT51151985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 居里与贝可勒尔的相互换算表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 居里与贝可勒尔的相互换算表
+  type: main
+- language: en
+  script: Latn
+  content: Curie and Becquerel conversion tables
+  type: title-main
+- language: en
+  script: Latn
+  content: Curie and Becquerel conversion tables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E244BA3DA2DAD983307FCCD68332D5A1
+docidentifier:
+- content: GB/T 5115-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-04-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5115-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A51
+    text: 量和单位
+  plannumber: GB/T 5115

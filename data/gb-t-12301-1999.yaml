@@ -1,0 +1,59 @@
+---
+id: GBT123011999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舱内非危险货物产生有害气体的检测方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舱内非危险货物产生有害气体的检测方法
+  type: main
+- language: en
+  script: Latn
+  content: Detection methods for harmful gas evolved from non
+  type: title-main
+- language: en
+  script: Latn
+  content: Detection methods for harmful gas evolved from non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E08971B11D86B3723B2D74A0EBBF4576
+docidentifier:
+- content: GB/T 12301-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 12301-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R04
+    text: 基础标准与通用方法
+  plannumber: GB/T 12301

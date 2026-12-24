@@ -1,0 +1,59 @@
+---
+id: GBT45871994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体分立器件和集成电路  第7部分:双极型晶体管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体分立器件和集成电路  第7部分:双极型晶体管
+  type: main
+- language: en
+  script: Latn
+  content: Semiconductor discrete devices and integrated circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor discrete devices and integrated circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A234C1F9D9F27A4C9BD4FA2FDE0369EA
+docidentifier:
+- content: GB/T 4587-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.080'
+    text: Semiconductor devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 4587-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L42
+    text: 半导体三极管
+  plannumber: GB/T 4587

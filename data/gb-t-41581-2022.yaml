@@ -1,0 +1,70 @@
+---
+id: GBT415812022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂应急撤离时间估算
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂应急撤离时间估算
+  type: main
+- language: en
+  script: Latn
+  content: Evacuation time estimation for nuclear power plant emergency
+  type: title-main
+- language: en
+  script: Latn
+  content: Evacuation time estimation for nuclear power plant emergency
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14AD2501A813244D14C7A4C52E9875E0
+docidentifier:
+- content: GB/T 41581-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.120'
+    text: Nuclear energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41581-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F70
+    text: 辐射防护与监测综合
+  plannumber: GB/T 41581

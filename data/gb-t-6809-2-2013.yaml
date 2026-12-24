@@ -1,0 +1,71 @@
+---
+id: GBT680922013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 往复式内燃机  零部件和系统术语  第2部分：气门、凸轮轴传动和驱动机构
+  type: title-main
+- language: zh
+  script: Hans
+  content: 往复式内燃机  零部件和系统术语  第2部分：气门、凸轮轴传动和驱动机构
+  type: main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=40F7321F8C489E52837ADABF1AEBD7C8
+docidentifier:
+- content: GB/T 6809.2-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2013'
+      content: GB/T 6809.2-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J90
+    text: 活塞式内燃机与其它动力设备综合
+  plannumber: GB/T 6809

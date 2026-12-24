@@ -1,0 +1,59 @@
+---
+id: GBT26401990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 模制抗生素玻璃瓶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 模制抗生素玻璃瓶
+  type: main
+- language: en
+  script: Latn
+  content: Injection vials for antibiotics
+  type: title-main
+- language: en
+  script: Latn
+  content: Injection vials for antibiotics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7039ECDB23897F7E44B0DBB660EE865F
+docidentifier:
+- content: GB/T 2640-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-07-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.120.20
+    text: Wound dressings and compresses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 2640-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 2640

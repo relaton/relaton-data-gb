@@ -1,0 +1,61 @@
+---
+id: GBT169872002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 组织机构代码信息数据库(基本库)数据格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 组织机构代码信息数据库(基本库)数据格式
+  type: main
+- language: en
+  script: Latn
+  content: Specification for data format for China national organization registration
+    code information database
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for data format for China national organization registration
+    code information database
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C5C3AC70D0A1AE56F06FC3EFCBF09986
+docidentifier:
+- content: GB/T 16987-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-07-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 16987-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 16987

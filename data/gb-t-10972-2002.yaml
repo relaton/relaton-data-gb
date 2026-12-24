@@ -1,0 +1,59 @@
+---
+id: GBT109722002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 彩色负片冲洗机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 彩色负片冲洗机
+  type: main
+- language: en
+  script: Latn
+  content: Color film proccessor
+  type: title-main
+- language: en
+  script: Latn
+  content: Color film proccessor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2E947946DC82D1D74CA187D5E32BA89E
+docidentifier:
+- content: GB/T 10972-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-10-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.37
+    text: Image technology (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 10972-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N46
+    text: 照相机与照相器具
+  plannumber: GB/T 10972

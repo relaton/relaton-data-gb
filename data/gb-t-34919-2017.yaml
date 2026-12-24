@@ -1,0 +1,70 @@
+---
+id: GBT349192017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 法庭科学打印文件检验技术规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 法庭科学打印文件检验技术规程
+  type: main
+- language: en
+  script: Latn
+  content: Code of practice for examination of printed documents in forensics
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for examination of printed documents in forensics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=473D1D278005D9239E6ABDB043254EED
+docidentifier:
+- content: GB/T 34919-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34919-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A92
+    text: 犯罪鉴定技术
+  plannumber: GB/T 34919

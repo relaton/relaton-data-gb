@@ -1,0 +1,59 @@
+---
+id: GBT20121989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 芳烃酸洗试验法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 芳烃酸洗试验法
+  type: main
+- language: en
+  script: Latn
+  content: Aromatic hydrocarbons
+  type: title-main
+- language: en
+  script: Latn
+  content: Aromatic hydrocarbons
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=560211243EF88E3EEE7526E873A36354
+docidentifier:
+- content: GB/T 2012-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.15
+    text: Aromatic hydrocarbons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 2012-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G15
+    text: 有机化工原料综合
+  plannumber: GB/T 2012

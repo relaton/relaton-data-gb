@@ -1,0 +1,58 @@
+---
+id: GB55901985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 矿用隔爆型电磁起动器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 矿用隔爆型电磁起动器
+  type: main
+- language: en
+  script: Latn
+  content: Mining type flameproof electric magnetic starters
+  type: title-main
+- language: en
+  script: Latn
+  content: Mining type flameproof electric magnetic starters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0583F292F13C3B0DCF1F343B6CAB7587
+docidentifier:
+- content: GB 5590-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-11-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB 5590-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K35
+    text: 防爆电器
+  plannumber: GB 5590

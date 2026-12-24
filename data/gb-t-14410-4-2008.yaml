@@ -1,0 +1,71 @@
+---
+id: GBT1441042008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 飞行力学  概念、量和符号  第4部分：飞行性能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 飞行力学  概念、量和符号  第4部分：飞行性能
+  type: main
+- language: en
+  script: Latn
+  content: 'Flight mechanics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Flight mechanics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5860369C75D25882212AAB10C3E59AF5
+docidentifier:
+- content: GB/T 14410.4-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2008'
+      content: GB/T 14410.4-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V04
+    text: 基础标准与通用方法
+  plannumber: GB/T 14410

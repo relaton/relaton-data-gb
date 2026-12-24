@@ -1,0 +1,71 @@
+---
+id: GBT470281985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属铬化学分析方法  蒸馏-钼蓝分光光度法测定砷量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属铬化学分析方法  蒸馏-钼蓝分光光度法测定砷量
+  type: main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of chromium metal
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for chemical analysis of chromium metal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=14DF9C01D3344CE49545E3A1E2899425
+docidentifier:
+- content: GB/T 4702.8-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.40
+    text: Nickel, chromium and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '1985'
+      content: GB/T 4702.8-1985
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 4702

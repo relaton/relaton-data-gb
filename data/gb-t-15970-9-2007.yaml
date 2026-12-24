@@ -1,0 +1,71 @@
+---
+id: GBT1597092007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  应力腐蚀试验  第9部分：渐增式载荷或渐增式位移下的预裂纹试样的制备和应用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  应力腐蚀试验  第9部分：渐增式载荷或渐增式位移下的预裂纹试样的制备和应用
+  type: main
+- language: en
+  script: Latn
+  content: 'Corrosion of metal and alloys '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Corrosion of metal and alloys '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A972938B9BFA0C48611C9EF0E515F60D
+docidentifier:
+- content: GB/T 15970.9-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2007'
+      content: GB/T 15970.9-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H25
+    text: 金属化学性能试验方法
+  plannumber: GB/T 15970

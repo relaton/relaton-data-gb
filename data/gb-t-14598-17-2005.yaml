@@ -1,0 +1,71 @@
+---
+id: GBT14598172005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气继电器 第22-6部分：量度继电器和保护装置的电气骚扰试验-射频场感应的传导骚扰的抗扰度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气继电器 第22-6部分：量度继电器和保护装置的电气骚扰试验-射频场感应的传导骚扰的抗扰度
+  type: main
+- language: en
+  script: Latn
+  content: Electrical relay
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical relay
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF6E1C3EA50921E95C0E150CC4BFB6AE
+docidentifier:
+- content: GB/T 14598.17-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-08-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.30
+    text: Control equipment for electric power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 17
+      origyr: '2005'
+      content: GB/T 14598.17-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K45
+    text: 继电保护及自动装置
+  plannumber: GB/T 14598

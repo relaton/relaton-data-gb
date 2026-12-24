@@ -1,0 +1,59 @@
+---
+id: GB102131995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 一次性使用橡胶检查手套
+  type: title-main
+- language: zh
+  script: Hans
+  content: 一次性使用橡胶检查手套
+  type: main
+- language: en
+  script: Latn
+  content: Single
+  type: title-main
+- language: en
+  script: Latn
+  content: Single
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E9E73DEC8D806251F99E598AB90D3A84
+docidentifier:
+- content: GB 10213-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.140'
+    text: Rubber and plastics products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 10213-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G44
+    text: 胶乳制品
+  plannumber: GB 10213

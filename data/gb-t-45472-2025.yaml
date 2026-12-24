@@ -1,0 +1,70 @@
+---
+id: GBT454722025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 架空和综合管廊用预制保温管道
+  type: title-main
+- language: zh
+  script: Hans
+  content: 架空和综合管廊用预制保温管道
+  type: main
+- language: en
+  script: Latn
+  content: Prefabricated insulation pipes for overhead and utility tunnel
+  type: title-main
+- language: en
+  script: Latn
+  content: Prefabricated insulation pipes for overhead and utility tunnel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DDA1B9BD649171FB3C5D572B080B6BBF
+docidentifier:
+- content: GB/T 45472-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-03-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.10
+    text: Central heating systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 45472-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P46
+    text: 供热、采暖工程
+  plannumber: GB/T 45472

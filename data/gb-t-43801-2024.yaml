@@ -1,0 +1,72 @@
+---
+id: GBT438012024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微波频段覆铜箔层压板相对介电常数和损耗正切值测试方法 分离介质谐振器法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微波频段覆铜箔层压板相对介电常数和损耗正切值测试方法 分离介质谐振器法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement of relative permittivity and loss tangent for copper clad laminate
+    at microwave frequency
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of relative permittivity and loss tangent for copper clad laminate
+    at microwave frequency
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B932A802FC31637EFC9DF2077BD88E6F
+docidentifier:
+- content: GB/T 43801-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 43801-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 43801

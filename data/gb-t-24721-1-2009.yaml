@@ -1,0 +1,70 @@
+---
+id: GBT2472112009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公路用玻璃纤维增强塑料产品  第1部分：通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公路用玻璃纤维增强塑料产品  第1部分：通则
+  type: main
+- language: en
+  script: Latn
+  content: 'Glass fiber reinforced plastic product for highway '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Glass fiber reinforced plastic product for highway '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DEE0B04256EEC009459B127EDB1BB27
+docidentifier:
+- content: GB/T 24721.1-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.20;93.080.30
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2009'
+      content: GB/T 24721.1-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P66
+    text: 公路工程
+  plannumber: GB/T 24721

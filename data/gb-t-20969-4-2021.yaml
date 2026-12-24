@@ -1,0 +1,71 @@
+---
+id: GBT2096942021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 特殊环境条件  高原机械  第4部分：高原自然环境试验导则  内燃动力机械
+  type: title-main
+- language: zh
+  script: Hans
+  content: 特殊环境条件  高原机械  第4部分：高原自然环境试验导则  内燃动力机械
+  type: main
+- language: en
+  script: Latn
+  content: Special environmental condition
+  type: title-main
+- language: en
+  script: Latn
+  content: Special environmental condition
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DBC11C2D20D09BA23B5FBB62DDDD599C
+docidentifier:
+- content: GB/T 20969.4-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2021'
+      content: GB/T 20969.4-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 20969

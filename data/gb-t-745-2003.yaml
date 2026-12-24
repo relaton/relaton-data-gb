@@ -1,0 +1,59 @@
+---
+id: GBT7452003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纸浆  多戊糖的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纸浆  多戊糖的测定
+  type: main
+- language: en
+  script: Latn
+  content: Pulps
+  type: title-main
+- language: en
+  script: Latn
+  content: Pulps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F97C65A0DFF40800EA179130D33673B
+docidentifier:
+- content: GB/T 745-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-08-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 745-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y31
+    text: 纸浆与纸板
+  plannumber: GB/T 745

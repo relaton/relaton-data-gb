@@ -1,0 +1,72 @@
+---
+id: GBT118372009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 混凝土管用混凝土抗压强度试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 混凝土管用混凝土抗压强度试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test methods of the concrete compressive strength of concrete pipes for
+    water
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods of the concrete compressive strength of concrete pipes for
+    water
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=44424D30F6CC5C2225EE79D9AB853BF0
+docidentifier:
+- content: GB/T 11837-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 11837-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q04
+    text: 基础标准与通用方法
+  plannumber: GB/T 11837

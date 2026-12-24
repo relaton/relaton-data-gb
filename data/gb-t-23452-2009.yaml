@@ -1,0 +1,59 @@
+---
+id: GBT234522009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然砂岩建筑板材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然砂岩建筑板材
+  type: main
+- language: en
+  script: Latn
+  content: Natural sandstone for building slab
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural sandstone for building slab
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E2659ABA5EB229640C1E36D3D1691883
+docidentifier:
+- content: GB/T 23452-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23452-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q21
+    text: 石材制品
+  plannumber: GB/T 23452

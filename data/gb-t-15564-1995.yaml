@@ -1,0 +1,59 @@
+---
+id: GBT155641995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图文电视广播用汉字编码字符集  香港子集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图文电视广播用汉字编码字符集  香港子集
+  type: main
+- language: en
+  script: Latn
+  content: Code of Chinese ideogram set for teletext broadcasting
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of Chinese ideogram set for teletext broadcasting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7BD67E954B81D43BF5CB7488C5C7D696
+docidentifier:
+- content: GB/T 15564-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-05-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15564-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 15564

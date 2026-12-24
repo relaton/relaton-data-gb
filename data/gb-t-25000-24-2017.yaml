@@ -1,0 +1,71 @@
+---
+id: GBT25000242017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 系统与软件工程 系统与软件质量要求和评价（SQuaRE） 第24部分：数据质量测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 系统与软件工程 系统与软件质量要求和评价（SQuaRE） 第24部分：数据质量测量
+  type: main
+- language: en
+  script: Latn
+  content: Systems and software engineering
+  type: title-main
+- language: en
+  script: Latn
+  content: Systems and software engineering
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2172A6EB9B5CEABCED9BC47971EAA5E8
+docidentifier:
+- content: GB/T 25000.24-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 24
+      origyr: '2017'
+      content: GB/T 25000.24-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L77
+    text: 软件工程
+  plannumber: GB/T 25000

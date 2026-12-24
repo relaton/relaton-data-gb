@@ -1,0 +1,59 @@
+---
+id: GBT127671991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粉末冶金制品  表面粗糙度  参数及其数值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粉末冶金制品  表面粗糙度  参数及其数值
+  type: main
+- language: en
+  script: Latn
+  content: Powder metallurgy products
+  type: title-main
+- language: en
+  script: Latn
+  content: Powder metallurgy products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF50B60282D11F89E718C6B80A7DA8FC
+docidentifier:
+- content: GB/T 12767-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12767-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H72
+    text: 粉末冶金材料与制品
+  plannumber: GB/T 12767

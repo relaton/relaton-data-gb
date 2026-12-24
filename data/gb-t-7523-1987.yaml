@@ -1,0 +1,59 @@
+---
+id: GBT75231987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: CAMAC子程序
+  type: title-main
+- language: zh
+  script: Hans
+  content: CAMAC子程序
+  type: main
+- language: en
+  script: Latn
+  content: Subroutines for CAMAC
+  type: title-main
+- language: en
+  script: Latn
+  content: Subroutines for CAMAC
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3CD3D6501F6841D6B8FB5C261F6A7193
+docidentifier:
+- content: GB/T 7523-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7523-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F80
+    text: 核仪器与核探测器综合
+  plannumber: GB/T 7523

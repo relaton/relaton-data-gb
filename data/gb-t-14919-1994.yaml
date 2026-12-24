@@ -1,0 +1,59 @@
+---
+id: GBT149191994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字声音信号源编码技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字声音信号源编码技术规范
+  type: main
+- language: en
+  script: Latn
+  content: The specifications for digital audio sourcecoding
+  type: title-main
+- language: en
+  script: Latn
+  content: The specifications for digital audio sourcecoding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D5BC2136003B926FBC90F16893FFC6DC
+docidentifier:
+- content: GB/T 14919-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 14919-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M63
+    text: 节目传输
+  plannumber: GB/T 14919

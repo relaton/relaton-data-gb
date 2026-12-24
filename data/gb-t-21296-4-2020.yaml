@@ -1,0 +1,71 @@
+---
+id: GBT2129642020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 动态公路车辆自动衡器 第4部分：弯板式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 动态公路车辆自动衡器 第4部分：弯板式
+  type: main
+- language: en
+  script: Latn
+  content: Automatic instruments for weighing road vehicles in motion
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic instruments for weighing road vehicles in motion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=38B5B4426B013B22672F6AD6B2DCC565
+docidentifier:
+- content: GB/T 21296.4-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2020'
+      content: GB/T 21296.4-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N13
+    text: 机械量仪表、自动秤重装置与其他检测仪表
+  plannumber: GB/T 21296

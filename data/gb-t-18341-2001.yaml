@@ -1,0 +1,59 @@
+---
+id: GBT183412001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地质矿产勘查测量规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地质矿产勘查测量规范
+  type: main
+- language: en
+  script: Latn
+  content: Specifications of survey for geological and mineral resources exploration
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications of survey for geological and mineral resources exploration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BDAB30B62B0689373698A4031C262D22
+docidentifier:
+- content: GB/T 18341-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-03-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.020'
+    text: Mining and quarrying
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18341-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D10
+    text: 地质矿产勘察与开发综合
+  plannumber: GB/T 18341

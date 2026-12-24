@@ -1,0 +1,59 @@
+---
+id: GBT185162001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 油锯  锯切试验方法  工程法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 油锯  锯切试验方法  工程法
+  type: main
+- language: en
+  script: Latn
+  content: Chain saws
+  type: title-main
+- language: en
+  script: Latn
+  content: Chain saws
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CAE448EF9B8F594283BCF4B335265886
+docidentifier:
+- content: GB/T 18516-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.80
+    text: Forestry equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18516-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B97
+    text: 锯材、人造板机械与设备
+  plannumber: GB/T 18516

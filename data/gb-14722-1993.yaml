@@ -1,0 +1,59 @@
+---
+id: GB147221993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 骨骼式大腿假肢
+  type: title-main
+- language: zh
+  script: Hans
+  content: 骨骼式大腿假肢
+  type: main
+- language: en
+  script: Latn
+  content: Endoskeletal above knee prosthesis
+  type: title-main
+- language: en
+  script: Latn
+  content: Endoskeletal above knee prosthesis
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E7BD08198ED62120647CB33E3A3E630F
+docidentifier:
+- content: GB 14722-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14722-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C45
+    text: 体外循环、人工脏器、假体装置
+  plannumber: GB 14722

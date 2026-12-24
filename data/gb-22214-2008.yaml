@@ -1,0 +1,59 @@
+---
+id: GB222142008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  氯化钙
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  氯化钙
+  type: main
+- language: en
+  script: Latn
+  content: Food additive calcium chloride
+  type: title-main
+- language: en
+  script: Latn
+  content: Food additive calcium chloride
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9B8C3C718F48BBDC2C7B9D0A8B8E96C
+docidentifier:
+- content: GB 22214-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 22214-2008
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X42
+    text: 合成食品添加剂
+  plannumber: GB 22214

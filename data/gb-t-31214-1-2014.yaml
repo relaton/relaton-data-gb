@@ -1,0 +1,60 @@
+---
+id: GBT3121412014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 弹簧  喷丸  第1部分：通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 弹簧  喷丸  第1部分：通则
+  type: main
+- language: en
+  script: Latn
+  content: Springs
+  type: title-main
+- language: en
+  script: Latn
+  content: Springs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=35F876E03EEF5A402D2C279674B3B73C
+docidentifier:
+- content: GB/T 31214.1-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.160'
+    text: Springs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2014'
+      content: GB/T 31214.1-2014
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J26
+    text: 弹簧
+  plannumber: GB/T 31214

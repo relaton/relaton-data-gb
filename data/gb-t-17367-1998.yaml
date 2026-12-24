@@ -1,0 +1,59 @@
+---
+id: GBT173671998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 取水许可技术考核与管理通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 取水许可技术考核与管理通则
+  type: main
+- language: en
+  script: Latn
+  content: General regulation on technical assessment and management for water licensing
+  type: title-main
+- language: en
+  script: Latn
+  content: General regulation on technical assessment and management for water licensing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC0AC706E951FD3FCF9E3E188F376F0B
+docidentifier:
+- content: GB/T 17367-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17367-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB/T 17367

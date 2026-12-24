@@ -1,0 +1,62 @@
+---
+id: GBT479761995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品自然环境条件  尘、沙、盐雾
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品自然环境条件  尘、沙、盐雾
+  type: main
+- language: en
+  script: Latn
+  content: Environmental conditions appearing in nature for electric and electronic
+    products
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental conditions appearing in nature for electric and electronic
+    products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07E5AE42E83879040038878017F355F2
+docidentifier:
+- content: GB/T 4797.6-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '1995'
+      content: GB/T 4797.6-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 4797

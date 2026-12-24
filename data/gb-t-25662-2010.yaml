@@ -1,0 +1,70 @@
+---
+id: GBT256622010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数控弧齿锥齿轮铣齿机  精度检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数控弧齿锥齿轮铣齿机  精度检验
+  type: main
+- language: en
+  script: Latn
+  content: 'Numerical control spiral bevel gear milling machines '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Numerical control spiral bevel gear milling machines '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=956EDAA04E361069917D0B0CE0A8DF28
+docidentifier:
+- content: GB/T 25662-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25662-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J56
+    text: 齿轮与螺纹加工机床
+  plannumber: GB/T 25662

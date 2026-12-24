@@ -1,0 +1,60 @@
+---
+id: GBT792011996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑机械与设备通用术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑机械与设备通用术语
+  type: main
+- language: en
+  script: Latn
+  content: Construction machinery and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Construction machinery and equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6D2CE06A9C1353C65252F940A8E7850A
+docidentifier:
+- content: GB/T 7920.1-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1996'
+      content: GB/T 7920.1-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P95
+    text: 施工机械设备综合
+  plannumber: GB/T 7920

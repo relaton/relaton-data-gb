@@ -1,0 +1,59 @@
+---
+id: GB118001989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用防爆轴流通风机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用防爆轴流通风机
+  type: main
+- language: en
+  script: Latn
+  content: Marine explosion
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine explosion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A710960CAAE34755E233D4C855D098F
+docidentifier:
+- content: GB 11800-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-11-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.90
+    text: Marine ventilation, air conditioning and heating systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11800-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U47
+    text: 舱室辅机
+  plannumber: GB 11800

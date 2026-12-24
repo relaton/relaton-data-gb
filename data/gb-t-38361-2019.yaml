@@ -1,0 +1,70 @@
+---
+id: GBT383612019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 进境玉米种子疫情监测规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 进境玉米种子疫情监测规程
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for quarantine surveillance on imported maize seeds
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for quarantine surveillance on imported maize seeds
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=35698279B7C83E38217D11703CA7E7D5
+docidentifier:
+- content: GB/T 38361-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38361-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B16
+    text: 植物检疫、病虫害防治
+  plannumber: GB/T 38361

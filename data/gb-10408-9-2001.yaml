@@ -1,0 +1,60 @@
+---
+id: GB1040892001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 入侵探测器  第9部分:室内用被动式玻璃破碎探测器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 入侵探测器  第9部分:室内用被动式玻璃破碎探测器
+  type: main
+- language: en
+  script: Latn
+  content: Detectors for intruder alarm systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Detectors for intruder alarm systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3A192915B20C8F736A823891345F1083
+docidentifier:
+- content: GB 10408.9-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2001'
+      content: GB 10408.9-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB 10408

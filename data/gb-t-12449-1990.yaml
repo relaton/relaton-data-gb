@@ -1,0 +1,61 @@
+---
+id: GBT124491990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 以专用连接线方式互连的声音和电视广播发射设备与监控设备之间的接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 以专用连接线方式互连的声音和电视广播发射设备与监控设备之间的接口
+  type: main
+- language: en
+  script: Latn
+  content: Interface for using dedicated interconnections between sound and television
+    broadcasting transmitting equipment and supervisory equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface for using dedicated interconnections between sound and television
+    broadcasting transmitting equipment and supervisory equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1DAE5929B83FAA62FBDC10A0DB62A3DB
+docidentifier:
+- content: GB/T 12449-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12449-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB/T 12449

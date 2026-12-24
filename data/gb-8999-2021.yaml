@@ -1,0 +1,58 @@
+---
+id: GB89992021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电离辐射监测质量保证通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电离辐射监测质量保证通用要求
+  type: main
+- language: en
+  script: Latn
+  content: General regulation of quality assurance for ionizing radiation monitoring
+  type: title-main
+- language: en
+  script: Latn
+  content: General regulation of quality assurance for ionizing radiation monitoring
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E269B004C4342CC01AE1A1F556C87AC6
+docidentifier:
+- content: GB 8999-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB 8999-2021
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F70,Z33
+  plannumber: GB 8999

@@ -1,0 +1,59 @@
+---
+id: GBT77381987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁合金产品牌号表示方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁合金产品牌号表示方法
+  type: main
+- language: en
+  script: Latn
+  content: Notations for designation of ferroalloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Notations for designation of ferroalloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=55B9153833CB3CA14464ED9BE3F3C73F
+docidentifier:
+- content: GB/T 7738-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7738-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H42
+    text: 铁合金
+  plannumber: GB/T 7738

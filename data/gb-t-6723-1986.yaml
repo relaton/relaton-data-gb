@@ -1,0 +1,59 @@
+---
+id: GBT67231986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通用冷弯开口型钢尺寸、外形、重量及允许偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通用冷弯开口型钢尺寸、外形、重量及允许偏差
+  type: main
+- language: en
+  script: Latn
+  content: Cold forming sectional steel
+  type: title-main
+- language: en
+  script: Latn
+  content: Cold forming sectional steel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7A47651FA3DF9C1AE29123329C4D801F
+docidentifier:
+- content: GB/T 6723-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-08-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.70
+    text: Steel profiles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6723-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 6723

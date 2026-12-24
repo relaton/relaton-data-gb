@@ -1,0 +1,59 @@
+---
+id: GBT385172020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 颗粒 生物气溶胶采样和分析 通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 颗粒 生物气溶胶采样和分析 通则
+  type: main
+- language: en
+  script: Latn
+  content: Particulate
+  type: title-main
+- language: en
+  script: Latn
+  content: Particulate
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=34210462A489FC042B4D01CFC5EB7521
+docidentifier:
+- content: GB/T 38517-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38517-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A28
+    text: 筛分、筛板与筛网
+  plannumber: GB/T 38517

@@ -1,0 +1,60 @@
+---
+id: GBT304732003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高度进制为20mm的插箱、插件基本尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高度进制为20mm的插箱、插件基本尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Series of basic dimensions of subracks and plug
+  type: title-main
+- language: en
+  script: Latn
+  content: Series of basic dimensions of subracks and plug
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B656C700915093DDA3ED8E75202C1B05
+docidentifier:
+- content: GB/T 3047.3-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2003'
+      content: GB/T 3047.3-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K05
+    text: 电工产品机械结构
+  plannumber: GB/T 3047

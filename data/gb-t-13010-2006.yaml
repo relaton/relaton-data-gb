@@ -1,0 +1,70 @@
+---
+id: GBT130102006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 刨切单板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 刨切单板
+  type: main
+- language: en
+  script: Latn
+  content: Sliced veneer
+  type: title-main
+- language: en
+  script: Latn
+  content: Sliced veneer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E42C157B7E772F85A972457E142E69D0
+docidentifier:
+- content: GB/T 13010-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.060.10
+    text: Plywood
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 13010-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B70
+    text: 人造板
+  plannumber: GB/T 13010

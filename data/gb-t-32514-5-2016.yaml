@@ -1,0 +1,71 @@
+---
+id: GBT3251452016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电阻焊  焊接电流的测量  第5部分：焊接电流测量系统的确认
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电阻焊  焊接电流的测量  第5部分：焊接电流测量系统的确认
+  type: main
+- language: en
+  script: Latn
+  content: Resistance welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Resistance welding
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E4783AD399E971C4F38618829C8F1B52
+docidentifier:
+- content: GB/T 32514.5-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-02-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2016'
+      content: GB/T 32514.5-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J64
+    text: 焊接与切割设备
+  plannumber: GB/T 32514

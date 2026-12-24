@@ -1,0 +1,71 @@
+---
+id: GBT1922922011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 燃煤烟气脱硫设备  第2部分：燃煤烟气干法/半干法脱硫设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 燃煤烟气脱硫设备  第2部分：燃煤烟气干法/半干法脱硫设备
+  type: main
+- language: en
+  script: Latn
+  content: Coal
+  type: title-main
+- language: en
+  script: Latn
+  content: Coal
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C4110C43E0E6348C68A08A48284AD65
+docidentifier:
+- content: GB/T 19229.2-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.40
+    text: Installations and equipment for waste disposal and treatment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2011'
+      content: GB/T 19229.2-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J88
+    text: 环境保护设备
+  plannumber: GB/T 19229

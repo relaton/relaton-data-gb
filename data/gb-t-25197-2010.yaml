@@ -1,0 +1,59 @@
+---
+id: GBT251972010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 静置常压焊接热塑性塑料储罐（槽）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 静置常压焊接热塑性塑料储罐（槽）
+  type: main
+- language: en
+  script: Latn
+  content: Welded static non
+  type: title-main
+- language: en
+  script: Latn
+  content: Welded static non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=519FAD7543D30560BC096F9ADB064B3A
+docidentifier:
+- content: GB/T 25197-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.10
+    text: Stationary containers and tanks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25197-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB/T 25197

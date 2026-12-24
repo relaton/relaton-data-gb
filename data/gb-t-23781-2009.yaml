@@ -1,0 +1,70 @@
+---
+id: GBT237812009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 黑芝麻糊
+  type: title-main
+- language: zh
+  script: Hans
+  content: 黑芝麻糊
+  type: main
+- language: en
+  script: Latn
+  content: Black sesame paste
+  type: title-main
+- language: en
+  script: Latn
+  content: Black sesame paste
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DFC87AB5C88C540F4400284DBAFDD682
+docidentifier:
+- content: GB/T 23781-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23781-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X11
+    text: 粮食加工与制品
+  plannumber: GB/T 23781

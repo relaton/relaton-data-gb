@@ -1,0 +1,71 @@
+---
+id: GBT925822008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 涂附磨具用磨料  粒度分析  第2部分：粗磨粒P12～P220粒度组成的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 涂附磨具用磨料  粒度分析  第2部分：粗磨粒P12～P220粒度组成的测定
+  type: main
+- language: en
+  script: Latn
+  content: 'Coated abrasives '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Coated abrasives '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3E2474B0470AB007DCA401A33B206D27
+docidentifier:
+- content: GB/T 9258.2-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2008'
+      content: GB/T 9258.2-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J43
+    text: 磨料与磨具
+  plannumber: GB/T 9258

@@ -1,0 +1,59 @@
+---
+id: GBT302122013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 飞机  压力加油接头
+  type: title-main
+- language: zh
+  script: Hans
+  content: 飞机  压力加油接头
+  type: main
+- language: en
+  script: Latn
+  content: Aircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6CCDE03F2D8891333875B5771C26246C
+docidentifier:
+- content: GB/T 30212-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30212-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V39
+    text: 燃油系统及其附件
+  plannumber: GB/T 30212

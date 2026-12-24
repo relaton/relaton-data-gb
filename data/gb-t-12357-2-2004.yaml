@@ -1,0 +1,60 @@
+---
+id: GBT1235722004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通信用多模光纤  第2部分:A2类多模光纤特性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通信用多模光纤  第2部分:A2类多模光纤特性
+  type: main
+- language: en
+  script: Latn
+  content: Multimode optical fibres fortelecommunication
+  type: title-main
+- language: en
+  script: Latn
+  content: Multimode optical fibres fortelecommunication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63257AD63661CD1B3872D81F80D43CFC
+docidentifier:
+- content: GB/T 12357.2-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2004'
+      content: GB/T 12357.2-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 12357

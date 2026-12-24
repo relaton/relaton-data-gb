@@ -1,0 +1,59 @@
+---
+id: GB10021996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途单相插头插座  型式、基本参数和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途单相插头插座  型式、基本参数和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Single phase plugs and socket
+  type: title-main
+- language: en
+  script: Latn
+  content: Single phase plugs and socket
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E28FD7834AF6191119337D96DE7839DC
+docidentifier:
+- content: GB 1002-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-01-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 1002-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K65
+    text: 其它电气器具
+  plannumber: GB 1002

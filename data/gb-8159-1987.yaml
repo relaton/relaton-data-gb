@@ -1,0 +1,59 @@
+---
+id: GB81591987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 矿用一氧化碳过滤式自救器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 矿用一氧化碳过滤式自救器
+  type: main
+- language: en
+  script: Latn
+  content: Mine filter self rescuer for carbon monoxide
+  type: title-main
+- language: en
+  script: Latn
+  content: Mine filter self rescuer for carbon monoxide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A13E444C5919931D04D4B55E00DCCEF2
+docidentifier:
+- content: GB 8159-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-08-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.30
+    text: Respiratory protective devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 8159-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 8159

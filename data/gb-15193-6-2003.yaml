@@ -1,0 +1,60 @@
+---
+id: GB1519362003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 哺乳动物骨髓细胞染色体畸变试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 哺乳动物骨髓细胞染色体畸变试验
+  type: main
+- language: en
+  script: Latn
+  content: Mammalian bone marrow cell chromosome aberration test
+  type: title-main
+- language: en
+  script: Latn
+  content: Mammalian bone marrow cell chromosome aberration test
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8461BAB9721BABBC9822C24C20D84BC1
+docidentifier:
+- content: GB 15193.6-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2003'
+      content: GB 15193.6-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 15193

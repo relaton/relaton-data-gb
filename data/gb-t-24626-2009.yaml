@@ -1,0 +1,59 @@
+---
+id: GBT246262009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 耐爆炸设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 耐爆炸设备
+  type: main
+- language: en
+  script: Latn
+  content: Explosion resistant equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Explosion resistant equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D84C0A5A1FD34A1B80AF8D38557917F4
+docidentifier:
+- content: GB/T 24626-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24626-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K35
+    text: 防爆电器
+  plannumber: GB/T 24626

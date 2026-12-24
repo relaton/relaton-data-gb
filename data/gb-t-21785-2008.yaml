@@ -1,0 +1,56 @@
+---
+id: GBT217852008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 实验室玻璃器皿  密度计
+  type: title-main
+- language: zh
+  script: Hans
+  content: 实验室玻璃器皿  密度计
+  type: main
+- language: en
+  script: Latn
+  content: 'Laboratory glassware '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Laboratory glassware '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A9611FBD0272C0D80E5D6FBDE8E8352E
+docidentifier:
+- content: GB/T 21785-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21785-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB/T 21785

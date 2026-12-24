@@ -1,0 +1,70 @@
+---
+id: GBT413962022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字城市景区旅游一卡通 应用技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字城市景区旅游一卡通 应用技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Tourism card system of digital city
+  type: title-main
+- language: en
+  script: Latn
+  content: Tourism card system of digital city
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=36E3D01F4FF91302485AAB076E2E9A7E
+docidentifier:
+- content: GB/T 41396-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.01
+    text: Application of information technology in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41396-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L70
+    text: 信息处理技术综合
+  plannumber: GB/T 41396

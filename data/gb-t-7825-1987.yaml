@@ -1,0 +1,59 @@
+---
+id: GBT78251987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 火花塞
+  type: title-main
+- language: zh
+  script: Hans
+  content: 火花塞
+  type: main
+- language: en
+  script: Latn
+  content: Spark plugs
+  type: title-main
+- language: en
+  script: Latn
+  content: Spark plugs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5C66EA17141EE8C67F2AC7C31A3E3054
+docidentifier:
+- content: GB/T 7825-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-06-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.060.50
+    text: Electrical and electronic equipment. Control systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7825-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T37
+    text: 点火装置
+  plannumber: GB/T 7825

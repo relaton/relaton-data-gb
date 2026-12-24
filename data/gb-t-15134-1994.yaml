@@ -1,0 +1,59 @@
+---
+id: GBT151341994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理  信息交换用软磁盘文卷结构和标号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理  信息交换用软磁盘文卷结构和标号
+  type: main
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7A538E59BD07A1B6116AA3E6D1025918
+docidentifier:
+- content: GB/T 15134-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-07-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.220.20
+    text: Magnetic storage devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15134-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L75
+    text: 标号和文卷结构
+  plannumber: GB/T 15134

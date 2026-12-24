@@ -1,0 +1,59 @@
+---
+id: GBT177701999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 集装箱  空/陆/水(联运)通用集装箱技术要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 集装箱  空/陆/水(联运)通用集装箱技术要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Freight containers
+  type: title-main
+- language: en
+  script: Latn
+  content: Freight containers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=222EC65401A27DE55EF926D7D9FAB9A2
+docidentifier:
+- content: GB/T 17770-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 55.180.20
+    text: General purpose pallets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17770-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A85
+    text: 集装箱、托盘、货架
+  plannumber: GB/T 17770

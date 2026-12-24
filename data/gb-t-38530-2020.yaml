@@ -1,0 +1,59 @@
+---
+id: GBT385302020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 城镇液化天然气（LNG）气化供气装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 城镇液化天然气（LNG）气化供气装置
+  type: main
+- language: en
+  script: Latn
+  content: 'Town liquefied natural gas '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Town liquefied natural gas '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=386B93F7867E351555CE9A38626F9F1F
+docidentifier:
+- content: GB/T 38530-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '91.140'
+    text: Installations in buildings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38530-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P47
+    text: 供气工程
+  plannumber: GB/T 38530

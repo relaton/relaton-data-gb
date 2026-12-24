@@ -1,0 +1,71 @@
+---
+id: GBT3223522024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业过程测量、控制和自动化 数字工厂框架 第2部分：模型元素
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业过程测量、控制和自动化 数字工厂框架 第2部分：模型元素
+  type: main
+- language: en
+  script: Latn
+  content: Industrial process measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial process measurement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8E670D6257AABDD25FD57B73448C8171
+docidentifier:
+- content: GB/T 32235.2-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2024'
+      content: GB/T 32235.2-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 32235

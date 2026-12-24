@@ -1,0 +1,59 @@
+---
+id: GBT247002010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大蒜  冷藏
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大蒜  冷藏
+  type: main
+- language: en
+  script: Latn
+  content: 'Garlic '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Garlic '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2DB508C52F760967C2CA1BF7A19B0AC7
+docidentifier:
+- content: GB/T 24700-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 24700-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X08
+    text: 标志、包装、运输、贮存
+  plannumber: GB/T 24700

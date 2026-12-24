@@ -1,0 +1,69 @@
+---
+id: GB173812020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 视觉航标表面色规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 视觉航标表面色规定
+  type: main
+- language: en
+  script: Latn
+  content: Regulation for surface colours of the visual aids to navigation
+  type: title-main
+- language: en
+  script: Latn
+  content: Regulation for surface colours of the visual aids to navigation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EACE8C9C905CF5CE4DE0EBB2DDCD802B
+docidentifier:
+- content: GB 17381-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40
+    text: Transport by water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB 17381-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R 63
+  plannumber: GB 17381

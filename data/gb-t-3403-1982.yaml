@@ -1,0 +1,59 @@
+---
+id: GBT34031982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 氨基模塑料命名
+  type: title-main
+- language: zh
+  script: Hans
+  content: 氨基模塑料命名
+  type: main
+- language: en
+  script: Latn
+  content: The designation of aminoplastic moulding compounds
+  type: title-main
+- language: en
+  script: Latn
+  content: The designation of aminoplastic moulding compounds
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=41B2E456D08CA1F4ECBA91739D028FA4
+docidentifier:
+- content: GB/T 3403-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-12-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.080'
+    text: Plastics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3403-1982
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G16
+    text: 基本有机化工原料
+  plannumber: GB/T 3403

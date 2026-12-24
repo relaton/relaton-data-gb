@@ -1,0 +1,71 @@
+---
+id: GBT2680222017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业控制计算机系统 通用规范 第2部分：工业控制计算机的安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业控制计算机系统 通用规范 第2部分：工业控制计算机的安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Industrial control computer system
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial control computer system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=808B0C5F5E1DDB47822E4F99A1F5D715
+docidentifier:
+- content: GB/T 26802.2-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2017'
+      content: GB/T 26802.2-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N18
+    text: 工业控制机与计算技术应用装置
+  plannumber: GB/T 26802

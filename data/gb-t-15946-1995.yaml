@@ -1,0 +1,59 @@
+---
+id: GBT159461995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可程控测量设备的标准数字接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可程控测量设备的标准数字接口
+  type: main
+- language: en
+  script: Latn
+  content: Standard digital interface for programmable instrumentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard digital interface for programmable instrumentation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=821BA541BB4D7D554F88DC458AFE5EA0
+docidentifier:
+- content: GB/T 15946-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15946-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L85
+    text: 电子测量与仪器综合
+  plannumber: GB/T 15946

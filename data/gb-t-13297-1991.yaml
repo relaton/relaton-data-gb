@@ -1,0 +1,59 @@
+---
+id: GBT132971991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 精密合金包装、标志和质量证明书的一般规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 精密合金包装、标志和质量证明书的一般规定
+  type: main
+- language: en
+  script: Latn
+  content: General rules for packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: General rules for packaging
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B1C922AC04552345EB427416F9FC4959
+docidentifier:
+- content: GB/T 13297-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.120'
+    text: Non-ferrous metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13297-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H58
+    text: 精密合金
+  plannumber: GB/T 13297

@@ -1,0 +1,70 @@
+---
+id: GBT217352008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 肉与肉制品物流规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 肉与肉制品物流规范
+  type: main
+- language: en
+  script: Latn
+  content: Logistics code for meat and meat products
+  type: title-main
+- language: en
+  script: Latn
+  content: Logistics code for meat and meat products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=37F83221003AC1AACD3B52EE9A0AB49D
+docidentifier:
+- content: GB/T 21735-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 21735-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R00
+    text: 标准化、质量管理
+  plannumber: GB/T 21735

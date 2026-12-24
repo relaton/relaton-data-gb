@@ -1,0 +1,70 @@
+---
+id: GBT344922017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 500kA铝电解槽技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 500kA铝电解槽技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification of 500kA aluminum electrolytic cell
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification of 500kA aluminum electrolytic cell
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5A8BF5435049A4F21EB0E9DA1C932A52
+docidentifier:
+- content: GB/T 34492-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 34492-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H60
+    text: 有色金属及其合金产品综合
+  plannumber: GB/T 34492

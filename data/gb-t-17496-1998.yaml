@@ -1,0 +1,59 @@
+---
+id: GBT174961998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 港口门座起重机修理技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 港口门座起重机修理技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Repairing technique rules for the harbour portal crane
+  type: title-main
+- language: en
+  script: Latn
+  content: Repairing technique rules for the harbour portal crane
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=999C2EC9ED0F158D42BDF37D607363EB
+docidentifier:
+- content: GB/T 17496-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-09-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17496-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 17496

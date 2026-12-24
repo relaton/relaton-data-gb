@@ -1,0 +1,59 @@
+---
+id: GB135901992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢渣矿渣水泥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢渣矿渣水泥
+  type: main
+- language: en
+  script: Latn
+  content: Steel and iron slag cement
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel and iron slag cement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3570B83189C925A3B17BC7F81FFE4579
+docidentifier:
+- content: GB 13590-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13590-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q11
+    text: 水泥
+  plannumber: GB 13590

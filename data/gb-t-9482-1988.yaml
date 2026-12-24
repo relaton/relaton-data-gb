@@ -1,0 +1,59 @@
+---
+id: GBT94821988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业机械和设备  散装物料机械装载尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业机械和设备  散装物料机械装载尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Agricultural machines and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural machines and equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8BB48E382DACD99178B9AD0F5EEA7E22
+docidentifier:
+- content: GB/T 9482-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.060'
+    text: Agricultural machines, implements and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9482-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 9482

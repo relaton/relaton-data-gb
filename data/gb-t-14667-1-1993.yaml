@@ -1,0 +1,60 @@
+---
+id: GBT1466711993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粉末冶金铁基结构材料  第一部分  烧结铁、烧结碳钢、烧结铜钢、烧结铜钼钢
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粉末冶金铁基结构材料  第一部分  烧结铁、烧结碳钢、烧结铜钢、烧结铜钼钢
+  type: main
+- language: en
+  script: Latn
+  content: Powder metallurgy iron base structural materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Powder metallurgy iron base structural materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1783186AC1EE3F029776C0009B5366FD
+docidentifier:
+- content: GB/T 14667.1-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1993'
+      content: GB/T 14667.1-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H72
+    text: 粉末冶金材料与制品
+  plannumber: GB/T 14667

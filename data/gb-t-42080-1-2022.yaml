@@ -1,0 +1,71 @@
+---
+id: GBT4208012022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 分子体外诊断检验 冷冻组织检验前过程的规范 第1部分：分离RNA
+  type: title-main
+- language: zh
+  script: Hans
+  content: 分子体外诊断检验 冷冻组织检验前过程的规范 第1部分：分离RNA
+  type: main
+- language: en
+  script: Latn
+  content: Molecular in vitro diagnostic examinations
+  type: title-main
+- language: en
+  script: Latn
+  content: Molecular in vitro diagnostic examinations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FA2CC32B2A876A25E13D5360081ADAE6
+docidentifier:
+- content: GB/T 42080.1-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.100.10
+    text: In vitro diagnostic test systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2022'
+      content: GB/T 42080.1-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 42080

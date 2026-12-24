@@ -1,0 +1,59 @@
+---
+id: GB50402003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 柑桔苗木产地检疫规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 柑桔苗木产地检疫规程
+  type: main
+- language: en
+  script: Latn
+  content: Plant quarantine rules for citrus nursery stocks in producing areas
+  type: title-main
+- language: en
+  script: Latn
+  content: Plant quarantine rules for citrus nursery stocks in producing areas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D4BAF8E82C52E92E4B231C144BFD27AC
+docidentifier:
+- content: GB 5040-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.40
+    text: Landscaping and silviculture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 5040-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B61
+    text: 种子、苗木、苗圃
+  plannumber: GB 5040

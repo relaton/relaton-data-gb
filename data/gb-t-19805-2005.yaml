@@ -1,0 +1,59 @@
+---
+id: GBT198052005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焊接操作工  技能评定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焊接操作工  技能评定
+  type: main
+- language: en
+  script: Latn
+  content: Qualification test of welding operators
+  type: title-main
+- language: en
+  script: Latn
+  content: Qualification test of welding operators
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6455A8B2CA20604563F31781D5B2F302
+docidentifier:
+- content: GB/T 19805-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-06-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.10
+    text: Welding processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19805-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J33
+    text: 焊接与切割
+  plannumber: GB/T 19805

@@ -1,0 +1,69 @@
+---
+id: GBT449672024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饲料用酶制剂通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饲料用酶制剂通则
+  type: main
+- language: en
+  script: Latn
+  content: General rule of feed enzyme preparation
+  type: title-main
+- language: en
+  script: Latn
+  content: General rule of feed enzyme preparation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5623E4764872D536866C3BDF4C6AC1BB
+docidentifier:
+- content: GB/T 44967-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44967-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B 46
+  plannumber: GB/T 44967

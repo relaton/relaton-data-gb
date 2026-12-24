@@ -1,0 +1,72 @@
+---
+id: GBT282192011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 智能家用电器的智能化技术通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 智能家用电器的智能化技术通则
+  type: main
+- language: en
+  script: Latn
+  content: General rules of intelligentization technology for intelligent household
+    appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: General rules of intelligentization technology for intelligent household
+    appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D2834A6171A888285B22DEEE964CDC87
+docidentifier:
+- content: GB/T 28219-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.030'
+    text: Domestic electrical appliances in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 28219-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y60
+    text: 家用电器基础标准与通用方法
+  plannumber: GB/T 28219

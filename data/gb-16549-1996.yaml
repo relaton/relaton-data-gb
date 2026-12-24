@@ -1,0 +1,59 @@
+---
+id: GB165491996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 畜禽产地检疫规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 畜禽产地检疫规范
+  type: main
+- language: en
+  script: Latn
+  content: Quarantine requirement for livestock and poultry at the places of production
+  type: title-main
+- language: en
+  script: Latn
+  content: Quarantine requirement for livestock and poultry at the places of production
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12F370ADC84426886C616718303D6FBD
+docidentifier:
+- content: GB 16549-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-10-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16549-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B41
+    text: 动物检疫、兽医与疫病防治
+  plannumber: GB 16549

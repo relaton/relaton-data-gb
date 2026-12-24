@@ -1,0 +1,59 @@
+---
+id: GBT131431991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 情报与文献工作词汇  传统文献
+  type: title-main
+- language: zh
+  script: Hans
+  content: 情报与文献工作词汇  传统文献
+  type: main
+- language: en
+  script: Latn
+  content: Vocabulary of information and documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary of information and documentation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0BE0D8E420CB14F367085DA2099B992D
+docidentifier:
+- content: GB/T 13143-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-08-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13143-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/T 13143

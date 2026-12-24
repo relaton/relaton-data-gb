@@ -1,0 +1,70 @@
+---
+id: GBT108702014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 蒸气压缩循环冷水(热泵)机组性能试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 蒸气压缩循环冷水(热泵)机组性能试验方法
+  type: main
+- language: en
+  script: Latn
+  content: 'The methods of performance test for water chilling '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'The methods of performance test for water chilling '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9946D9A775DDD4AC2D97A561A94D3A55
+docidentifier:
+- content: GB/T 10870-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-06-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.200'
+    text: Refrigerating technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 10870-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB/T 10870

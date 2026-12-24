@@ -1,0 +1,59 @@
+---
+id: GB161552005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 民用水暖煤炉热性能试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 民用水暖煤炉热性能试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for heating performance of civil water heating coal stove
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for heating performance of civil water heating coal stove
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F546DA757F33597F17D555ED640C9EA9
+docidentifier:
+- content: GB 16155-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.040.20
+    text: Cooking ranges, working tables, ovens and similar appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 16155-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Y71
+    text: 建筑五金
+  plannumber: GB 16155

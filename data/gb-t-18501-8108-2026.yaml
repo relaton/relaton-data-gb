@@ -1,0 +1,71 @@
+---
+id: GBT1850181082026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子和电气设备用连接器 产品要求 第8-108部分：电源连接器 2芯250 A、1000 V功率加2芯5 A、50 V信号插合锁紧时IP65/IP68防护等级未插合时IPXXB防护等级矩形外壳屏蔽连接器详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子和电气设备用连接器 产品要求 第8-108部分：电源连接器 2芯250 A、1000 V功率加2芯5 A、50 V信号插合锁紧时IP65/IP68防护等级未插合时IPXXB防护等级矩形外壳屏蔽连接器详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=03049556BE52FF2C09A55C0F4FE0D2E2
+docidentifier:
+- content: GB/T 18501.8108-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8108
+      origyr: '2026'
+      content: GB/T 18501.8108-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 18501

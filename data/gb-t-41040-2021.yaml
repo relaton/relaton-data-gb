@@ -1,0 +1,70 @@
+---
+id: GBT410402021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 宇航用商业现货（COTS）半导体器件 质量保证要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 宇航用商业现货（COTS）半导体器件 质量保证要求
+  type: main
+- language: en
+  script: Latn
+  content: COTS semiconductor parts for space application
+  type: title-main
+- language: en
+  script: Latn
+  content: COTS semiconductor parts for space application
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=78E75D249807F101FA329E66BB23B978
+docidentifier:
+- content: GB/T 41040-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 41040-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V25
+    text: 电子元器件
+  plannumber: GB/T 41040

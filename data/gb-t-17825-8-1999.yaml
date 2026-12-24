@@ -1,0 +1,60 @@
+---
+id: GBT1782581999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: CAD文件管理  标准化审查
+  type: title-main
+- language: zh
+  script: Hans
+  content: CAD文件管理  标准化审查
+  type: main
+- language: en
+  script: Latn
+  content: Management of CAD documents
+  type: title-main
+- language: en
+  script: Latn
+  content: Management of CAD documents
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DAAB6648548E3B33894DD2135FB90FD9
+docidentifier:
+- content: GB/T 17825.8-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.10
+    text: Computer-aided design (CAD)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '1999'
+      content: GB/T 17825.8-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/T 17825

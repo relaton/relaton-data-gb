@@ -1,0 +1,59 @@
+---
+id: GBT196362005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用作圆锯台架的锯台  最大锯片直径为315 mm的手持式圆锯的锯台  安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用作圆锯台架的锯台  最大锯片直径为315 mm的手持式圆锯的锯台  安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Saw tables for use as saw benches Tables for hand
+  type: title-main
+- language: en
+  script: Latn
+  content: Saw tables for use as saw benches Tables for hand
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=856DB54502B0C15FA7DEE2BED6CB3F53
+docidentifier:
+- content: GB/T 19636-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.20
+    text: Electric tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19636-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K64
+    text: 电动工具
+  plannumber: GB/T 19636

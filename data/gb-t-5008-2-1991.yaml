@@ -1,0 +1,60 @@
+---
+id: GBT500821991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起动用铅酸蓄电池  产品品种和规格
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起动用铅酸蓄电池  产品品种和规格
+  type: main
+- language: en
+  script: Latn
+  content: Lead
+  type: title-main
+- language: en
+  script: Latn
+  content: Lead
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=88F32C1023324F14ABFD4D43DD5F9C72
+docidentifier:
+- content: GB/T 5008.2-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1991'
+      content: GB/T 5008.2-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K84
+    text: 蓄电能装置
+  plannumber: GB/T 5008

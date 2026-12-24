@@ -1,0 +1,59 @@
+---
+id: GBT240312001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 环境管理  环境表现评价  指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 环境管理  环境表现评价  指南
+  type: main
+- language: en
+  script: Latn
+  content: Environmental management
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental management
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8F70BFC0AC5CB4645FB724DFB80B410A
+docidentifier:
+- content: GB/T 24031-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-02-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.020'
+    text: Environmental protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 24031-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z00
+    text: 标准化、质量管理
+  plannumber: GB/T 24031

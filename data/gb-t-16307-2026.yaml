@@ -1,0 +1,70 @@
+---
+id: GBT163072026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 计量截尾序贯抽样检验程序及抽样表（适用于标准差已知的情形）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 计量截尾序贯抽样检验程序及抽样表（适用于标准差已知的情形）
+  type: main
+- language: en
+  script: Latn
+  content: 'Sequential sampling plans for inspection by variables for percent nonconforming '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Sequential sampling plans for inspection by variables for percent nonconforming '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C8ABB3CEC03A57E5C7C5404DD771DB85
+docidentifier:
+- content: GB/T 16307-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 16307-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 16307

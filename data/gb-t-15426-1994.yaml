@@ -1,0 +1,59 @@
+---
+id: GBT154261994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 收讯放大电子管空白详细规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 收讯放大电子管空白详细规范
+  type: main
+- language: en
+  script: Latn
+  content: Blank detail specification for receiving tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: Blank detail specification for receiving tubes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B1165C004B280B290103620AD1A4EBC3
+docidentifier:
+- content: GB/T 15426-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.100'
+    text: Electronic tubes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15426-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L36
+    text: 收、发信管
+  plannumber: GB/T 15426

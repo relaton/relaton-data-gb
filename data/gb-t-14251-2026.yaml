@@ -1,0 +1,70 @@
+---
+id: GBT142512026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 罐头食品金属容器通用技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 罐头食品金属容器通用技术要求
+  type: main
+- language: en
+  script: Latn
+  content: General technical requirements for metal container of canned food
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical requirements for metal container of canned food
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6DB4B846F2328F74384235200388A2D9
+docidentifier:
+- content: GB/T 14251-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.250'
+    text: Materials and articles in contact with foodstuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 14251-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 14251

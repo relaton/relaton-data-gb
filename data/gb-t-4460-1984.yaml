@@ -1,0 +1,59 @@
+---
+id: GBT44601984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机械制图  机构运动简图符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机械制图  机构运动简图符号
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical drawings
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical drawings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F8EE58988BE7EA1CC7611283DA519AA3
+docidentifier:
+- content: GB/T 4460-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-07-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.100'
+    text: Technical drawings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4460-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 4460

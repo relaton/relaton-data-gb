@@ -1,0 +1,60 @@
+---
+id: GBT2481832009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起重机  通道及安全防护设施  第3部分：塔式起重机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起重机  通道及安全防护设施  第3部分：塔式起重机
+  type: main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cranes '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=92255DD2B7BE05B8A119E6DA1D07D9D4
+docidentifier:
+- content: GB/T 24818.3-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-12-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2009'
+      content: GB/T 24818.3-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 24818

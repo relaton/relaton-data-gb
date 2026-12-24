@@ -1,0 +1,71 @@
+---
+id: GBT1827142017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 过程测量和控制装置 通用性能评定方法和程序 第4部分：评定报告的内容
+  type: title-main
+- language: zh
+  script: Hans
+  content: 过程测量和控制装置 通用性能评定方法和程序 第4部分：评定报告的内容
+  type: main
+- language: en
+  script: Latn
+  content: Process measurement and control devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Process measurement and control devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BF3B525AC62212F447E67B322AF70846
+docidentifier:
+- content: GB/T 18271.4-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2017'
+      content: GB/T 18271.4-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 18271

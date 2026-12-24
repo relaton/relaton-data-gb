@@ -1,0 +1,59 @@
+---
+id: GB99681996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农用硝酸稀土
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农用硝酸稀土
+  type: main
+- language: en
+  script: Latn
+  content: Rare earth nitrate for agricultural use
+  type: title-main
+- language: en
+  script: Latn
+  content: Rare earth nitrate for agricultural use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=61A270A3E6F022C95E4C2A6930E0CDFE
+docidentifier:
+- content: GB 9968-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-07-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 9968-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H65
+    text: 稀土金属及其合金
+  plannumber: GB 9968

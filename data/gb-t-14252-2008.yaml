@@ -1,0 +1,69 @@
+---
+id: GBT142522008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机织地毯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机织地毯
+  type: main
+- language: en
+  script: Latn
+  content: Woven carpets
+  type: title-main
+- language: en
+  script: Latn
+  content: Woven carpets
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A9D2507E1EBF392DB824D02FEDBB5F66
+docidentifier:
+- content: GB/T 14252-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 14252-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W56
+    text: 毯类
+  plannumber: GB/T 14252

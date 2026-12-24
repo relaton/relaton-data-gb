@@ -1,0 +1,70 @@
+---
+id: GBT33162019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内燃机车功率确定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内燃机车功率确定方法
+  type: main
+- language: en
+  script: Latn
+  content: Method of defining the power for diesel locomotives
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of defining the power for diesel locomotives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=851161008C41B901CDA951033CC17C01
+docidentifier:
+- content: GB/T 3316-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 3316-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S42
+    text: 内燃机车
+  plannumber: GB/T 3316

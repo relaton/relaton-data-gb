@@ -1,0 +1,59 @@
+---
+id: GBT119431989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 锅炉制图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 锅炉制图
+  type: main
+- language: en
+  script: Latn
+  content: Boiler drawings
+  type: title-main
+- language: en
+  script: Latn
+  content: Boiler drawings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BA3235F518923D312E58616013B56E4E
+docidentifier:
+- content: GB/T 11943-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11943-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J98
+    text: 锅炉及其辅助设备
+  plannumber: GB/T 11943

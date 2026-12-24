@@ -1,0 +1,59 @@
+---
+id: GBT177121999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 速印机和文件复印机  图形符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 速印机和文件复印机  图形符号
+  type: main
+- language: en
+  script: Latn
+  content: Duplicator and document copying machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Duplicator and document copying machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D13A60C2383B82F4E7186DE256651BED
+docidentifier:
+- content: GB/T 17712-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17712-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 17712

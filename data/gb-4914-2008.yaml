@@ -1,0 +1,72 @@
+---
+id: GB49142008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海洋石油勘探开发污染物排放浓度限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海洋石油勘探开发污染物排放浓度限值
+  type: main
+- language: en
+  script: Latn
+  content: Effluent limitations for pollutants from offshore petroleum exploration
+    and production
+  type: title-main
+- language: en
+  script: Latn
+  content: Effluent limitations for pollutants from offshore petroleum exploration
+    and production
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=85F98CDAFB2DAF95761F0CF04B757459
+docidentifier:
+- content: GB 4914-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 4914-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z61
+    text: 矿区、原材料等工业污染物排放标准
+  plannumber: GB 4914

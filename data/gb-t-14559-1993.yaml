@@ -1,0 +1,59 @@
+---
+id: GBT145591993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 变化量的符号和单位
+  type: title-main
+- language: zh
+  script: Hans
+  content: 变化量的符号和单位
+  type: main
+- language: en
+  script: Latn
+  content: Symbols and units of variant quantities
+  type: title-main
+- language: en
+  script: Latn
+  content: Symbols and units of variant quantities
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A4D12E710EA4CCDFE2C79FB3E686323
+docidentifier:
+- content: GB/T 14559-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-08-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14559-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A51
+    text: 量和单位
+  plannumber: GB/T 14559

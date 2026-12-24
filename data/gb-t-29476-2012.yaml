@@ -1,0 +1,69 @@
+---
+id: GBT294762012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 移动实验室仪器设备通用技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 移动实验室仪器设备通用技术规范
+  type: main
+- language: en
+  script: Latn
+  content: General technical specification for mobile laboratory instruments and equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical specification for mobile laboratory instruments and equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D8B7DE1F1C037C29FFA42907DDE07292
+docidentifier:
+- content: GB/T 29476-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.020;19.020
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 29476-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N50
+    text: 物质成份分析仪器与环境监测仪器综合
+  plannumber: GB/T 29476

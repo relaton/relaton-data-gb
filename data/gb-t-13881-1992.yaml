@@ -1,0 +1,59 @@
+---
+id: GBT138811992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 牵引车与挂车之间气制动管连接器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 牵引车与挂车之间气制动管连接器
+  type: main
+- language: en
+  script: Latn
+  content: Pneumatic braking connections between motor vehicles and towed vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Pneumatic braking connections between motor vehicles and towed vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9D07495CC5EF67330129D54BCCC0CB52
+docidentifier:
+- content: GB/T 13881-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.10
+    text: Trucks and trailers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13881-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T74
+    text: 制动系统
+  plannumber: GB/T 13881

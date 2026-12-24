@@ -1,0 +1,59 @@
+---
+id: GBT109641989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电器附件、控制器和保护器术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电器附件、控制器和保护器术语
+  type: main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology of electrical accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrotechnical terminology of electrical accessories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BA565F30E2C590C657FFE0F1D1E53891
+docidentifier:
+- content: GB/T 10964-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 10964-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/T 10964

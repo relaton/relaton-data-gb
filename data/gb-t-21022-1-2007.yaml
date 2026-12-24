@@ -1,0 +1,60 @@
+---
+id: GBT2102212007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '纤维光学连接器接口  第1部分: 总则和导则'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '纤维光学连接器接口  第1部分: 总则和导则'
+  type: main
+- language: en
+  script: Latn
+  content: 'Fibre optic connector interfaces '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fibre optic connector interfaces '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=36147C16785BB2DF9786A325457D92BE
+docidentifier:
+- content: GB/T 21022.1-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2007'
+      content: GB/T 21022.1-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L50
+    text: 光电子器件综合
+  plannumber: GB/T 21022

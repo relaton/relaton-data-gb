@@ -1,0 +1,59 @@
+---
+id: GBT181792000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属覆盖层  孔隙率试验  潮湿硫(硫华)试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属覆盖层  孔隙率试验  潮湿硫(硫华)试验
+  type: main
+- language: en
+  script: Latn
+  content: Metallic coatings
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallic coatings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=15EF212AB92667265C7F9723ECE0BE57
+docidentifier:
+- content: GB/T 18179-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.01
+    text: Surface treatment and coating in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18179-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A29
+    text: 材料防护
+  plannumber: GB/T 18179

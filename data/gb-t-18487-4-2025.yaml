@@ -1,0 +1,71 @@
+---
+id: GBT1848742025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电动汽车传导充放电系统 第4部分：车辆对外放电要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电动汽车传导充放电系统 第4部分：车辆对外放电要求
+  type: main
+- language: en
+  script: Latn
+  content: Electric vehicle conductive charging and discharging system
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric vehicle conductive charging and discharging system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1DD96160EB4BF053C5E02CFE81DFCD1B
+docidentifier:
+- content: GB/T 18487.4-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2025'
+      content: GB/T 18487.4-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T40
+    text: 汽车综合
+  plannumber: GB/T 18487

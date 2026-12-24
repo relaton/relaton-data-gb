@@ -1,0 +1,59 @@
+---
+id: GBT120031989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 塑料窗基本尺寸公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 塑料窗基本尺寸公差
+  type: main
+- language: en
+  script: Latn
+  content: Allowable tolerances for basic dimensions of plastic windows
+  type: title-main
+- language: en
+  script: Latn
+  content: Allowable tolerances for basic dimensions of plastic windows
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9756CA64A61E79BB10E586D4C079E4C
+docidentifier:
+- content: GB/T 12003-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.060.50
+    text: Doors and windows
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 12003-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q74
+    text: 塑料构配件
+  plannumber: GB/T 12003

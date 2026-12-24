@@ -1,0 +1,60 @@
+---
+id: GBT15579132016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 弧焊设备  第13部分：焊接夹钳
+  type: title-main
+- language: zh
+  script: Hans
+  content: 弧焊设备  第13部分：焊接夹钳
+  type: main
+- language: en
+  script: Latn
+  content: Arc welding equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Arc welding equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A065937255FE0FD907DEDABA26DDCE74
+docidentifier:
+- content: GB/T 15579.13-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 13
+      origyr: '2016'
+      content: GB/T 15579.13-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J64
+    text: 焊接与切割设备
+  plannumber: GB/T 15579

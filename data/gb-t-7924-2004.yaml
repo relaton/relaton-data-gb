@@ -1,0 +1,59 @@
+---
+id: GBT79242004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光学曲线磨床  参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光学曲线磨床  参数
+  type: main
+- language: en
+  script: Latn
+  content: Optical projection profile grinding machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Optical projection profile grinding machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EF635BBDBA7741D690BF60DB690E6450
+docidentifier:
+- content: GB/T 7924-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-06-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.50
+    text: Grinding and polishing machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 7924-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J55
+    text: 磨床
+  plannumber: GB/T 7924

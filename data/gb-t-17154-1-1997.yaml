@@ -1,0 +1,60 @@
+---
+id: GBT1715411997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: ISDN用户-网络接口第三层基本呼叫控制技术规范及测试方法  第1部分:第三层基本呼叫控制技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: ISDN用户-网络接口第三层基本呼叫控制技术规范及测试方法  第1部分:第三层基本呼叫控制技术规范
+  type: main
+- language: en
+  script: Latn
+  content: ISDN user
+  type: title-main
+- language: en
+  script: Latn
+  content: ISDN user
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F6630E76A5CE1A45BC24DC793845F6DD
+docidentifier:
+- content: GB/T 17154.1-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.080'
+    text: Integrated Services Digital Network (ISDN)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1997'
+      content: GB/T 17154.1-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M15
+    text: 通信网性能指标及测试
+  plannumber: GB/T 17154

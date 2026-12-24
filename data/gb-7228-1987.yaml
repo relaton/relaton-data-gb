@@ -1,0 +1,61 @@
+---
+id: GB72281987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电解整流设备的整流效率及其供电对象的电能利用率测算方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电解整流设备的整流效率及其供电对象的电能利用率测算方法
+  type: main
+- language: en
+  script: Latn
+  content: Measuring and calculating method on efficiency of rectifiers and their
+    consumers energy
+  type: title-main
+- language: en
+  script: Latn
+  content: Measuring and calculating method on efficiency of rectifiers and their
+    consumers energy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2324158151C680109BA073F37BBBF6C3
+docidentifier:
+- content: GB 7228-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-02-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 7228-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K01
+    text: 技术管理
+  plannumber: GB 7228

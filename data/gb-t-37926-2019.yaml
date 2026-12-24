@@ -1,0 +1,72 @@
+---
+id: GBT379262019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 美丽乡村气象防灾减灾指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 美丽乡村气象防灾减灾指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines of meteorological disaster prevention and reduction for beautiful
+    villages
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines of meteorological disaster prevention and reduction for beautiful
+    villages
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C625463ED9D6C256B9C79B5DF2C108D1
+docidentifier:
+- content: GB/T 37926-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 37926-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A47
+    text: 气象学
+  plannumber: GB/T 37926

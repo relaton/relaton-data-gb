@@ -1,0 +1,59 @@
+---
+id: GBT124931990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂分类和代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂分类和代码
+  type: main
+- language: en
+  script: Latn
+  content: The classification and numbering of food additives
+  type: title-main
+- language: en
+  script: Latn
+  content: The classification and numbering of food additives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F26AC9C54FF96FA3A218F5F6349D682
+docidentifier:
+- content: GB/T 12493-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-10-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12493-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X40
+    text: 食品添加剂与食用香料综合
+  plannumber: GB/T 12493

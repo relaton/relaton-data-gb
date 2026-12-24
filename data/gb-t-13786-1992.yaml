@@ -1,0 +1,59 @@
+---
+id: GBT137861992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 棉花分级室的模拟昼光照明
+  type: title-main
+- language: zh
+  script: Hans
+  content: 棉花分级室的模拟昼光照明
+  type: main
+- language: en
+  script: Latn
+  content: Artificial daylighting illumination for cotton classing rooms
+  type: title-main
+- language: en
+  script: Latn
+  content: Artificial daylighting illumination for cotton classing rooms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=354D81EEB8B034842C4712DF72B9F94A
+docidentifier:
+- content: GB/T 13786-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.060.10
+    text: Natural fibres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13786-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W10
+    text: 棉纺织综合
+  plannumber: GB/T 13786

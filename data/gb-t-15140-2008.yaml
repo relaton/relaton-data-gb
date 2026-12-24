@@ -1,0 +1,59 @@
+---
+id: GBT151402008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航空货运集装单元技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航空货运集装单元技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Specification for air cargo unit load devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for air cargo unit load devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C3110F5D9123CFBCAE8958F27807611
+docidentifier:
+- content: GB/T 15140-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 15140-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V35
+    text: 航空器及其附件综合
+  plannumber: GB/T 15140

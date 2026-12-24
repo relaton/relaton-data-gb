@@ -1,0 +1,59 @@
+---
+id: GB134571992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 肉类加工工业水污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 肉类加工工业水污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Discharge standard of water pollutants for meat packing industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Discharge standard of water pollutants for meat packing industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=975528862E9171EB31FAC5364B9A4F11
+docidentifier:
+- content: GB 13457-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-05-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13457-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z61
+    text: 矿区、原材料等工业污染物排放标准
+  plannumber: GB 13457

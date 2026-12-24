@@ -1,0 +1,72 @@
+---
+id: GBT413322022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 市政地下管线远程探测设备技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 市政地下管线远程探测设备技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for remote detection equipment of  municipal underground
+    pipelines
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for remote detection equipment of  municipal underground
+    pipelines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D70B6ED982DB5BFE0D2EB8290581A799
+docidentifier:
+- content: GB/T 41332-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '93.030'
+    text: External sewage systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41332-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P41
+    text: 室外给水、排水工程
+  plannumber: GB/T 41332

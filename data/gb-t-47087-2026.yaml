@@ -1,0 +1,69 @@
+---
+id: GBT470872026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 胶粘带静载荷剥离性能的测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 胶粘带静载荷剥离性能的测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for static load peeling performance of adhesive tape
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for static load peeling performance of adhesive tape
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F263E0C6665E1C7942D3A57D60966DF2
+docidentifier:
+- content: GB/T 47087-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47087-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G 38
+  plannumber: GB/T 47087

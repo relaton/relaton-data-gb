@@ -1,0 +1,71 @@
+---
+id: GBT2239012008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压直流输电系统控制与保护设备  第1部分：运行人员控制系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压直流输电系统控制与保护设备  第1部分：运行人员控制系统
+  type: main
+- language: en
+  script: Latn
+  content: Control and protection equipment of high
+  type: title-main
+- language: en
+  script: Latn
+  content: Control and protection equipment of high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58BC05F7EEC7EC4852B88294291494EC
+docidentifier:
+- content: GB/T 22390.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 22390.1-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K45
+    text: 继电保护及自动装置
+  plannumber: GB/T 22390

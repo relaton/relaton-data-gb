@@ -1,0 +1,59 @@
+---
+id: GBT92141988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金锥形圆头旋转锉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金锥形圆头旋转锉
+  type: main
+- language: en
+  script: Latn
+  content: Conical round
+  type: title-main
+- language: en
+  script: Latn
+  content: Conical round
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DD5FF8EE4B293D3429911F7A13A4265
+docidentifier:
+- content: GB/T 9214-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-05-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.60
+    text: Files
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9214-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 9214

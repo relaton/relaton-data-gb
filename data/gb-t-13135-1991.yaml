@@ -1,0 +1,59 @@
+---
+id: GBT131351991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息交换用彝文字符15×16点阵字模集及数据集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息交换用彝文字符15×16点阵字模集及数据集
+  type: main
+- language: en
+  script: Latn
+  content: '15'
+  type: title-main
+- language: en
+  script: Latn
+  content: '15'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4E60C8BDAED57A8012DFCBF5CBD917FC
+docidentifier:
+- content: GB/T 13135-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-08-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13135-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 13135

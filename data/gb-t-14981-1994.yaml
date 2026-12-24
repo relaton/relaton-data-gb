@@ -1,0 +1,59 @@
+---
+id: GBT149811994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热轧盘条尺寸、外形、重量及允许偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热轧盘条尺寸、外形、重量及允许偏差
+  type: main
+- language: en
+  script: Latn
+  content: Dimenisions shape weight and tolerances for hot
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimenisions shape weight and tolerances for hot
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ED4D4EC6251A6AC3CA3EAA3F8F090F12
+docidentifier:
+- content: GB/T 14981-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 14981-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 14981

@@ -1,0 +1,70 @@
+---
+id: GB336542017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑石膏单位产品能源消耗限额
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑石膏单位产品能源消耗限额
+  type: main
+- language: en
+  script: Latn
+  content: The norm of energy consumption per unit throughput of gypsum plaster
+  type: title-main
+- language: en
+  script: Latn
+  content: The norm of energy consumption per unit throughput of gypsum plaster
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=875B940432BBE9EA4FE6621EC78EFA58
+docidentifier:
+- content: GB 33654-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB 33654-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F01
+    text: 技术管理
+  plannumber: GB 33654

@@ -1,0 +1,56 @@
+---
+id: GBT114631989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子测量仪器可靠性试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子测量仪器可靠性试验
+  type: main
+- language: en
+  script: Latn
+  content: Reliability test for electronic measuring instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability test for electronic measuring instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3A65C533477863B3B2BED715149FA9F1
+docidentifier:
+- content: GB/T 11463-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11463-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  plannumber: GB/T 11463

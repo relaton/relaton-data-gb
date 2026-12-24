@@ -1,0 +1,60 @@
+---
+id: GB905211998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 油气田液化石油气
+  type: title-main
+- language: zh
+  script: Hans
+  content: 油气田液化石油气
+  type: main
+- language: en
+  script: Latn
+  content: Liquefied petroleum gas of oil and gas field
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquefied petroleum gas of oil and gas field
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=283ECD15F29142F7AA3C05AFCF451EB4
+docidentifier:
+- content: GB 9052.1-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1998'
+      content: GB 9052.1-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E24
+    text: 天然气
+  plannumber: GB 9052

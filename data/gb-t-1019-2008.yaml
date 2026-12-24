@@ -1,0 +1,61 @@
+---
+id: GBT10192008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器包装通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途电器包装通则
+  type: main
+- language: en
+  script: Latn
+  content: General requirements for the package of household and similar electrical
+    appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements for the package of household and similar electrical
+    appliances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8E22434C73AF364800DFDA8CCCDC09BA
+docidentifier:
+- content: GB/T 1019-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.040.20
+    text: Cooking ranges, working tables, ovens and similar appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 1019-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y68
+    text: 炊事机具、基础标准与通用方法
+  plannumber: GB/T 1019

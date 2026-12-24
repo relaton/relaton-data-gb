@@ -1,0 +1,59 @@
+---
+id: GBT60812001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 直齿插齿刀  基本型式和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 直齿插齿刀  基本型式和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: The basic types and dimensions for spur shaper cutters
+  type: title-main
+- language: en
+  script: Latn
+  content: The basic types and dimensions for spur shaper cutters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FE7091B130072C1EBC47C5A953EE40CD
+docidentifier:
+- content: GB/T 6081-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 6081-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 6081

@@ -1,0 +1,59 @@
+---
+id: GB175661998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海洋运输船舶应变部署表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海洋运输船舶应变部署表
+  type: main
+- language: en
+  script: Latn
+  content: Emergency plan for seagoing merchant ship
+  type: title-main
+- language: en
+  script: Latn
+  content: Emergency plan for seagoing merchant ship
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=403A539CC7D0169F50057EE1997B20F2
+docidentifier:
+- content: GB 17566-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 17566-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C85
+    text: 消防救生、辅助工具
+  plannumber: GB 17566

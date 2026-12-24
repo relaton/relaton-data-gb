@@ -1,0 +1,60 @@
+---
+id: GBT1817222000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 10%百菌清烟片剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 10%百菌清烟片剂
+  type: main
+- language: en
+  script: Latn
+  content: '10'
+  type: title-main
+- language: en
+  script: Latn
+  content: '10'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C05F4BE0EA52E83F78781A05FB89522
+docidentifier:
+- content: GB/T 18172.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 18172.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 18172

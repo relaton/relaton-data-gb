@@ -1,0 +1,60 @@
+---
+id: GBT19212172013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电源电压为1 100V及以下的变压器、电抗器、电源装置和类似产品的安全  第17部分：开关型电源装置和开关型电源装置用变压器的特殊要求和试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电源电压为1 100V及以下的变压器、电抗器、电源装置和类似产品的安全  第17部分：开关型电源装置和开关型电源装置用变压器的特殊要求和试验
+  type: main
+- language: en
+  script: Latn
+  content: Safety of transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3192250CCFE7832B098340D9F7DCF646
+docidentifier:
+- content: GB/T 19212.17-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 17
+      origyr: '2013'
+      content: GB/T 19212.17-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/T 19212

@@ -1,0 +1,59 @@
+---
+id: GBT175821998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业炸药分类和命名规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业炸药分类和命名规则
+  type: main
+- language: en
+  script: Latn
+  content: Classification and rules of nomenclature for industrial explosives
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification and rules of nomenclature for industrial explosives
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F3FD44D53E263E7C9A4D6E75971F95EB
+docidentifier:
+- content: GB/T 17582-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17582-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G89
+    text: 火工产品
+  plannumber: GB/T 17582

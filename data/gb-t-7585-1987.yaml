@@ -1,0 +1,70 @@
+---
+id: GBT75851987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 模拟微波接力通信系统容量系列及波道配置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 模拟微波接力通信系统容量系列及波道配置
+  type: main
+- language: en
+  script: Latn
+  content: Capacity series and radio
+  type: title-main
+- language: en
+  script: Latn
+  content: Capacity series and radio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=32CF2B032A0F4208EF6DB90FA9EE3A74
+docidentifier:
+- content: GB/T 7585-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7585-1987
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M18
+    text: 通信设备容量系列
+  plannumber: GB/T 7585

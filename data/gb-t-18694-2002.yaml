@@ -1,0 +1,59 @@
+---
+id: GBT186942002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无损检测  超声检验  探头及其声场的表征
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无损检测  超声检验  探头及其声场的表征
+  type: main
+- language: en
+  script: Latn
+  content: Non
+  type: title-main
+- language: en
+  script: Latn
+  content: Non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E223ED790FBEE39847869AE2D9FC799D
+docidentifier:
+- content: GB/T 18694-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-03-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18694-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/T 18694

@@ -1,0 +1,70 @@
+---
+id: GBT200362005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  多臂装置用连续纹纸  尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织机械与附件  多臂装置用连续纹纸  尺寸
+  type: main
+- language: en
+  script: Latn
+  content: 'Textile machinery and accessories '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Textile machinery and accessories '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A85CAC086E781E7382D33CD9890BE96B
+docidentifier:
+- content: GB/T 20036-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.120.30
+    text: Looms. Weaving machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 20036-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/T 20036

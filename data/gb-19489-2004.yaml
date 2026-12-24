@@ -1,0 +1,59 @@
+---
+id: GB194892004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 实验室  生物安全通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 实验室  生物安全通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Laboratories
+  type: title-main
+- language: en
+  script: Latn
+  content: Laboratories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B6A237DAC7DDE7257EFC671FE2FABE23
+docidentifier:
+- content: GB 19489-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 19489-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C52
+    text: 劳动卫生
+  plannumber: GB 19489

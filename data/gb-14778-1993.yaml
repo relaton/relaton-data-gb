@@ -1,0 +1,59 @@
+---
+id: GB147781993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 安全色光通用规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 安全色光通用规则
+  type: main
+- language: en
+  script: Latn
+  content: General rules of coloured light for safety
+  type: title-main
+- language: en
+  script: Latn
+  content: General rules of coloured light for safety
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F16B4AE25513C02502F8B00A1B5CD7CD
+docidentifier:
+- content: GB 14778-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 14778-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C65
+    text: 劳动安全技术综合
+  plannumber: GB 14778

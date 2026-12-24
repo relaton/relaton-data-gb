@@ -1,0 +1,59 @@
+---
+id: GBT2901998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚动轴承  冲压外圈滚针轴承  外形尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚动轴承  冲压外圈滚针轴承  外形尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Rolling bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E2AA693B0E3636A9EDAF97DA0D6F4520
+docidentifier:
+- content: GB/T 290-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 290-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 290

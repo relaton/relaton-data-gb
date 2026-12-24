@@ -1,0 +1,70 @@
+---
+id: GBT18141979
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢材断口检验法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢材断口检验法
+  type: main
+- language: en
+  script: Latn
+  content: Inspection method for steel work fractures
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection method for steel work fractures
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=02CEAC32583DFFFD079F251A45829D62
+docidentifier:
+- content: GB/T 1814-1979
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1979-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1979'
+      content: GB/T 1814-1979
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H23
+    text: 金属工艺性能试验方法
+  plannumber: GB/T 1814

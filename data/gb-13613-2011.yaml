@@ -1,0 +1,72 @@
+---
+id: GB136132011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 对海远程无线电导航台和监测站电磁环境要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 对海远程无线电导航台和监测站电磁环境要求
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic environment requirement for sea long range radio navigation
+    stations and monitors
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic environment requirement for sea long range radio navigation
+    stations and monitors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8F450D2709C6B66974890C91E0F917EA
+docidentifier:
+- content: GB 13613-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB 13613-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M50
+    text: 雷达、导航、遥控、遥测、天线综合
+  plannumber: GB 13613

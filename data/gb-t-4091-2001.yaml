@@ -1,0 +1,59 @@
+---
+id: GBT40912001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 常规控制图
+  type: title-main
+- language: zh
+  script: Hans
+  content: 常规控制图
+  type: main
+- language: en
+  script: Latn
+  content: Shewhart control charts
+  type: title-main
+- language: en
+  script: Latn
+  content: Shewhart control charts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E8ABBDFAD27C0DA8BAC21295B04B032
+docidentifier:
+- content: GB/T 4091-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-03-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 4091-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 4091

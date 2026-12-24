@@ -1,0 +1,59 @@
+---
+id: GB121361989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 溶解乙炔气瓶用回火防止器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 溶解乙炔气瓶用回火防止器
+  type: main
+- language: en
+  script: Latn
+  content: Arrester for dissolved acetylene cylinders
+  type: title-main
+- language: en
+  script: Latn
+  content: Arrester for dissolved acetylene cylinders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6384C9157EB2F364E3C25994849AF75C
+docidentifier:
+- content: GB 12136-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-12-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 12136-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J76
+    text: 气体分离与液化设备
+  plannumber: GB 12136

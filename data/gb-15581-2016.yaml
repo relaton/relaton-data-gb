@@ -1,0 +1,61 @@
+---
+id: GB155812016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 烧碱、聚氯乙烯工业污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 烧碱、聚氯乙烯工业污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard of  polluants for caustic alkali and polyvinyl chloride
+    industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard of  polluants for caustic alkali and polyvinyl chloride
+    industry
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0AED13A392EB736CFBC0C47DBC9E61A7
+docidentifier:
+- content: GB 15581-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-12-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB 15581-2016
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z61
+    text: 矿区、原材料等工业污染物排放标准
+  plannumber: GB 15581

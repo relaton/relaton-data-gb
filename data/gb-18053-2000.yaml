@@ -1,0 +1,59 @@
+---
+id: GB180532000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业废渣中氰化物卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业废渣中氰化物卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for cyanide in industrial waste
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for cyanide in industrial waste
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC439D534FC7FBEDCD834F2272B2A6EC
+docidentifier:
+- content: GB 18053-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.10
+    text: Solid wastes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18053-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB 18053

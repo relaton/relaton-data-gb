@@ -1,0 +1,60 @@
+---
+id: GBT3705542020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家物品编码与基础信息通用规范 生产资料 第4部分：沥青
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家物品编码与基础信息通用规范 生产资料 第4部分：沥青
+  type: main
+- language: en
+  script: Latn
+  content: National article numbering and basic information specification
+  type: title-main
+- language: en
+  script: Latn
+  content: National article numbering and basic information specification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DE1AB8CD8F186F1E5EAE505FC966EA96
+docidentifier:
+- content: GB/T 37055.4-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2020'
+      content: GB/T 37055.4-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 37055

@@ -1,0 +1,59 @@
+---
+id: GB137882000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 冷轧带肋钢筋
+  type: title-main
+- language: zh
+  script: Hans
+  content: 冷轧带肋钢筋
+  type: main
+- language: en
+  script: Latn
+  content: Cold rolled ribbed steel wires and bars
+  type: title-main
+- language: en
+  script: Latn
+  content: Cold rolled ribbed steel wires and bars
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B4B1D1771268BE9104034F11DFF1F2A0
+docidentifier:
+- content: GB 13788-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 13788-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB 13788

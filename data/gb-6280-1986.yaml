@@ -1,0 +1,71 @@
+---
+id: GB62801986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 25～1000 MHz陆地移动通信网的容量系列及频道配置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 25～1000 MHz陆地移动通信网的容量系列及频道配置
+  type: main
+- language: en
+  script: Latn
+  content: Capacity series and frequency channels arrangement in 25 to 1000 MHz land
+    mobile telecommunication network
+  type: title-main
+- language: en
+  script: Latn
+  content: Capacity series and frequency channels arrangement in 25 to 1000 MHz land
+    mobile telecommunication network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=030F11AA6B476759D265E71EF766ABBE
+docidentifier:
+- content: GB 6280-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-04-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.50
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 6280-1986
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: M18
+    text: 通信设备容量系列
+  plannumber: GB 6280

@@ -1,0 +1,59 @@
+---
+id: GB209512007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽油运输大气污染物排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽油运输大气污染物排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutant for gasoline transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard of air pollutant for gasoline transport
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=960BE34E5F89788A2F7B3C579FB55B00
+docidentifier:
+- content: GB 20951-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB 20951-2007
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z64
+    text: 流动污染源排放标准
+  plannumber: GB 20951

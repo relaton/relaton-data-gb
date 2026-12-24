@@ -1,0 +1,59 @@
+---
+id: GBT154671995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印刷技术  单张纸印刷机  尺寸系列
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印刷技术  单张纸印刷机  尺寸系列
+  type: main
+- language: en
+  script: Latn
+  content: Graphic technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphic technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C8284B08F6386161A13BFAEAAA0AC5D2
+docidentifier:
+- content: GB/T 15467-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-01-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 15467-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A17
+    text: 印刷技术
+  plannumber: GB/T 15467

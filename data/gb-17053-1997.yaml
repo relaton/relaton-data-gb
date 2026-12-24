@@ -1,0 +1,59 @@
+---
+id: GB170531997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车间空气中碳酸钠卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车间空气中碳酸钠卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for sodium carbonate in theair of workplace
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for sodium carbonate in theair of workplace
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=555F9364FB8B2316394532796661B657
+docidentifier:
+- content: GB 17053-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB 17053-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C52
+    text: 劳动卫生
+  plannumber: GB 17053

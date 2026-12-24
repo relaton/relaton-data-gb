@@ -1,0 +1,59 @@
+---
+id: GBT185142001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人造板机械安全通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人造板机械安全通则
+  type: main
+- language: en
+  script: Latn
+  content: Safety code for wood
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety code for wood
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C7C691B54B7D0152F4281E5C20DD69C9
+docidentifier:
+- content: GB/T 18514-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.120.01
+    text: Woodworking equipment in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18514-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B97
+    text: 锯材、人造板机械与设备
+  plannumber: GB/T 18514

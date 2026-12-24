@@ -1,0 +1,60 @@
+---
+id: GBT1797592000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  运动图像及其伴音信息的通用编码  第9部分:系统解码器的实时接口扩展
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  运动图像及其伴音信息的通用编码  第9部分:系统解码器的实时接口扩展
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3AA96E2D0712CE6EFC8DF5CF516E2DE3
+docidentifier:
+- content: GB/T 17975.9-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2000'
+      content: GB/T 17975.9-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 17975

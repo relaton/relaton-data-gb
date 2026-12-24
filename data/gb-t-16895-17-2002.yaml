@@ -1,0 +1,60 @@
+---
+id: GBT16895172002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 建筑物电气装置  第5部分:电气设备的选择和安装  第548节:信息技术装置的接地配置和等电位联结
+  type: title-main
+- language: zh
+  script: Hans
+  content: 建筑物电气装置  第5部分:电气设备的选择和安装  第548节:信息技术装置的接地配置和等电位联结
+  type: main
+- language: en
+  script: Latn
+  content: Eletrical installations of buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Eletrical installations of buildings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01CD8185DD7B64CD0F098C9E57EFCDA7
+docidentifier:
+- content: GB/T 16895.17-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 17
+      origyr: '2002'
+      content: GB/T 16895.17-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q77
+    text: 建筑电器与防火器材设备
+  plannumber: GB/T 16895

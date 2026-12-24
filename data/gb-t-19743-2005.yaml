@@ -1,0 +1,70 @@
+---
+id: GBT197432005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粉末冶金用水雾化纯铁粉、合金钢粉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粉末冶金用水雾化纯铁粉、合金钢粉
+  type: main
+- language: en
+  script: Latn
+  content: Water atomized pure iron powder and alloyed steel powder for powder metallurgy
+  type: title-main
+- language: en
+  script: Latn
+  content: Water atomized pure iron powder and alloyed steel powder for powder metallurgy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC19CE3A58AD153A9988C63D4332EF28
+docidentifier:
+- content: GB/T 19743-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19743-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H71
+    text: 金属与合金粉末
+  plannumber: GB/T 19743

@@ -1,0 +1,69 @@
+---
+id: GBT214232025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 三轮汽车燃油箱 安全性能要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 三轮汽车燃油箱 安全性能要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Tri
+  type: title-main
+- language: en
+  script: Latn
+  content: Tri
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=65DB9A44BC7BE17F34B1A450B6B275F1
+docidentifier:
+- content: GB/T 21423-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.060'
+    text: Agricultural machines, implements and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 21423-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T 54
+  plannumber: GB/T 21423

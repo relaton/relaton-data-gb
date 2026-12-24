@@ -1,0 +1,59 @@
+---
+id: GBT51602002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属粉末生坯强度的测定  矩形压坯横向断裂法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属粉末生坯强度的测定  矩形压坯横向断裂法
+  type: main
+- language: en
+  script: Latn
+  content: Metallic powders
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallic powders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9633177065BDA61328D4C674DDAE4EF7
+docidentifier:
+- content: GB/T 5160-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 5160-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H71
+    text: 金属与合金粉末
+  plannumber: GB/T 5160

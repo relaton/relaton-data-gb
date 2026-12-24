@@ -1,0 +1,71 @@
+---
+id: GBT1963012011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 有机产品  第1部分：生产
+  type: title-main
+- language: zh
+  script: Hans
+  content: 有机产品  第1部分：生产
+  type: main
+- language: en
+  script: Latn
+  content: 'Organic products '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Organic products '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5BB83666686AF74F05D06383FB0D9825
+docidentifier:
+- content: GB/T 19630.1-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2011'
+      content: GB/T 19630.1-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B04
+    text: 基础标准与通用方法
+  plannumber: GB/T 19630

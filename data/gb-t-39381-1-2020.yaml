@@ -1,0 +1,71 @@
+---
+id: GBT3938112020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 心血管植入物 血管药械组合产品 第1部分：通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 心血管植入物 血管药械组合产品 第1部分：通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Cardiovascular implants
+  type: title-main
+- language: en
+  script: Latn
+  content: Cardiovascular implants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FFDAD2CAA316225557730396D484C9E4
+docidentifier:
+- content: GB/T 39381.1-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2020'
+      content: GB/T 39381.1-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C45
+    text: 体外循环、人工脏器、假体装置
+  plannumber: GB/T 39381

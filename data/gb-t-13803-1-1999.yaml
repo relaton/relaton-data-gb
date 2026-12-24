@@ -1,0 +1,59 @@
+---
+id: GBT1380311999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 木质味精精制用颗粒活性炭
+  type: title-main
+- language: zh
+  script: Hans
+  content: 木质味精精制用颗粒活性炭
+  type: main
+- language: en
+  script: Latn
+  content: Wooden granular activated carbon for refiningof sodium glutamate
+  type: title-main
+- language: en
+  script: Latn
+  content: Wooden granular activated carbon for refiningof sodium glutamate
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8C9E28D34820F3E45FA83968B61A0EA9
+docidentifier:
+- content: GB/T 13803.1-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65-050
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1999'
+      content: GB/T 13803.1-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B72
+    text: 林产化工原料
+  plannumber: GB/T 13803

@@ -1,0 +1,59 @@
+---
+id: GB164832000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学品安全技术说明书  编写规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学品安全技术说明书  编写规定
+  type: main
+- language: en
+  script: Latn
+  content: General rules for preparation of chemical safety data sheet
+  type: title-main
+- language: en
+  script: Latn
+  content: General rules for preparation of chemical safety data sheet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1AC24EE280FC82966B2CA27421440F47
+docidentifier:
+- content: GB 16483-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.01
+    text: Products of the chemical industry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 16483-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 16483

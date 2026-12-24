@@ -1,0 +1,59 @@
+---
+id: GBT111992006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高纯氢氧化钠
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高纯氢氧化钠
+  type: main
+- language: en
+  script: Latn
+  content: 'High '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'High '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=367607A58D3C3FBFFBF0028D0B7343BA
+docidentifier:
+- content: GB/T 11199-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-09-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.40
+    text: Bases
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 11199-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G11
+    text: 无机酸、碱
+  plannumber: GB/T 11199

@@ -1,0 +1,60 @@
+---
+id: GBT500831991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 起动用铅酸蓄电池  端子的尺寸和标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 起动用铅酸蓄电池  端子的尺寸和标记
+  type: main
+- language: en
+  script: Latn
+  content: Lead
+  type: title-main
+- language: en
+  script: Latn
+  content: Lead
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D0F1A4A5761D84E4F711F39373CB835C
+docidentifier:
+- content: GB/T 5008.3-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1991'
+      content: GB/T 5008.3-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K84
+    text: 蓄电能装置
+  plannumber: GB/T 5008

@@ -1,0 +1,59 @@
+---
+id: GBT193992003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业机器人  编程和操作图形用户接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业机器人  编程和操作图形用户接口
+  type: main
+- language: en
+  script: Latn
+  content: Industrial robots
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial robots
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=29BABF84CDB1792361A04B0E449EA4FF
+docidentifier:
+- content: GB/T 19399-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19399-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J28
+    text: 自动化物流装置
+  plannumber: GB/T 19399

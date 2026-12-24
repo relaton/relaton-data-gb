@@ -1,0 +1,70 @@
+---
+id: GBT387432020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 废旧木材与人造板术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 废旧木材与人造板术语
+  type: main
+- language: en
+  script: Latn
+  content: Vocabulary of waste
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary of waste
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=46948EF36FE9A0578A281D95FC999B9B
+docidentifier:
+- content: GB/T 38743-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.060.01
+    text: Wood-based panels in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38743-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B70
+    text: 人造板
+  plannumber: GB/T 38743

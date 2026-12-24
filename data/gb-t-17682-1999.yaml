@@ -1,0 +1,59 @@
+---
+id: GBT176821999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 矿山杂散电流的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 矿山杂散电流的测定
+  type: main
+- language: en
+  script: Latn
+  content: The measurement of stray current in mines
+  type: title-main
+- language: en
+  script: Latn
+  content: The measurement of stray current in mines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB569E966DD5E7F6662FF7153B5412C4
+docidentifier:
+- content: GB/T 17682-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17682-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C66
+    text: 安全控制技术
+  plannumber: GB/T 17682

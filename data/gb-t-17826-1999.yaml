@@ -1,0 +1,59 @@
+---
+id: GBT178261999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海洋生物分类代码
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海洋生物分类代码
+  type: main
+- language: en
+  script: Latn
+  content: Marine bio
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine bio
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3F64AF2E0BF4289A69E73B30C6806DD6
+docidentifier:
+- content: GB/T 17826-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17826-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A24
+    text: 分类编码
+  plannumber: GB/T 17826

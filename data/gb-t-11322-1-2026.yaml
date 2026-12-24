@@ -1,0 +1,71 @@
+---
+id: GBT1132212026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 射频电缆 第0-1部分：详细规范的设计指南 同轴电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 射频电缆 第0-1部分：详细规范的设计指南 同轴电缆
+  type: main
+- language: en
+  script: Latn
+  content: Radio frequency cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio frequency cables
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C9785ECC64C1D61FA6B773F7D7448EF6
+docidentifier:
+- content: GB/T 11322.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/T 11322.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L91
+    text: 电子设备用导线、电缆
+  plannumber: GB/T 11322

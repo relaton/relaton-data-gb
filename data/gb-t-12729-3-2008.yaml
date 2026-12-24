@@ -1,0 +1,71 @@
+---
+id: GBT1272932008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 香辛料和调味品  分析用粉末试样的制备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 香辛料和调味品  分析用粉末试样的制备
+  type: main
+- language: en
+  script: Latn
+  content: 'Spices and condiments '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Spices and condiments '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5EE7E4735F1E6E65F5614EFBCF08F93A
+docidentifier:
+- content: GB/T 12729.3-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2008'
+      content: GB/T 12729.3-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B36
+    text: 香料、佐料作物与产品
+  plannumber: GB/T 12729

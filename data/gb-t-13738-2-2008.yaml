@@ -1,0 +1,60 @@
+---
+id: GBT1373822008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 红茶  第2部分：工夫红茶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 红茶  第2部分：工夫红茶
+  type: main
+- language: en
+  script: Latn
+  content: 'Black tea '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Black tea '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD0E942E8E2F687B6D062EF4F5B021FB
+docidentifier:
+- content: GB/T 13738.2-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.140.10
+    text: Tea
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2008'
+      content: GB/T 13738.2-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X55
+    text: 茶叶制品
+  plannumber: GB/T 13738

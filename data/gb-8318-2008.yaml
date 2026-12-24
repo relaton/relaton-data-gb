@@ -1,0 +1,59 @@
+---
+id: GB83182008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品添加剂  生姜(精)油 (蒸馏)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品添加剂  生姜(精)油 (蒸馏)
+  type: main
+- language: en
+  script: Latn
+  content: 'Food additive '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Food additive '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7D78C6BD292C180B2EF553E35E2B5C7C
+docidentifier:
+- content: GB 8318-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 8318-2008
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X41
+    text: 天然食品添加剂
+  plannumber: GB 8318

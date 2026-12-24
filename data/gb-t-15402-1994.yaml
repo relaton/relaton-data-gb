@@ -1,0 +1,59 @@
+---
+id: GBT154021994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水果、蔬菜及其制品  钠、钾含量的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水果、蔬菜及其制品  钠、钾含量的测定
+  type: main
+- language: en
+  script: Latn
+  content: Fruits
+  type: title-main
+- language: en
+  script: Latn
+  content: Fruits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A59223E3B32F2875B4B8BB0D768E88E7
+docidentifier:
+- content: GB/T 15402-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.080'
+    text: Fruits. Vegetables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15402-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B04
+    text: 基础标准与通用方法
+  plannumber: GB/T 15402

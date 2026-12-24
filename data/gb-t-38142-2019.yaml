@@ -1,0 +1,69 @@
+---
+id: GBT381422019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 弹性、纺织和层压铺地物 脚轮椅测试
+  type: title-main
+- language: zh
+  script: Hans
+  content: 弹性、纺织和层压铺地物 脚轮椅测试
+  type: main
+- language: en
+  script: Latn
+  content: Resilient
+  type: title-main
+- language: en
+  script: Latn
+  content: Resilient
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90E346692C0610047740AB1BCC4EB952
+docidentifier:
+- content: GB/T 38142-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38142-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W56
+    text: 毯类
+  plannumber: GB/T 38142

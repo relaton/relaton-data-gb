@@ -1,0 +1,59 @@
+---
+id: GB57911993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 1∶5000、1∶10000地形图图式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 1∶5000、1∶10000地形图图式
+  type: main
+- language: en
+  script: Latn
+  content: Specifications for cartographic symbols 1
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for cartographic symbols 1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A92E3C6CA2B3445429087035A7C1364
+docidentifier:
+- content: GB 5791-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-04-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB 5791-1993
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A79
+    text: 地图制印
+  plannumber: GB 5791

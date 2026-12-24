@@ -1,0 +1,72 @@
+---
+id: GBT394712020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 云制造服务平台制造资源接入集成规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 云制造服务平台制造资源接入集成规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification of manufacturing resource import to cloud manufacturing service
+    platform
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of manufacturing resource import to cloud manufacturing service
+    platform
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=535533F38A08E9EDCC91741721C848CD
+docidentifier:
+- content: GB/T 39471-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 39471-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 39471

@@ -1,0 +1,59 @@
+---
+id: GBT116681989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图书和其它出版物的书脊规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图书和其它出版物的书脊规则
+  type: main
+- language: en
+  script: Latn
+  content: Spine titles on books and other publications
+  type: title-main
+- language: en
+  script: Latn
+  content: Spine titles on books and other publications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A96FE850A610EC575FDEB11B1ED4C846
+docidentifier:
+- content: GB/T 11668-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-10-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11668-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/T 11668

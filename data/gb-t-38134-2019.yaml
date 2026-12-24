@@ -1,0 +1,70 @@
+---
+id: GBT381342019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 职业服装通用技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 职业服装通用技术规范
+  type: main
+- language: en
+  script: Latn
+  content: General technical specification for professional clothing
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical specification for professional clothing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BD57C6510B59481DA87F6F9C68DB06FB
+docidentifier:
+- content: GB/T 38134-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38134-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y75
+    text: 服装、鞋、帽综合
+  plannumber: GB/T 38134

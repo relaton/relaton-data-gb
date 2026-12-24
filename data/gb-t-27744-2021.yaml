@@ -1,0 +1,70 @@
+---
+id: GBT277442021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 异步起动永磁同步电动机技术条件及能效分级（机座号80~355）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 异步起动永磁同步电动机技术条件及能效分级（机座号80~355）
+  type: main
+- language: en
+  script: Latn
+  content: Specification and energy efficiency grades for line
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification and energy efficiency grades for line
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D1CA238CFFCD3D4D5E1669267519F7FE
+docidentifier:
+- content: GB/T 27744-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.30
+    text: Motors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 27744-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K21
+    text: 同步电机
+  plannumber: GB/T 27744

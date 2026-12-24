@@ -1,0 +1,59 @@
+---
+id: GBT270652015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 合格评定  产品、过程和服务认证机构要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 合格评定  产品、过程和服务认证机构要求
+  type: main
+- language: en
+  script: Latn
+  content: Conformity assessment
+  type: title-main
+- language: en
+  script: Latn
+  content: Conformity assessment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9783BC0988DF978B5C26BBB87DF83412
+docidentifier:
+- content: GB/T 27065-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 27065-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 27065

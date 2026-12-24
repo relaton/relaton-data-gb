@@ -1,0 +1,59 @@
+---
+id: GBT111671989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 直接动作电测量记录仪
+  type: title-main
+- language: zh
+  script: Hans
+  content: 直接动作电测量记录仪
+  type: main
+- language: en
+  script: Latn
+  content: Direct acting electrical measuring recorders
+  type: title-main
+- language: en
+  script: Latn
+  content: Direct acting electrical measuring recorders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=40C8006260B8DD90B6456C0DA6FBC3BC
+docidentifier:
+- content: GB/T 11167-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11167-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N21
+    text: 电测模拟指示仪表
+  plannumber: GB/T 11167

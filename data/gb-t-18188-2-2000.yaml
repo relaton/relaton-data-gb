@@ -1,0 +1,60 @@
+---
+id: GBT1818822000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 溢油分散剂  使用准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 溢油分散剂  使用准则
+  type: main
+- language: en
+  script: Latn
+  content: Oil spill dispersant
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil spill dispersant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BDF29C168D1B3343ADEB0363452C09AF
+docidentifier:
+- content: GB/T 18188.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-09-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.020'
+    text: Extraction and processing of petroleum and natural gas
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/T 18188.2-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E61
+    text: 添加剂
+  plannumber: GB/T 18188

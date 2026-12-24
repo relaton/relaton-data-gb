@@ -1,0 +1,59 @@
+---
+id: GBT2721993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚动轴承  代号方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚动轴承  代号方法
+  type: main
+- language: en
+  script: Latn
+  content: Rolling bearing
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=64232C504F26BD3DB3FF2F437E2B00C3
+docidentifier:
+- content: GB/T 272-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-07-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 272-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/T 272

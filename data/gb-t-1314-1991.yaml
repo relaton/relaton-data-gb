@@ -1,0 +1,59 @@
+---
+id: GBT13141991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 流量测量仪表基本参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 流量测量仪表基本参数
+  type: main
+- language: en
+  script: Latn
+  content: Basic parameters for flow measuring instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic parameters for flow measuring instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=06F090BA71202B487428E81E9C3005E2
+docidentifier:
+- content: GB/T 1314-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-12-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '17.120'
+    text: Measurement of fluid flow
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 1314-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N14
+    text: 显示记录仪表
+  plannumber: GB/T 1314

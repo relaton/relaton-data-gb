@@ -1,0 +1,61 @@
+---
+id: GB134322004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 预包装特殊膳食用食品标签通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 预包装特殊膳食用食品标签通则
+  type: main
+- language: en
+  script: Latn
+  content: General standard for the labeling of prepackaged foods for special dietary
+    uses
+  type: title-main
+- language: en
+  script: Latn
+  content: General standard for the labeling of prepackaged foods for special dietary
+    uses
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58D09D2FEF212E752B404A2C3D57FA84
+docidentifier:
+- content: GB 13432-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-05-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 13432-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X08
+    text: 标志、包装、运输、贮存
+  plannumber: GB 13432

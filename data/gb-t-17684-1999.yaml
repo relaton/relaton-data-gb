@@ -1,0 +1,59 @@
+---
+id: GBT176841999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 贵金属及其合金术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 贵金属及其合金术语
+  type: main
+- language: en
+  script: Latn
+  content: The terminology for precious metals and their alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: The terminology for precious metals and their alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A9D525EB9E842D5A72911E4C6FACBC2B
+docidentifier:
+- content: GB/T 17684-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.150'
+    text: Products of non-ferrous metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17684-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H68
+    text: 贵金属及其合金
+  plannumber: GB/T 17684

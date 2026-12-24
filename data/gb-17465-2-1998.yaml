@@ -1,0 +1,60 @@
+---
+id: GB1746521998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途的器具耦合器  第二部分:家用和类似设备用互连耦合器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途的器具耦合器  第二部分:家用和类似设备用互连耦合器
+  type: main
+- language: en
+  script: Latn
+  content: Appliance couplers for household and similar general purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Appliance couplers for household and similar general purposes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B6097A65E73FC4DBCE97E2847D39427B
+docidentifier:
+- content: GB 17465.2-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-08-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1998'
+      content: GB 17465.2-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K65
+    text: 其它电气器具
+  plannumber: GB 17465

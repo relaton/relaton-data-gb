@@ -1,0 +1,59 @@
+---
+id: GBT14431996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机床和工具柄用自夹圆锥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机床和工具柄用自夹圆锥
+  type: main
+- language: en
+  script: Latn
+  content: Machine tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Machine tools
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C9C249324A7980E2321608C8DF0CA37
+docidentifier:
+- content: GB/T 1443-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-07-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 1443-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 1443

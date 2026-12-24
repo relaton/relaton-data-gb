@@ -1,0 +1,56 @@
+---
+id: GBT143761993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  偏二甲基肼的测定  氨基亚铁氰化钠分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  偏二甲基肼的测定  氨基亚铁氰化钠分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DAF439500789882BAC873F27F1D9312E
+docidentifier:
+- content: GB/T 14376-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-05-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14376-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z23
+    text: 工业废水、污染物分析方法
+  plannumber: GB/T 14376

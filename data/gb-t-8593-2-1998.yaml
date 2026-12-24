@@ -1,0 +1,60 @@
+---
+id: GBT859321998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土方机械  司机操纵和其他显示符号  第2部分:机器、工作装置和附件的特殊符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土方机械  司机操纵和其他显示符号  第2部分:机器、工作装置和附件的特殊符号
+  type: main
+- language: en
+  script: Latn
+  content: Earth
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4E5167BE0074D5CA923DC8BFCD945DDD
+docidentifier:
+- content: GB/T 8593.2-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1998'
+      content: GB/T 8593.2-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 8593

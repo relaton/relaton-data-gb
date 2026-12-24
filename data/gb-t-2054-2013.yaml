@@ -1,0 +1,59 @@
+---
+id: GBT20542013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 镍及镍合金板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 镍及镍合金板
+  type: main
+- language: en
+  script: Latn
+  content: Nickel and nickel alloy plate and sheet
+  type: title-main
+- language: en
+  script: Latn
+  content: Nickel and nickel alloy plate and sheet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33B3B788FED08B388B54BAC9E565D2DA
+docidentifier:
+- content: GB/T 2054-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.150.40
+    text: Nickel and chromium products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 2054-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H62
+    text: 重金属及其合金
+  plannumber: GB/T 2054

@@ -1,0 +1,59 @@
+---
+id: GBT181042000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 魔芋精粉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 魔芋精粉
+  type: main
+- language: en
+  script: Latn
+  content: Konjak refined powder
+  type: title-main
+- language: en
+  script: Latn
+  content: Konjak refined powder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E31FE1D1393D03B4E4A701A07FB0E626
+docidentifier:
+- content: GB/T 18104-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18104-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X11
+    text: 粮食加工与制品
+  plannumber: GB/T 18104

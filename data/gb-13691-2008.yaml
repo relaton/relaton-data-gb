@@ -1,0 +1,70 @@
+---
+id: GB136912008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 陶瓷生产防尘技术规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 陶瓷生产防尘技术规程
+  type: main
+- language: en
+  script: Latn
+  content: Code for the dust protecting technique of the ceramic production
+  type: title-main
+- language: en
+  script: Latn
+  content: Code for the dust protecting technique of the ceramic production
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD4D237020FFC649E774BD4642356B62
+docidentifier:
+- content: GB 13691-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 13691-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C72
+    text: 生产环境安全卫生设施
+  plannumber: GB 13691

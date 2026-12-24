@@ -1,0 +1,71 @@
+---
+id: GB1779982023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容  通用标准  第8部分：商用和轻工业场所专业设备的发射
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容  通用标准  第8部分：商用和轻工业场所专业设备的发射
+  type: main
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1322630195E14F63403FBFB4F2C82BB4
+docidentifier:
+- content: GB 17799.8-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '2023'
+      content: GB 17799.8-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB 17799

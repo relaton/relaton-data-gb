@@ -1,0 +1,59 @@
+---
+id: GBT131681991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准2.6/9.5 mm 同轴线对上8 MHz (1800路) 载波通信系统总技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准2.6/9.5 mm 同轴线对上8 MHz (1800路) 载波通信系统总技术要求
+  type: main
+- language: en
+  script: Latn
+  content: 'General specification for 8MHz '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'General specification for 8MHz '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3AFFC66160FFF2304574794F29075299
+docidentifier:
+- content: GB/T 13168-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-09-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13168-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M31
+    text: 载波通信设备
+  plannumber: GB/T 13168

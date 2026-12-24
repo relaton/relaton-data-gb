@@ -1,0 +1,59 @@
+---
+id: GBT7061988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热轧工字钢尺寸、外形、重量及允许偏差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热轧工字钢尺寸、外形、重量及允许偏差
+  type: main
+- language: en
+  script: Latn
+  content: Hot
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1783EABBA235A3D3D46B2FEB4400916B
+docidentifier:
+- content: GB/T 706-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-09-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.70
+    text: Steel profiles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 706-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 706

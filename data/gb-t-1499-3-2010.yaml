@@ -1,0 +1,60 @@
+---
+id: GBT149932010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢筋混凝土用钢  第3部分：钢筋焊接网
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢筋混凝土用钢  第3部分：钢筋焊接网
+  type: main
+- language: en
+  script: Latn
+  content: 'Steel for the reinforcement of concrete '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Steel for the reinforcement of concrete '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=850F5B3E6F101B74E8BA0F60421D229C
+docidentifier:
+- content: GB/T 1499.3-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-12-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2010'
+      content: GB/T 1499.3-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H44
+    text: 型钢、异型钢
+  plannumber: GB/T 1499

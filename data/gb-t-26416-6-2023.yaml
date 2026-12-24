@@ -1,0 +1,71 @@
+---
+id: GBT2641662023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 稀土铁合金化学分析方法 第6部分：钼、钨、钛量的测定 电感耦合等离子体发射光谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 稀土铁合金化学分析方法 第6部分：钼、钨、钛量的测定 电感耦合等离子体发射光谱法
+  type: main
+- language: en
+  script: Latn
+  content: Chemical analysis methods for rare earth ferroalloy
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical analysis methods for rare earth ferroalloy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B49AF94238EAD3948326CD7D3A1FFAF
+docidentifier:
+- content: GB/T 26416.6-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.120.99
+    text: Other non-ferrous metals and their alloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2023'
+      content: GB/T 26416.6-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H14
+    text: 稀有金属及其合金分析方法
+  plannumber: GB/T 26416

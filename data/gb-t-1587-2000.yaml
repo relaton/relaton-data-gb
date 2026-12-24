@@ -1,0 +1,59 @@
+---
+id: GBT15872000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业碳酸钾
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业碳酸钾
+  type: main
+- language: en
+  script: Latn
+  content: Potassium carbonate for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Potassium carbonate for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DEB9E0137383CC521FEDA227D4E2BF55
+docidentifier:
+- content: GB/T 1587-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 1587-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB/T 1587

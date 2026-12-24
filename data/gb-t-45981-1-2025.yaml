@@ -1,0 +1,71 @@
+---
+id: GBT4598112025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 重型燃气轮机用大型铸锻件  第1部分：钢质自由锻件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 重型燃气轮机用大型铸锻件  第1部分：钢质自由锻件
+  type: main
+- language: en
+  script: Latn
+  content: Heavy casting and forging for heavy
+  type: title-main
+- language: en
+  script: Latn
+  content: Heavy casting and forging for heavy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=825622711E524C15DD70CE4B0E5BE070
+docidentifier:
+- content: GB/T 45981.1-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.85
+    text: Iron and steel forgings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2025'
+      content: GB/T 45981.1-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J32
+    text: 锻压
+  plannumber: GB/T 45981

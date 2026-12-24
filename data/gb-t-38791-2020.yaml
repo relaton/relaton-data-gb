@@ -1,0 +1,70 @@
+---
+id: GBT387912020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 口腔清洁护理用品 牙膏中硼酸和硼酸盐含量的测定 电感耦合等离子体原子发射光谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 口腔清洁护理用品 牙膏中硼酸和硼酸盐含量的测定 电感耦合等离子体原子发射光谱法
+  type: main
+- language: en
+  script: Latn
+  content: Oral care and cleansing products
+  type: title-main
+- language: en
+  script: Latn
+  content: Oral care and cleansing products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=10707EFAD1FD56B1D4F3F0E500438165
+docidentifier:
+- content: GB/T 38791-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.40
+    text: Surface active agents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38791-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y43
+    text: 牙膏、肥皂、洗涤剂
+  plannumber: GB/T 38791

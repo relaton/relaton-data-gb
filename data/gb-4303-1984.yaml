@@ -1,0 +1,59 @@
+---
+id: GB43031984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用救生衣
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用救生衣
+  type: main
+- language: en
+  script: Latn
+  content: Lifejackets for ships
+  type: title-main
+- language: en
+  script: Latn
+  content: Lifejackets for ships
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=92D1012677DDE30DFF18DB61090067F8
+docidentifier:
+- content: GB 4303-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-04-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 4303-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U27
+    text: 救生设备
+  plannumber: GB 4303

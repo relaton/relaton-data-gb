@@ -1,0 +1,70 @@
+---
+id: GBT476982026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业互联网 协同制造平台安全完整性评估规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业互联网 协同制造平台安全完整性评估规范
+  type: main
+- language: en
+  script: Latn
+  content: Industrial internet
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial internet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B03928B21FBE5E7DBE6CBF8BAE059449
+docidentifier:
+- content: GB/T 47698-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47698-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 47698

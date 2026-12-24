@@ -1,0 +1,70 @@
+---
+id: GBT172182025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 生活饮用水化学处理剂卫生安全性评价
+  type: title-main
+- language: zh
+  script: Hans
+  content: 生活饮用水化学处理剂卫生安全性评价
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic safety evaluation of chemicals used in drinking water treatment
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic safety evaluation of chemicals used in drinking water treatment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F51471F986A1AA3FCABF86E2AA36CBB
+docidentifier:
+- content: GB/T 17218-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.20
+    text: Drinking water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 17218-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB/T 17218

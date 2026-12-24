@@ -1,0 +1,72 @@
+---
+id: GBT426102023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压氢气瓶塑料内胆和氢气相容性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压氢气瓶塑料内胆和氢气相容性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for evaluating hydrogen compatibility of plastic liner of high
+    pressure gaseous hydrogen cylinders
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for evaluating hydrogen compatibility of plastic liner of high
+    pressure gaseous hydrogen cylinders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A62AFA787798D2EE37D3A5119320BDE
+docidentifier:
+- content: GB/T 42610-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/T 42610-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB/T 42610

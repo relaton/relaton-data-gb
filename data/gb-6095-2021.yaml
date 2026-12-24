@@ -1,0 +1,70 @@
+---
+id: GB60952021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 坠落防护 安全带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 坠落防护 安全带
+  type: main
+- language: en
+  script: Latn
+  content: Fall protection
+  type: title-main
+- language: en
+  script: Latn
+  content: Fall protection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DFB116FAAD75C1C7C73C4E34AD3DE8EB
+docidentifier:
+- content: GB 6095-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-08-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.99
+    text: Other protective equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB 6095-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 6095

@@ -1,0 +1,59 @@
+---
+id: GBT93771988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中波和短波广播发射机测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中波和短波广播发射机测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Methods of measurement for broadcasting transmitters used in MW or SW band
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement for broadcasting transmitters used in MW or SW band
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=61D4EA23A363870DE50B4512C719EA09
+docidentifier:
+- content: GB/T 9377-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9377-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB/T 9377

@@ -1,0 +1,59 @@
+---
+id: GBT188212002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小艇  液化石油气(LPG)系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小艇  液化石油气(LPG)系统
+  type: main
+- language: en
+  script: Latn
+  content: Small craft
+  type: title-main
+- language: en
+  script: Latn
+  content: Small craft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19D5C097EE2A68F7FED5C3E3731F8BBE
+docidentifier:
+- content: GB/T 18821-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18821-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U37
+    text: 小型船专用装备
+  plannumber: GB/T 18821

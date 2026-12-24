@@ -1,0 +1,59 @@
+---
+id: GBT153951994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备机柜通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备机柜通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General technical specification for cabinet of elect
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical specification for cabinet of elect
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=868A140E4BCDE68BBEE4B5E34F454D64
+docidentifier:
+- content: GB/T 15395-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 15395-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M05
+    text: 通用零部件、线路器材
+  plannumber: GB/T 15395

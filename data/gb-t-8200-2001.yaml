@@ -1,0 +1,59 @@
+---
+id: GBT82002001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 杀虫双水剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 杀虫双水剂
+  type: main
+- language: en
+  script: Latn
+  content: Bisultap aqueous solution
+  type: title-main
+- language: en
+  script: Latn
+  content: Bisultap aqueous solution
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA06291E0A1D70F2AF9FED0F42867120
+docidentifier:
+- content: GB/T 8200-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.100'
+    text: Pesticides and other agrochemicals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 8200-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 8200

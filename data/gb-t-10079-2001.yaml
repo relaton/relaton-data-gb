@@ -1,0 +1,59 @@
+---
+id: GBT100792001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 活塞式单级制冷压缩机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 活塞式单级制冷压缩机
+  type: main
+- language: en
+  script: Latn
+  content: Single
+  type: title-main
+- language: en
+  script: Latn
+  content: Single
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=56C6E473A87F539E9E325B4AB21E9FE4
+docidentifier:
+- content: GB/T 10079-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-08-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 10079-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J73
+    text: 制冷设备
+  plannumber: GB/T 10079

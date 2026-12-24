@@ -1,0 +1,71 @@
+---
+id: GBT1094432025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自动换刀7:24圆锥工具柄 第3部分：AD、AF、UD、UF、JD 和JF型拉钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自动换刀7:24圆锥工具柄 第3部分：AD、AF、UD、UF、JD 和JF型拉钉
+  type: main
+- language: en
+  script: Latn
+  content: Tool shanks with 7
+  type: title-main
+- language: en
+  script: Latn
+  content: Tool shanks with 7
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D904F52A59B6C6DC799BF52EB251F2CA
+docidentifier:
+- content: GB/T 10944.3-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.01
+    text: Cutting tools in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2025'
+      content: GB/T 10944.3-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 10944

@@ -1,0 +1,59 @@
+---
+id: GBT172751998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 货运全挂车通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 货运全挂车通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for freight full trailers
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for freight full trailers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2C0013108A4FE76D7C7E3D62D8958D22
+docidentifier:
+- content: GB/T 17275-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.10
+    text: Trucks and trailers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17275-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T71
+    text: 挂车
+  plannumber: GB/T 17275

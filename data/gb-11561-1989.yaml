@@ -1,0 +1,59 @@
+---
+id: GB115611989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车加速器控制系统的技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车加速器控制系统的技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Motor vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=100ADC5C26563776EFA195A09443091D
+docidentifier:
+- content: GB 11561-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.30
+    text: Indicating and control devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11561-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T23
+    text: 转向与操纵系统
+  plannumber: GB 11561

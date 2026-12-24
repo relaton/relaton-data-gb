@@ -1,0 +1,59 @@
+---
+id: GBT117011989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船用舷梯的基本规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船用舷梯的基本规定
+  type: main
+- language: en
+  script: Latn
+  content: The general rules for marine accommodation ladders
+  type: title-main
+- language: en
+  script: Latn
+  content: The general rules for marine accommodation ladders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8E9ACCC4D02731F9450B6282E584D98B
+docidentifier:
+- content: GB/T 11701-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-10-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 11701-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U26
+    text: 舱面属具
+  plannumber: GB/T 11701

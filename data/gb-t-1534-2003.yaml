@@ -1,0 +1,59 @@
+---
+id: GBT15342003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 花生油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 花生油
+  type: main
+- language: en
+  script: Latn
+  content: Peanut oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Peanut oil
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=43A917EE2215E505B6CE5BCB8A3085C8
+docidentifier:
+- content: GB/T 1534-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.200.10
+    text: Animal and vegetable fats and oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 1534-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X14
+    text: 油脂加工与制品
+  plannumber: GB/T 1534

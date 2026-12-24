@@ -1,0 +1,59 @@
+---
+id: GBT177141999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 啤酒桶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 啤酒桶
+  type: main
+- language: en
+  script: Latn
+  content: Keg
+  type: title-main
+- language: en
+  script: Latn
+  content: Keg
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0393CAB667C3155745324F6532B72D04
+docidentifier:
+- content: GB/T 17714-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-04-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.140'
+    text: Barrels. Drums. Canisters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17714-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 17714

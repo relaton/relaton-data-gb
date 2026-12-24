@@ -1,0 +1,59 @@
+---
+id: GBT71801987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁道干线电力机车基本参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁道干线电力机车基本参数
+  type: main
+- language: en
+  script: Latn
+  content: Basic parameters of electric locomotives of railway trunk lines
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic parameters of electric locomotives of railway trunk lines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9E9FCA79FEF74C8662EAC12E0F3985A3
+docidentifier:
+- content: GB/T 7180-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-01-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7180-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S41
+    text: 电力机车
+  plannumber: GB/T 7180

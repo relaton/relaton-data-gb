@@ -1,0 +1,71 @@
+---
+id: GBT693132008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带传动术语  第3部分：同步带传动术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带传动术语  第3部分：同步带传动术语
+  type: main
+- language: en
+  script: Latn
+  content: 'Belt drives vocabulary '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Belt drives vocabulary '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F02866184D73BC924E5C381CCC5C5079
+docidentifier:
+- content: GB/T 6931.3-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-04-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2008'
+      content: GB/T 6931.3-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J18
+    text: 链传动、皮带传动与键联结
+  plannumber: GB/T 6931

@@ -1,0 +1,59 @@
+---
+id: GBT178281999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用丁二烯中过氧化物含量的测定  滴定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用丁二烯中过氧化物含量的测定  滴定法
+  type: main
+- language: en
+  script: Latn
+  content: Butadiene for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Butadiene for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3B3507FC0AE6A5B6D061911A76DF596
+docidentifier:
+- content: GB/T 17828-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.10
+    text: Aliphatic hydrocarbons
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17828-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G15
+    text: 有机化工原料综合
+  plannumber: GB/T 17828

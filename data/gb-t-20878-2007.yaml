@@ -1,0 +1,70 @@
+---
+id: GBT208782007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 不锈钢和耐热钢  牌号及化学成分
+  type: title-main
+- language: zh
+  script: Hans
+  content: 不锈钢和耐热钢  牌号及化学成分
+  type: main
+- language: en
+  script: Latn
+  content: Stainless and heat
+  type: title-main
+- language: en
+  script: Latn
+  content: Stainless and heat
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A4DBDCE738A84945E3F1E3CB23C1A69
+docidentifier:
+- content: GB/T 20878-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.20
+    text: Stainless steels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 20878-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H40
+    text: 钢铁产品综合
+  plannumber: GB/T 20878

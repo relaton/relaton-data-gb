@@ -1,0 +1,61 @@
+---
+id: GBT141381993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 架空光缆通信系统进网要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 架空光缆通信系统进网要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements for aerial optical fiber cable systems joined to national
+    public telecommunication network
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for aerial optical fiber cable systems joined to national
+    public telecommunication network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F893283D7E44CB0EAC0B83BD087A259D
+docidentifier:
+- content: GB/T 14138-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-02-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14138-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 14138

@@ -1,0 +1,59 @@
+---
+id: GBT72891987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可靠性、维修性与有效性预计报告编写指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可靠性、维修性与有效性预计报告编写指南
+  type: main
+- language: en
+  script: Latn
+  content: Presentation of reliability
+  type: title-main
+- language: en
+  script: Latn
+  content: Presentation of reliability
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BD81156A49A77E519FF2292C49470577
+docidentifier:
+- content: GB/T 7289-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-02-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7289-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L05
+    text: 可靠性和可维护性
+  plannumber: GB/T 7289

@@ -1,0 +1,59 @@
+---
+id: GB86621988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 手术刀片和手术刀柄配合尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 手术刀片和手术刀柄配合尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Fitting dimension between knife blades and knife handles
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting dimension between knife blades and knife handles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC51925E0060AEC17D6F7E25362722E8
+docidentifier:
+- content: GB 8662-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.30
+    text: Surgical instruments and materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 8662-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C31
+    text: 一般与显微外科器械
+  plannumber: GB 8662

@@ -1,0 +1,58 @@
+---
+id: GBT174242009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 差分全球导航卫星系统(DGNSS)技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 差分全球导航卫星系统(DGNSS)技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements of differential global navigation satellite system
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements of differential global navigation satellite system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=020A71D355A47A6BD6FBD7BDECD1852B
+docidentifier:
+- content: GB/T 17424-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.220.40;47.020.70
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 17424-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R28
+    text: 船舶通信、导航设备的管理、使用及维修
+  plannumber: GB/T 17424

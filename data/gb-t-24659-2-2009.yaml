@@ -1,0 +1,71 @@
+---
+id: GBT2465922009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农业履带拖拉机  驱动轮  技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农业履带拖拉机  驱动轮  技术条件
+  type: main
+- language: en
+  script: Latn
+  content: 'Agricultural crawler tractors '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Agricultural crawler tractors '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6814E13E88D7A99023BF8B53861A62EA
+docidentifier:
+- content: GB/T 24659.2-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2009'
+      content: GB/T 24659.2-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T64
+    text: 行走系统
+  plannumber: GB/T 24659

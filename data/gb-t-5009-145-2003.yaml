@@ -1,0 +1,73 @@
+---
+id: GBT50091452003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 植物性食品中有机磷和氨基甲酸酯类农药多种残留的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 植物性食品中有机磷和氨基甲酸酯类农药多种残留的测定
+  type: main
+- language: en
+  script: Latn
+  content: Determination of organophosphorus and carbamate pesticide multiresidues
+    in vegetable foods
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of organophosphorus and carbamate pesticide multiresidues
+    in vegetable foods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9779AA8E2146BA47D320DBCA71184E02
+docidentifier:
+- content: GB/T 5009.145-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 145
+      origyr: '2003'
+      content: GB/T 5009.145-2003
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB/T 5009

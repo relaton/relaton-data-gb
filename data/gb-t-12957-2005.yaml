@@ -1,0 +1,70 @@
+---
+id: GBT129572005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于水泥混合材的工业废渣活性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于水泥混合材的工业废渣活性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for activity of industrial waste slag used as addition to cement
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for activity of industrial waste slag used as addition to cement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6FDC7B47F03C7FA13CDCEDD2F66A98C2
+docidentifier:
+- content: GB/T 12957-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 12957-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q12
+    text: 水泥混合材与外加剂
+  plannumber: GB/T 12957

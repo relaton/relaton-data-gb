@@ -1,0 +1,59 @@
+---
+id: GBT90791988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业炉窑烟尘测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业炉窑烟尘测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of the smoke and dust of industrialkiln and furnace
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of the smoke and dust of industrialkiln and furnace
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DAF159EF76222A3902DEF3A0D4DAFD04
+docidentifier:
+- content: GB/T 9079-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9079-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z25
+    text: 废气排放污染物分析方法
+  plannumber: GB/T 9079

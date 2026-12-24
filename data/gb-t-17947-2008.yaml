@@ -1,0 +1,70 @@
+---
+id: GBT179472008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 拟再循环、再利用或作非放射性废物处置的固体物质的放射性活度测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 拟再循环、再利用或作非放射性废物处置的固体物质的放射性活度测量
+  type: main
+- language: en
+  script: Latn
+  content: Activity measurements of solid materials considered for recycling re
+  type: title-main
+- language: en
+  script: Latn
+  content: Activity measurements of solid materials considered for recycling re
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2213DAFC48C8C8F6AF48450C8A2DCA4E
+docidentifier:
+- content: GB/T 17947-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 17947-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F74
+    text: 幅射防护监测与评价
+  plannumber: GB/T 17947

@@ -1,0 +1,70 @@
+---
+id: GBT214772024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶与海上技术 非金属软管组件和非金属补偿器的耐火性能 试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶与海上技术 非金属软管组件和非金属补偿器的耐火性能 试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=665B5526D57C48AFE57A654262735FBF
+docidentifier:
+- content: GB/T 21477-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 21477-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U23
+    text: 消防设备
+  plannumber: GB/T 21477

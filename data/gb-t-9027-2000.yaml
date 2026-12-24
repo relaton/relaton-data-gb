@@ -1,0 +1,59 @@
+---
+id: GBT90272000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无方向信标性能要求和测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无方向信标性能要求和测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Performance requirements and test methodsfor non
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance requirements and test methodsfor non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8CD8DB91324797DD7E7379E482130D27
+docidentifier:
+- content: GB/T 9027-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 9027-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M53
+    text: 雷达、导航设备与系统
+  plannumber: GB/T 9027

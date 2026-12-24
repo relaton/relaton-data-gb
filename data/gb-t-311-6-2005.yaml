@@ -1,0 +1,71 @@
+---
+id: GBT31162005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高电压测量标准空气间隙
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高电压测量标准空气间隙
+  type: main
+- language: en
+  script: Latn
+  content: Voltage measurement by means of standard air gaps
+  type: title-main
+- language: en
+  script: Latn
+  content: Voltage measurement by means of standard air gaps
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AE77FACADE359AEFEC0DB24D0955DDEF
+docidentifier:
+- content: GB/T 311.6-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2005'
+      content: GB/T 311.6-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K40
+    text: 输变电设备综合
+  plannumber: GB/T 311

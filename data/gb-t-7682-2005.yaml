@@ -1,0 +1,59 @@
+---
+id: GBT76822005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 牛奶分离器型式和基本参数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 牛奶分离器型式和基本参数
+  type: main
+- language: en
+  script: Latn
+  content: Types and basic parameters for the milk separator
+  type: title-main
+- language: en
+  script: Latn
+  content: Types and basic parameters for the milk separator
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=762AACF197F99E5CF955D0AD9BC65EE6
+docidentifier:
+- content: GB/T 7682-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.99
+    text: Other agricultural machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 7682-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B92
+    text: 畜牧、家禽机械与设备
+  plannumber: GB/T 7682

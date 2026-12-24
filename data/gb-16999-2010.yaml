@@ -1,0 +1,70 @@
+---
+id: GB169992010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 人民币鉴别仪通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 人民币鉴别仪通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: 'Universal technical requirements of RMB '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Universal technical requirements of RMB '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C6D1D9629A8A8943E3C68AA69880E534
+docidentifier:
+- content: GB 16999-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB 16999-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A90
+    text: 社会公共安全综合
+  plannumber: GB 16999

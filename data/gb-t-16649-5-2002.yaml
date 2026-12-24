@@ -1,0 +1,60 @@
+---
+id: GBT1664952002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 识别卡  带触点的集成电路卡  第5部分:应用标识符的国家编号体系和注册规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 识别卡  带触点的集成电路卡  第5部分:应用标识符的国家编号体系和注册规程
+  type: main
+- language: en
+  script: Latn
+  content: Identification cards
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification cards
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E97CF2E25344EE0AA03DB4D0EDFB16CB
+docidentifier:
+- content: GB/T 16649.5-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-05-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2002'
+      content: GB/T 16649.5-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 16649

@@ -1,0 +1,70 @@
+---
+id: GB141662013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机动车乘员用安全带、约束系统、儿童约束系统和 ISOFIX 儿童约束系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机动车乘员用安全带、约束系统、儿童约束系统和 ISOFIX 儿童约束系统
+  type: main
+- language: en
+  script: Latn
+  content: Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=29A180BA63EA45889B891C3EAAF3FA8C
+docidentifier:
+- content: GB 14166-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB 14166-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T26
+    text: 车身（驾驶室）及附件
+  plannumber: GB 14166

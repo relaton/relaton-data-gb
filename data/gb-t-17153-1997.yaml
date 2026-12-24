@@ -1,0 +1,59 @@
+---
+id: GBT171531997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 公用网之间以及公用网和提供数据传输业务的其他网之间互通的一般原则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 公用网之间以及公用网和提供数据传输业务的其他网之间互通的一般原则
+  type: main
+- language: en
+  script: Latn
+  content: General principles for interworking between public networks
+  type: title-main
+- language: en
+  script: Latn
+  content: General principles for interworking between public networks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=334D81F522A9C5AF91A10176B0242158
+docidentifier:
+- content: GB/T 17153-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 17153-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M19
+    text: 通信网设备互通技术要求和通信网接口
+  plannumber: GB/T 17153

@@ -1,0 +1,62 @@
+---
+id: GBT1504911994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: CAD标准件图形文件  编制总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: CAD标准件图形文件  编制总则
+  type: main
+- language: en
+  script: Latn
+  content: General specification for preparing the geometry files of CAD standard
+    parts
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for preparing the geometry files of CAD standard
+    parts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D29605B3BFFF4A7AF350EE7EC6421612
+docidentifier:
+- content: GB/T 15049.1-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1994'
+      content: GB/T 15049.1-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A40
+    text: 基础学科综合
+  plannumber: GB/T 15049

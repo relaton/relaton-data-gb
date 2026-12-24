@@ -1,0 +1,59 @@
+---
+id: GBT180882000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 出入境动物检疫采样
+  type: title-main
+- language: zh
+  script: Hans
+  content: 出入境动物检疫采样
+  type: main
+- language: en
+  script: Latn
+  content: Sampling for entry and exit animal quarantine
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling for entry and exit animal quarantine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5679B25B5E45F0B9CB461726E0B2A4CA
+docidentifier:
+- content: GB/T 18088-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 18088-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B41
+    text: 动物检疫、兽医与疫病防治
+  plannumber: GB/T 18088

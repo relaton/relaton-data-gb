@@ -1,0 +1,59 @@
+---
+id: GBT236302009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 进境植物检疫管理系统准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 进境植物检疫管理系统准则
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for a phytosanitary import regulatory system
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for a phytosanitary import regulatory system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=15A96A57E54F31B131897D1F700E1BCE
+docidentifier:
+- content: GB/T 23630-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-04-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23630-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B16
+    text: 植物检疫、病虫害防治
+  plannumber: GB/T 23630

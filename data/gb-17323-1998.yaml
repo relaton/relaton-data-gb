@@ -1,0 +1,59 @@
+---
+id: GB173231998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 瓶装饮用纯净水
+  type: title-main
+- language: zh
+  script: Hans
+  content: 瓶装饮用纯净水
+  type: main
+- language: en
+  script: Latn
+  content: Bottled purified water for drinking
+  type: title-main
+- language: en
+  script: Latn
+  content: Bottled purified water for drinking
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C956E7AE4186BA3480563F1428DC818B
+docidentifier:
+- content: GB 17323-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-04-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.060.20
+    text: Drinking water
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 17323-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X51
+    text: 饮料制品
+  plannumber: GB 17323

@@ -1,0 +1,72 @@
+---
+id: GBT411402021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压水堆核电厂堆芯及乏燃料组件辐射源项分析准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压水堆核电厂堆芯及乏燃料组件辐射源项分析准则
+  type: main
+- language: en
+  script: Latn
+  content: Analysis criterion for radiation source term of reactor core and spent
+    fuel assembly in PWR nuclear power plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Analysis criterion for radiation source term of reactor core and spent
+    fuel assembly in PWR nuclear power plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FEC4FCF836A0B16DE6BF9025D2DD11F6
+docidentifier:
+- content: GB/T 41140-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.120'
+    text: Nuclear energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2021'
+      content: GB/T 41140-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F70
+    text: 辐射防护与监测综合
+  plannumber: GB/T 41140

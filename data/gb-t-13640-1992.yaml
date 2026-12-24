@@ -1,0 +1,59 @@
+---
+id: GBT136401992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 劳动防护服号型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 劳动防护服号型
+  type: main
+- language: en
+  script: Latn
+  content: Size designation of protective clothing
+  type: title-main
+- language: en
+  script: Latn
+  content: Size designation of protective clothing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=92DFE6EF31D8A0EBB8F5DB4453E0E92E
+docidentifier:
+- content: GB/T 13640-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-08-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13640-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB/T 13640

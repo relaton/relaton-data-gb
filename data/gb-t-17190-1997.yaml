@@ -1,0 +1,59 @@
+---
+id: GBT171901997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用压电陶瓷滤波器  电子元器件质量评定体系规范  第1部分:总规范  鉴定批准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用压电陶瓷滤波器  电子元器件质量评定体系规范  第1部分:总规范  鉴定批准
+  type: main
+- language: en
+  script: Latn
+  content: Piezoelectric ceramic filters for use in electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Piezoelectric ceramic filters for use in electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1EEBCE1C7F5B7CEF9A114F99256A3602
+docidentifier:
+- content: GB/T 17190-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 17190-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L18
+    text: 滤波器、延迟线
+  plannumber: GB/T 17190

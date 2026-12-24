@@ -1,0 +1,70 @@
+---
+id: GBT207082006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织助剂产品中部分有害物质的限量及测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织助剂产品中部分有害物质的限量及测定
+  type: main
+- language: en
+  script: Latn
+  content: Limit and determination of parts of harmful substances in textile auxiliaries
+  type: title-main
+- language: en
+  script: Latn
+  content: Limit and determination of parts of harmful substances in textile auxiliaries
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DC261A93B4326F4F57BF7E013ABABC0E
+docidentifier:
+- content: GB/T 20708-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.40
+    text: Surface active agents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 20708-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G70
+    text: 化学助剂基础标准与通用方法
+  plannumber: GB/T 20708

@@ -1,0 +1,61 @@
+---
+id: GBT125661990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声音和电视广播发射设备信号链接口
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声音和电视广播发射设备信号链接口
+  type: main
+- language: en
+  script: Latn
+  content: Interface for signal chain of sound and television broadcasting transmitting
+    equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface for signal chain of sound and television broadcasting transmitting
+    equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=24DDD6887AA16E86F671C852502BDD68
+docidentifier:
+- content: GB/T 12566-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12566-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB/T 12566

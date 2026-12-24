@@ -1,0 +1,59 @@
+---
+id: GB152301994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农房混凝土配套构件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农房混凝土配套构件
+  type: main
+- language: en
+  script: Latn
+  content: Complete sets of rural
+  type: title-main
+- language: en
+  script: Latn
+  content: Complete sets of rural
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2474AD4A5D7ACB8BB008339E86E60AD8
+docidentifier:
+- content: GB 15230-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15230-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q14
+    text: 混凝土制品
+  plannumber: GB 15230

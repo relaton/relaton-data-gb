@@ -1,0 +1,72 @@
+---
+id: GBT33771982
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电话自动交换网多频记发器信号方式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电话自动交换网多频记发器信号方式
+  type: main
+- language: en
+  script: Latn
+  content: Multifrequency register signalling system for telephone automatic switching
+    network
+  type: title-main
+- language: en
+  script: Latn
+  content: Multifrequency register signalling system for telephone automatic switching
+    network
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7476D22EE6D3DCDECC40F9A324CD2128
+docidentifier:
+- content: GB/T 3377-1982
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1982-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.30
+    text: Switching and signalling systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1982'
+      content: GB/T 3377-1982
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M12
+    text: 通信网编号、信号、接续
+  plannumber: GB/T 3377

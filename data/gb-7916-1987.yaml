@@ -1,0 +1,59 @@
+---
+id: GB79161987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化妆品卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化妆品卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for cosmetics
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for cosmetics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1C45FA3966212C9D991B8E221F434AF1
+docidentifier:
+- content: GB 7916-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.70
+    text: Cosmetics. Toiletries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 7916-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB 7916

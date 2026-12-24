@@ -1,0 +1,60 @@
+---
+id: GBT2054062006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 测量和控制数字数据通信  工业控制系统用现场总线  类型3：PROFIBUS规范 第6部分：应用层协议规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 测量和控制数字数据通信  工业控制系统用现场总线  类型3：PROFIBUS规范 第6部分：应用层协议规范
+  type: main
+- language: en
+  script: Latn
+  content: 'Digital data communication for measurement and control '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Digital data communication for measurement and control '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12EF2257F753C1C2F5D98B664F6971BA
+docidentifier:
+- content: GB/T 20540.6-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-10-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2006'
+      content: GB/T 20540.6-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 20540

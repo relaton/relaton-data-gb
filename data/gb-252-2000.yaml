@@ -1,0 +1,59 @@
+---
+id: GB2522000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轻柴油
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轻柴油
+  type: main
+- language: en
+  script: Latn
+  content: Light diesel fuels
+  type: title-main
+- language: en
+  script: Latn
+  content: Light diesel fuels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A158FE25DECCA3CEBE3F3DB59B36C204
+docidentifier:
+- content: GB 252-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 252-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: E31
+    text: 燃料油
+  plannumber: GB 252

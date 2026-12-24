@@ -1,0 +1,71 @@
+---
+id: GBT1741872010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地球化学样品中贵金属分析方法  第7部分：铂族元素量的测定  镍锍试金-电感耦合等离子体质谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地球化学样品中贵金属分析方法  第7部分：铂族元素量的测定  镍锍试金-电感耦合等离子体质谱法
+  type: main
+- language: en
+  script: Latn
+  content: 'Methods for analysis of noble metals in geochemical samples '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Methods for analysis of noble metals in geochemical samples '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DF7B35D03B9F1D8F4F6DC2F0B66E63B
+docidentifier:
+- content: GB/T 17418.7-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.060'
+    text: Metalliferous minerals and their concentrates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2010'
+      content: GB/T 17418.7-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D46
+    text: 贵金属矿
+  plannumber: GB/T 17418

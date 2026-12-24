@@ -1,0 +1,71 @@
+---
+id: GBT1828032015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌  辐射  第3部分：剂量测量指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医疗保健产品灭菌  辐射  第3部分：剂量测量指南
+  type: main
+- language: en
+  script: Latn
+  content: Sterilization of health care products
+  type: title-main
+- language: en
+  script: Latn
+  content: Sterilization of health care products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6DB29277636EF7C525408C2639BF9347
+docidentifier:
+- content: GB/T 18280.3-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.080.01
+    text: Sterilization and disinfection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2015'
+      content: GB/T 18280.3-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C47
+    text: 公共医疗设备
+  plannumber: GB/T 18280

@@ -1,0 +1,59 @@
+---
+id: GBT138671992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 鲜枇杷果
+  type: title-main
+- language: zh
+  script: Hans
+  content: 鲜枇杷果
+  type: main
+- language: en
+  script: Latn
+  content: Fresh loquat fruits
+  type: title-main
+- language: en
+  script: Latn
+  content: Fresh loquat fruits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EF3ECDA424AAC39AB39C7596F955A0B1
+docidentifier:
+- content: GB/T 13867-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.080.10
+    text: Fruits and derived products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13867-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B31
+    text: 爪果、蔬菜种植与产品
+  plannumber: GB/T 13867

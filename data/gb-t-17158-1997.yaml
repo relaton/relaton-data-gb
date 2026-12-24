@@ -1,0 +1,59 @@
+---
+id: GBT171581997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 摄影测量数字测图记录格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 摄影测量数字测图记录格式
+  type: main
+- language: en
+  script: Latn
+  content: Record format for photogrammetric digital mapping
+  type: title-main
+- language: en
+  script: Latn
+  content: Record format for photogrammetric digital mapping
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=66605183E036810E2FF9FA9901D64936
+docidentifier:
+- content: GB/T 17158-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 17158-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A77
+    text: 摄影与遥感测绘
+  plannumber: GB/T 17158

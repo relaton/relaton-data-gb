@@ -1,0 +1,60 @@
+---
+id: GB700051996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路与街路照明灯具的安全要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路与街路照明灯具的安全要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements of luminaires for road and street lighting
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements of luminaires for road and street lighting
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A9121C82709E342B86ECE52BDA0B1F6E
+docidentifier:
+- content: GB 7000.5-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-06-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.01
+    text: Lamps in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1996'
+      content: GB 7000.5-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K72
+    text: 一般灯具
+  plannumber: GB 7000

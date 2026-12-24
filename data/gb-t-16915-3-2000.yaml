@@ -1,0 +1,60 @@
+---
+id: GBT1691532000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的开关  第2部分:特殊要求  第2节:遥控开关(RCS)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途固定式电气装置的开关  第2部分:特殊要求  第2节:遥控开关(RCS)
+  type: main
+- language: en
+  script: Latn
+  content: Switches for household and similar fixed electrical installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Switches for household and similar fixed electrical installations
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BA6B175D817F5A29357AA50E9558F17C
+docidentifier:
+- content: GB/T 16915.3-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-10-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2000'
+      content: GB/T 16915.3-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K60
+    text: 电气设备与器具综合
+  plannumber: GB/T 16915

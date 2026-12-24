@@ -1,0 +1,70 @@
+---
+id: GBT295942013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可再分散性乳胶粉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可再分散性乳胶粉
+  type: main
+- language: en
+  script: Latn
+  content: Redispersible polymer powder
+  type: title-main
+- language: en
+  script: Latn
+  content: Redispersible polymer powder
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B86072B741058101650B0124FC84079A
+docidentifier:
+- content: GB/T 29594-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 29594-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G39
+    text: 胶粘剂
+  plannumber: GB/T 29594

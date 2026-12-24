@@ -1,0 +1,56 @@
+---
+id: GB25861991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热量单位、符号与换算
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热量单位、符号与换算
+  type: main
+- language: en
+  script: Latn
+  content: Unit
+  type: title-main
+- language: en
+  script: Latn
+  content: Unit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A33D11A04215F20A89614883A882D99B
+docidentifier:
+- content: GB 2586-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-01-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 2586-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F04
+    text: 基础标准与通用方法
+  plannumber: GB 2586

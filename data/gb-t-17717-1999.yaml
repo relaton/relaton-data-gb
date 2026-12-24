@@ -1,0 +1,59 @@
+---
+id: GBT177171999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 鲢
+  type: title-main
+- language: zh
+  script: Hans
+  content: 鲢
+  type: main
+- language: en
+  script: Latn
+  content: Silver carp
+  type: title-main
+- language: en
+  script: Latn
+  content: Silver carp
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C0459DD56D1330FD31A865F192258636
+docidentifier:
+- content: GB/T 17717-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.150'
+    text: Fishing and fish breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 17717-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B52
+    text: 淡水养殖与产品
+  plannumber: GB/T 17717

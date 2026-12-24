@@ -1,0 +1,70 @@
+---
+id: GBT337732017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 音视频设备红外线遥控编码规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 音视频设备红外线遥控编码规则
+  type: main
+- language: en
+  script: Latn
+  content: Infrared coding for audio and video device remote control
+  type: title-main
+- language: en
+  script: Latn
+  content: Infrared coding for audio and video device remote control
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=50AD1C6BC4DDF70E24049687D9403F14
+docidentifier:
+- content: GB/T 33773-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.99
+    text: Other audio, video and audiovisual equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33773-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M74
+    text: 广播、电视发送与接收设备
+  plannumber: GB/T 33773

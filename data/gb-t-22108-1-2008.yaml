@@ -1,0 +1,60 @@
+---
+id: GBT2210812008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '气动压缩空气过滤器  第1部分: 商务文件中包含的主要特性和产品标识要求'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '气动压缩空气过滤器  第1部分: 商务文件中包含的主要特性和产品标识要求'
+  type: main
+- language: en
+  script: Latn
+  content: 'Pneumatic fluid power '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Pneumatic fluid power '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=63D64C0716603BD5E7C7416EA4549101
+docidentifier:
+- content: GB/T 22108.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 22108.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 22108

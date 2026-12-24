@@ -1,0 +1,60 @@
+---
+id: GBT367212002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶制品的公差  第1部分:尺寸公差
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶制品的公差  第1部分:尺寸公差
+  type: main
+- language: en
+  script: Latn
+  content: Rubber
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C79EA077B4CE5AA679B34A782B34ED67
+docidentifier:
+- content: GB/T 3672.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-05-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.01
+    text: Rubber and plastics products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 3672.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G43
+    text: 橡胶密封件
+  plannumber: GB/T 3672

@@ -1,0 +1,59 @@
+---
+id: GB183562001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 茅台酒(贵州茅台酒)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 茅台酒(贵州茅台酒)
+  type: main
+- language: en
+  script: Latn
+  content: 'MouTai liquor '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'MouTai liquor '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F58D1CC01765EBEC34280BDC7D4308B
+docidentifier:
+- content: GB 18356-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-04-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.160.10
+    text: Alcoholic beverages
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18356-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X61
+    text: 蒸馏酒
+  plannumber: GB 18356

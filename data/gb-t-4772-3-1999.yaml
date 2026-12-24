@@ -1,0 +1,60 @@
+---
+id: GBT477231999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 旋转电机尺寸和输出功率等级  第3部分:小功率装入式电动机  凸缘号BF10～BF50
+  type: title-main
+- language: zh
+  script: Hans
+  content: 旋转电机尺寸和输出功率等级  第3部分:小功率装入式电动机  凸缘号BF10～BF50
+  type: main
+- language: en
+  script: Latn
+  content: Dimensions and output series for rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions and output series for rotating electrical machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2CA1BDA21FF5C56F8A3CED2FA536BCFA
+docidentifier:
+- content: GB/T 4772.3-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-02-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1999'
+      content: GB/T 4772.3-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K20
+    text: 旋转电机综合
+  plannumber: GB/T 4772

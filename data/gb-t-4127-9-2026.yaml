@@ -1,0 +1,70 @@
+---
+id: GBT412792026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 固结磨具 尺寸 第9部分：重负荷磨削砂轮
+  type: title-main
+- language: zh
+  script: Hans
+  content: 固结磨具 尺寸 第9部分：重负荷磨削砂轮
+  type: main
+- language: en
+  script: Latn
+  content: Bonded abrasive products
+  type: title-main
+- language: en
+  script: Latn
+  content: Bonded abrasive products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6CBB412A3FF9A1BE53706A4F4CDD1937
+docidentifier:
+- content: GB/T 4127.9-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '2026'
+      content: GB/T 4127.9-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J 43
+  plannumber: GB/T 4127

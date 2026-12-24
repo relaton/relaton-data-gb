@@ -1,0 +1,60 @@
+---
+id: GBT346412007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机用和手用丝锥  第1部分：通用柄机用和手用丝锥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机用和手用丝锥  第1部分：通用柄机用和手用丝锥
+  type: main
+- language: en
+  script: Latn
+  content: 'Machine and hand taps '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Machine and hand taps '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=673A9C3478C74787DA5F1D428814A660
+docidentifier:
+- content: GB/T 3464.1-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.50
+    text: Taps and threading dies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2007'
+      content: GB/T 3464.1-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 3464

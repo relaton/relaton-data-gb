@@ -1,0 +1,56 @@
+---
+id: GB123482008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业企业厂界环境噪声排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业企业厂界环境噪声排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emisson standard for industrial enterprises noise at boundary
+  type: title-main
+- language: en
+  script: Latn
+  content: Emisson standard for industrial enterprises noise at boundary
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7146E30E022EA7C0EF6D65FF79DACD8D
+docidentifier:
+- content: GB 12348-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 12348-2008
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z67
+    text: 物理污染控制标准
+  plannumber: GB 12348

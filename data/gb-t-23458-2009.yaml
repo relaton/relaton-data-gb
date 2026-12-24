@@ -1,0 +1,59 @@
+---
+id: GBT234582009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 广场用陶瓷砖
+  type: title-main
+- language: zh
+  script: Hans
+  content: 广场用陶瓷砖
+  type: main
+- language: en
+  script: Latn
+  content: Ceramic tile for plaza
+  type: title-main
+- language: en
+  script: Latn
+  content: Ceramic tile for plaza
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=233A222EAD1857AFB874AD10B5B40C0D
+docidentifier:
+- content: GB/T 23458-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 93.080.20
+    text: Road construction materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 23458-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q31
+    text: 建筑卫生陶瓷
+  plannumber: GB/T 23458

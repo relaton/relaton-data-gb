@@ -1,0 +1,59 @@
+---
+id: GBT640311986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 球面半径
+  type: title-main
+- language: zh
+  script: Hans
+  content: 球面半径
+  type: main
+- language: en
+  script: Latn
+  content: Radii of sphere surfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: Radii of sphere surfaces
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8E40E141CFD89B513F13BC68AEFE17BE
+docidentifier:
+- content: GB/T 6403.1-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25-010
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1986'
+      content: GB/T 6403.1-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J05
+    text: 结构要素
+  plannumber: GB/T 6403

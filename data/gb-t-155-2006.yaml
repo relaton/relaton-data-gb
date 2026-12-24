@@ -1,0 +1,59 @@
+---
+id: GBT1552006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原木缺陷
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原木缺陷
+  type: main
+- language: en
+  script: Latn
+  content: Defects in logs
+  type: title-main
+- language: en
+  script: Latn
+  content: Defects in logs
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=02AD5B4469913C0DBDECD43306E33A95
+docidentifier:
+- content: GB/T 155-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-07-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 155-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B68
+    text: 原条与原木
+  plannumber: GB/T 155

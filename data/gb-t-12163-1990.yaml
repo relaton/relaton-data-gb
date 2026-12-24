@@ -1,0 +1,61 @@
+---
+id: GBT121631990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于防护电离辐射的50 mm和100 mm厚墙的铅屏蔽构件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于防护电离辐射的50 mm和100 mm厚墙的铅屏蔽构件
+  type: main
+- language: en
+  script: Latn
+  content: Lead shielding units for 50 and 100 mm thick walls used for protection
+    against ionizing radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: Lead shielding units for 50 and 100 mm thick walls used for protection
+    against ionizing radiation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CF2B8E43FED3F1EE8C924B6F311F71E1
+docidentifier:
+- content: GB/T 12163-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-01-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.120'
+    text: Nuclear energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12163-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F72
+    text: 核设施的幅射安全
+  plannumber: GB/T 12163

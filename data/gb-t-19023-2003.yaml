@@ -1,0 +1,59 @@
+---
+id: GBT190232003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 质量管理体系文件指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 质量管理体系文件指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for quality management system documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for quality management system documentation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=726842846999B64E8889E0DC507A5AD9
+docidentifier:
+- content: GB/T 19023-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19023-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 19023

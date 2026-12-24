@@ -1,0 +1,56 @@
+---
+id: GB150901994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防软管卷盘
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防软管卷盘
+  type: main
+- language: en
+  script: Latn
+  content: Fire hose reel
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire hose reel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FF9D997FA2048554FF1374FAB4A6E432
+docidentifier:
+- content: GB 15090-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-05-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15090-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 15090

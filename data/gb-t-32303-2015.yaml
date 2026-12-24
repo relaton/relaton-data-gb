@@ -1,0 +1,59 @@
+---
+id: GBT323032015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 航天结构断裂与损伤控制要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 航天结构断裂与损伤控制要求
+  type: main
+- language: en
+  script: Latn
+  content: Requitements for structure fracture and damage control for space systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Requitements for structure fracture and damage control for space systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=506D1CE9EBD539F3DE3FEE5D46218672
+docidentifier:
+- content: GB/T 32303-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 32303-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V70
+    text: 航天器综合
+  plannumber: GB/T 32303

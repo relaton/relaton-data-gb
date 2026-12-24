@@ -1,0 +1,59 @@
+---
+id: GBT60712003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 超高真空法兰
+  type: title-main
+- language: zh
+  script: Hans
+  content: 超高真空法兰
+  type: main
+- language: en
+  script: Latn
+  content: Ultra
+  type: title-main
+- language: en
+  script: Latn
+  content: Ultra
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=24D560DBA888A9979C3A26127D66DD1C
+docidentifier:
+- content: GB/T 6071-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.040.60
+    text: Flanges, couplings and joints
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 6071-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J78
+    text: 真空技术与设备
+  plannumber: GB/T 6071

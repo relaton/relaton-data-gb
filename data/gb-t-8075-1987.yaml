@@ -1,0 +1,59 @@
+---
+id: GBT80751987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 混凝土外加剂的分类、命名与定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 混凝土外加剂的分类、命名与定义
+  type: main
+- language: en
+  script: Latn
+  content: Classification
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC0DA90F59061EDC8C5FD031AA6E86EB
+docidentifier:
+- content: GB/T 8075-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-07-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 8075-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q12
+    text: 水泥混合材与外加剂
+  plannumber: GB/T 8075

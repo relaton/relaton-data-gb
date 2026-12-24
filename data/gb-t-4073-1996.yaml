@@ -1,0 +1,58 @@
+---
+id: GBT40731996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 荧光粉牌号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 荧光粉牌号
+  type: main
+- language: en
+  script: Latn
+  content: Type of phosphor
+  type: title-main
+- language: en
+  script: Latn
+  content: Type of phosphor
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7857BC0FD9FF2EF36320A145114B8A66
+docidentifier:
+- content: GB/T 4073-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31-030
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 4073-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L90
+    text: 电子技术专用材料
+  plannumber: GB/T 4073

@@ -1,0 +1,70 @@
+---
+id: GBT2650212011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 传动带胶片裁断拼接机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 传动带胶片裁断拼接机
+  type: main
+- language: en
+  script: Latn
+  content: Transmission belt rubber sheets cutting and splicing machine
+  type: title-main
+- language: en
+  script: Latn
+  content: Transmission belt rubber sheets cutting and splicing machine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12E81D9A87F7F44AF1BA48E5EB86B61A
+docidentifier:
+- content: GB/T 26502.1-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.200;71.120
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2011'
+      content: GB/T 26502.1-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G95
+    text: 橡胶、塑料用机械
+  plannumber: GB/T 26502

@@ -1,0 +1,59 @@
+---
+id: GBT291662012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气工业  钢制钻杆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气工业  钢制钻杆
+  type: main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=35051C2E44B4147D9FCC55F313E4ABE2
+docidentifier:
+- content: GB/T 29166-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 29166-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E92
+    text: 石油钻采设备与仪器
+  plannumber: GB/T 29166

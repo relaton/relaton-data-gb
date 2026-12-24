@@ -1,0 +1,60 @@
+---
+id: GBT1717942000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  提供无连接方式网络服务的协议  第4部分:由提供OSI数据链路服务的子网提供低层服务
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  提供无连接方式网络服务的协议  第4部分:由提供OSI数据链路服务的子网提供低层服务
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7994B52B6D2440917A64BE4F7AEAC050
+docidentifier:
+- content: GB/T 17179.4-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.30
+    text: Network layer
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2000'
+      content: GB/T 17179.4-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 17179

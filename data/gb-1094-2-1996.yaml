@@ -1,0 +1,60 @@
+---
+id: GB109421996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力变压器  第2部分  温升
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力变压器  第2部分  温升
+  type: main
+- language: en
+  script: Latn
+  content: Power transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Power transformers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A20DA420D83AF56168F067B5C46E73D6
+docidentifier:
+- content: GB 1094.2-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1996'
+      content: GB 1094.2-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB 1094

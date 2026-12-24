@@ -1,0 +1,59 @@
+---
+id: GBT129941991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 种子加工机械术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 种子加工机械术语
+  type: main
+- language: en
+  script: Latn
+  content: Seed processing machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Seed processing machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=30BBFAD7CC5C9E08309B642B4BD132BE
+docidentifier:
+- content: GB/T 12994-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-08-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.040.20
+    text: Buildings and installations for processing and storage of agricultural produce
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12994-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 12994

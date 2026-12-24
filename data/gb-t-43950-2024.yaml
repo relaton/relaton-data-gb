@@ -1,0 +1,70 @@
+---
+id: GBT439502024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业浓盐水回用技术导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业浓盐水回用技术导则
+  type: main
+- language: en
+  script: Latn
+  content: Technical guidelines for reuse of industrial brine
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical guidelines for reuse of industrial brine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90556A9B6AE9049F297E74F9B9A7F802
+docidentifier:
+- content: GB/T 43950-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.020.01
+    text: Environment and environmental protection in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 43950-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P41
+    text: 室外给水、排水工程
+  plannumber: GB/T 43950

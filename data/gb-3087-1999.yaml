@@ -1,0 +1,59 @@
+---
+id: GB30871999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低中压锅炉用无缝钢管
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低中压锅炉用无缝钢管
+  type: main
+- language: en
+  script: Latn
+  content: Seamless steel tubes for lowand medium pressure
+  type: title-main
+- language: en
+  script: Latn
+  content: Seamless steel tubes for lowand medium pressure
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1BA6AE96566FA6B031039FBE24D9B7E9
+docidentifier:
+- content: GB 3087-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-11-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.30
+    text: Steels for pressure purposes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 3087-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H48
+    text: 钢管、铸铁管
+  plannumber: GB 3087

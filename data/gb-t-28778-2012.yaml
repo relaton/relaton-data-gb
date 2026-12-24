@@ -1,0 +1,59 @@
+---
+id: GBT287782012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 先导式安全阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 先导式安全阀
+  type: main
+- language: en
+  script: Latn
+  content: Pilot
+  type: title-main
+- language: en
+  script: Latn
+  content: Pilot
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FE42EC48ECA2587C2536F1748E6ECB76
+docidentifier:
+- content: GB/T 28778-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.060.99
+    text: Other valves
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2012'
+      content: GB/T 28778-2012
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J16
+    text: 阀门
+  plannumber: GB/T 28778

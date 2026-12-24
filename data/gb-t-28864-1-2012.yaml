@@ -1,0 +1,71 @@
+---
+id: GBT2886412012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 软磁铁氧体磁心术语定义  第1部分：物理缺陷术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 软磁铁氧体磁心术语定义  第1部分：物理缺陷术语
+  type: main
+- language: en
+  script: Latn
+  content: 'Terms and nomenclature for cores made of magnetically soft ferrites '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Terms and nomenclature for cores made of magnetically soft ferrites '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=73E2C6FA7E56C895C406D84A41683C36
+docidentifier:
+- content: GB/T 28864.1-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2012'
+      content: GB/T 28864.1-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L17
+    text: 电感器、变压器
+  plannumber: GB/T 28864

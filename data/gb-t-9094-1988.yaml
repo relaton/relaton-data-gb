@@ -1,0 +1,59 @@
+---
+id: GBT90941988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压缸气缸  安装尺寸和安装型式代号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压缸气缸  安装尺寸和安装型式代号
+  type: main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BA103B8969CC17423650FAB0E1235117
+docidentifier:
+- content: GB/T 9094-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.100.20
+    text: Cylinders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9094-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 9094

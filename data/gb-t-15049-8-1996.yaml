@@ -1,0 +1,60 @@
+---
+id: GBT1504981996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: CAD 标准件图形文件  几何图形和特性规范  挡圈
+  type: title-main
+- language: zh
+  script: Hans
+  content: CAD 标准件图形文件  几何图形和特性规范  挡圈
+  type: main
+- language: en
+  script: Latn
+  content: CAD standard parts file
+  type: title-main
+- language: en
+  script: Latn
+  content: CAD standard parts file
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=07C427469DF29DD615BFA1270B565507
+docidentifier:
+- content: GB/T 15049.8-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-10-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 8
+      origyr: '1996'
+      content: GB/T 15049.8-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/T 15049

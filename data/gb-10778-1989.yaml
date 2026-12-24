@@ -1,0 +1,59 @@
+---
+id: GB107781989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 婴幼儿辅助食品  骨泥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 婴幼儿辅助食品  骨泥
+  type: main
+- language: en
+  script: Latn
+  content: Supplementary foods for infants and young children
+  type: title-main
+- language: en
+  script: Latn
+  content: Supplementary foods for infants and young children
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F78012E6BD863594F249E5B6AB435A6
+docidentifier:
+- content: GB 10778-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.120'
+    text: Meat, meat products and other animal produce
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 10778-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X16
+    text: 乳与乳制品
+  plannumber: GB 10778

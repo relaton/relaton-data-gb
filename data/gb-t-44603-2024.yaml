@@ -1,0 +1,69 @@
+---
+id: GBT446032024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 健康信息学  心脏骤停调查基本内容与数据规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 健康信息学  心脏骤停调查基本内容与数据规范
+  type: main
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=138A11627E37426BB318C3A78B91D8F5
+docidentifier:
+- content: GB/T 44603-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44603-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C 07
+  plannumber: GB/T 44603

@@ -1,0 +1,70 @@
+---
+id: GBT382802019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电缆管理系统 超重荷型刚性电气导管电缆装置用导管配件和附件的规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电缆管理系统 超重荷型刚性电气导管电缆装置用导管配件和附件的规范
+  type: main
+- language: en
+  script: Latn
+  content: Cable management systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable management systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DACFC659BBFBB997694019DD11BC7AEB
+docidentifier:
+- content: GB/T 38280-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.10
+    text: Conduits for electrical purposes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38280-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K65
+    text: 其它电气器具
+  plannumber: GB/T 38280

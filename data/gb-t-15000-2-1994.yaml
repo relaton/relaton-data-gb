@@ -1,0 +1,60 @@
+---
+id: GBT1500021994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标准样品工作导则(2)  标准样品常用术语及定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标准样品工作导则(2)  标准样品常用术语及定义
+  type: main
+- language: en
+  script: Latn
+  content: Directives for the work ofreference materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Directives for the work ofreference materials
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CAB8E301BA396B04A09CDA368152A46D
+docidentifier:
+- content: GB/T 15000.2-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-03-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1994'
+      content: GB/T 15000.2-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/T 15000

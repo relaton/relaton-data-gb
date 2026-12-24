@@ -1,0 +1,60 @@
+---
+id: GBT1576612008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路机动车辆灯泡  尺寸、光电性能要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路机动车辆灯泡  尺寸、光电性能要求
+  type: main
+- language: en
+  script: Latn
+  content: 'Lamps for road vehicles '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Lamps for road vehicles '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7BF2E1920CC652DB97E42077FA06ACFF
+docidentifier:
+- content: GB/T 15766.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.20
+    text: Incandescent lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 15766.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K71
+    text: 电光源产品
+  plannumber: GB/T 15766

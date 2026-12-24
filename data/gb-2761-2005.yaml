@@ -1,0 +1,59 @@
+---
+id: GB27612005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品中真菌毒素限量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品中真菌毒素限量
+  type: main
+- language: en
+  script: Latn
+  content: Maximum levels of mycotoxins in foods
+  type: title-main
+- language: en
+  script: Latn
+  content: Maximum levels of mycotoxins in foods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=716E06FDD7C1CEED5757E03C7E0D7FA9
+docidentifier:
+- content: GB 2761-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 2761-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 2761

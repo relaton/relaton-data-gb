@@ -1,0 +1,59 @@
+---
+id: GB153831994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 气瓶阀出气口连接型式和尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 气瓶阀出气口连接型式和尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Outlet connection types and sizes for cylinder valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Outlet connection types and sizes for cylinder valves
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9CA8F268C9D436FF27BE6A133C624677
+docidentifier:
+- content: GB 15383-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 15383-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J16
+    text: 阀门
+  plannumber: GB 15383

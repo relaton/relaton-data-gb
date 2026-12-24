@@ -1,0 +1,59 @@
+---
+id: GBT385902020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 森林资源连续清查技术规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 森林资源连续清查技术规程
+  type: main
+- language: en
+  script: Latn
+  content: Technical regulations for continuous forest inventory
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical regulations for continuous forest inventory
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AA97E70AF9F27615D087CBC56A9817CD
+docidentifier:
+- content: GB/T 38590-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.40
+    text: Landscaping and silviculture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38590-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B65
+    text: 森林资源保护
+  plannumber: GB/T 38590

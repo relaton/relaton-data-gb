@@ -1,0 +1,59 @@
+---
+id: GBT45952020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船上噪声测量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船上噪声测量
+  type: main
+- language: en
+  script: Latn
+  content: Measurement of noise on board vessels
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of noise on board vessels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BDB03D4F6CD9A3693BCA91D9173E9646
+docidentifier:
+- content: GB/T 4595-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 4595-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z32
+    text: 噪声、振动测试方法
+  plannumber: GB/T 4595

@@ -1,0 +1,59 @@
+---
+id: GB166892004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 香港特别行政区区旗
+  type: title-main
+- language: zh
+  script: Hans
+  content: 香港特别行政区区旗
+  type: main
+- language: en
+  script: Latn
+  content: Regional flag of Hong Kong special administrativeregion
+  type: title-main
+- language: en
+  script: Latn
+  content: Regional flag of Hong Kong special administrativeregion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DD8F3756799EE946FEB53C00962AB3B0
+docidentifier:
+- content: GB 16689-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-01-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 16689-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB 16689

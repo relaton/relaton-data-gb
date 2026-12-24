@@ -1,0 +1,59 @@
+---
+id: GB196912005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 原产地域产品  狗牯脑茶
+  type: title-main
+- language: zh
+  script: Hans
+  content: 原产地域产品  狗牯脑茶
+  type: main
+- language: en
+  script: Latn
+  content: Product of designation of origin or geographical indication
+  type: title-main
+- language: en
+  script: Latn
+  content: Product of designation of origin or geographical indication
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4A62529AEB0F4F2A8D8C95919D801ED6
+docidentifier:
+- content: GB 19691-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-03-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.140.10
+    text: Tea
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 19691-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X55
+    text: 茶叶制品
+  plannumber: GB 19691

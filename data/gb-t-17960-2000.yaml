@@ -1,0 +1,59 @@
+---
+id: GBT179602000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  数据交换用90 mm改进调频制记录的位密度为31 831磁通翻转/弧度、每面80磁道的软磁盘  GB 303型
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  数据交换用90 mm改进调频制记录的位密度为31 831磁通翻转/弧度、每面80磁道的软磁盘  GB 303型
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EA223790C6AFE63710D0645E8FF27E49
+docidentifier:
+- content: GB/T 17960-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.220.20
+    text: Magnetic storage devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 17960-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 17960

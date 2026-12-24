@@ -1,0 +1,61 @@
+---
+id: GB176912001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车用压燃式发动机排气污染物排放限值及测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车用压燃式发动机排气污染物排放限值及测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for exhaust pollutants from compression
+    ignition
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and measurement methods for exhaust pollutants from compression
+    ignition
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2087C6FA40BC84A33911A5332D51848D
+docidentifier:
+- content: GB 17691-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-03-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 17691-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z64
+    text: 流动污染源排放标准
+  plannumber: GB 17691

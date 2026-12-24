@@ -1,0 +1,59 @@
+---
+id: GBT317032015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 陶瓷球轴承  氮化硅球
+  type: title-main
+- language: zh
+  script: Hans
+  content: 陶瓷球轴承  氮化硅球
+  type: main
+- language: en
+  script: Latn
+  content: Ceramic ball bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Ceramic ball bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B1FE0D84B6BA17D6C996A79B8436D886
+docidentifier:
+- content: GB/T 31703-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31703-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q32
+    text: 特种陶瓷
+  plannumber: GB/T 31703

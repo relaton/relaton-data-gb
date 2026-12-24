@@ -1,0 +1,59 @@
+---
+id: GBT69211986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 大气飘尘浓度测定方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 大气飘尘浓度测定方法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of the concentration of airborne particulate matters
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of the concentration of airborne particulate matters
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F91D224FD0BEFAB31057761752E68497
+docidentifier:
+- content: GB/T 6921-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-10-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 6921-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z50
+    text: 大气、水、土壤环境质量标准
+  plannumber: GB/T 6921

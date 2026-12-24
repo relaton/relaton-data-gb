@@ -1,0 +1,59 @@
+---
+id: GBT148951994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属切削刀具术语  切齿刀具
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属切削刀具术语  切齿刀具
+  type: main
+- language: en
+  script: Latn
+  content: Terms in metal cutting tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms in metal cutting tools
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0CB5BC3CD9BE3F3B061641D591FB814F
+docidentifier:
+- content: GB/T 14895-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-01-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 14895-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J41
+    text: 刀具
+  plannumber: GB/T 14895

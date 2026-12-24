@@ -1,0 +1,59 @@
+---
+id: GBT184682001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 室内空气中对二氯苯卫生标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 室内空气中对二氯苯卫生标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standard for p
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standard for p
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E3377E26E450D5678AD3191E06A6E377
+docidentifier:
+- content: GB/T 18468-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-10-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 18468-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C51
+    text: 环境卫生
+  plannumber: GB/T 18468

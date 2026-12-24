@@ -1,0 +1,71 @@
+---
+id: GBT2231822008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声表面波谐振器  第1-2部分：试验条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声表面波谐振器  第1-2部分：试验条件
+  type: main
+- language: en
+  script: Latn
+  content: Surface acoustic wave
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface acoustic wave
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CAC4A57F471D64C74AD5934267A2FF93
+docidentifier:
+- content: GB/T 22318.2-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2008'
+      content: GB/T 22318.2-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L21
+    text: 石英晶体、压电元件
+  plannumber: GB/T 22318

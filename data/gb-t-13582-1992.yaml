@@ -1,0 +1,59 @@
+---
+id: GBT135821992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子调光设备通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子调光设备通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Generic specification for electronic lightingcontrol equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification for electronic lightingcontrol equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=69A1F8E062330193FDB11D22B08230FC
+docidentifier:
+- content: GB/T 13582-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.140'
+    text: Lamps and related equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13582-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K70
+    text: 电气照明综合
+  plannumber: GB/T 13582

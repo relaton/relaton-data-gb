@@ -1,0 +1,60 @@
+---
+id: GBT282812003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 计数抽样检验程序  第1部分:按接收质量限(AQL)检索的逐批检验抽样计划
+  type: title-main
+- language: zh
+  script: Hans
+  content: 计数抽样检验程序  第1部分:按接收质量限(AQL)检索的逐批检验抽样计划
+  type: main
+- language: en
+  script: Latn
+  content: Sampling procedures for inspection by attributes
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling procedures for inspection by attributes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5CF904C6F08FAC1980BBBE729B09FD8A
+docidentifier:
+- content: GB/T 2828.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-09-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 2828.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 2828

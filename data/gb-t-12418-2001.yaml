@@ -1,0 +1,59 @@
+---
+id: GBT124182001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢质通用集装箱修理技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢质通用集装箱修理技术要求
+  type: main
+- language: en
+  script: Latn
+  content: The technical requirements of repairs for steel general purpose containers
+  type: title-main
+- language: en
+  script: Latn
+  content: The technical requirements of repairs for steel general purpose containers
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A2566BD3D943AF822342D145965B96CF
+docidentifier:
+- content: GB/T 12418-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-05-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 55.180.10
+    text: General purpose containers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 12418-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A85
+    text: 集装箱、托盘、货架
+  plannumber: GB/T 12418

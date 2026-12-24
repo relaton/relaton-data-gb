@@ -1,0 +1,59 @@
+---
+id: GBT209562007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印刷机械  切纸机设计及结构安全规则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印刷机械  切纸机设计及结构安全规则
+  type: main
+- language: en
+  script: Latn
+  content: 'Printing machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Printing machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=352FE7D3C519EC4AD3FF9140C43707FF
+docidentifier:
+- content: GB/T 20956-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 20956-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J87
+    text: 印刷机械
+  plannumber: GB/T 20956

@@ -1,0 +1,60 @@
+---
+id: GBT1272632013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核电厂安全重要仪表  事故及事故后辐射监测  第3部分：高量程区域γ连续监测设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核电厂安全重要仪表  事故及事故后辐射监测  第3部分：高量程区域γ连续监测设备
+  type: main
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8985C6DD360EF315C5331F3DC966D696
+docidentifier:
+- content: GB/T 12726.3-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2013'
+      content: GB/T 12726.3-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F69
+    text: 核反应堆与核电厂核岛设备
+  plannumber: GB/T 12726

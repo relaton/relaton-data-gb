@@ -1,0 +1,59 @@
+---
+id: GB99612001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 鲜、冻胴体羊肉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 鲜、冻胴体羊肉
+  type: main
+- language: en
+  script: Latn
+  content: Fresh and frozen mutton
+  type: title-main
+- language: en
+  script: Latn
+  content: Fresh and frozen mutton
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CCB69DBC275D7465D874E1137EA727ED
+docidentifier:
+- content: GB 9961-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.10
+    text: Meat and meat products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 9961-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: X22
+    text: 肉类加工制品
+  plannumber: GB 9961

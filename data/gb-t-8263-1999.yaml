@@ -1,0 +1,59 @@
+---
+id: GBT82631999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 抗磨白口铸铁件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 抗磨白口铸铁件
+  type: main
+- language: en
+  script: Latn
+  content: Abrasion
+  type: title-main
+- language: en
+  script: Latn
+  content: Abrasion
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D53E7BAE77A6F5FD50ACBD798C88D447
+docidentifier:
+- content: GB/T 8263-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 8263-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J31
+    text: 铸造
+  plannumber: GB/T 8263

@@ -1,0 +1,59 @@
+---
+id: GBT384972020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 内镜消毒效果评价方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 内镜消毒效果评价方法
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation method of endoscopic disinfection effect
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation method of endoscopic disinfection effect
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EC44F3A519FE02EC8DED5E5D1461CBB1
+docidentifier:
+- content: GB/T 38497-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.080'
+    text: Sterilization and disinfection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38497-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C50
+    text: 卫生综合
+  plannumber: GB/T 38497

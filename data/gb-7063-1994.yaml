@@ -1,0 +1,59 @@
+---
+id: GB70631994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车护轮板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车护轮板
+  type: main
+- language: en
+  script: Latn
+  content: The wheel guards of motor vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: The wheel guards of motor vehicles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0B57BE367FFEAD46297AD702F55F585A
+docidentifier:
+- content: GB 7063-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-05-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 7063-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T26
+    text: 车身（驾驶室）及附件
+  plannumber: GB 7063

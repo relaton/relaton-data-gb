@@ -1,0 +1,59 @@
+---
+id: GBT301962013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自体支撑型缺气保用轮胎
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自体支撑型缺气保用轮胎
+  type: main
+- language: en
+  script: Latn
+  content: Self
+  type: title-main
+- language: en
+  script: Latn
+  content: Self
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D783622FE9C3423553056E7600002A66
+docidentifier:
+- content: GB/T 30196-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30196-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G41
+    text: 轮胎
+  plannumber: GB/T 30196

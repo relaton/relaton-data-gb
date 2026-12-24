@@ -1,0 +1,60 @@
+---
+id: GBT1380611992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 精密机械用紧固件  十字槽螺钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 精密机械用紧固件  十字槽螺钉
+  type: main
+- language: en
+  script: Latn
+  content: Fasteners for fine mechanics
+  type: title-main
+- language: en
+  script: Latn
+  content: Fasteners for fine mechanics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=006FEE7108F30FF0DC8DF6EE4110F4F2
+docidentifier:
+- content: GB/T 13806.1-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1992'
+      content: GB/T 13806.1-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 13806

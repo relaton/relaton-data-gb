@@ -1,0 +1,59 @@
+---
+id: GB27631981
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 粮食、蔬菜等食品中六六六、滴滴涕残留量标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 粮食、蔬菜等食品中六六六、滴滴涕残留量标准
+  type: main
+- language: en
+  script: Latn
+  content: Hygienic standards for BHC and DDT residues in grains
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygienic standards for BHC and DDT residues in grains
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EEC5A3790D3E644C2D416E894D6E554D
+docidentifier:
+- content: GB 2763-1981
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-09-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1981'
+      content: GB 2763-1981
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 2763

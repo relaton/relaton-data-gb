@@ -1,0 +1,60 @@
+---
+id: GBT1182812002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水位测量仪器  第1部分:浮子式水位计
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水位测量仪器  第1部分:浮子式水位计
+  type: main
+- language: en
+  script: Latn
+  content: Instruments for stage measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Instruments for stage measurement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=080501E3E0DCFCBDACBA5D0D9ED65185
+docidentifier:
+- content: GB/T 11828.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-09-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 11828.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N93
+    text: 水文与水利仪器
+  plannumber: GB/T 11828

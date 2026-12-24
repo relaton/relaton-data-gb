@@ -1,0 +1,59 @@
+---
+id: GBT142301993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 齿轮弯曲疲劳强度试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 齿轮弯曲疲劳强度试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Standard of test method for bending load capacity of gears
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard of test method for bending load capacity of gears
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A908AB7B8AD5C1F8FDAB3774C5F76F37
+docidentifier:
+- content: GB/T 14230-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14230-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/T 14230

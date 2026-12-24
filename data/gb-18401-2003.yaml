@@ -1,0 +1,59 @@
+---
+id: GB184012003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 国家纺织产品基本安全技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 国家纺织产品基本安全技术规范
+  type: main
+- language: en
+  script: Latn
+  content: National general safety technical code for textile products
+  type: title-main
+- language: en
+  script: Latn
+  content: National general safety technical code for textile products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=236EC2DCD4F68555D8C650F056D0DABB
+docidentifier:
+- content: GB 18401-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 18401-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: W09
+    text: 卫生、安全、劳动保护
+  plannumber: GB 18401

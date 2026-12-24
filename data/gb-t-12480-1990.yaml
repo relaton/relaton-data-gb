@@ -1,0 +1,59 @@
+---
+id: GBT124801990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 客车防雨密封性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 客车防雨密封性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Rain proof performance test mothod for buses
+  type: title-main
+- language: en
+  script: Latn
+  content: Rain proof performance test mothod for buses
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F4C8ACB821907A5F1E150CFB2B49EF3
+docidentifier:
+- content: GB/T 12480-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-09-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.20
+    text: Buses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12480-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T04
+    text: 基础标准与通用方法
+  plannumber: GB/T 12480

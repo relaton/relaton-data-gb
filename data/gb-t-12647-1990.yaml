@@ -1,0 +1,59 @@
+---
+id: GBT126471990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通用型应用电视制式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通用型应用电视制式
+  type: main
+- language: en
+  script: Latn
+  content: Universal applied TV system
+  type: title-main
+- language: en
+  script: Latn
+  content: Universal applied TV system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2EDB9C3780AD01202CB1494205EB8CA1
+docidentifier:
+- content: GB/T 12647-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.20
+    text: Radio receivers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12647-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M60
+    text: 广播、电视网综合
+  plannumber: GB/T 12647

@@ -1,0 +1,61 @@
+---
+id: GBT127191991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 矿区水文地质工程地质勘探规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 矿区水文地质工程地质勘探规范
+  type: main
+- language: en
+  script: Latn
+  content: Exploration specification of hydrogeologyand engineering geology in mining
+    areas
+  type: title-main
+- language: en
+  script: Latn
+  content: Exploration specification of hydrogeologyand engineering geology in mining
+    areas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54A29C541715C96E5148C47526D4251B
+docidentifier:
+- content: GB/T 12719-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-02-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.020'
+    text: Mining and quarrying
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12719-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: D14
+    text: 水文地质勘察
+  plannumber: GB/T 12719

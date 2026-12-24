@@ -1,0 +1,61 @@
+---
+id: GBT165321996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通信设备清晰度DRT法评价用语音材料库
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通信设备清晰度DRT法评价用语音材料库
+  type: main
+- language: en
+  script: Latn
+  content: Speech material library used DRT for articulation evaluation of communication
+    equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Speech material library used DRT for articulation evaluation of communication
+    equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9580CC399B692014AAD6DA398E562E82
+docidentifier:
+- content: GB/T 16532-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-09-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 16532-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M04
+    text: 基础标准和通用方法
+  plannumber: GB/T 16532

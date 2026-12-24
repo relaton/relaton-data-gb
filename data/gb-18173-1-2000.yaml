@@ -1,0 +1,60 @@
+---
+id: GB1817312000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高分子防水材料  第1部分  片材
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高分子防水材料  第1部分  片材
+  type: main
+- language: en
+  script: Latn
+  content: Polymer water
+  type: title-main
+- language: en
+  script: Latn
+  content: Polymer water
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5ADC05D6A5684199CE4246FF6632CEFD
+docidentifier:
+- content: GB 18173.1-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-07-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 83.140.01
+    text: Rubber and plastics products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2000'
+      content: GB 18173.1-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G47
+    text: 其他橡胶制品
+  plannumber: GB 18173

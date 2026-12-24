@@ -1,0 +1,70 @@
+---
+id: GBT335042017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 移动式悬吊工作平台
+  type: title-main
+- language: zh
+  script: Hans
+  content: 移动式悬吊工作平台
+  type: main
+- language: en
+  script: Latn
+  content: Mobile suspended work platform
+  type: title-main
+- language: en
+  script: Latn
+  content: Mobile suspended work platform
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A726017C8A454D91E965FD0C5F202D11
+docidentifier:
+- content: GB/T 33504-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 53.020.99
+    text: Other lifting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 33504-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J80
+    text: 起重机械
+  plannumber: GB/T 33504

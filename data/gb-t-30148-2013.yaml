@@ -1,0 +1,59 @@
+---
+id: GBT301482013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 安全防范报警设备  电磁兼容抗扰度要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 安全防范报警设备  电磁兼容抗扰度要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Security alarm equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Security alarm equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=74C1A6BB51CE9A117EF2F2CAE7E1B6CE
+docidentifier:
+- content: GB/T 30148-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30148-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB/T 30148

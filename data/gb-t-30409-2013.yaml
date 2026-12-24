@@ -1,0 +1,70 @@
+---
+id: GBT304092013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用缝纫机  计算机控制系统通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用缝纫机  计算机控制系统通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Household sewing machine
+  type: title-main
+- language: en
+  script: Latn
+  content: Household sewing machine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D7BEE77B2CE58B95C26084BF540DDED8
+docidentifier:
+- content: GB/T 30409-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.080'
+    text: Sewing machines and other equipment for the clothing industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30409-2013
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y17
+    text: 缝纫机
+  plannumber: GB/T 30409

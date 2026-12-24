@@ -1,0 +1,59 @@
+---
+id: GB125531990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 消防船消防性能要求和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 消防船消防性能要求和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Fire performance requirements and test methods of fire fighting boats
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire performance requirements and test methods of fire fighting boats
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5158E9DC743B0E88243F60760AE3A66C
+docidentifier:
+- content: GB 12553-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12553-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 12553

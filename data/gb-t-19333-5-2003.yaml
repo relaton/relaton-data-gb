@@ -1,0 +1,60 @@
+---
+id: GBT1933352003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 地理信息  一致性与测试
+  type: title-main
+- language: zh
+  script: Hans
+  content: 地理信息  一致性与测试
+  type: main
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ACCBE7EBA1A0F3948A90C23DDC8D7494
+docidentifier:
+- content: GB/T 19333.5-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2003'
+      content: GB/T 19333.5-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A44
+    text: 地球科学
+  plannumber: GB/T 19333

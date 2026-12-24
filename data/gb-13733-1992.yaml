@@ -1,0 +1,61 @@
+---
+id: GB137331992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 有毒作业场所空气采样规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 有毒作业场所空气采样规范
+  type: main
+- language: en
+  script: Latn
+  content: Air sampling rule of operation with exposure to toxic chemicals in the
+    workplace
+  type: title-main
+- language: en
+  script: Latn
+  content: Air sampling rule of operation with exposure to toxic chemicals in the
+    workplace
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DDFF101366F7164C8F1101F7D990D07
+docidentifier:
+- content: GB 13733-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-10-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB 13733-1992
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C72
+    text: 生产环境安全卫生设施
+  plannumber: GB 13733

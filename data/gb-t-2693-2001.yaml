@@ -1,0 +1,59 @@
+---
+id: GBT26932001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子设备用固定电容器  第1部分:总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子设备用固定电容器  第1部分:总规范
+  type: main
+- language: en
+  script: Latn
+  content: Fixed capacitors for use in electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed capacitors for use in electronic equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4F1735C006D362E5200EB7F3DED3C163
+docidentifier:
+- content: GB/T 2693-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.060.10
+    text: Fixed capacitors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 2693-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L11
+    text: 电容器
+  plannumber: GB/T 2693

@@ -1,0 +1,59 @@
+---
+id: GBT123541990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子计算机外围设备型号命名方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子计算机外围设备型号命名方法
+  type: main
+- language: en
+  script: Latn
+  content: Method of model designation for the electronic computer peripheral equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of model designation for the electronic computer peripheral equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=99D7D6788F36720C6E15BFFA232D9C38
+docidentifier:
+- content: GB/T 12354-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-03-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB/T 12354-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 12354

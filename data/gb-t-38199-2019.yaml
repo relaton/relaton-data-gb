@@ -1,0 +1,72 @@
+---
+id: GBT381992019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 陆地观测卫星光学影像压缩质量评价方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 陆地观测卫星光学影像压缩质量评价方法
+  type: main
+- language: en
+  script: Latn
+  content: Evaluation methods for optical image compression quality of land observation
+    satellites
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation methods for optical image compression quality of land observation
+    satellites
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=53DFE3051DC4E03D76745FA1783060F4
+docidentifier:
+- content: GB/T 38199-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/T 38199-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V80
+    text: 航天地面设备综合
+  plannumber: GB/T 38199

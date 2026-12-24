@@ -1,0 +1,60 @@
+---
+id: GBT1786021999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电测量仪器  X-t记录仪  第2部分:推荐的附加试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电测量仪器  X-t记录仪  第2部分:推荐的附加试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Electrical measuring instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical measuring instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=91839EDC64723C3630E3147D1F45CEE0
+docidentifier:
+- content: GB/T 17860.2-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-09-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '1999'
+      content: GB/T 17860.2-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N27
+    text: 记录仪器及光线示波器
+  plannumber: GB/T 17860

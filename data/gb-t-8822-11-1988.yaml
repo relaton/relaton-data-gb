@@ -1,0 +1,60 @@
+---
+id: GBT8822111988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中国林木种子区  侧柏种子区
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中国林木种子区  侧柏种子区
+  type: main
+- language: en
+  script: Latn
+  content: Seed zones of Chinese forest trees
+  type: title-main
+- language: en
+  script: Latn
+  content: Seed zones of Chinese forest trees
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC94402B1B52BE2D350D5218E19F8FD3
+docidentifier:
+- content: GB/T 8822.11-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.40
+    text: Landscaping and silviculture
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '1988'
+      content: GB/T 8822.11-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B61
+    text: 种子、苗木、苗圃
+  plannumber: GB/T 8822

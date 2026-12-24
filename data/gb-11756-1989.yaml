@@ -1,0 +1,59 @@
+---
+id: GB117561989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医用诊断X射线管组件通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医用诊断X射线管组件通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specifications of medical diagnostic X
+  type: title-main
+- language: en
+  script: Latn
+  content: General specifications of medical diagnostic X
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B6C8CD2B4EDA2A98F907CB4310C4D333
+docidentifier:
+- content: GB 11756-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-10-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11756-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C43
+    text: 医用射线设备
+  plannumber: GB 11756

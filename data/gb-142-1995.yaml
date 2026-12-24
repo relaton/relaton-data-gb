@@ -1,0 +1,59 @@
+---
+id: GB1421995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 直接用原木  坑木
+  type: title-main
+- language: zh
+  script: Hans
+  content: 直接用原木  坑木
+  type: main
+- language: en
+  script: Latn
+  content: Logs for direct
+  type: title-main
+- language: en
+  script: Latn
+  content: Logs for direct
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=28E49DC09F88C1862855A7779CACB148
+docidentifier:
+- content: GB 142-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-08'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB 142-1995
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B68
+    text: 原条与原木
+  plannumber: GB 142

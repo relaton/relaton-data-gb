@@ -1,0 +1,60 @@
+---
+id: GBT1890812002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用时间继电器  第1部分:要求和试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用时间继电器  第1部分:要求和试验
+  type: main
+- language: en
+  script: Latn
+  content: Specified time relays for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Specified time relays for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2BFFA9E05ABC41E3E4BC55DF2A8D2FEA
+docidentifier:
+- content: GB/T 18908.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 18908.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L25
+    text: 继电器、斩波器
+  plannumber: GB/T 18908

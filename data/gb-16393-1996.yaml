@@ -1,0 +1,59 @@
+---
+id: GB163931996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 新生儿破伤风诊断标准及处理原则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 新生儿破伤风诊断标准及处理原则
+  type: main
+- language: en
+  script: Latn
+  content: Diagnostic criteria and principle of management for tetanus neonatorum
+  type: title-main
+- language: en
+  script: Latn
+  content: Diagnostic criteria and principle of management for tetanus neonatorum
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9466AF20319C1CFA715C5D964B995795
+docidentifier:
+- content: GB 16393-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-05-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.020'
+    text: Medical sciences and health care facilities in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16393-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C59
+    text: 传染病与消毒
+  plannumber: GB 16393

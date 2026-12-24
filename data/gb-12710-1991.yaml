@@ -1,0 +1,59 @@
+---
+id: GB127101991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 焦化厂安全规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 焦化厂安全规程
+  type: main
+- language: en
+  script: Latn
+  content: Safety code for the coking plant
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety code for the coking plant
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=887B836D35117D50B90533BAE675115C
+docidentifier:
+- content: GB 12710-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-01-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB 12710-1991
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C67
+    text: 工厂防火防爆安全技术
+  plannumber: GB 12710

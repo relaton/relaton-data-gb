@@ -1,0 +1,71 @@
+---
+id: GBT4789222003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品卫生微生物学检验  调味品检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品卫生微生物学检验  调味品检验
+  type: main
+- language: en
+  script: Latn
+  content: Microbiological examination of food hygiene
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbiological examination of food hygiene
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DA4319C36971861DFD834EB2EC39A54C
+docidentifier:
+- content: GB/T 4789.22-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 22
+      origyr: '2003'
+      content: GB/T 4789.22-2003
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB/T 4789

@@ -1,0 +1,70 @@
+---
+id: GBT226102008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 丁硫克百威颗粒剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 丁硫克百威颗粒剂
+  type: main
+- language: en
+  script: Latn
+  content: Carbosulfan granules
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbosulfan granules
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F3B9EAE2C462C0DC08A595D9DF53D1FC
+docidentifier:
+- content: GB/T 22610-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.100.10
+    text: Insecticides
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22610-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G25
+    text: 农药
+  plannumber: GB/T 22610

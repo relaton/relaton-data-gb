@@ -1,0 +1,56 @@
+---
+id: GB165571996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 海船救生安全标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 海船救生安全标志
+  type: main
+- language: en
+  script: Latn
+  content: Safety signs for life
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety signs for life
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=68B882806343E5122170D318007C8A49
+docidentifier:
+- content: GB 16557-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16557-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: R22
+    text: 船舶航行安全与船舶安全标准
+  plannumber: GB 16557

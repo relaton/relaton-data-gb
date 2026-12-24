@@ -1,0 +1,59 @@
+---
+id: GBT128461991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 脉冲闸流管总规范 (可供认证用)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 脉冲闸流管总规范 (可供认证用)
+  type: main
+- language: en
+  script: Latn
+  content: General specification for pulse thyratrons
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification for pulse thyratrons
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=207686BACEA879F8FC042133FE9F953E
+docidentifier:
+- content: GB/T 12846-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-04-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.20
+    text: Thyristors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12846-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L39
+    text: 其他电真空器件
+  plannumber: GB/T 12846

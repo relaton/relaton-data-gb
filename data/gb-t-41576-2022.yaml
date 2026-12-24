@@ -1,0 +1,71 @@
+---
+id: GBT415762022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压水堆核电厂装料后机组性能试验要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压水堆核电厂装料后机组性能试验要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements for unit performance test after initial fuel loading of pressurized
+    water reactor nuclear power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for unit performance test after initial fuel loading of pressurized
+    water reactor nuclear power plants
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=41639A0AA5F2B3FB4AA2E36C0ACC2BDA
+docidentifier:
+- content: GB/T 41576-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/T 41576-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F 63
+  plannumber: GB/T 41576

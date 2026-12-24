@@ -1,0 +1,60 @@
+---
+id: GBT1597051998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  应力腐蚀试验  第5部分:C型环试样的制备和应用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属和合金的腐蚀  应力腐蚀试验  第5部分:C型环试样的制备和应用
+  type: main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=399649E3CF27BBD8B4A1B78C9B313678
+docidentifier:
+- content: GB/T 15970.5-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-12-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1998'
+      content: GB/T 15970.5-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H25
+    text: 金属化学性能试验方法
+  plannumber: GB/T 15970

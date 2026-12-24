@@ -1,0 +1,59 @@
+---
+id: GB91931988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶声光报警信号和识别标志
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶声光报警信号和识别标志
+  type: main
+- language: en
+  script: Latn
+  content: Acoustic
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustic
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BE6B83775CBEA17F3BDDE8446FFBBCDF
+docidentifier:
+- content: GB 9193-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-05-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 9193-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U63
+    text: 船用照明与其他电器
+  plannumber: GB 9193

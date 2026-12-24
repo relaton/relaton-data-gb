@@ -1,0 +1,59 @@
+---
+id: GBT152842002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 多费率电能表  特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 多费率电能表  特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Particular requirements for multi
+  type: title-main
+- language: en
+  script: Latn
+  content: Particular requirements for multi
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6C32BA84A531B0FED385C4E465C6548B
+docidentifier:
+- content: GB/T 15284-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-08-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 15284-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/T 15284

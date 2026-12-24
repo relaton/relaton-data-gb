@@ -1,0 +1,59 @@
+---
+id: GBT80522002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 单水平和多水平计数连续抽样检验程序及表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 单水平和多水平计数连续抽样检验程序及表
+  type: main
+- language: en
+  script: Latn
+  content: Single and multi
+  type: title-main
+- language: en
+  script: Latn
+  content: Single and multi
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2D1E52DB8C971DED6D522C475919C02D
+docidentifier:
+- content: GB/T 8052-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-07-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 8052-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 8052

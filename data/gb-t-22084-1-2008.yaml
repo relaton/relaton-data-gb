@@ -1,0 +1,60 @@
+---
+id: GBT2208412008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 含碱性或其它非酸性电解质的蓄电池和蓄电池组  便携式密封单体蓄电池  第1部分：镉镍电池
+  type: title-main
+- language: zh
+  script: Hans
+  content: 含碱性或其它非酸性电解质的蓄电池和蓄电池组  便携式密封单体蓄电池  第1部分：镉镍电池
+  type: main
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non
+  type: title-main
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5764D8352461B23492AB06215396874B
+docidentifier:
+- content: GB/T 22084.1-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.10
+    text: Primary cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2008'
+      content: GB/T 22084.1-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K82
+    text: 化学电源
+  plannumber: GB/T 22084

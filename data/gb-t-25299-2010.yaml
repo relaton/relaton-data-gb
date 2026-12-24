@@ -1,0 +1,59 @@
+---
+id: GBT252992010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电阻焊设备  汽车工业中使用的具有两个独立次级线圈的多点焊变压器特殊技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电阻焊设备  汽车工业中使用的具有两个独立次级线圈的多点焊变压器特殊技术条件
+  type: main
+- language: en
+  script: Latn
+  content: 'Resistance welding equipment '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Resistance welding equipment '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59C6E86CFA3F8D9B4DAD6C00EF689B84
+docidentifier:
+- content: GB/T 25299-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25299-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J64
+    text: 焊接与切割设备
+  plannumber: GB/T 25299

@@ -1,0 +1,70 @@
+---
+id: GB46602016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 机动车用前雾灯配光性能
+  type: title-main
+- language: zh
+  script: Hans
+  content: 机动车用前雾灯配光性能
+  type: main
+- language: en
+  script: Latn
+  content: Photometric characteristics of power
+  type: title-main
+- language: en
+  script: Latn
+  content: Photometric characteristics of power
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5D95FBBE1972DFA67E2233178C5B892A
+docidentifier:
+- content: GB 4660-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB 4660-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T38
+    text: 照明与信号设备
+  plannumber: GB 4660

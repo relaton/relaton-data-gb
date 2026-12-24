@@ -1,0 +1,56 @@
+---
+id: GB56631985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 药用聚氯乙烯 (PVC) 硬片
+  type: title-main
+- language: zh
+  script: Hans
+  content: 药用聚氯乙烯 (PVC) 硬片
+  type: main
+- language: en
+  script: Latn
+  content: 'Polyvinyl chloride '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Polyvinyl chloride '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EB7DAB3DE0CD088E9A044FBEC208B86A
+docidentifier:
+- content: GB 5663-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-11-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB 5663-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C08
+    text: 标志、包装、运输、贮存
+  plannumber: GB 5663

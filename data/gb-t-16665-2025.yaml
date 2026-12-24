@@ -1,0 +1,71 @@
+---
+id: GBT166652025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 空气压缩机组及供气系统节能监测
+  type: title-main
+- language: zh
+  script: Hans
+  content: 空气压缩机组及供气系统节能监测
+  type: main
+- language: en
+  script: Latn
+  content: Monitoring and testing for energy saving of air compressor unit and air
+    distribution system
+  type: title-main
+- language: en
+  script: Latn
+  content: Monitoring and testing for energy saving of air compressor unit and air
+    distribution system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=186632B436948C4DA70B222F7AE1487D
+docidentifier:
+- content: GB/T 16665-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/T 16665-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F 01
+  plannumber: GB/T 16665

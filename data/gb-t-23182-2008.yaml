@@ -1,0 +1,70 @@
+---
+id: GBT231822008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饲料中兽药及其他化学物检测试验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饲料中兽药及其他化学物检测试验规程
+  type: main
+- language: en
+  script: Latn
+  content: Procedure for veterinary drug and other chemicals determination in feeds
+  type: title-main
+- language: en
+  script: Latn
+  content: Procedure for veterinary drug and other chemicals determination in feeds
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AFB9D869E88A5BEF658C8E97A3D0E3FA
+docidentifier:
+- content: GB/T 23182-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 23182-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B46
+    text: 畜禽饲料与添加剂
+  plannumber: GB/T 23182

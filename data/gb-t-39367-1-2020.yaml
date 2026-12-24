@@ -1,0 +1,70 @@
+---
+id: GBT3936712020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 体外诊断检验系统 病原微生物检测和鉴定用核酸定性体外检验程序 第1部分：通用要求、术语和定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 体外诊断检验系统 病原微生物检测和鉴定用核酸定性体外检验程序 第1部分：通用要求、术语和定义
+  type: main
+- language: en
+  script: Latn
+  content: In vitro diagnostic test systems
+  type: title-main
+- language: en
+  script: Latn
+  content: In vitro diagnostic test systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=183282835A896E23E3017DFF2BDD28C4
+docidentifier:
+- content: GB/T 39367.1-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.19;11.100.01
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2020'
+      content: GB/T 39367.1-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/T 39367

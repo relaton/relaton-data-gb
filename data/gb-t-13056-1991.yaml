@@ -1,0 +1,59 @@
+---
+id: GBT130561991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 客车乘客区尺寸术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 客车乘客区尺寸术语
+  type: main
+- language: en
+  script: Latn
+  content: Bus passenger compartment dimension terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Bus passenger compartment dimension terms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6C3A73594005E52E69CEB6D903C2D8A7
+docidentifier:
+- content: GB/T 13056-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-07-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.080.20
+    text: Buses
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13056-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T26
+    text: 车身（驾驶室）及附件
+  plannumber: GB/T 13056

@@ -1,0 +1,70 @@
+---
+id: GBT174992008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用洗衣机电脑程序控制器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用洗衣机电脑程序控制器
+  type: main
+- language: en
+  script: Latn
+  content: Microcomputer controller for household washing machine
+  type: title-main
+- language: en
+  script: Latn
+  content: Microcomputer controller for household washing machine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=95ACD83BD6F0B14C685B6E16AC60D96C
+docidentifier:
+- content: GB/T 17499-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-10-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 17499-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K32
+    text: 控制电器
+  plannumber: GB/T 17499

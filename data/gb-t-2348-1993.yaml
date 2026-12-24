@@ -1,0 +1,59 @@
+---
+id: GBT23481993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压气动系统及元件  缸内径及活塞杆外径
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压气动系统及元件  缸内径及活塞杆外径
+  type: main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid power systems and components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=507493C944CA1A326ECC62DF21E3A101
+docidentifier:
+- content: GB/T 2348-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-01-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.100'
+    text: Fluid power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 2348-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J20
+    text: 液压与气动装置
+  plannumber: GB/T 2348

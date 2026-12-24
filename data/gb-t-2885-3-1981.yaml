@@ -1,0 +1,60 @@
+---
+id: GBT288531981
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 金属矿单侧曲轨侧卸式矿车  基本参数及尺寸
+  type: title-main
+- language: zh
+  script: Hans
+  content: 金属矿单侧曲轨侧卸式矿车  基本参数及尺寸
+  type: main
+- language: en
+  script: Latn
+  content: Single
+  type: title-main
+- language: en
+  script: Latn
+  content: Single
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=30A50EB92B74EB6D02225AD07D0C2809
+docidentifier:
+- content: GB/T 2885.3-1981
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1981-12-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '73.100'
+    text: Mining equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1981'
+      content: GB/T 2885.3-1981
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S56
+    text: 窄轨工矿铁路车辆
+  plannumber: GB/T 2885

@@ -1,0 +1,60 @@
+---
+id: GBT3258022016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通  地面装置  交流开关设备的特殊要求  第2部分：Un大于1kV的单相隔离开关、接地开关和负荷开关
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通  地面装置  交流开关设备的特殊要求  第2部分：Un大于1kV的单相隔离开关、接地开关和负荷开关
+  type: main
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81C21B1E94F44B41690DEBBC8447B235
+docidentifier:
+- content: GB/T 32580.2-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2016'
+      content: GB/T 32580.2-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S81
+    text: 牵引变电
+  plannumber: GB/T 32580

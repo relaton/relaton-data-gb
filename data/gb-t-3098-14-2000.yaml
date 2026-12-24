@@ -1,0 +1,60 @@
+---
+id: GBT3098142000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 紧固件机械性能  螺母扩孔试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 紧固件机械性能  螺母扩孔试验
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical properties of fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical properties of fasteners
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1F32FEA896C28E8607A3D5EABE06A00D
+docidentifier:
+- content: GB/T 3098.14-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-09-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 14
+      origyr: '2000'
+      content: GB/T 3098.14-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 3098

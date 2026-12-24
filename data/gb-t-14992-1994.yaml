@@ -1,0 +1,59 @@
+---
+id: GBT149921994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高温合金牌号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高温合金牌号
+  type: main
+- language: en
+  script: Latn
+  content: Types of heat
+  type: title-main
+- language: en
+  script: Latn
+  content: Types of heat
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5F35129305CEECB6E8E5E438A10498A1
+docidentifier:
+- content: GB/T 14992-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1994-04-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.120'
+    text: Non-ferrous metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB/T 14992-1994
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H58
+    text: 精密合金
+  plannumber: GB/T 14992

@@ -1,0 +1,59 @@
+---
+id: GBT71691987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 碱性蓄电池型号命名方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 碱性蓄电池型号命名方法
+  type: main
+- language: en
+  script: Latn
+  content: Designation of alkaline secondary cell
+  type: title-main
+- language: en
+  script: Latn
+  content: Designation of alkaline secondary cell
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=181FC184A46F6D3A11C05DEC3885EC21
+docidentifier:
+- content: GB/T 7169-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-01-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.220.30
+    text: Alkaline secondary cells and batteries
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7169-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K80
+    text: 电源综合
+  plannumber: GB/T 7169

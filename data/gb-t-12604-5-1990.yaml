@@ -1,0 +1,60 @@
+---
+id: GBT1260451990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无损检测术语  磁粉检测
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无损检测术语  磁粉检测
+  type: main
+- language: en
+  script: Latn
+  content: Termonology for nondestructive testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Termonology for nondestructive testing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=138F8C31C22E559C127BBE706A3758EF
+docidentifier:
+- content: GB/T 12604.5-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.040.20
+    text: Non-destructive testing of metals
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1990'
+      content: GB/T 12604.5-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H26
+    text: 金属无损检验方法
+  plannumber: GB/T 12604

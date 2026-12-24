@@ -1,0 +1,59 @@
+---
+id: GB87021988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁辐射防护规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁辐射防护规定
+  type: main
+- language: en
+  script: Latn
+  content: Regulations for electromagnetic radiation protection
+  type: title-main
+- language: en
+  script: Latn
+  content: Regulations for electromagnetic radiation protection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=913BB07C6008BC4E33368B78A729CD41
+docidentifier:
+- content: GB 8702-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-02-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB 8702-1988
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z05
+    text: 污染控制技术规范
+  plannumber: GB 8702

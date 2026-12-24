@@ -1,0 +1,59 @@
+---
+id: GBT12521989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 图形符号  箭头及其应用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 图形符号  箭头及其应用
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C0AC0CDEF397EAF7A7AEC90594EF7BD0
+docidentifier:
+- content: GB/T 1252-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-22'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 1252-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A22
+    text: 术语、符号
+  plannumber: GB/T 1252

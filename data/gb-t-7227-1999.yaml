@@ -1,0 +1,59 @@
+---
+id: GBT72271999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 林业机械图形符号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 林业机械图形符号
+  type: main
+- language: en
+  script: Latn
+  content: Graphical symbols for forestry machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for forestry machinery
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A05BF555AF26FF3383929B6133CB07DF
+docidentifier:
+- content: GB/T 7227-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-01-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.80
+    text: Forestry equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 7227-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B90
+    text: 农、林机械与设备综合
+  plannumber: GB/T 7227

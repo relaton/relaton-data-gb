@@ -1,0 +1,59 @@
+---
+id: GB60951985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 安全带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 安全带
+  type: main
+- language: en
+  script: Latn
+  content: Safety belts
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety belts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0911AA48B90DAFE5721BD5F48A822A80
+docidentifier:
+- content: GB 6095-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-06-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.340.20
+    text: Head protective equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB 6095-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C73
+    text: 劳动防护用品
+  plannumber: GB 6095

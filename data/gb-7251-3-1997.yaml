@@ -1,0 +1,59 @@
+---
+id: GB725131997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备  第三部分:对非专业人员可进入场地的低压成套开关设备和控制设备-配电板的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备  第三部分:对非专业人员可进入场地的低压成套开关设备和控制设备-配电板的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4B9D5A1D872B82411442EAA64D846DEA
+docidentifier:
+- content: GB 7251.3-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1997'
+      content: GB 7251.3-1997
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB 7251

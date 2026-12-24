@@ -1,0 +1,59 @@
+---
+id: GBT6112006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学试剂  密度测定通用方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学试剂  密度测定通用方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Chemical reagent '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Chemical reagent '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CBC052906D96358891963C8ECD507ACE
+docidentifier:
+- content: GB/T 611-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-11-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 611-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G60
+    text: 化学试剂综合
+  plannumber: GB/T 611

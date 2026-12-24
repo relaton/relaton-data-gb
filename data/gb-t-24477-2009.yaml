@@ -1,0 +1,59 @@
+---
+id: GBT244772009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 适用于残障人员的电梯附加要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 适用于残障人员的电梯附加要求
+  type: main
+- language: en
+  script: Latn
+  content: Accessibility to lifts for persons including persons with disability
+  type: title-main
+- language: en
+  script: Latn
+  content: Accessibility to lifts for persons including persons with disability
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D0F7AA03244EAF65C1EA4AD4B62847D5
+docidentifier:
+- content: GB/T 24477-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24477-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Q78
+    text: 电梯
+  plannumber: GB/T 24477

@@ -1,0 +1,56 @@
+---
+id: GBT267972011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: E1、E2、F1、F2、M1、M1-2、M2、M2-3、M3等级砝码
+  type: title-main
+- language: zh
+  script: Hans
+  content: E1、E2、F1、F2、M1、M1-2、M2、M2-3、M3等级砝码
+  type: main
+- language: en
+  script: Latn
+  content: Weights of classes E1
+  type: title-main
+- language: en
+  script: Latn
+  content: Weights of classes E1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54491A849998E5C34BF426BC3CB3F22F
+docidentifier:
+- content: GB/T 26797-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2011'
+      content: GB/T 26797-2011
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N61
+    text: 实验室基础设备
+  plannumber: GB/T 26797

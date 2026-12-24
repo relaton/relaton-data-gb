@@ -1,0 +1,70 @@
+---
+id: GBT314132015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 色漆和清漆用漆基  脂松香的鉴定  气相色谱分析法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 色漆和清漆用漆基  脂松香的鉴定  气相色谱分析法
+  type: main
+- language: en
+  script: Latn
+  content: Binders for paints and varnishes
+  type: title-main
+- language: en
+  script: Latn
+  content: Binders for paints and varnishes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=82DBBA737336AA14243B789710DC9D11
+docidentifier:
+- content: GB/T 31413-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 87.060.20
+    text: Binders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 31413-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G50
+    text: 涂料基础标准与通用方法
+  plannumber: GB/T 31413

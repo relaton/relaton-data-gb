@@ -1,0 +1,59 @@
+---
+id: GBT168911997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无绳电话系统设备总规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无绳电话系统设备总规范
+  type: main
+- language: en
+  script: Latn
+  content: Generic specification for equipment of cordlesstelephone system
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification for equipment of cordlesstelephone system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F2D8F98B4354C3786ABABA854AC7A71
+docidentifier:
+- content: GB/T 16891-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-05-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.040.60
+    text: Powerline telecommunications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16891-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M40
+    text: 电话通信设备
+  plannumber: GB/T 16891

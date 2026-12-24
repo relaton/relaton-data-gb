@@ -1,0 +1,59 @@
+---
+id: GBT198412005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 旋转割草机刀片  技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 旋转割草机刀片  技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Blades for rotary mowers Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Blades for rotary mowers Requirements
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C58928575138CC8F97E47D15D2800C75
+docidentifier:
+- content: GB/T 19841-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.50
+    text: Harvesting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/T 19841-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 19841

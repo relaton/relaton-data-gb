@@ -1,0 +1,70 @@
+---
+id: GBT65062017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 合成纤维 变形丝卷缩性能试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 合成纤维 变形丝卷缩性能试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Synthetic fibre
+  type: title-main
+- language: en
+  script: Latn
+  content: Synthetic fibre
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F01DD0A30E3FA86079209D8E4A7C1CDC
+docidentifier:
+- content: GB/T 6506-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 59.060.20
+    text: Man-made fibres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 6506-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: W50
+    text: 化学纤维综合
+  plannumber: GB/T 6506

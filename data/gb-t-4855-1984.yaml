@@ -1,0 +1,61 @@
+---
+id: GBT48551984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体集成电路线性放大器系列和品种
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体集成电路线性放大器系列和品种
+  type: main
+- language: en
+  script: Latn
+  content: Families and products of linear amplifier for semiconductor integrated
+    circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Families and products of linear amplifier for semiconductor integrated
+    circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DF66CA033CAE327DBEA4E12127D4F4D3
+docidentifier:
+- content: GB/T 4855-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB/T 4855-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 4855

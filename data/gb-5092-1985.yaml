@@ -1,0 +1,59 @@
+---
+id: GB50921985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 压力机用感应式安全装置技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 压力机用感应式安全装置技术条件
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirements for induction type safety device used for the presses
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirements for induction type safety device used for the presses
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C2EA749E29F80E0CD47BBCB2AC139521
+docidentifier:
+- content: GB 5092-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-05-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.20
+    text: Rolling, extruding and drawing equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB 5092-1985
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J62
+    text: 锻压机械
+  plannumber: GB 5092

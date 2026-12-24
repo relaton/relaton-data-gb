@@ -1,0 +1,61 @@
+---
+id: GBT33691989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化仪表用模拟直流电流信号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化仪表用模拟直流电流信号
+  type: main
+- language: en
+  script: Latn
+  content: Analogue direct current signals for industrial process measurement and
+    control instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Analogue direct current signals for industrial process measurement and
+    control instruments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4AD4492D2EB0A2BE4192D37FE9AB648D
+docidentifier:
+- content: GB/T 3369-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB/T 3369-1989
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/T 3369

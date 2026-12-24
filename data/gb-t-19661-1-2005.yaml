@@ -1,0 +1,71 @@
+---
+id: GBT1966112005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核仪器及系统安全要求  第1部分:通用要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核仪器及系统安全要求  第1部分:通用要求
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for nuclear instrumentations and systems Part 1
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for nuclear instrumentations and systems Part 1
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A0EFC378C4E37DB0EE9151E947BAF6EB
+docidentifier:
+- content: GB/T 19661.1-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.01
+    text: Nuclear energy in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2005'
+      content: GB/T 19661.1-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F80
+    text: 核仪器与核探测器综合
+  plannumber: GB/T 19661

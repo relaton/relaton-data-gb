@@ -1,0 +1,61 @@
+---
+id: GBT75091987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体集成电路微处理器空白详细规范 (可供认证用)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体集成电路微处理器空白详细规范 (可供认证用)
+  type: main
+- language: en
+  script: Latn
+  content: Blank detail specification for microprocessor semiconductor integrated
+    circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Blank detail specification for microprocessor semiconductor integrated
+    circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7B43EF7F416B510C75D4FE1208A2F46E
+docidentifier:
+- content: GB/T 7509-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.160'
+    text: Microprocessor systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB/T 7509-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 7509

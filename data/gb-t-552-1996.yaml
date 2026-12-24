@@ -1,0 +1,59 @@
+---
+id: GBT5521996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铸造锚链钢
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铸造锚链钢
+  type: main
+- language: en
+  script: Latn
+  content: Anchor chain casting steel
+  type: title-main
+- language: en
+  script: Latn
+  content: Anchor chain casting steel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12B146EAA7570D2BCAA35F1CF2A3DBEE
+docidentifier:
+- content: GB/T 552-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-01-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.05
+    text: Materials and components for shipbuilding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 552-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U05
+    text: 船舶用材料及其检验方法
+  plannumber: GB/T 552

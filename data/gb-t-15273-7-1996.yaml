@@ -1,0 +1,60 @@
+---
+id: GBT1527371996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息处理  八位单字节编码图形字符集  第七部分:拉丁/希腊字母
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息处理  八位单字节编码图形字符集  第七部分:拉丁/希腊字母
+  type: main
+- language: en
+  script: Latn
+  content: Informationprocessing
+  type: title-main
+- language: en
+  script: Latn
+  content: Informationprocessing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EA2B7C3AA4E35828E5D0F94527744BAE
+docidentifier:
+- content: GB/T 15273.7-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '1996'
+      content: GB/T 15273.7-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L71
+    text: 编码、字符集、字符识别
+  plannumber: GB/T 15273

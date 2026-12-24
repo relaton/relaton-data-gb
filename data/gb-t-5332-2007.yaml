@@ -1,0 +1,70 @@
+---
+id: GBT53322007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 可燃液体和气体引燃温度试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 可燃液体和气体引燃温度试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Method of test for ignition temperature of flammable liquids and gases
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of test for ignition temperature of flammable liquids and gases
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E9D8EC62FD25C1FCF24302895D30B852
+docidentifier:
+- content: GB/T 5332-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.160'
+    text: Fuels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 5332-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C80
+    text: 消防综合
+  plannumber: GB/T 5332

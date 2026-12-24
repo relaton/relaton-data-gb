@@ -1,0 +1,59 @@
+---
+id: GBT53451985
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 制动液容器的标记
+  type: title-main
+- language: zh
+  script: Hans
+  content: 制动液容器的标记
+  type: main
+- language: en
+  script: Latn
+  content: Labelling of containers for brake fluid
+  type: title-main
+- language: en
+  script: Latn
+  content: Labelling of containers for brake fluid
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8521E3CE198E605964EC76FB4A594F1C
+docidentifier:
+- content: GB/T 5345-1985
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1985-09-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1985'
+      content: GB/T 5345-1985
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T24
+    text: 制动系统
+  plannumber: GB/T 5345

@@ -1,0 +1,59 @@
+---
+id: GBT139971999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 2048kbit/s、8448kbit/s、34368kbit/s、139264kbit/s光端机技术要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 2048kbit/s、8448kbit/s、34368kbit/s、139264kbit/s光端机技术要求
+  type: main
+- language: en
+  script: Latn
+  content: Technical requirement for 2048kbit
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical requirement for 2048kbit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=396AB66F883AE4139062DBC390001291
+docidentifier:
+- content: GB/T 13997-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.180'
+    text: Fibre optic communications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 13997-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M33
+    text: 光通信设备
+  plannumber: GB/T 13997

@@ -1,0 +1,58 @@
+---
+id: GBT79962006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 搪玻璃容器公称容积与公称直径
+  type: title-main
+- language: zh
+  script: Hans
+  content: 搪玻璃容器公称容积与公称直径
+  type: main
+- language: en
+  script: Latn
+  content: Norminal capacity and diameter of glass lined vessel
+  type: title-main
+- language: en
+  script: Latn
+  content: Norminal capacity and diameter of glass lined vessel
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=84E7F8ED01FEF3DE9F12BAE0DE3E0D47
+docidentifier:
+- content: GB/T 7996-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.220.50;71.120
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/T 7996-2006
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G94
+    text: 非金属化工机械设备
+  plannumber: GB/T 7996

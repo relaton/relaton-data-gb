@@ -1,0 +1,59 @@
+---
+id: GBT243832009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 农林机械  行间割草装置  安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 农林机械  行间割草装置  安全
+  type: main
+- language: en
+  script: Latn
+  content: 'Agricultural and forestry machinery '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Agricultural and forestry machinery '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F79CEA772DE48078AF2EC96D18EA12E
+docidentifier:
+- content: GB/T 24383-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-09-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.50
+    text: Harvesting equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 24383-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B91
+    text: 农机具
+  plannumber: GB/T 24383

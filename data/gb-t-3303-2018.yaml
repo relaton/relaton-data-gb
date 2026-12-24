@@ -1,0 +1,70 @@
+---
+id: GBT33032018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 日用陶瓷器缺陷术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 日用陶瓷器缺陷术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of defects for domestic ceramics
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of defects for domestic ceramics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=791F5D62A4783FFEC9C856B26AB8B492
+docidentifier:
+- content: GB/T 3303-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.060.01
+    text: Ceramics in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2018'
+      content: GB/T 3303-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y20
+    text: 日用玻璃、陶瓷、搪瓷、塑料制品综合
+  plannumber: GB/T 3303

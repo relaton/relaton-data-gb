@@ -1,0 +1,59 @@
+---
+id: GBT139852008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 照相机操作力和强度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 照相机操作力和强度
+  type: main
+- language: en
+  script: Latn
+  content: Operating force and strength of camera
+  type: title-main
+- language: en
+  script: Latn
+  content: Operating force and strength of camera
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EC1C5D00BBBE5AF020F555D01A84E4A5
+docidentifier:
+- content: GB/T 13985-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 13985-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N46
+    text: 照相机与照相器具
+  plannumber: GB/T 13985

@@ -1,0 +1,59 @@
+---
+id: GB162821996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 119火灾报警系统通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 119火灾报警系统通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General technical conditions for 119 fire alarm system
+  type: title-main
+- language: en
+  script: Latn
+  content: General technical conditions for 119 fire alarm system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6D90B0EBA9B236FE871FA70FD6986525
+docidentifier:
+- content: GB 16282-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB 16282-1996
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB 16282

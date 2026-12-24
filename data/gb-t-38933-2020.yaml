@@ -1,0 +1,70 @@
+---
+id: GBT389332020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车用冷轧钢板  磷酸盐转化膜试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车用冷轧钢板  磷酸盐转化膜试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Cold rolled steel sheet for automobile
+  type: title-main
+- language: en
+  script: Latn
+  content: Cold rolled steel sheet for automobile
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C27D858672253D0402BCD72517E1FFB6
+docidentifier:
+- content: GB/T 38933-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38933-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB/T 38933

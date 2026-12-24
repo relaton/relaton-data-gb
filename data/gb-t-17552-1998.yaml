@@ -1,0 +1,59 @@
+---
+id: GBT175521998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 识别卡  金融交易卡
+  type: title-main
+- language: zh
+  script: Hans
+  content: 识别卡  金融交易卡
+  type: main
+- language: en
+  script: Latn
+  content: Identification cards
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification cards
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5E1D894008D47A72F63858D3B8333965
+docidentifier:
+- content: GB/T 17552-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17552-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L64
+    text: 数据媒体
+  plannumber: GB/T 17552

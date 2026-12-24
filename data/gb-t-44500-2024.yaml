@@ -1,0 +1,70 @@
+---
+id: GBT445002024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 新能源汽车运行安全性能检验规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 新能源汽车运行安全性能检验规程
+  type: main
+- language: en
+  script: Latn
+  content: Code of practice for new energy vehicles safety operation inspection
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for new energy vehicles safety operation inspection
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=60BFB6458BCB28653791362BBAFC3FB8
+docidentifier:
+- content: GB/T 44500-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 44500-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: R80
+    text: 交通管理综合
+  plannumber: GB/T 44500

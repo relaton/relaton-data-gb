@@ -1,0 +1,70 @@
+---
+id: GBT193432016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 巧克力及巧克力制品（含代可可脂巧克力及代可可脂巧克力制品）通则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 巧克力及巧克力制品（含代可可脂巧克力及代可可脂巧克力制品）通则
+  type: main
+- language: en
+  script: Latn
+  content: 'General rule of chocolate '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'General rule of chocolate '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BC6AACC3DC37B6BBB1BF9A8E3F5B81C7
+docidentifier:
+- content: GB/T 19343-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.190'
+    text: Chocolate
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 19343-2016
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X33
+    text: 加工糖
+  plannumber: GB/T 19343

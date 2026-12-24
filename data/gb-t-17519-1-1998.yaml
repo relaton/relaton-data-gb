@@ -1,0 +1,60 @@
+---
+id: GBT1751911998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学品安全资料表  第一部分  内容和项目顺序
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学品安全资料表  第一部分  内容和项目顺序
+  type: main
+- language: en
+  script: Latn
+  content: Safety data sheet for chemical products
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety data sheet for chemical products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5356678C6F1B9C1AD8D1B00DC8026C1A
+docidentifier:
+- content: GB/T 17519.1-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-10-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.71
+    text: Chemical technology (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1998'
+      content: GB/T 17519.1-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G04
+    text: 基础标准与通用方法
+  plannumber: GB/T 17519

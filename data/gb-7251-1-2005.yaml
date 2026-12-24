@@ -1,0 +1,59 @@
+---
+id: GB725112005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备 第1部分：型式试验和部分型式试验 成套设备
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低压成套开关设备和控制设备 第1部分：型式试验和部分型式试验 成套设备
+  type: main
+- language: en
+  script: Latn
+  content: Low
+  type: title-main
+- language: en
+  script: Latn
+  content: Low
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5E9E30F8DC38C92F713D3E504B57643F
+docidentifier:
+- content: GB 7251.1-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-07-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.60
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2005'
+      content: GB 7251.1-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K31
+    text: 低压配电电器
+  plannumber: GB 7251

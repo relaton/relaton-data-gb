@@ -1,0 +1,59 @@
+---
+id: GBT58561999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热压机通用技术条件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热压机通用技术条件
+  type: main
+- language: en
+  script: Latn
+  content: General specification of the hot press
+  type: title-main
+- language: en
+  script: Latn
+  content: General specification of the hot press
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2B20D034748CE37D520CEA63F5F6D00C
+docidentifier:
+- content: GB/T 5856-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-01-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.060.80
+    text: Forestry equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB/T 5856-1999
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B97
+    text: 锯材、人造板机械与设备
+  plannumber: GB/T 5856

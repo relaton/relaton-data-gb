@@ -1,0 +1,59 @@
+---
+id: GBT144381993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 定限内正态概率的置信下限
+  type: title-main
+- language: zh
+  script: Hans
+  content: 定限内正态概率的置信下限
+  type: main
+- language: en
+  script: Latn
+  content: Lower confidence limit of normal probability within specified limits
+  type: title-main
+- language: en
+  script: Latn
+  content: Lower confidence limit of normal probability within specified limits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7720948008CC13B77CB128A2DE3FF327
+docidentifier:
+- content: GB/T 14438-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-06-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14438-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/T 14438

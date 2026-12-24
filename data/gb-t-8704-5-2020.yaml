@@ -1,0 +1,71 @@
+---
+id: GBT870452020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钒铁 钒含量的测定 硫酸亚铁铵滴定法和电位滴定法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钒铁 钒含量的测定 硫酸亚铁铵滴定法和电位滴定法
+  type: main
+- language: en
+  script: Latn
+  content: Ferrovanadium
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferrovanadium
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7303FA5CFE19C91CE8737EB5D33FF510
+docidentifier:
+- content: GB/T 8704.5-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2020'
+      content: GB/T 8704.5-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H11
+    text: 钢铁与铁合金分析方法
+  plannumber: GB/T 8704

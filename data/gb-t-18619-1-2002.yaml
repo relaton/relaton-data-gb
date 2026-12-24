@@ -1,0 +1,60 @@
+---
+id: GBT1861912002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 天然气中水含量的测定  卡尔费休法-库仑法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 天然气中水含量的测定  卡尔费休法-库仑法
+  type: main
+- language: en
+  script: Latn
+  content: Natural gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural gas
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5B50489FC46855AD1344E1B6D56FF92F
+docidentifier:
+- content: GB/T 18619.1-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-01-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2002'
+      content: GB/T 18619.1-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E24
+    text: 天然气
+  plannumber: GB/T 18619

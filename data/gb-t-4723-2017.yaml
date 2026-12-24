@@ -1,0 +1,70 @@
+---
+id: GBT47232017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印制电路用覆铜箔酚醛纸层压板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印制电路用覆铜箔酚醛纸层压板
+  type: main
+- language: en
+  script: Latn
+  content: Phenolic celluloss paper copper clad laminated sheets for printed circuit
+  type: title-main
+- language: en
+  script: Latn
+  content: Phenolic celluloss paper copper clad laminated sheets for printed circuit
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FBA9D7CD405978161E3479604018E447
+docidentifier:
+- content: GB/T 4723-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 4723-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L30
+    text: 印制电路
+  plannumber: GB/T 4723

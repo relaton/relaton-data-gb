@@ -1,0 +1,59 @@
+---
+id: GB102382005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 油井水泥
+  type: title-main
+- language: zh
+  script: Hans
+  content: 油井水泥
+  type: main
+- language: en
+  script: Latn
+  content: Oil well cement
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil well cement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6A77EEED8FF31A193CFB6196CA8E0F0D
+docidentifier:
+- content: GB 10238-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-08-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB 10238-2005
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q11
+    text: 水泥
+  plannumber: GB 10238

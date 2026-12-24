@@ -1,0 +1,59 @@
+---
+id: GBT189242002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢丝捆扎箱
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢丝捆扎箱
+  type: main
+- language: en
+  script: Latn
+  content: Wirebound boxes
+  type: title-main
+- language: en
+  script: Latn
+  content: Wirebound boxes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1A43B3DAC9ADDD47105DC1CC36D70A62
+docidentifier:
+- content: GB/T 18924-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '55.160'
+    text: Cases. Boxes. Crates
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/T 18924-2002
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A82
+    text: 包装材料与容器
+  plannumber: GB/T 18924

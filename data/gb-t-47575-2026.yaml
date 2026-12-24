@@ -1,0 +1,71 @@
+---
+id: GBT475752026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无人驾驶航空器飞行管理与服务信息交互规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无人驾驶航空器飞行管理与服务信息交互规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for information exchange in flight management and service
+    of unmanned aircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for information exchange in flight management and service
+    of unmanned aircraft
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5C4C49E2761CC5EAB22130B73F14229
+docidentifier:
+- content: GB/T 47575-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47575-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: V 54
+  plannumber: GB/T 47575

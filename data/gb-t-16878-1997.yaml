@@ -1,0 +1,59 @@
+---
+id: GBT168781997
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于集成电路制造技术的检测图形单元规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于集成电路制造技术的检测图形单元规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for metrology pattern cells for integrated circuit manufacture
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for metrology pattern cells for integrated circuit manufacture
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CE811ADB6521130E75C787DD2A85E956
+docidentifier:
+- content: GB/T 16878-1997
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1997-06-20'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1997'
+      content: GB/T 16878-1997
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L97
+    text: 加工专用设备
+  plannumber: GB/T 16878

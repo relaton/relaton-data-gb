@@ -1,0 +1,71 @@
+---
+id: GBT1982932006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 石油天然气工业  寿命周期费用分析  第3部分：实施指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 石油天然气工业  寿命周期费用分析  第3部分：实施指南
+  type: main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=19C69B9601CE554DB5E25677A5B1E995
+docidentifier:
+- content: GB/T 19829.3-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-03-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 75.180.01
+    text: Equipment for petroleum and natural gas industries in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2006'
+      content: GB/T 19829.3-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: E92
+    text: 石油钻采设备与仪器
+  plannumber: GB/T 19829

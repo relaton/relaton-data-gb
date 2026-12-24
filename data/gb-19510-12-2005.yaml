@@ -1,0 +1,71 @@
+---
+id: GB19510122005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 灯的控制装置  第12部分:与灯具联用的杂类电子线路的特殊要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 灯的控制装置  第12部分:与灯具联用的杂类电子线路的特殊要求
+  type: main
+- language: en
+  script: Latn
+  content: Lamp controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: Lamp controlgear
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=521C2973054DCEAAFDB755618146764A
+docidentifier:
+- content: GB 19510.12-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-01-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 12
+      origyr: '2005'
+      content: GB 19510.12-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K74
+    text: 灯具附件
+  plannumber: GB 19510

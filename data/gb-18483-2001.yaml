@@ -1,0 +1,59 @@
+---
+id: GB184832001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 饮食业油烟排放标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 饮食业油烟排放标准
+  type: main
+- language: en
+  script: Latn
+  content: Emission standard of cooking fume
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard of cooking fume
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C797C0EF7FBA2AF46EC80CE5B14FD3D
+docidentifier:
+- content: GB 18483-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-11-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.030.01
+    text: Wastes in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB 18483-2001
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z60
+    text: 污染物排放综合
+  plannumber: GB 18483

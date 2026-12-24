@@ -1,0 +1,59 @@
+---
+id: GBT96241988
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 通信用电感器和变压器磁芯  第二部分:分规范  电感器用磁性氧化物磁芯 (可供认证用)
+  type: title-main
+- language: zh
+  script: Hans
+  content: 通信用电感器和变压器磁芯  第二部分:分规范  电感器用磁性氧化物磁芯 (可供认证用)
+  type: main
+- language: en
+  script: Latn
+  content: Inductor and transformer cores for telecommunications
+  type: title-main
+- language: en
+  script: Latn
+  content: Inductor and transformer cores for telecommunications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8AA6A4D235A5FAC2C77032A8503926B0
+docidentifier:
+- content: GB/T 9624-1988
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1988-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1988'
+      content: GB/T 9624-1988
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L19
+    text: 磁性元器件
+  plannumber: GB/T 9624

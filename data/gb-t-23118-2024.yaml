@@ -1,0 +1,70 @@
+---
+id: GBT231182024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 家用和类似用途滚筒式干衣机和洗干一体机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 家用和类似用途滚筒式干衣机和洗干一体机
+  type: main
+- language: en
+  script: Latn
+  content: Household and similar tumble dryer and washer
+  type: title-main
+- language: en
+  script: Latn
+  content: Household and similar tumble dryer and washer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F149AE512062FA442B45CD6D994FDE4B
+docidentifier:
+- content: GB/T 23118-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.060'
+    text: Laundry appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/T 23118-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y62
+    text: 家用清洁、整容器具
+  plannumber: GB/T 23118

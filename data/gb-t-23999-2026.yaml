@@ -1,0 +1,70 @@
+---
+id: GBT239992026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 室内装饰装修用木器涂料
+  type: title-main
+- language: zh
+  script: Hans
+  content: 室内装饰装修用木器涂料
+  type: main
+- language: en
+  script: Latn
+  content: Woodenware coatings for indoor decorating and refurbishing
+  type: title-main
+- language: en
+  script: Latn
+  content: Woodenware coatings for indoor decorating and refurbishing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=841381C5228C98C303386D2692A03540
+docidentifier:
+- content: GB/T 23999-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 23999-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G51
+    text: 涂料
+  plannumber: GB/T 23999

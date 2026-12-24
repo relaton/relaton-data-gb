@@ -1,0 +1,59 @@
+---
+id: GBT142441993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息交换用汉字64×64点阵仿宋体字模集及数据集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息交换用汉字64×64点阵仿宋体字模集及数据集
+  type: main
+- language: en
+  script: Latn
+  content: '64'
+  type: title-main
+- language: en
+  script: Latn
+  content: '64'
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=16E1826FF7ED497C55EEB2AFE10B274B
+docidentifier:
+- content: GB/T 14244-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-03-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1993'
+      content: GB/T 14244-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L63
+    text: 计算机外围设备
+  plannumber: GB/T 14244

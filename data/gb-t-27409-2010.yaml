@@ -1,0 +1,70 @@
+---
+id: GBT274092010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 医学实验室能力验证的应用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 医学实验室能力验证的应用
+  type: main
+- language: en
+  script: Latn
+  content: Application of proficiency testing in the medical laboratory
+  type: title-main
+- language: en
+  script: Latn
+  content: Application of proficiency testing in the medical laboratory
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4CA2CE7A73515D89DD39AB790BF23629
+docidentifier:
+- content: GB/T 27409-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.020'
+    text: Medical sciences and health care facilities in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 27409-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C05
+    text: 医学
+  plannumber: GB/T 27409

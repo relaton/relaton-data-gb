@@ -1,0 +1,59 @@
+---
+id: GB191052003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 过氧乙酸包装要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 过氧乙酸包装要求
+  type: main
+- language: en
+  script: Latn
+  content: Requirements of packing for peroxyacetic acid
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements of packing for peroxyacetic acid
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=163F0310355ECEF56ADD12511EB70D97
+docidentifier:
+- content: GB 19105-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-16'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.060.40
+    text: Bases
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19105-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G12
+    text: 无机盐
+  plannumber: GB 19105

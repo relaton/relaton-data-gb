@@ -1,0 +1,59 @@
+---
+id: GBT331942016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 铁路应用  机车车辆车体结构要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 铁路应用  机车车辆车体结构要求
+  type: main
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D84860B9169B4B6C9535E1468452D188
+docidentifier:
+- content: GB/T 33194-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-12-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 33194-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S40
+    text: 机车综合
+  plannumber: GB/T 33194

@@ -1,0 +1,62 @@
+---
+id: GBT479711984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品自然环境条件  温度和湿度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品自然环境条件  温度和湿度
+  type: main
+- language: en
+  script: Latn
+  content: Environmental conditions appearing in nature of electric and electronic
+    products
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental conditions appearing in nature of electric and electronic
+    products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D152F1CAA8EADA73AA935F5AEB098B7F
+docidentifier:
+- content: GB/T 4797.1-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-12-24'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1984'
+      content: GB/T 4797.1-1984
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 4797

@@ -1,0 +1,59 @@
+---
+id: GBT130671991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体集成电路系列和品种  石英电子钟表用系列的品种
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体集成电路系列和品种  石英电子钟表用系列的品种
+  type: main
+- language: en
+  script: Latn
+  content: Series and productsfor semiconductor integrated circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Series and productsfor semiconductor integrated circuits
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A895F3E78AF080B1D462007A163F119D
+docidentifier:
+- content: GB/T 13067-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-07-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 13067-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L56
+    text: 半导体集成电路
+  plannumber: GB/T 13067

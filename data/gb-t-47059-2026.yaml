@@ -1,0 +1,72 @@
+---
+id: GBT470592026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 森林草原火灾成因和损失调查评估规程
+  type: title-main
+- language: zh
+  script: Hans
+  content: 森林草原火灾成因和损失调查评估规程
+  type: main
+- language: en
+  script: Latn
+  content: Code of practice for investigation and assessment of the forest and grassland
+    fire cause and fire loss
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for investigation and assessment of the forest and grassland
+    fire cause and fire loss
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=20DDA8CE6FC4CF1A40E8F59C0F7A5B54
+docidentifier:
+- content: GB/T 47059-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47059-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B65
+    text: 森林资源保护
+  plannumber: GB/T 47059

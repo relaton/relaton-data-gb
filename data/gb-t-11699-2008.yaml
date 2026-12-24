@@ -1,0 +1,70 @@
+---
+id: GBT116992008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 舷内机小艇  螺旋桨轴端和桨毂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 舷内机小艇  螺旋桨轴端和桨毂
+  type: main
+- language: en
+  script: Latn
+  content: 'Small craft with inboard engine '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Small craft with inboard engine '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=520C9CEF2479BADE04BF76FAFD0B246F
+docidentifier:
+- content: GB/T 11699-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 11699-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U37
+    text: 小型船专用装备
+  plannumber: GB/T 11699

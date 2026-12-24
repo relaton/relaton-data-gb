@@ -1,0 +1,59 @@
+---
+id: GB191762003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 糖用甜菜种子
+  type: title-main
+- language: zh
+  script: Hans
+  content: 糖用甜菜种子
+  type: main
+- language: en
+  script: Latn
+  content: The seed of sugar beet
+  type: title-main
+- language: en
+  script: Latn
+  content: The seed of sugar beet
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=291FD9A94E1FC97AE7CC3F7431BD1C2A
+docidentifier:
+- content: GB 19176-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19176-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: B34
+    text: 糖料作物与产品
+  plannumber: GB 19176

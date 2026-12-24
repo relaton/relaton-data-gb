@@ -1,0 +1,61 @@
+---
+id: GBT47962001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电工电子产品环境参数分类及其严酷程度分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电工电子产品环境参数分类及其严酷程度分级
+  type: main
+- language: en
+  script: Latn
+  content: Classification of environmental parameters and their severities of electric
+    and electronic products
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of environmental parameters and their severities of electric
+    and electronic products
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EDBCE79703A46D5BBC028147A0DFD483
+docidentifier:
+- content: GB/T 4796-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-07-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/T 4796-2001
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 4796

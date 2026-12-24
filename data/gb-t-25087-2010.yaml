@@ -1,0 +1,59 @@
+---
+id: GBT250872010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 道路车辆  圆形、屏蔽和非屏蔽的60V和600V多芯护套电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 道路车辆  圆形、屏蔽和非屏蔽的60V和600V多芯护套电缆
+  type: main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Road vehicles '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F01484822406E3D40571A727E18BADE3
+docidentifier:
+- content: GB/T 25087-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 25087-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: T36
+    text: 电子、电气设备
+  plannumber: GB/T 25087

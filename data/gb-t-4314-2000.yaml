@@ -1,0 +1,58 @@
+---
+id: GBT43142000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 吸气剂术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 吸气剂术语
+  type: main
+- language: en
+  script: Latn
+  content: Getter terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Getter terms
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2F7493892D45DFFAC865704CE926E8EE
+docidentifier:
+- content: GB/T 4314-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-01-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31-030
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 4314-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L90
+    text: 电子技术专用材料
+  plannumber: GB/T 4314

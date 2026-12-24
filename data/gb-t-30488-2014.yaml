@@ -1,0 +1,70 @@
+---
+id: GBT304882014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 救生艇筏和救助艇灯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 救生艇筏和救助艇灯
+  type: main
+- language: en
+  script: Latn
+  content: Light for survival craft and rescue boats
+  type: title-main
+- language: en
+  script: Latn
+  content: Light for survival craft and rescue boats
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F82D2BAD0824BFA4628F965605BE1931
+docidentifier:
+- content: GB/T 30488-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/T 30488-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U27
+    text: 救生设备
+  plannumber: GB/T 30488

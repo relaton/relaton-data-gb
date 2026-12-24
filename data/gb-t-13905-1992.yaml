@@ -1,0 +1,56 @@
+---
+id: GBT139051992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水质  梯恩梯的测定  亚硫酸钠分光光度法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水质  梯恩梯的测定  亚硫酸钠分光光度法
+  type: main
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=431EB2445079C972A99BF7D1E4B6DF64
+docidentifier:
+- content: GB/T 13905-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-11-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13905-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Z16
+    text: 水环境有毒害物质分析方法
+  plannumber: GB/T 13905

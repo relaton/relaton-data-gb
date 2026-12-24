@@ -1,0 +1,70 @@
+---
+id: GBT261932010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玩具材料中可迁移元素锑、砷、钡、镉、铬、铅、汞、硒的测定  电感耦合等离子体质谱法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玩具材料中可迁移元素锑、砷、钡、镉、铬、铅、汞、硒的测定  电感耦合等离子体质谱法
+  type: main
+- language: en
+  script: Latn
+  content: Determination of the content of migration of Sb
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of the content of migration of Sb
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C1E2595CF7951E06D28EA63C522B3A5B
+docidentifier:
+- content: GB/T 26193-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.200.50
+    text: Toys
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 26193-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y57
+    text: 玩具
+  plannumber: GB/T 26193

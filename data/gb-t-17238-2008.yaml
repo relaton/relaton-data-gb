@@ -1,0 +1,70 @@
+---
+id: GBT172382008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 鲜、冻分割牛肉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 鲜、冻分割牛肉
+  type: main
+- language: en
+  script: Latn
+  content: Fresh and frozen beef
+  type: title-main
+- language: en
+  script: Latn
+  content: Fresh and frozen beef
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=565A2A7FD92C461614A43CE0DBE6A6E8
+docidentifier:
+- content: GB/T 17238-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 67.120.01
+    text: Animal produce in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 17238-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: X22
+    text: 肉类加工制品
+  plannumber: GB/T 17238

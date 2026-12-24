@@ -1,0 +1,60 @@
+---
+id: GBT1993312005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 土方机械  司机室环境  第1部分：总则和定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 土方机械  司机室环境  第1部分：总则和定义
+  type: main
+- language: en
+  script: Latn
+  content: Earth
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4549BCED5D9D725DED30E22B6241EEC9
+docidentifier:
+- content: GB/T 19933.1-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2005'
+      content: GB/T 19933.1-2005
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: P97
+    text: 建筑工程施工机械
+  plannumber: GB/T 19933

@@ -1,0 +1,59 @@
+---
+id: GBT227552008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 卡压式铜管路连接件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 卡压式铜管路连接件
+  type: main
+- language: en
+  script: Latn
+  content: Brass fittings with press compression sleeves for pipe system
+  type: title-main
+- language: en
+  script: Latn
+  content: Brass fittings with press compression sleeves for pipe system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=81CDE497FEF661B4D889B0B0557694DF
+docidentifier:
+- content: GB/T 22755-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.60
+    text: Water supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22755-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y71
+    text: 建筑五金
+  plannumber: GB/T 22755

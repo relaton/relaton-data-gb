@@ -1,0 +1,59 @@
+---
+id: GB74652009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高活度钴60密封放射源
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高活度钴60密封放射源
+  type: main
+- language: en
+  script: Latn
+  content: High activity cobalt
+  type: title-main
+- language: en
+  script: Latn
+  content: High activity cobalt
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=889D5556EB4D93B657794E2962BFF145
+docidentifier:
+- content: GB 7465-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-13'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.99
+    text: Other standards related to nuclear energy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB 7465-2009
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: F51
+    text: 放射源
+  plannumber: GB 7465

@@ -1,0 +1,60 @@
+---
+id: GBT1485411993
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 广播录像磁带测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 广播录像磁带测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Measuring methods for broadcast video tape
+  type: title-main
+- language: en
+  script: Latn
+  content: Measuring methods for broadcast video tape
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6B4D3B35BF451EDB82308CD14FBC4354
+docidentifier:
+- content: GB/T 14854.1-1993
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1993-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '1993'
+      content: GB/T 14854.1-1993
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G82
+    text: 磁记录材料基础标准与通用方法
+  plannumber: GB/T 14854

@@ -1,0 +1,59 @@
+---
+id: GB3382004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用甲醇
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用甲醇
+  type: main
+- language: en
+  script: Latn
+  content: Methanol for industrial use
+  type: title-main
+- language: en
+  script: Latn
+  content: Methanol for industrial use
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33097BD85F99668687A92F662B602FFA
+docidentifier:
+- content: GB 338-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-11-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.080.60
+    text: Alcohols. Ethers
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB 338-2004
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G16
+    text: 基本有机化工原料
+  plannumber: GB 338

@@ -1,0 +1,59 @@
+---
+id: GBT128261991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 移动设备用卷绕电缆载流量计算导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 移动设备用卷绕电缆载流量计算导则
+  type: main
+- language: en
+  script: Latn
+  content: 'The calculation guide of the drum '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'The calculation guide of the drum '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2265F9FF8581CA9A05BDCF6766F10CF8
+docidentifier:
+- content: GB/T 12826-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-05-27'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12826-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/T 12826

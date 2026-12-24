@@ -1,0 +1,60 @@
+---
+id: GBT1691542003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '家用和类似用途固定式电气装置的开关  第2部分: 特殊要求  第3节: 延时开关'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '家用和类似用途固定式电气装置的开关  第2部分: 特殊要求  第3节: 延时开关'
+  type: main
+- language: en
+  script: Latn
+  content: Switches for household and similar fixed
+  type: title-main
+- language: en
+  script: Latn
+  content: Switches for household and similar fixed
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EBA243CB0B483E2907451AEA0D2FB7A6
+docidentifier:
+- content: GB/T 16915.4-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-05-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2003'
+      content: GB/T 16915.4-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K60
+    text: 电气设备与器具综合
+  plannumber: GB/T 16915

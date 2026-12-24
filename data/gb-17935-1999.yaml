@@ -1,0 +1,59 @@
+---
+id: GB179351999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 螺口灯座
+  type: title-main
+- language: zh
+  script: Hans
+  content: 螺口灯座
+  type: main
+- language: en
+  script: Latn
+  content: Edison screw lampholders
+  type: title-main
+- language: en
+  script: Latn
+  content: Edison screw lampholders
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EF9A390E494A4D73771EE56441355A17
+docidentifier:
+- content: GB 17935-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-12-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.140.10
+    text: Lamp caps and holders
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 17935-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K74
+    text: 灯具附件
+  plannumber: GB 17935

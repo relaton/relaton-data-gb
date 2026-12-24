@@ -1,0 +1,59 @@
+---
+id: GB181112000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 燃气容积式热水器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 燃气容积式热水器
+  type: main
+- language: en
+  script: Latn
+  content: Gas storage water heater
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas storage water heater
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=649BE26D9F33C9215392BED7AE519FFC
+docidentifier:
+- content: GB 18111-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-05-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.100'
+    text: Domestic, commercial and industrial heating appliances
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB 18111-2000
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Q82
+    text: 供气器材设备
+  plannumber: GB 18111

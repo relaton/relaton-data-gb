@@ -1,0 +1,71 @@
+---
+id: GBT133532009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 服装号型  儿童
+  type: title-main
+- language: zh
+  script: Hans
+  content: 服装号型  儿童
+  type: main
+- language: en
+  script: Latn
+  content: 'Standard sizing systems for garments '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Standard sizing systems for garments '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=71B55A431E3A4A6DB41406EF9EEA122A
+docidentifier:
+- content: GB/T 1335.3-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-03-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2009'
+      content: GB/T 1335.3-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y75
+    text: 服装、鞋、帽综合
+  plannumber: GB/T 1335

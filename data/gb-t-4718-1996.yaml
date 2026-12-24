@@ -1,0 +1,59 @@
+---
+id: GBT47181996
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 火灾报警设备专业术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 火灾报警设备专业术语
+  type: main
+- language: en
+  script: Latn
+  content: Terms in connection with fire alarm equipments
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms in connection with fire alarm equipments
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6688F8C8FB5564D400613FDB6BD1CC8B
+docidentifier:
+- content: GB/T 4718-1996
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1996-04-05'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1996'
+      content: GB/T 4718-1996
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB/T 4718

@@ -1,0 +1,59 @@
+---
+id: GBT175591998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息技术  系统间远程通信和信息交换  26插针接口连接器配合性尺寸和接触件编号分配
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息技术  系统间远程通信和信息交换  26插针接口连接器配合性尺寸和接触件编号分配
+  type: main
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1B8876D64BC467E1DB6EA32BDC9CCBD6
+docidentifier:
+- content: GB/T 17559-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.100.10
+    text: Physical layer
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 17559-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L78
+    text: 数据通信
+  plannumber: GB/T 17559

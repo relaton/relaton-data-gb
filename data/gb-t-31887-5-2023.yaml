@@ -1,0 +1,71 @@
+---
+id: GBT3188752023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 自行车  照明和回复反射装置  第5部分：自行车非发电机供电的照明系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 自行车  照明和回复反射装置  第5部分：自行车非发电机供电的照明系统
+  type: main
+- language: en
+  script: Latn
+  content: Cycles
+  type: title-main
+- language: en
+  script: Latn
+  content: Cycles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A99246C2BDBB708B0D2FB089A164A20F
+docidentifier:
+- content: GB/T 31887.5-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.150'
+    text: Cycles
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '2023'
+      content: GB/T 31887.5-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y14
+    text: 自行车
+  plannumber: GB/T 31887

@@ -1,0 +1,56 @@
+---
+id: GB43961984
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 二氧化碳灭火剂
+  type: title-main
+- language: zh
+  script: Hans
+  content: 二氧化碳灭火剂
+  type: main
+- language: en
+  script: Latn
+  content: Fire extinguishing agent
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire extinguishing agent
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3C8FF25CBFE9E58513AD7DFF348A32E4
+docidentifier:
+- content: GB 4396-1984
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1984-05-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1984'
+      content: GB 4396-1984
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C84
+    text: 消防设备与器材
+  plannumber: GB 4396

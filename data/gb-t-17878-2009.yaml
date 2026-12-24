@@ -1,0 +1,59 @@
+---
+id: GBT178782009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用非重复充装焊接钢瓶用瓶阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用非重复充装焊接钢瓶用瓶阀
+  type: main
+- language: en
+  script: Latn
+  content: Cylinder valve for non
+  type: title-main
+- language: en
+  script: Latn
+  content: Cylinder valve for non
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A870506BC59A78364714A5EF6820B30B
+docidentifier:
+- content: GB/T 17878-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-06-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 17878-2009
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J74
+    text: 压力容器
+  plannumber: GB/T 17878

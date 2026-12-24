@@ -1,0 +1,59 @@
+---
+id: GB148691994
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 食品中百菌清最大残留限量标准
+  type: title-main
+- language: zh
+  script: Hans
+  content: 食品中百菌清最大残留限量标准
+  type: main
+- language: en
+  script: Latn
+  content: Maximum residue limits of chlorothalonil in foods
+  type: title-main
+- language: en
+  script: Latn
+  content: Maximum residue limits of chlorothalonil in foods
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4DA01FF8B2327D16032822BA9C681686
+docidentifier:
+- content: GB 14869-1994
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-02-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1994'
+      content: GB 14869-1994
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C53
+    text: 食品卫生
+  plannumber: GB 14869

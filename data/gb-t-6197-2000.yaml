@@ -1,0 +1,59 @@
+---
+id: GBT61972000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 辊筒式单板干燥机
+  type: title-main
+- language: zh
+  script: Hans
+  content: 辊筒式单板干燥机
+  type: main
+- language: en
+  script: Latn
+  content: Veneer roller dryer
+  type: title-main
+- language: en
+  script: Latn
+  content: Veneer roller dryer
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9BB695FF990FDAE4ADBE7A309A5BBB59
+docidentifier:
+- content: GB/T 6197-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-12-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.120.10
+    text: Woodworking machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2000'
+      content: GB/T 6197-2000
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B97
+    text: 锯材、人造板机械与设备
+  plannumber: GB/T 6197

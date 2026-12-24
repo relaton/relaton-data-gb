@@ -1,0 +1,59 @@
+---
+id: GBT48972015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 刨花板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 刨花板
+  type: main
+- language: en
+  script: Latn
+  content: Particleboard
+  type: title-main
+- language: en
+  script: Latn
+  content: Particleboard
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0EBB1E698EA2197A285814363E848D82
+docidentifier:
+- content: GB/T 4897-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-07-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 79.060.20
+    text: Fibre and particle boards
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 4897-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B70
+    text: 人造板
+  plannumber: GB/T 4897

@@ -1,0 +1,58 @@
+---
+id: GBT58692010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 救生衣灯
+  type: title-main
+- language: zh
+  script: Hans
+  content: 救生衣灯
+  type: main
+- language: en
+  script: Latn
+  content: Lifejacket lights
+  type: title-main
+- language: en
+  script: Latn
+  content: Lifejacket lights
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=56F4194801DAFB0FE08E9242DD744B4B
+docidentifier:
+- content: GB/T 5869-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.080;03.220.40
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/T 5869-2010
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U27
+    text: 救生设备
+  plannumber: GB/T 5869

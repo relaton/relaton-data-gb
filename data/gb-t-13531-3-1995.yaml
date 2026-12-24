@@ -1,0 +1,60 @@
+---
+id: GBT1353131995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化妆品通用检验方法  浊度的测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化妆品通用检验方法  浊度的测定
+  type: main
+- language: en
+  script: Latn
+  content: Generel methods on determination of cosmetrics
+  type: title-main
+- language: en
+  script: Latn
+  content: Generel methods on determination of cosmetrics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=01B7CC8B1808DB633BF064311050B1D3
+docidentifier:
+- content: GB/T 13531.3-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-26'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '71.100'
+    text: Products of the chemical industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '1995'
+      content: GB/T 13531.3-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y42
+    text: 化妆品
+  plannumber: GB/T 13531

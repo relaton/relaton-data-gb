@@ -1,0 +1,70 @@
+---
+id: GBT54322008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 玻璃密度测定  浮力法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 玻璃密度测定  浮力法
+  type: main
+- language: en
+  script: Latn
+  content: Test method for density of glass by buoyancy
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for density of glass by buoyancy
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=72C668EA7DA66D352EFF5E0E7A151928
+docidentifier:
+- content: GB/T 5432-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 81.040.30
+    text: Glass products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 5432-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y22
+    text: 日用玻璃制品
+  plannumber: GB/T 5432

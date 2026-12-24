@@ -1,0 +1,59 @@
+---
+id: GBT212192007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 磁性材料 分类
+  type: title-main
+- language: zh
+  script: Hans
+  content: 磁性材料 分类
+  type: main
+- language: en
+  script: Latn
+  content: 'Magnetic materials '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Magnetic materials '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=22DC749A162EE17500254C6C5C88202F
+docidentifier:
+- content: GB/T 21219-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-12-03'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.030'
+    text: Magnetic materials
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 21219-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K14
+    text: 电工合金零件
+  plannumber: GB/T 21219

@@ -1,0 +1,71 @@
+---
+id: GBT348832021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金 显微组织的金相测定 第3部分：Ti（C,N）和WC立方碳化物基硬质合金显微组织的金相测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金 显微组织的金相测定 第3部分：Ti（C,N）和WC立方碳化物基硬质合金显微组织的金相测定
+  type: main
+- language: en
+  script: Latn
+  content: Hardmetals
+  type: title-main
+- language: en
+  script: Latn
+  content: Hardmetals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CFBDC0D5501A70B94E09F67B96C5F9A1
+docidentifier:
+- content: GB/T 3488.3-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2021'
+      content: GB/T 3488.3-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H16
+    text: 粉末冶金分析方法
+  plannumber: GB/T 3488

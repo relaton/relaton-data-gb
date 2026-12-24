@@ -1,0 +1,59 @@
+---
+id: GBT220792008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标称电压高于1000V使用的户内和户外聚合物绝缘子  一般定义、试验方法和接收准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标称电压高于1000V使用的户内和户外聚合物绝缘子  一般定义、试验方法和接收准则
+  type: main
+- language: en
+  script: Latn
+  content: 'Polymeric insulators for indoor and outdoor use with a nominal voltage '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Polymeric insulators for indoor and outdoor use with a nominal voltage '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5119520643A506160A3C63EC71FF0CCB
+docidentifier:
+- content: GB/T 22079-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-06-30'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22079-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K48
+    text: 绝缘子
+  plannumber: GB/T 22079

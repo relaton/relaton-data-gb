@@ -1,0 +1,59 @@
+---
+id: GB150972016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶发动机排气污染物排放限值及测量方法（中国第一、二阶段）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶发动机排气污染物排放限值及测量方法（中国第一、二阶段）
+  type: main
+- language: en
+  script: Latn
+  content: 'Limits and measurement methods for exhaust pollutants from marine engines '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Limits and measurement methods for exhaust pollutants from marine engines '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4420CF519BDAF8C7F85D0AEBAC5F0110
+docidentifier:
+- content: GB 15097-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-12-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB 15097-2016
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: U44
+    text: 船用内燃机
+  plannumber: GB 15097

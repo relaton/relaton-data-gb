@@ -1,0 +1,59 @@
+---
+id: GBT10151986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 沉头半空心铆钉
+  type: title-main
+- language: zh
+  script: Hans
+  content: 沉头半空心铆钉
+  type: main
+- language: en
+  script: Latn
+  content: Countersunk head semi
+  type: title-main
+- language: en
+  script: Latn
+  content: Countersunk head semi
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AB5C8F7FE346B2539805E7DE1BD7F11D
+docidentifier:
+- content: GB/T 1015-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-07-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.060.40
+    text: Rivets
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB/T 1015-1986
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J13
+    text: 紧固件
+  plannumber: GB/T 1015

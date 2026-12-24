@@ -1,0 +1,60 @@
+---
+id: GBT985191990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 印刷技术术语  印后加工术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 印刷技术术语  印后加工术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of printing technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of printing technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CE7CE230086B1C70F782F6716720E545
+docidentifier:
+- content: GB/T 9851.9-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-11-15'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.100'
+    text: Graphic technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 9
+      origyr: '1990'
+      content: GB/T 9851.9-1990
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A17
+    text: 印刷技术
+  plannumber: GB/T 9851

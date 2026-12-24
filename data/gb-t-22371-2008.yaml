@@ -1,0 +1,59 @@
+---
+id: GBT223712008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 传真机、多功能复合型传真机环境保护要求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 传真机、多功能复合型传真机环境保护要求
+  type: main
+- language: en
+  script: Latn
+  content: Environment protect requirements of fax machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Environment protect requirements of fax machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E84ECF8DE5CEF62D51BE0679CFA9F718
+docidentifier:
+- content: GB/T 22371-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-09-01'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.050.30
+    text: Equipment for telex, teletext, telefax
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/T 22371-2008
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M39
+    text: 传真电报设备
+  plannumber: GB/T 22371

@@ -1,0 +1,71 @@
+---
+id: GBT158796032026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 半导体器件的机械标准化 第6-3部分：表面安装半导体器件封装外形图绘制的一般规则 四边扁平封装（QFP）的尺寸测量方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 半导体器件的机械标准化 第6-3部分：表面安装半导体器件封装外形图绘制的一般规则 四边扁平封装（QFP）的尺寸测量方法
+  type: main
+- language: en
+  script: Latn
+  content: Mechanical standardization of semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical standardization of semiconductor devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E5AF81EDC78581D66595C4B0232E455C
+docidentifier:
+- content: GB/T 15879.603-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: published
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 603
+      origyr: '2026'
+      content: GB/T 15879.603-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L55
+    text: 微电路综合
+  plannumber: GB/T 15879

@@ -1,0 +1,70 @@
+---
+id: GBT161482009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 放射性核素摄入量及内照射剂量估算规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 放射性核素摄入量及内照射剂量估算规范
+  type: main
+- language: en
+  script: Latn
+  content: Specification for assessments of intakes and internal doses of radionuclides
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for assessments of intakes and internal doses of radionuclides
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=250C7C2CC53A2EB6CCDCC265226A1786
+docidentifier:
+- content: GB/T 16148-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/T 16148-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: C57
+    text: 放射卫生防护
+  plannumber: GB/T 16148

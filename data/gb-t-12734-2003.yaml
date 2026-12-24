@@ -1,0 +1,59 @@
+---
+id: GBT127342003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车同步带
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车同步带
+  type: main
+- language: en
+  script: Latn
+  content: Automotive synchronous belts
+  type: title-main
+- language: en
+  script: Latn
+  content: Automotive synchronous belts
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9C1A1E7C55129465DC8B9794F60659C4
+docidentifier:
+- content: GB/T 12734-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 43.060.10
+    text: Engine block and internal components
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 12734-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/T 12734

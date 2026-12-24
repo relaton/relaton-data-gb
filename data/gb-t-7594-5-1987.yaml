@@ -1,0 +1,60 @@
+---
+id: GBT759451987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电线电缆橡皮绝缘和橡皮护套  第5部分:65℃一般不延燃橡皮护套
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电线电缆橡皮绝缘和橡皮护套  第5部分:65℃一般不延燃橡皮护套
+  type: main
+- language: en
+  script: Latn
+  content: Rubber insulation and sheath of electric cables and wires
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber insulation and sheath of electric cables and wires
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4403673DDE9769350CD024C6CBC50B20
+docidentifier:
+- content: GB/T 7594.5-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-03-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.080'
+    text: Insulation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 5
+      origyr: '1987'
+      content: GB/T 7594.5-1987
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB/T 7594

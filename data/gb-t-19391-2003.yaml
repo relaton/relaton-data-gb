@@ -1,0 +1,58 @@
+---
+id: GBT193912003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 全球定位系统(GPS)术语及定义
+  type: title-main
+- language: zh
+  script: Hans
+  content: 全球定位系统(GPS)术语及定义
+  type: main
+- language: en
+  script: Latn
+  content: The terms and definition related to global positioning system
+  type: title-main
+- language: en
+  script: Latn
+  content: The terms and definition related to global positioning system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=28A4E735E7113E919606059F7675E9DE
+docidentifier:
+- content: GB/T 19391-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-19'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.060.50
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 19391-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: M35
+    text: 卫星通信设备
+  plannumber: GB/T 19391

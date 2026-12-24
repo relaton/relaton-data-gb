@@ -1,0 +1,59 @@
+---
+id: GB125271990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 额定电压1 kV及以下架空绝缘电缆
+  type: title-main
+- language: zh
+  script: Hans
+  content: 额定电压1 kV及以下架空绝缘电缆
+  type: main
+- language: en
+  script: Latn
+  content: Aerial insulated cables of rated voltages up to and including 1 kV
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerial insulated cables of rated voltages up to and including 1 kV
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1BD712A0F902F48AB95908B2DF4E621D
+docidentifier:
+- content: GB 12527-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-07'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 12527-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: K13
+    text: 电缆及其附件
+  plannumber: GB 12527

@@ -1,0 +1,59 @@
+---
+id: GBT68852020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 硬质合金  混合粉取样和试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 硬质合金  混合粉取样和试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Hardmetals
+  type: title-main
+- language: en
+  script: Latn
+  content: Hardmetals
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DA3962D5A47D3657207DECD4BBD49CC0
+docidentifier:
+- content: GB/T 6885-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-03-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 6885-2020
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: H70
+    text: 粉末冶金综合
+  plannumber: GB/T 6885

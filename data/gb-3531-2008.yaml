@@ -1,0 +1,59 @@
+---
+id: GB35312008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 低温压力容器用低合金钢钢板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 低温压力容器用低合金钢钢板
+  type: main
+- language: en
+  script: Latn
+  content: Low alloy steel plates for low temperature pressure vessels
+  type: title-main
+- language: en
+  script: Latn
+  content: Low alloy steel plates for low temperature pressure vessels
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6024A7148D7976F99521A92043BF22CD
+docidentifier:
+- content: GB 3531-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB 3531-2008
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: H46
+    text: 钢板、钢带
+  plannumber: GB 3531

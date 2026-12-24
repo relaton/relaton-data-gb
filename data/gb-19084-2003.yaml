@@ -1,0 +1,59 @@
+---
+id: GB190842003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 普通脱脂纱布口罩
+  type: title-main
+- language: zh
+  script: Hans
+  content: 普通脱脂纱布口罩
+  type: main
+- language: en
+  script: Latn
+  content: General degreased gauze mask
+  type: title-main
+- language: en
+  script: Latn
+  content: General degreased gauze mask
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B9CA811D102B455E9B3A7546D5AA9DF0
+docidentifier:
+- content: GB 19084-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-12-11'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '11.140'
+    text: Hospital equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB 19084-2003
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C48
+    text: 医用卫生用品
+  plannumber: GB 19084

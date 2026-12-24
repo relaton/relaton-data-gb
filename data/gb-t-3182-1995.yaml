@@ -1,0 +1,59 @@
+---
+id: GBT31821995
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 颜料分类、命名和型号
+  type: title-main
+- language: zh
+  script: Hans
+  content: 颜料分类、命名和型号
+  type: main
+- language: en
+  script: Latn
+  content: Classification
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=023CA10563B3DA7E5505798767A7CB6E
+docidentifier:
+- content: GB/T 3182-1995
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1995-12-21'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1995'
+      content: GB/T 3182-1995
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: G53
+    text: 颜料基础标准与通用方法
+  plannumber: GB/T 3182

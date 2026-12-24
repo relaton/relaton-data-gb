@@ -1,0 +1,56 @@
+---
+id: GBT135621992
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 联运术语
+  type: title-main
+- language: zh
+  script: Hans
+  content: 联运术语
+  type: main
+- language: en
+  script: Latn
+  content: Terminology of combined transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminology of combined transport
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A1A834608127C54AD7CE1DC1412B86F1
+docidentifier:
+- content: GB/T 13562-1992
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1992-07-14'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1992'
+      content: GB/T 13562-1992
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A87
+    text: 运输、贮存
+  plannumber: GB/T 13562

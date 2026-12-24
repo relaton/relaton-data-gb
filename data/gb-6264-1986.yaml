@@ -1,0 +1,59 @@
+---
+id: GB62641986
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 中药材袋运输包装件
+  type: title-main
+- language: zh
+  script: Hans
+  content: 中药材袋运输包装件
+  type: main
+- language: en
+  script: Latn
+  content: Chinese herbal medicine bag package for transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Chinese herbal medicine bag package for transport
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A87E2A37BFC172B87783DB94778C9133
+docidentifier:
+- content: GB 6264-1986
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1986-04-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.120.10
+    text: Medicaments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1986'
+      content: GB 6264-1986
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: C23
+    text: 中药材
+  plannumber: GB 6264

@@ -1,0 +1,70 @@
+---
+id: GBT357212017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 输电线路分布式故障诊断系统
+  type: title-main
+- language: zh
+  script: Hans
+  content: 输电线路分布式故障诊断系统
+  type: main
+- language: en
+  script: Latn
+  content: Distributed fault diagnosis system of transmission lines
+  type: title-main
+- language: en
+  script: Latn
+  content: Distributed fault diagnosis system of transmission lines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59F4494A04A50B09FE2D3677464CA629
+docidentifier:
+- content: GB/T 35721-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/T 35721-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: F23
+    text: 电站、电力系统运行检修
+  plannumber: GB/T 35721

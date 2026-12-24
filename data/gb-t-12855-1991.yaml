@@ -1,0 +1,59 @@
+---
+id: GBT128551991
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 小功率发射管的使用和维护
+  type: title-main
+- language: zh
+  script: Hans
+  content: 小功率发射管的使用和维护
+  type: main
+- language: en
+  script: Latn
+  content: Application and care for small power transmitting tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: Application and care for small power transmitting tubes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=885B270379AF25BBF61D8EF98C7FFBF0
+docidentifier:
+- content: GB/T 12855-1991
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1991-04-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '31.100'
+    text: Electronic tubes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1991'
+      content: GB/T 12855-1991
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L35
+    text: 电真空器件综合
+  plannumber: GB/T 12855

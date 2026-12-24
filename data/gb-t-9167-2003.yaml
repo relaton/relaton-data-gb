@@ -1,0 +1,59 @@
+---
+id: GBT91672003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 花键轴铣床  精度检验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 花键轴铣床  精度检验
+  type: main
+- language: en
+  script: Latn
+  content: Spline hobbing machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Spline hobbing machines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=45A98BA1292C3B3416C7C82820F17F4F
+docidentifier:
+- content: GB/T 9167-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-10'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.080.20
+    text: Boring and milling machines
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 9167-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J56
+    text: 齿轮与螺纹加工机床
+  plannumber: GB/T 9167

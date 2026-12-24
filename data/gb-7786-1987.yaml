@@ -1,0 +1,59 @@
+---
+id: GB77861987
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 动力用空气压缩机和隔膜压缩机噪声声功率级限值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 动力用空气压缩机和隔膜压缩机噪声声功率级限值
+  type: main
+- language: en
+  script: Latn
+  content: 'Limits of sound power level for noise emitted by air compressors '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Limits of sound power level for noise emitted by air compressors '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2FEDB32819C086A8E7E1F867D862E5B1
+docidentifier:
+- content: GB 7786-1987
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1987-05-23'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1987'
+      content: GB 7786-1987
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: J72
+    text: 压缩机、风机
+  plannumber: GB 7786

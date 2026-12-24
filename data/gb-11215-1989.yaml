@@ -1,0 +1,59 @@
+---
+id: GB112151989
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 核辐射环境质量评价一般规定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 核辐射环境质量评价一般规定
+  type: main
+- language: en
+  script: Latn
+  content: The general regulation for environmental radiological assessment
+  type: title-main
+- language: en
+  script: Latn
+  content: The general regulation for environmental radiological assessment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=705DDAADD83424DFE592DA05FE8198D8
+docidentifier:
+- content: GB 11215-1989
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1989-03-31'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1989'
+      content: GB 11215-1989
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: Z33
+    text: 放射性物质与放射强度分析测试方法
+  plannumber: GB 11215

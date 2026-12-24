@@ -1,0 +1,59 @@
+---
+id: GB81081999
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 车用电子警报器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 车用电子警报器
+  type: main
+- language: en
+  script: Latn
+  content: Vehicle
+  type: title-main
+- language: en
+  script: Latn
+  content: Vehicle
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=ABF29159F8193FC03ADAD1C6E3E4AC60
+docidentifier:
+- content: GB 8108-1999
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1999-08-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1999'
+      content: GB 8108-1999
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A91
+    text: 安全防范报警系统
+  plannumber: GB 8108

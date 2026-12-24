@@ -1,0 +1,69 @@
+---
+id: GBT473372026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 柑橘属精油 紫外吸收光谱分析法测定CD值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 柑橘属精油 紫外吸收光谱分析法测定CD值
+  type: main
+- language: en
+  script: Latn
+  content: Oils of Citrus
+  type: title-main
+- language: en
+  script: Latn
+  content: Oils of Citrus
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E6F4E6C9A6E1278B5943F694FE825327
+docidentifier:
+- content: GB/T 47337-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 47337-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: Y 41
+  plannumber: GB/T 47337

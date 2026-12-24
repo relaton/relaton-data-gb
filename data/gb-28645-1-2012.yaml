@@ -1,0 +1,68 @@
+---
+id: GB2864512012
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 危险品检验安全规范  化学氧气发生器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 危险品检验安全规范  化学氧气发生器
+  type: main
+- language: en
+  script: Latn
+  content: 'Safety code for inspection of dangerous goods '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety code for inspection of dangerous goods '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=96EA68DD334B1027EDD1D11B5ED6A3F7
+docidentifier:
+- content: GB 28645.1-2012
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2012-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2012'
+      content: GB 28645.1-2012
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: A80
+    text: 标志、包装、运输、贮存综合
+  plannumber: GB 28645

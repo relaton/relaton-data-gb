@@ -1,0 +1,59 @@
+---
+id: GBT325922016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 轨道交通  受流系统  受电弓与接触网动态相互作用测量的要求和验证
+  type: title-main
+- language: zh
+  script: Hans
+  content: 轨道交通  受流系统  受电弓与接触网动态相互作用测量的要求和验证
+  type: main
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D62AFB7C54A2AF4236EAB94569B25247
+docidentifier:
+- content: GB/T 32592-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-04-25'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2016'
+      content: GB/T 32592-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: S82
+    text: 接触网零件
+  plannumber: GB/T 32592

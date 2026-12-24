@@ -1,0 +1,60 @@
+---
+id: GBT2011122016
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气绝缘系统  热评定规程  第2部分：通用模型的特殊要求  散绕绕组应用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气绝缘系统  热评定规程  第2部分：通用模型的特殊要求  散绕绕组应用
+  type: main
+- language: en
+  script: Latn
+  content: Electrical insulation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical insulation systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F98908BEE014A11C1246AEEA111E7ABB
+docidentifier:
+- content: GB/T 20111.2-2016
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2016-08-29'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2016'
+      content: GB/T 20111.2-2016
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/T 20111

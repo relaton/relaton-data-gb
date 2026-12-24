@@ -1,0 +1,59 @@
+---
+id: GBT209102007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 热水系统用温度压力安全阀
+  type: title-main
+- language: zh
+  script: Hans
+  content: 热水系统用温度压力安全阀
+  type: main
+- language: en
+  script: Latn
+  content: Temperature
+  type: title-main
+- language: en
+  script: Latn
+  content: Temperature
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12E7016AB4B810053E6AD91E65FD1A48
+docidentifier:
+- content: GB/T 20910-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-04-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 23.060.99
+    text: Other valves
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/T 20910-2007
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J16
+    text: 阀门
+  plannumber: GB/T 20910

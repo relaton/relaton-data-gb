@@ -1,0 +1,59 @@
+---
+id: GBT108291998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 尾翼锚
+  type: title-main
+- language: zh
+  script: Hans
+  content: 尾翼锚
+  type: main
+- language: en
+  script: Latn
+  content: Tail
+  type: title-main
+- language: en
+  script: Latn
+  content: Tail
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DFA8099A16035D2BAD26ECDEF9C0EFBD
+docidentifier:
+- content: GB/T 10829-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-03-12'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB/T 10829-1998
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U21
+    text: 系泊设备
+  plannumber: GB/T 10829

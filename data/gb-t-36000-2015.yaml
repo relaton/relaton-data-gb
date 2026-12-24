@@ -1,0 +1,58 @@
+---
+id: GBT360002015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 社会责任指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 社会责任指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidance on social responsibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance on social responsibility
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=83344903824DCAB8C107D5350077EE2E
+docidentifier:
+- content: GB/T 36000-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-06-02'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2015'
+      content: GB/T 36000-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: A 02
+  plannumber: GB/T 36000

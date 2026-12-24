@@ -1,0 +1,71 @@
+---
+id: GBT15157142007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: '频率低于3MHz的印制板连接器  第14部分: 音频、视频和音像设备用低音频及视频圆形连接器详细规范'
+  type: title-main
+- language: zh
+  script: Hans
+  content: '频率低于3MHz的印制板连接器  第14部分: 音频、视频和音像设备用低音频及视频圆形连接器详细规范'
+  type: main
+- language: en
+  script: Latn
+  content: 'Connectors for frequencies below 3 MHz for use with printed boards '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connectors for frequencies below 3 MHz for use with printed boards '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3680553424CB50C733965BFCEEE232E5
+docidentifier:
+- content: GB/T 15157.14-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 14
+      origyr: '2007'
+      content: GB/T 15157.14-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L23
+    text: 连接器
+  plannumber: GB/T 15157

@@ -1,0 +1,59 @@
+---
+id: GB12551990
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工作基准试剂(容量)  无水碳酸钠
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工作基准试剂(容量)  无水碳酸钠
+  type: main
+- language: en
+  script: Latn
+  content: Working chemical
+  type: title-main
+- language: en
+  script: Latn
+  content: Working chemical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=484302D3634782146F9830F55D8D4482
+docidentifier:
+- content: GB 1255-1990
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1990-12-18'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1990'
+      content: GB 1255-1990
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: G61
+    text: 基准试剂
+  plannumber: GB 1255

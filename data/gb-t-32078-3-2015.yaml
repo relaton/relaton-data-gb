@@ -1,0 +1,59 @@
+---
+id: GBT3207832015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  船用呼吸器  第3部分：符合IMO IBC及IGC规则要求的自给式呼吸器（安全设备）
+  type: title-main
+- language: zh
+  script: Hans
+  content: 船舶与海上技术  船用呼吸器  第3部分：符合IMO IBC及IGC规则要求的自给式呼吸器（安全设备）
+  type: main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3B311C6F7E381D8C1477E69638BCDE2E
+docidentifier:
+- content: GB/T 32078.3-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-10-09'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 47.020.99
+    text: Other standards related to shipbuilding and marine structures
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 3
+      origyr: '2015'
+      content: GB/T 32078.3-2015
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: U:27
+  plannumber: GB/T 32078

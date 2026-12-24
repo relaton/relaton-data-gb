@@ -1,0 +1,60 @@
+---
+id: GBT715412003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 直热式阶跃型正温度系数热敏电阻器  第1-1部分:限流用空白详细规范  评定水平EZ
+  type: title-main
+- language: zh
+  script: Hans
+  content: 直热式阶跃型正温度系数热敏电阻器  第1-1部分:限流用空白详细规范  评定水平EZ
+  type: main
+- language: en
+  script: Latn
+  content: Thermistors
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermistors
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD4455D667D5DEE1F36D7F46C3EF53C6
+docidentifier:
+- content: GB/T 7154.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-01-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 31.040.30
+    text: Thermistors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/T 7154.1-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: L15
+    text: 敏感元器件及传感器
+  plannumber: GB/T 7154

@@ -1,0 +1,59 @@
+---
+id: GBT194432004
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 标称电压高于1000V的架空线路用绝缘子----直流系统用瓷或玻璃绝缘子元件----定义、试验方法和接收准则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 标称电压高于1000V的架空线路用绝缘子----直流系统用瓷或玻璃绝缘子元件----定义、试验方法和接收准则
+  type: main
+- language: en
+  script: Latn
+  content: Insulators for overhead lines with a nominal voltage above 1000V
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulators for overhead lines with a nominal voltage above 1000V
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0F482CD16237B2F1B7CCB9E8621C7F19
+docidentifier:
+- content: GB/T 19443-2004
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2004-02-04'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2004'
+      content: GB/T 19443-2004
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K48
+    text: 绝缘子
+  plannumber: GB/T 19443

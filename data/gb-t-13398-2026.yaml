@@ -1,0 +1,68 @@
+---
+id: GBT133982026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 带电作业用空心绝缘管、泡沫填充绝缘管和实心绝缘棒
+  type: title-main
+- language: zh
+  script: Hans
+  content: 带电作业用空心绝缘管、泡沫填充绝缘管和实心绝缘棒
+  type: main
+- language: en
+  script: Latn
+  content: Insulating hollow tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulating hollow tubes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A8EF53357F8F04BE4BE59A7ACD1AA872
+docidentifier:
+- content: GB/T 13398-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.260;29.035
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/T 13398-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: K 47
+  plannumber: GB/T 13398

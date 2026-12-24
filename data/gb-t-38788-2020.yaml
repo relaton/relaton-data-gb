@@ -1,0 +1,70 @@
+---
+id: GBT387882020
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 猪多能干细胞建系技术规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 猪多能干细胞建系技术规范
+  type: main
+- language: en
+  script: Latn
+  content: Technical specification for establishment of porcine pluripotent stem cells
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification for establishment of porcine pluripotent stem cells
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1EE5AA7587E580AE98382D02F4D66663
+docidentifier:
+- content: GB/T 38788-2020
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2020-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2020'
+      content: GB/T 38788-2020
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: B43
+    text: 家畜、家禽
+  plannumber: GB/T 38788

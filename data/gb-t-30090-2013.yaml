@@ -1,0 +1,59 @@
+---
+id: GBT300902013
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无字母代号热电偶分度表
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无字母代号热电偶分度表
+  type: main
+- language: en
+  script: Latn
+  content: Standard guide for temperature electromotive force
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard guide for temperature electromotive force
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A840734769C4FE3D9CB5B53A5E1BB3BA
+docidentifier:
+- content: GB/T 30090-2013
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2013-12-17'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2013'
+      content: GB/T 30090-2013
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: N11
+    text: 温度与压力仪表
+  plannumber: GB/T 30090

@@ -1,0 +1,59 @@
+---
+id: GB173541998
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 汽车前、后端保护装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 汽车前、后端保护装置
+  type: main
+- language: en
+  script: Latn
+  content: Front and rear protective devices for passenger cars
+  type: title-main
+- language: en
+  script: Latn
+  content: Front and rear protective devices for passenger cars
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8D36CAE63FD4CBCE4293517865867BC8
+docidentifier:
+- content: GB 17354-1998
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '1998-05-06'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '43.040'
+    text: Road vehicle systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '1998'
+      content: GB 17354-1998
+  gbtype:
+    prefix: GB_national
+    mandate: mandatory
+    topic: other
+  ccs:
+  - code: T22
+    text: 承载系统
+  plannumber: GB 17354

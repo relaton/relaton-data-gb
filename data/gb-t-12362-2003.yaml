@@ -1,0 +1,59 @@
+---
+id: GBT123622003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 钢质模锻件  公差及机械加工余量
+  type: title-main
+- language: zh
+  script: Hans
+  content: 钢质模锻件  公差及机械加工余量
+  type: main
+- language: en
+  script: Latn
+  content: Tolerances and machining
+  type: title-main
+- language: en
+  script: Latn
+  content: Tolerances and machining
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=58582C946B47AF8C569B8C64BB670B8C
+docidentifier:
+- content: GB/T 12362-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-28'
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/T 12362-2003
+  gbtype:
+    prefix: GB_national
+    mandate: recommended
+    topic: other
+  ccs:
+  - code: J32
+    text: 锻压
+  plannumber: GB/T 12362
