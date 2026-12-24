@@ -1,0 +1,72 @@
+---
+id: GBZ357332017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 对构成及接入智能电网设备的电磁兼容要求导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 对构成及接入智能电网设备的电磁兼容要求导则
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for electromagnetic compatibility requirements of equipments
+    constituting and access to smart grid
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for electromagnetic compatibility requirements of equipments
+    constituting and access to smart grid
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F99E12845CA4C3DEF24C6E83DB8A288
+docidentifier:
+- content: GB/Z 35733-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/Z 35733-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/Z 35733

@@ -1,0 +1,70 @@
+---
+id: GBZ416872022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 帮扶对象 企业信用档案信息规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 帮扶对象 企业信用档案信息规范
+  type: main
+- language: en
+  script: Latn
+  content: Assistance object
+  type: title-main
+- language: en
+  script: Latn
+  content: Assistance object
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D3BE042F9BDEC9485019E0A4AFD491A2
+docidentifier:
+- content: GB/Z 41687-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.080.99
+    text: Other services
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/Z 41687-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: A02
+    text: 经济管理
+  plannumber: GB/Z 41687

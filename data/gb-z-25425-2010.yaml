@@ -1,0 +1,72 @@
+---
+id: GBZ254252010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 风力发电机组  公称视在声功率级和音值
+  type: title-main
+- language: zh
+  script: Hans
+  content: 风力发电机组  公称视在声功率级和音值
+  type: main
+- language: en
+  script: Latn
+  content: Declaration of apparent sound power level and tonality values for the wind
+    turbine
+  type: title-main
+- language: en
+  script: Latn
+  content: Declaration of apparent sound power level and tonality values for the wind
+    turbine
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8A6E4D837A4EC0A78EA8C5B7E578CC91
+docidentifier:
+- content: GB/Z 25425-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/Z 25425-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: F11
+    text: 风能
+  plannumber: GB/Z 25425

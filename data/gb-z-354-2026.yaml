@@ -1,0 +1,69 @@
+---
+id: GBZ3542026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高压直流输电系统用控制保护系统 实时仿真试验
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高压直流输电系统用控制保护系统 实时仿真试验
+  type: main
+- language: en
+  script: Latn
+  content: Control and protection systems for high
+  type: title-main
+- language: en
+  script: Latn
+  content: Control and protection systems for high
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8214107FB2D3A0B2665A0D3F303CB92F
+docidentifier:
+- content: GB/Z 354-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/Z 354-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: K 46
+  plannumber: GB/Z 354

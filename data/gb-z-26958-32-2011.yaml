@@ -1,0 +1,71 @@
+---
+id: GBZ26958322011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 产品几何技术规范（GPS） 滤波  第32部分：稳健轮廓滤波器  样条滤波器
+  type: title-main
+- language: zh
+  script: Hans
+  content: 产品几何技术规范（GPS） 滤波  第32部分：稳健轮廓滤波器  样条滤波器
+  type: main
+- language: en
+  script: Latn
+  content: 'Geometrical Product Specifications '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Geometrical Product Specifications '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33E857C8688EDA36513B670A4A2CF2B0
+docidentifier:
+- content: GB/Z 26958.32-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 32
+      origyr: '2011'
+      content: GB/Z 26958.32-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/Z 26958

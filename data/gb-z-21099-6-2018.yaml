@@ -1,0 +1,71 @@
+---
+id: GBZ2109962018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 过程控制用功能块（FB）和电子设备描述语言（EDDL） 第6部分：满足现场设备工程工具对集成现场总线设备的需求
+  type: title-main
+- language: zh
+  script: Hans
+  content: 过程控制用功能块（FB）和电子设备描述语言（EDDL） 第6部分：满足现场设备工程工具对集成现场总线设备的需求
+  type: main
+- language: en
+  script: Latn
+  content: Function blocks
+  type: title-main
+- language: en
+  script: Latn
+  content: Function blocks
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F6D98FE84E3DB2809976DDDB9206A689
+docidentifier:
+- content: GB/Z 21099.6-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 6
+      origyr: '2018'
+      content: GB/Z 21099.6-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/Z 21099

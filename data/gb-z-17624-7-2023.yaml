@@ -1,0 +1,71 @@
+---
+id: GBZ1762472023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容 综述 第7部分：非正弦条件下单相系统的功率因数
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容 综述 第7部分：非正弦条件下单相系统的功率因数
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1EA96A8CE950252AF1C5FF0E35D0F07A
+docidentifier:
+- content: GB/Z 17624.7-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-12-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 7
+      origyr: '2023'
+      content: GB/Z 17624.7-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/Z 17624

@@ -1,0 +1,70 @@
+---
+id: GBZ194142003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业用闭式齿轮传动装置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业用闭式齿轮传动装置
+  type: main
+- language: en
+  script: Latn
+  content: Enclosed gear drives for industrial applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Enclosed gear drives for industrial applications
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=12714701636C22FEE5E31CB82130649C
+docidentifier:
+- content: GB/Z 19414-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/Z 19414-2003
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/Z 19414

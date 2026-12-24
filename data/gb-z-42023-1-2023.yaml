@@ -1,0 +1,71 @@
+---
+id: GBZ4202312023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化设备和系统可靠性  第1部分：自动化设备可靠性数据保证及其来源规范
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化设备和系统可靠性  第1部分：自动化设备可靠性数据保证及其来源规范
+  type: main
+- language: en
+  script: Latn
+  content: Reliability of industrial automation devices and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability of industrial automation devices and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BB003BCF47814B182B63AA2D4BB47D4F
+docidentifier:
+- content: GB/Z 42023.1-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2023'
+      content: GB/Z 42023.1-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: N10
+    text: 工业自动化与控制装置综合
+  plannumber: GB/Z 42023

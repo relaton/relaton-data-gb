@@ -1,0 +1,70 @@
+---
+id: GBZ357172017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 水轮机、蓄能泵和水泵水轮机流量的测量 超声传播时间法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 水轮机、蓄能泵和水泵水轮机流量的测量 超声传播时间法
+  type: main
+- language: en
+  script: Latn
+  content: Discharge measurement for hydraulic turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: Discharge measurement for hydraulic turbines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8266B5FEEEFEA7EB991A857F083BD095
+docidentifier:
+- content: GB/Z 35717-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/Z 35717-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: K55
+    text: 水轮机及其辅助设备
+  plannumber: GB/Z 35717

@@ -1,0 +1,70 @@
+---
+id: GBZ196692005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: XML在电子政务中的应用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: XML在电子政务中的应用指南
+  type: main
+- language: en
+  script: Latn
+  content: Guide for XML application in e
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for XML application in e
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1C62FD89AF680CFC501B5BE88FF59D2C
+docidentifier:
+- content: GB/Z 19669-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-02-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/Z 19669-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: L67
+    text: 计算机应用
+  plannumber: GB/Z 19669

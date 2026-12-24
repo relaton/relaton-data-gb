@@ -1,0 +1,70 @@
+---
+id: GBZ18975112026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化系统与集成 流程工厂（包括石油和天然气生产设施）生命周期数据集成 第11部分：基于RDFS方法论的参考数据工业简化用法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化系统与集成 流程工厂（包括石油和天然气生产设施）生命周期数据集成 第11部分：基于RDFS方法论的参考数据工业简化用法
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4C00407138E9E647FF288D9531B9D402
+docidentifier:
+- content: GB/Z 18975.11-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 11
+      origyr: '2026'
+      content: GB/Z 18975.11-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: E07；N10
+  plannumber: GB/Z 18975

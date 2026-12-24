@@ -1,0 +1,58 @@
+= relaton-data-gb
+
+Bibliographic data of Chinese national standards (GB, GB/T, GB/Z) in Relaton
+YAML format, for the `Relaton::Gb` flavor of the
+https://github.com/relaton/relaton[relaton] gem.
+
+== Source
+
+The national standards catalogue on the National Public Service Platform for
+Standards: https://openstd.samr.gov.cn/bzgk/std/std_list, filtered by type —
+mandatory `GB` (`p.p1=1`), recommended `GB/T` (`p.p1=2`) and guidance `GB/Z`
+(`p.p1=3`).
+
+Each listing row carries the 32-hex `hcno` that keys the detail page
+(`http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=...`), which the gem's
+`Relaton::Gb::GbScraper` parses into the record. The crawler pages the list at
+200 rows a page and fetches detail pages in a bounded worker pool.
+
+The social-group (`T/`) standards are not crawled: the TTbz portal
+(https://www.ttbz.org.cn/) answers this crawler with a bot challenge.
+
+== Contents
+
+`data/*.yaml`:: one Relaton YAML document for each standard
+`index-v2.yaml`, `index-v2.zip`:: the structured `Pubid::Gb` index
+
+The machine index (manifest and shards) is published on GitHub Pages at
+https://relaton.github.io/relaton-data-gb/.
+
+== Crawl
+
+[source,sh]
+----
+bundle install
+bundle exec ruby crawler.rb     # crawl the whole catalogue
+bundle exec ruby check_data.rb  # round-trip check of data/*.yaml
+----
+
+Partial crawls pass `--types=1,2,3`, `--limit=N` or `--workers=N`, e.g.
+
+[source,sh]
+----
+bundle exec ruby crawler.rb --types=3 --limit=50
+----
+
+`crawler.rb` deletes the old `index-v*.{yaml,zip}` files first and runs the
+crawler in prune mode: prune deletes the files of documents that left the
+catalogue, but only when the run wrote at least 90% of the existing corpus.
+A crawl that stops early keeps `data/` as it was.
+
+The daily `Crawler` workflow runs `crawler.rb`, records `provenance.json`, and
+commits the result. `Deploy` then publishes the Pages index.
+
+== Workflows
+
+The files in `.github/workflows/` are managed by
+https://github.com/relaton/support[relaton/support] (Cimas). Do not edit them
+here: change the templates in `support/cimas-config/gh-actions/`.

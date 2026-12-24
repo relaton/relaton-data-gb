@@ -1,0 +1,70 @@
+---
+id: GBZ413672022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 桩木和杆材  加压法防腐处理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 桩木和杆材  加压法防腐处理
+  type: main
+- language: en
+  script: Latn
+  content: Wood piles and poles
+  type: title-main
+- language: en
+  script: Latn
+  content: Wood piles and poles
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=EF003203A3C39DA7F35ACA60C2243AF3
+docidentifier:
+- content: GB/Z 41367-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '79.020'
+    text: Wood technology processes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/Z 41367-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: B71
+    text: 木材竹材防腐
+  plannumber: GB/Z 41367

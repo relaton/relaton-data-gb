@@ -1,0 +1,71 @@
+---
+id: GBZ1203052026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微电网 第3-5部分：微电网监控及能量管理系统测试
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微电网 第3-5部分：微电网监控及能量管理系统测试
+  type: main
+- language: en
+  script: Latn
+  content: Microgrids
+  type: title-main
+- language: en
+  script: Latn
+  content: Microgrids
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8B43FC93121561A19272CB3E705A899F
+docidentifier:
+- content: GB/Z 120.305-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 305
+      origyr: '2026'
+      content: GB/Z 120.305-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: F19
+    text: 新能源及其他
+  plannumber: GB/Z 120

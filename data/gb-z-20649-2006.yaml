@@ -1,0 +1,70 @@
+---
+id: GBZ206492006
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电子成像  在WORM光盘上记录证据文件的电子记录系统的推荐管理方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电子成像  在WORM光盘上记录证据文件的电子记录系统的推荐管理方法
+  type: main
+- language: en
+  script: Latn
+  content: 'Electronic imaging '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electronic imaging '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F46B358627D7BDEE6EB0EC91ACBF7F9E
+docidentifier:
+- content: GB/Z 20649-2006
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2006-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.080'
+    text: Document imaging applications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2006'
+      content: GB/Z 20649-2006
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: A14
+    text: 图书馆、档案、文献与情报工作
+  plannumber: GB/Z 20649

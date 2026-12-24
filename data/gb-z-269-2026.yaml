@@ -1,0 +1,69 @@
+---
+id: GBZ2692026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 绝缘液体  绝缘液体中甲醇和乙醇的定量测定
+  type: title-main
+- language: zh
+  script: Hans
+  content: 绝缘液体  绝缘液体中甲醇和乙醇的定量测定
+  type: main
+- language: en
+  script: Latn
+  content: Insulating liquids
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulating liquids
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=277E9A8F898A06DCFE01821854E5D334
+docidentifier:
+- content: GB/Z 269-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.040.10
+    text: Insulating oils
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/Z 269-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: K 15
+  plannumber: GB/Z 269

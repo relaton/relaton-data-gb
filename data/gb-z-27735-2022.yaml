@@ -1,0 +1,70 @@
+---
+id: GBZ277352022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 野营帐篷
+  type: title-main
+- language: zh
+  script: Hans
+  content: 野营帐篷
+  type: main
+- language: en
+  script: Latn
+  content: Camping tents
+  type: title-main
+- language: en
+  script: Latn
+  content: Camping tents
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8650FBF85C1C0E96754E19EA0A042B95
+docidentifier:
+- content: GB/Z 27735-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 97.200.30
+    text: Camping equipment and camp-sites
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/Z 27735-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: Y55
+    text: 体育设施及器械
+  plannumber: GB/Z 27735

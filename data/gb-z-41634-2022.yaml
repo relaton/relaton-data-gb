@@ -1,0 +1,72 @@
+---
+id: GBZ416342022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容检测用设备期间核查指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容检测用设备期间核查指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidance for intermediate checks of electromagnetic compatibility testing
+    equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance for intermediate checks of electromagnetic compatibility testing
+    equipment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=663EA559DA2697445AA8630FD999921C
+docidentifier:
+- content: GB/Z 41634-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/Z 41634-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/Z 41634

@@ -1,0 +1,71 @@
+---
+id: GBZ1094142011
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力变压器  第14部分：采用高温绝缘材料的液浸式变压器的设计和应用
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力变压器  第14部分：采用高温绝缘材料的液浸式变压器的设计和应用
+  type: main
+- language: en
+  script: Latn
+  content: 'Power transformers '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Power transformers '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0366B26A9DDE2542061D112812D55010
+docidentifier:
+- content: GB/Z 1094.14-2011
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2011-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 14
+      origyr: '2011'
+      content: GB/Z 1094.14-2011
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: K41
+    text: 变压器
+  plannumber: GB/Z 1094

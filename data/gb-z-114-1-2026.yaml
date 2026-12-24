@@ -1,0 +1,71 @@
+---
+id: GBZ11412026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纳米制造 技术规范 纳米储能 第1部分：空白详细规范 电化学电容器用纳米多孔活性炭
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纳米制造 技术规范 纳米储能 第1部分：空白详细规范 电化学电容器用纳米多孔活性炭
+  type: main
+- language: en
+  script: Latn
+  content: Nanomanufacturing
+  type: title-main
+- language: en
+  script: Latn
+  content: Nanomanufacturing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FD0EBEAF26B7277BB4CD9A1F8CF871DB
+docidentifier:
+- content: GB/Z 114.1-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '07.120'
+    text: Nanotechnologies
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2026'
+      content: GB/Z 114.1-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: F19
+    text: 新能源及其他
+  plannumber: GB/Z 114

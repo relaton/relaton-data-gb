@@ -1,0 +1,70 @@
+---
+id: GBZ2762026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 光电计算 光脉冲神经元性能测试方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 光电计算 光脉冲神经元性能测试方法
+  type: main
+- language: en
+  script: Latn
+  content: Optoelectronic computing
+  type: title-main
+- language: en
+  script: Latn
+  content: Optoelectronic computing
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=04872A622D326C0460DCDA9011717C67
+docidentifier:
+- content: GB/Z 276-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/Z 276-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: L50
+    text: 光电子器件综合
+  plannumber: GB/Z 276

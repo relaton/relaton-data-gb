@@ -1,0 +1,71 @@
+---
+id: GBZ1870042002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 远动设备及系统  第6-602部分:与ISO标准和ITU-T建议兼容的远动协议  TASE传输协议子集
+  type: title-main
+- language: zh
+  script: Hans
+  content: 远动设备及系统  第6-602部分:与ISO标准和ITU-T建议兼容的远动协议  TASE传输协议子集
+  type: main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=54B95A9CEAFB335E85AC70FE4D6A84F7
+docidentifier:
+- content: GB/Z 18700.4-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-11-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 4
+      origyr: '2002'
+      content: GB/Z 18700.4-2002
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/Z 18700

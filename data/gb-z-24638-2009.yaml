@@ -1,0 +1,70 @@
+---
+id: GBZ246382009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 产品几何技术规范（GPS） 线性和角度尺寸与公差标注+/-极限规范  台阶尺寸、距离、角度尺寸和半径
+  type: title-main
+- language: zh
+  script: Hans
+  content: 产品几何技术规范（GPS） 线性和角度尺寸与公差标注+/-极限规范  台阶尺寸、距离、角度尺寸和半径
+  type: main
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=16C852FB727FA3D6828A0395E86D7522
+docidentifier:
+- content: GB/Z 24638-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/Z 24638-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: J04
+    text: 基础标准与通用方法
+  plannumber: GB/Z 24638

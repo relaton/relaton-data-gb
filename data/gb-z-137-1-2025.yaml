@@ -1,0 +1,71 @@
+---
+id: GBZ13712025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 健康信息学 3D人体位置系统表示的分类结构 第1部分：骨骼
+  type: title-main
+- language: zh
+  script: Hans
+  content: 健康信息学 3D人体位置系统表示的分类结构 第1部分：骨骼
+  type: main
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E0369955BA7220D36CB8A651835A9E58
+docidentifier:
+- content: GB/Z 137.1-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2025'
+      content: GB/Z 137.1-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: C07
+    text: 电子计算机应用
+  plannumber: GB/Z 137

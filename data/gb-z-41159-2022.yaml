@@ -1,0 +1,70 @@
+---
+id: GBZ411592022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 橡胶瓶塞专用机床
+  type: title-main
+- language: zh
+  script: Hans
+  content: 橡胶瓶塞专用机床
+  type: main
+- language: en
+  script: Latn
+  content: Production machine for rubber bottle stopper
+  type: title-main
+- language: en
+  script: Latn
+  content: Production machine for rubber bottle stopper
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=84C0A73346C4A9608141FE4A8911C83A
+docidentifier:
+- content: GB/Z 41159-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.120.10
+    text: Forging equipment. Presses. Shears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/Z 41159-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: J62
+    text: 锻压机械
+  plannumber: GB/Z 41159

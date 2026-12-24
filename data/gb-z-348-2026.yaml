@@ -1,0 +1,71 @@
+---
+id: GBZ3482026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 产品委员会用数据元素类型的源定义编制和处理指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 产品委员会用数据元素类型的源定义编制和处理指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for product committees on the preparation and processing of
+    source definitions for data element types
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for product committees on the preparation and processing of
+    source definitions for data element types
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8AC668F528A742FF2C1F429D3DFB7ADA
+docidentifier:
+- content: GB/Z 348-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.040.01;01.040.35;01.110
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/Z 348-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/Z 348

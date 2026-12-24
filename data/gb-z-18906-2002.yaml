@@ -1,0 +1,70 @@
+---
+id: GBZ189062002
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 开放式电子图书出版物结构
+  type: title-main
+- language: zh
+  script: Hans
+  content: 开放式电子图书出版物结构
+  type: main
+- language: en
+  script: Latn
+  content: Open electronic
+  type: title-main
+- language: en
+  script: Latn
+  content: Open electronic
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C7D5A58542E414FA62C704C0B52DEF6
+docidentifier:
+- content: GB/Z 18906-2002
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2002-12-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2002'
+      content: GB/Z 18906-2002
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: A19
+    text: 编辑、出版
+  plannumber: GB/Z 18906

@@ -1,0 +1,71 @@
+---
+id: GBZ2671012026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气装置指南 第101部分：不连接公共配电网的特低电压直流电气装置应用指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气装置指南 第101部分：不连接公共配电网的特低电压直流电气装置应用指南
+  type: main
+- language: en
+  script: Latn
+  content: Electrical installation guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installation guide
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0E16DC31FAE38235B20C8FCBA53D32D5
+docidentifier:
+- content: GB/Z 267.101-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 101
+      origyr: '2026'
+      content: GB/Z 267.101-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: P63
+    text: 供、配电工程
+  plannumber: GB/Z 267

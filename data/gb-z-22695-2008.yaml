@@ -1,0 +1,71 @@
+---
+id: GBZ226952008
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 在电器附件产品标准中增加环境因素的指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 在电器附件产品标准中增加环境因素的指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for the addition of environmental aspects in product standards
+    specific to electrical accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for the addition of environmental aspects in product standards
+    specific to electrical accessories
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=1358C5B6619B64861C6AA651C2FDFF52
+docidentifier:
+- content: GB/Z 22695-2008
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2008-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.120;13.020
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2008'
+      content: GB/Z 22695-2008
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/Z 22695

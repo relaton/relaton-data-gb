@@ -1,0 +1,71 @@
+---
+id: GBZ172156112021
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电测量数据交换 DLMS/COSEM 组件 第11部分：DLMS/COSEM通信配置标准用模板
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电测量数据交换 DLMS/COSEM 组件 第11部分：DLMS/COSEM通信配置标准用模板
+  type: main
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4FE8741D20CEA4A5F3C1725AE2EB4A27
+docidentifier:
+- content: GB/Z 17215.611-2021
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 611
+      origyr: '2021'
+      content: GB/Z 17215.611-2021
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: N22
+    text: 电能测量和负荷控制系统
+  plannumber: GB/Z 17215

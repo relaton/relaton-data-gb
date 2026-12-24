@@ -1,0 +1,70 @@
+---
+id: GBZ441162024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 燃料电池发动机及关键部件耐久性试验方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 燃料电池发动机及关键部件耐久性试验方法
+  type: main
+- language: en
+  script: Latn
+  content: Test methods for durability of fuel cell engine and its key components
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for durability of fuel cell engine and its key components
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=67997E2150075336BAAF99C04E67D02B
+docidentifier:
+- content: GB/Z 44116-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/Z 44116-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: T47
+    text: 新能源汽车及其他类型汽车
+  plannumber: GB/Z 44116

@@ -1,0 +1,73 @@
+---
+id: GBZ1909112003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 纺织工艺监控用数据元素的定义和属性  第1部分:纺、纺前准备及相关工艺
+  type: title-main
+- language: zh
+  script: Hans
+  content: 纺织工艺监控用数据元素的定义和属性  第1部分:纺、纺前准备及相关工艺
+  type: main
+- language: en
+  script: Latn
+  content: Definitions and attributes of data elements for control and monitoring
+    of textile processes
+  type: title-main
+- language: en
+  script: Latn
+  content: Definitions and attributes of data elements for control and monitoring
+    of textile processes
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D23388B040A301027BC08FC822424278
+docidentifier:
+- content: GB/Z 19091.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-04-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '59.020'
+    text: Processes of the textile industry
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/Z 19091.1-2003
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: W90
+    text: 纺织机械与器具综合
+  plannumber: GB/Z 19091
