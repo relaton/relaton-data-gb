@@ -1,0 +1,72 @@
+---
+id: GBZ3422026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 包括船/岸接口的陆上液化天然气装置设计风险评估指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 包括船/岸接口的陆上液化天然气装置设计风险评估指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidance on performing risk assessment in the design of onshore LNG installations
+    including the ship
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance on performing risk assessment in the design of onshore LNG installations
+    including the ship
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=61462FDA73F3563BB4687ADCB05349B8
+docidentifier:
+- content: GB/Z 342-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/Z 342-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: E24
+    text: 天然气
+  plannumber: GB/Z 342

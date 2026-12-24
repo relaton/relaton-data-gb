@@ -1,0 +1,70 @@
+---
+id: GBZ172156822024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电测量数据交换 DLMS/COSEM组件 第82部分：社区网络Mesh通信配置
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电测量数据交换 DLMS/COSEM组件 第82部分：社区网络Mesh通信配置
+  type: main
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CBAA35C0266458A5E412FCC9837213F9
+docidentifier:
+- content: GB/Z 17215.682-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 682
+      origyr: '2024'
+      content: GB/Z 17215.682-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: N 22
+  plannumber: GB/Z 17215

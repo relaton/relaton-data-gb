@@ -1,0 +1,70 @@
+---
+id: GBZ309932014
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 测量、控制和实验室用电气设备的安全要求  GB 4793.1-2007的符合性验证报告格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 测量、控制和实验室用电气设备的安全要求  GB 4793.1-2007的符合性验证报告格式
+  type: main
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A467ACADCF2B5F458F649F9BCA3D4395
+docidentifier:
+- content: GB/Z 30993-2014
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2014-07-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2014'
+      content: GB/Z 30993-2014
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: N09
+    text: 卫生、安全、劳动保护
+  plannumber: GB/Z 30993

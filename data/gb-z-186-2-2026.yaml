@@ -1,0 +1,70 @@
+---
+id: GBZ18622026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 数字化试衣服务程序指南 第2部分：定制服装
+  type: title-main
+- language: zh
+  script: Hans
+  content: 数字化试衣服务程序指南 第2部分：定制服装
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for the service process of the digital fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for the service process of the digital fittings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4DCB1167BC47C51D3BD4A4617CEA8DD9
+docidentifier:
+- content: GB/Z 186.2-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2026'
+      content: GB/Z 186.2-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: Y 75
+  plannumber: GB/Z 186

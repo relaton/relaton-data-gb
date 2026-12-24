@@ -1,0 +1,70 @@
+---
+id: GBZ212352007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 微生物危险性评估的原理和指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 微生物危险性评估的原理和指南
+  type: main
+- language: en
+  script: Latn
+  content: Principles and guidelines for the conduct of microbiological risk assessment
+  type: title-main
+- language: en
+  script: Latn
+  content: Principles and guidelines for the conduct of microbiological risk assessment
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=3C7084BDF11DE3514F39E861D6366873
+docidentifier:
+- content: GB/Z 21235-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-10-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/Z 21235-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: X04
+    text: 基础标准与通用方法
+  plannumber: GB/Z 21235

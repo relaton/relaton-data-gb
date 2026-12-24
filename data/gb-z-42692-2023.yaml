@@ -1,0 +1,70 @@
+---
+id: GBZ426922023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 庭院凉篷
+  type: title-main
+- language: zh
+  script: Hans
+  content: 庭院凉篷
+  type: main
+- language: en
+  script: Latn
+  content: Courtyard gazebo
+  type: title-main
+- language: en
+  script: Latn
+  content: Courtyard gazebo
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7AC493EDE731BC5F575E91E89578EADC
+docidentifier:
+- content: GB/Z 42692-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.180'
+    text: Miscellaneous domestic and commercial equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/Z 42692-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: Y89
+    text: 其他日用品
+  plannumber: GB/Z 42692

@@ -1,0 +1,69 @@
+---
+id: GBZ446462024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 文献管理    数字保存    模拟记录成银-明胶型缩微品
+  type: title-main
+- language: zh
+  script: Hans
+  content: 文献管理    数字保存    模拟记录成银-明胶型缩微品
+  type: main
+- language: en
+  script: Latn
+  content: Document management
+  type: title-main
+- language: en
+  script: Latn
+  content: Document management
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DBD37A238C33A6897EA4FE67CDD17AEB
+docidentifier:
+- content: GB/Z 44646-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '37.080'
+    text: Document imaging applications
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/Z 44646-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: A  14
+  plannumber: GB/Z 44646

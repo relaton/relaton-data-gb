@@ -1,0 +1,71 @@
+---
+id: GBZ2429412018
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 信息安全技术 基于互联网电子政务信息安全实施指南 第1部分：总则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 信息安全技术 基于互联网电子政务信息安全实施指南 第1部分：总则
+  type: main
+- language: en
+  script: Latn
+  content: Information security technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security technology
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=64684E9049E9CB1FD58D646F788058E3
+docidentifier:
+- content: GB/Z 24294.1-2018
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2018-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2018'
+      content: GB/Z 24294.1-2018
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: L80
+    text: 数据加密
+  plannumber: GB/Z 24294

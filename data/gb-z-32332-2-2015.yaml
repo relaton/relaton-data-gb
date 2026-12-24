@@ -1,0 +1,71 @@
+---
+id: GBZ3233222015
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 滚动轴承  对ISO 281的注释  第2部分：基于疲劳应力系统方法的修正额定寿命计算
+  type: title-main
+- language: zh
+  script: Hans
+  content: 滚动轴承  对ISO 281的注释  第2部分：基于疲劳应力系统方法的修正额定寿命计算
+  type: main
+- language: en
+  script: Latn
+  content: Rolling bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7C1F8723AC9931CAE17E20E93BA5DFC9
+docidentifier:
+- content: GB/Z 32332.2-2015
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2015-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2015'
+      content: GB/Z 32332.2-2015
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: J11
+    text: 滚动轴承
+  plannumber: GB/Z 32332

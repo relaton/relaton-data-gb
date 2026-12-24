@@ -1,0 +1,70 @@
+---
+id: GBZ1402025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 用于电量测量和监测、电能质量监测、数据采集和分析的装置的网络安全
+  type: title-main
+- language: zh
+  script: Hans
+  content: 用于电量测量和监测、电能质量监测、数据采集和分析的装置的网络安全
+  type: main
+- language: en
+  script: Latn
+  content: Cybersecurity aspects of devices used for power metering and monitoring
+  type: title-main
+- language: en
+  script: Latn
+  content: Cybersecurity aspects of devices used for power metering and monitoring
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AF29D947C7D5962C9F5B9B6413149185
+docidentifier:
+- content: GB/Z 140-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2025'
+      content: GB/Z 140-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: N20
+    text: 电工仪器、仪表综合
+  plannumber: GB/Z 140

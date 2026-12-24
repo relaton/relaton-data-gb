@@ -1,0 +1,70 @@
+---
+id: GBZ1572026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 体外诊断检验系统 核酸扩增法检测新型冠状病毒（SARS-CoV-2）的要求和建议
+  type: title-main
+- language: zh
+  script: Hans
+  content: 体外诊断检验系统 核酸扩增法检测新型冠状病毒（SARS-CoV-2）的要求和建议
+  type: main
+- language: en
+  script: Latn
+  content: In vitro diagnostic test systems
+  type: title-main
+- language: en
+  script: Latn
+  content: In vitro diagnostic test systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=217442B6923C18125F6C4AD3A8CD0025
+docidentifier:
+- content: GB/Z 157-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 11.100.10
+    text: In vitro diagnostic test systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/Z 157-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: C30
+    text: 医疗器械综合
+  plannumber: GB/Z 157

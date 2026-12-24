@@ -1,0 +1,70 @@
+---
+id: GBZ354822017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 风力发电机组 时间可利用率
+  type: title-main
+- language: zh
+  script: Hans
+  content: 风力发电机组 时间可利用率
+  type: main
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=4645E44887189A1EA65BD6C70489B5C7
+docidentifier:
+- content: GB/Z 35482-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/Z 35482-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: F11
+    text: 风能
+  plannumber: GB/Z 35482

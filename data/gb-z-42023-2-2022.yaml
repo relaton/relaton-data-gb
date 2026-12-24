@@ -1,0 +1,71 @@
+---
+id: GBZ4202322022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化设备和系统可靠性 第2部分：系统可靠性
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化设备和系统可靠性 第2部分：系统可靠性
+  type: main
+- language: en
+  script: Latn
+  content: Reliability of industrial automation devices and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability of industrial automation devices and systems
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=10A7D2C72EFA5819FE7E9DB1FEF1CFA3
+docidentifier:
+- content: GB/Z 42023.2-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2022'
+      content: GB/Z 42023.2-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: N19
+    text: 其他自动化装置
+  plannumber: GB/Z 42023

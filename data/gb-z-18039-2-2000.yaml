@@ -1,0 +1,71 @@
+---
+id: GBZ1803922000
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容  环境  工业设备电源低频传导骚扰发射水平的评估
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容  环境  工业设备电源低频传导骚扰发射水平的评估
+  type: main
+- language: en
+  script: Latn
+  content: 'Electromagneticcompatibility '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electromagneticcompatibility '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2A20D7A37EDAAAB026DE60DFAD278AD0
+docidentifier:
+- content: GB/Z 18039.2-2000
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2000-04-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 2
+      origyr: '2000'
+      content: GB/Z 18039.2-2000
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/Z 18039

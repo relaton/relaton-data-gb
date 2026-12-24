@@ -1,0 +1,70 @@
+---
+id: GBZ212332007
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 声学  应用社会调查和社会声学调查评价噪声烦恼度
+  type: title-main
+- language: zh
+  script: Hans
+  content: 声学  应用社会调查和社会声学调查评价噪声烦恼度
+  type: main
+- language: en
+  script: Latn
+  content: 'Acoustics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Acoustics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=8E393F99DCC32BC7322AF6AAE5BC5E9B
+docidentifier:
+- content: GB/Z 21233-2007
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2007-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2007'
+      content: GB/Z 21233-2007
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: A59
+    text: 声学计量
+  plannumber: GB/Z 21233

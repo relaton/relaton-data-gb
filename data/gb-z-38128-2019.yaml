@@ -1,0 +1,69 @@
+---
+id: GBZ381282019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 量度继电器、测量仪表及相关设备符号的助记符
+  type: title-main
+- language: zh
+  script: Hans
+  content: 量度继电器、测量仪表及相关设备符号的助记符
+  type: main
+- language: en
+  script: Latn
+  content: Mnemonics and designations of symbols for measuring relays
+  type: title-main
+- language: en
+  script: Latn
+  content: Mnemonics and designations of symbols for measuring relays
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=E8179BA6F48AD91ABBAC217EDEB8B986
+docidentifier:
+- content: GB/Z 38128-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 01.080;29.020
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/Z 38128-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: K04
+    text: 基础标准和通用方法
+  plannumber: GB/Z 38128

@@ -1,0 +1,69 @@
+---
+id: GBZ439632024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 确定额定电压在交流1000V以上至2000V，直流1500V以上至3000V间设备的电气间隙、爬电距离的数值以及对固体绝缘要求的指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 确定额定电压在交流1000V以上至2000V，直流1500V以上至3000V间设备的电气间隙、爬电距离的数值以及对固体绝缘要求的指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidance for determination of clearances
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance for determination of clearances
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C25A3F5AD6891F9B3BF1FAB697DD6F35
+docidentifier:
+- content: GB/Z 43963-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/Z 43963-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: K 30
+  plannumber: GB/Z 43963

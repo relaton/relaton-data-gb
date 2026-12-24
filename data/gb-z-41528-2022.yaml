@@ -1,0 +1,70 @@
+---
+id: GBZ415282022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 无线供电厨房系统设计导则
+  type: title-main
+- language: zh
+  script: Hans
+  content: 无线供电厨房系统设计导则
+  type: main
+- language: en
+  script: Latn
+  content: Design guidelines of wireless power supplying kitchen system
+  type: title-main
+- language: en
+  script: Latn
+  content: Design guidelines of wireless power supplying kitchen system
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BBBC0B37D36FDF1F52B139E87A0267C9
+docidentifier:
+- content: GB/Z 41528-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '97.040'
+    text: Kitchen equipment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/Z 41528-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: V85
+    text: 发射、发控设备
+  plannumber: GB/Z 41528

@@ -1,0 +1,70 @@
+---
+id: GBZ3822026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 系统和软件工程  系统和软件质量要求和评估  可用性相关信息的通用行业格式基本框架
+  type: title-main
+- language: zh
+  script: Hans
+  content: 系统和软件工程  系统和软件质量要求和评估  可用性相关信息的通用行业格式基本框架
+  type: main
+- language: en
+  script: Latn
+  content: Systems and software engineering
+  type: title-main
+- language: en
+  script: Latn
+  content: Systems and software engineering
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D80F593A2826EC24D54CFB8548CD284E
+docidentifier:
+- content: GB/Z 382-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/Z 382-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: A25
+    text: 人类工效学
+  plannumber: GB/Z 382

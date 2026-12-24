@@ -1,0 +1,70 @@
+---
+id: GBZ225532010
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 利用重复性、再现性和正确度的估计值评估测量不确定度的指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 利用重复性、再现性和正确度的估计值评估测量不确定度的指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidance for the use of repeatability
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance for the use of repeatability
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0EDCC3247C80AFAD6AA49A1265D1C7E7
+docidentifier:
+- content: GB/Z 22553-2010
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2010-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2010'
+      content: GB/Z 22553-2010
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: A41
+    text: 数学
+  plannumber: GB/Z 22553

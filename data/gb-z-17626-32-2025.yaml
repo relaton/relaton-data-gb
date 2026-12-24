@@ -1,0 +1,70 @@
+---
+id: GBZ17626322025
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电磁兼容 试验和测量技术 第32部分：高空电磁脉冲（HEMP）模拟器概述
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电磁兼容 试验和测量技术 第32部分：高空电磁脉冲（HEMP）模拟器概述
+  type: main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6E7F9B5635317708F51AC9556B2167B1
+docidentifier:
+- content: GB/Z 17626.32-2025
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2025-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 33.100.20;33.100.99
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 32
+      origyr: '2025'
+      content: GB/Z 17626.32-2025
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: L06
+    text: 电磁兼容
+  plannumber: GB/Z 17626

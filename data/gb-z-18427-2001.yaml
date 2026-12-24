@@ -1,0 +1,70 @@
+---
+id: GBZ184272001
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 液压软管组合件  液压系统外部泄漏分级
+  type: title-main
+- language: zh
+  script: Hans
+  content: 液压软管组合件  液压系统外部泄漏分级
+  type: main
+- language: en
+  script: Latn
+  content: Hydraulic hose assembies
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic hose assembies
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9DA7EF82ED625DC869FB926DB94EC73D
+docidentifier:
+- content: GB/Z 18427-2001
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2001-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '23.100'
+    text: Fluid power systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2001'
+      content: GB/Z 18427-2001
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: G42
+    text: 胶管、胶带、胶布
+  plannumber: GB/Z 18427

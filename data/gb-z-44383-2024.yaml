@@ -1,0 +1,69 @@
+---
+id: GBZ443832024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 检测方法开发  物质选择指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 检测方法开发  物质选择指南
+  type: main
+- language: en
+  script: Latn
+  content: Test method development
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method development
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A91BA25DF00992B4A5B4E62EAFBDD095
+docidentifier:
+- content: GB/Z 44383-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 13.020.01;19.040
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2024'
+      content: GB/Z 44383-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: L10
+    text: 电子元件综合
+  plannumber: GB/Z 44383

@@ -1,0 +1,70 @@
+---
+id: GBZ190272005
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: GB/T19001-2000的统计技术指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: GB/T19001-2000的统计技术指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidance on statistical techniques for GB
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance on statistical techniques for GB
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=0C35B5BF33F13B122653BEDF199A04D4
+docidentifier:
+- content: GB/Z 19027-2005
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2005-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2005'
+      content: GB/Z 19027-2005
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/Z 19027

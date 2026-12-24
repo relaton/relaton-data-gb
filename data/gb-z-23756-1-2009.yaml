@@ -1,0 +1,71 @@
+---
+id: GBZ2375612009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电气绝缘系统耐电性评定  第1部分：在正态分布基础上的评定程序和一般原理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电气绝缘系统耐电性评定  第1部分：在正态分布基础上的评定程序和一般原理
+  type: main
+- language: en
+  script: Latn
+  content: 'Evaluation of electrical endurance of electrical insulation systems '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Evaluation of electrical endurance of electrical insulation systems '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6CABEDF0F81F30CA03D865E99F0F7BF1
+docidentifier:
+- content: GB/Z 23756.1-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: obsoleted
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '29.080'
+    text: Insulation
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2009'
+      content: GB/Z 23756.1-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: K15
+    text: 电工绝缘材料及其制品
+  plannumber: GB/Z 23756

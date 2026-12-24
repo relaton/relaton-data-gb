@@ -1,0 +1,71 @@
+---
+id: GBZ42151772024
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 电力自动化通信网络和系统  第7-7部分：用于工具的IEC 61850相关数据模型机器可处理格式
+  type: title-main
+- language: zh
+  script: Hans
+  content: 电力自动化通信网络和系统  第7-7部分：用于工具的IEC 61850相关数据模型机器可处理格式
+  type: main
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-main
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6F6F3F286E920C1A3F40C0118F724578
+docidentifier:
+- content: GB/Z 42151.77-2024
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2024-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 77
+      origyr: '2024'
+      content: GB/Z 42151.77-2024
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: F21
+    text: 电力系统
+  plannumber: GB/Z 42151

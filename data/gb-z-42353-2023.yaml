@@ -1,0 +1,70 @@
+---
+id: GBZ423532023
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: Zeta电位测定操作指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: Zeta电位测定操作指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidelines for good practices in zeta
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for good practices in zeta
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=555041138F74B1B0D0DEBED0288D2E45
+docidentifier:
+- content: GB/Z 42353-2023
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2023-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2023'
+      content: GB/Z 42353-2023
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: A28
+    text: 筛分、筛板与筛网
+  plannumber: GB/Z 42353

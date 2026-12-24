@@ -1,0 +1,70 @@
+---
+id: GBZ339022017
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 使用差压装置测量流体流量 偏离GB/T2624给出的要求和工作条件的影响及其修正方法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 使用差压装置测量流体流量 偏离GB/T2624给出的要求和工作条件的影响及其修正方法
+  type: main
+- language: en
+  script: Latn
+  content: Measurement of fluid flow by means of pressure differential devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of fluid flow by means of pressure differential devices
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A96E9C4C2116065027739A9C2C8BF68D
+docidentifier:
+- content: GB/Z 33902-2017
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2017-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2017'
+      content: GB/Z 33902-2017
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: N12
+    text: 流量与物位仪表
+  plannumber: GB/Z 33902

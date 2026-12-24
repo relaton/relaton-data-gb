@@ -1,0 +1,71 @@
+---
+id: GBZ641312003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 圆柱齿轮、锥齿轮和准双曲面齿轮  胶合承载能力计算方法  第1部分:闪温法
+  type: title-main
+- language: zh
+  script: Hans
+  content: 圆柱齿轮、锥齿轮和准双曲面齿轮  胶合承载能力计算方法  第1部分:闪温法
+  type: main
+- language: en
+  script: Latn
+  content: Calculation of scuffing load capacity of cylindrical
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation of scuffing load capacity of cylindrical
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=09BF9A53B1A890205F531B50E218D620
+docidentifier:
+- content: GB/Z 6413.1-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-11-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      part: 1
+      origyr: '2003'
+      content: GB/Z 6413.1-2003
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: J17
+    text: 齿轮与齿轮传动
+  plannumber: GB/Z 6413

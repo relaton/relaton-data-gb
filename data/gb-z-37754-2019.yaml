@@ -1,0 +1,72 @@
+---
+id: GBZ377542019
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 关于确定不超过2mm距离的电气间隙和爬电距离的指南 对影响参数进行研究的试验结果
+  type: title-main
+- language: zh
+  script: Hans
+  content: 关于确定不超过2mm距离的电气间隙和爬电距离的指南 对影响参数进行研究的试验结果
+  type: main
+- language: en
+  script: Latn
+  content: Guidance on clearances and creepage distances in particular for distances
+    equal to or less than 2mm
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance on clearances and creepage distances in particular for distances
+    equal to or less than 2mm
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=73B09EF18539F6C55C995FCDD8F0F043
+docidentifier:
+- content: GB/Z 37754-2019
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2019'
+      content: GB/Z 37754-2019
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: K30
+    text: 低压电器综合
+  plannumber: GB/Z 37754

@@ -1,0 +1,70 @@
+---
+id: GBZ192192003
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 工业自动化  时限通信体系结构  时限通信系统的用户需求和网络管理
+  type: title-main
+- language: zh
+  script: Hans
+  content: 工业自动化  时限通信体系结构  时限通信系统的用户需求和网络管理
+  type: main
+- language: en
+  script: Latn
+  content: Industrial automation
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5E954EF5F1A31110EE13560200088FF8
+docidentifier:
+- content: GB/Z 19219-2003
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2003-06-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 25.040.10
+    text: Machining centres
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2003'
+      content: GB/Z 19219-2003
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: J07
+    text: 电子计算机应用
+  plannumber: GB/Z 19219

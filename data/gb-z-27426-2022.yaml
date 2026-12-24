@@ -1,0 +1,70 @@
+---
+id: GBZ274262022
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 化学分析实验室结果有效性监控指南
+  type: title-main
+- language: zh
+  script: Hans
+  content: 化学分析实验室结果有效性监控指南
+  type: main
+- language: en
+  script: Latn
+  content: Guidance on monitoring validity of the results for chemical analysis laboratory
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance on monitoring validity of the results for chemical analysis laboratory
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=CAE2C28C4C33EECE7FBCFD551B14B195
+docidentifier:
+- content: GB/Z 27426-2022
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2022-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2022'
+      content: GB/Z 27426-2022
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: A00
+    text: 标准化、质量管理
+  plannumber: GB/Z 27426

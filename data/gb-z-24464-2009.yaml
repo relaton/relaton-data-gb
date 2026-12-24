@@ -1,0 +1,67 @@
+---
+id: GBZ244642009
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 健康信息学  电子健康记录  定义、范围与语境
+  type: title-main
+- language: zh
+  script: Hans
+  content: 健康信息学  电子健康记录  定义、范围与语境
+  type: main
+- language: en
+  script: Latn
+  content: 'Health informatics '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Health informatics '
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=823497DFF951F758D4E85C39E00E550B
+docidentifier:
+- content: GB/Z 24464-2009
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2009-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2009'
+      content: GB/Z 24464-2009
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: C07
+    text: 电子计算机应用
+  plannumber: GB/Z 24464
