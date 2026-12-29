@@ -1,0 +1,69 @@
+---
+id: GBZ3142026
+schema_version: v1.5.6
+type: standard
+title:
+- language: zh
+  script: Hans
+  content: 高电压试验技术 超宽频带法测量局部放电
+  type: title-main
+- language: zh
+  script: Hans
+  content: 高电压试验技术 超宽频带法测量局部放电
+  type: main
+- language: en
+  script: Latn
+  content: High voltage test techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: High voltage test techniques
+  type: main
+source:
+- type: src
+  content: http://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=2EB28EBB6DE71C61B96FCB2C50D71683
+docidentifier:
+- content: GB/Z 314-2026
+  type: Chinese Standard
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      content: General Administration of Quality Supervision, Inspection and Quarantine;
+        Standardization Administration of China
+    - language: zh
+      content: 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会
+language:
+- zh
+script:
+- Hans
+status:
+  stage:
+    content: activated
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: gb
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+    type: Chinese Standard
+    project_number:
+      origyr: '2026'
+      content: GB/Z 314-2026
+  gbtype:
+    scope: national
+    prefix: GB_national
+    mandate: guidelines
+    topic: other
+  ccs:
+  - code: K 40
+  plannumber: GB/Z 314

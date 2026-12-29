@@ -138,6 +138,10 @@ module GbFetcher
     # the code; a code still unknown to cnccs is dropped from the record
     # (the document is still written, without its classification).
     #
+    # A page whose CCS field is blank yields one entry with an empty code,
+    # which serializes as `ccs: []` and does not round-trip (re-serializing
+    # the record omits the empty list). Drop a blank-code entry too.
+    #
     # @param item [Relaton::Gb::ItemData]
     def normalize_ccs(item)
       ccs = item.ext&.ccs
@@ -146,10 +150,12 @@ module GbFetcher
       ccs.each do |entry|
         entry.code = entry.code.upcase if entry.code.is_a?(String)
       end
-      ccs.select! { |entry| ccs_resolvable?(entry.code) }
+      item.ext.ccs = ccs.select { |entry| ccs_resolvable?(entry.code) }
     end
 
     def ccs_resolvable?(code)
+      return false unless code.is_a?(String) && !code.strip.empty?
+
       require "cnccs"
       Cnccs.fetch(code)
       true

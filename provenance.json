@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-gb",
-  "workflow": "Crawler",
-  "run_id": "51659353634",
-  "run_attempt": "1",
-  "source_revision": "7fbd1583785eca6b5f9db21195357b7fcfcee74d",
-  "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-12-24T23:10:47Z"
+  "workflow": "local",
+  "run_id": "",
+  "run_attempt": "",
+  "source_revision": "42f479a17f72a5e9aef1afdef94809f812d5ac24",
+  "crawler": "bundle exec ruby crawler.rb --workers=24 --page-workers=6",
+  "crawled_at": "2026-12-29T15:57:44Z"
 }

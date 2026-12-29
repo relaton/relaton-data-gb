@@ -58,6 +58,13 @@ RSpec.describe GbFetcher::Build do
       described_class.normalize_ccs(item)
       expect(item.ext.ccs).to be_empty
     end
+
+    it "drops a blank CCS code so the record round-trips" do
+      item = item_with_ccs("")
+      described_class.normalize_ccs(item)
+      expect(item.ext.ccs).to be_empty
+      expect(item.to_yaml).not_to include("ccs:")
+    end
   end
 
   describe ".normalize_ics" do
