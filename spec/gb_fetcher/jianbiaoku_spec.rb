@@ -17,6 +17,16 @@ RSpec.describe GbFetcher::Jianbiaoku do
     end
   end
 
+  describe ".get" do
+    it "decodes the response body to UTF-8" do
+      stub_const("GbFetcher::Jianbiaoku::PACE", 0)
+      allow(GbFetcher::Http).to receive(:get).and_return("工业建筑".b)
+      body = described_class.get("http://example.test")
+      expect(body.encoding).to eq Encoding::UTF_8
+      expect(body).to eq "工业建筑"
+    end
+  end
+
   describe ".page_count" do
     it "reads the listing's page count" do
       expect(described_class.page_count(list_html)).to eq 40
@@ -75,7 +85,7 @@ RSpec.describe GbFetcher::Jianbiaoku do
     it "reads the title, designation and first chapter link" do
       page = described_class.parse_book(book_html, "108603")
       expect(page[:title]).to eq "工业建筑节能设计统一标准"
-      expect(page[:designation]).to eq "GB51245-2017"
+      expect(page[:designation]).to eq "GB 51245-2017"
       expect(page[:chapter_id]).to eq "3206053"
     end
   end

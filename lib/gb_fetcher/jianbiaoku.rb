@@ -75,10 +75,19 @@ module GbFetcher
       "#{BASE_URL}/webarbs/book/#{id}/#{chapter_id}.shtml"
     end
 
-    # GET with the shared crawler HTTP client, paced.
+    # GET with the shared crawler HTTP client, paced, decoded to UTF-8.
     def get(url)
       sleep PACE if PACE.positive?
-      Http.get(url)
+      utf8(Http.get(url))
+    end
+
+    # The site serves UTF-8 HTML and Net::HTTP hands the body over as
+    # ASCII-8BIT; the parser's regexes (and Moxml) need UTF-8.
+    #
+    # @param body [String]
+    # @return [String]
+    def utf8(body)
+      body.to_s.dup.force_encoding(Encoding::UTF_8).scrub
     end
 
     # @param html [String] a category listing page
@@ -202,8 +211,9 @@ module GbFetcher
         designation ||= description[/GB(?:\/T|\/Z)?\s*\d+(?:\.\d+)*\s*[-—－]\s*\d{4}(?:（\d{4}年版）)?/]
         title ||= description.sub(/\[[^\]]*\]/, "").sub(designation.to_s, "").strip
       end
+      designation = designation.to_s.sub(/\A(GB(?:\/T|\/Z)?)\s*/, '\1 ').strip
       chapter_id = html[%r{/webarbs/book/#{Regexp.escape(book_id.to_s)}/(\d+)\.shtml}, 1]
-      { title: title, designation: designation, chapter_id: chapter_id }
+      { title: title, designation: designation.empty? ? nil : designation, chapter_id: chapter_id }
     end
 
     # The visible text of a chapter page, whitespace-normalized.
