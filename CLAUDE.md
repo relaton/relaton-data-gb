@@ -21,9 +21,21 @@ the relaton#206 shape (manifest + per-query shards served by the shared
   (per-page parsing lives in the gem), in a bounded worker pool, clears
   `fetched`, and writes one YAML per document. `Indexer` keys each document by
   its `Pubid::Gb::Identifier` in `index-v2.yaml`.
+- `lib/gb_fetcher/jianbiaoku.rb` / `jianbiaoku_build.rb` — the second source:
+  engineering-construction standards (GB/GB-T/GB-Z 5xxxx), which openstd
+  excludes, from jianbiaoku.com. `Jianbiaoku.each_book` walks the 国家规范 and
+  施工验收 category listings (17 ids in `CATEGORIES`), filters by
+  `ENGINEERING_RE` and dedupes; `JianbiaokuBuild.run` builds one record per
+  book from its meta title/designation and first chapter's preamble
+  (announcement date, approving ministry), writes `data/gb-<n>-<year>.yaml`
+  and indexes it. An existing record (source URI names its book page) is not
+  fetched again unless `refresh: true`. Requests are paced (`PACE`,
+  `GB_JIANBIAOKU_PACE`).
 - `crawler.rb` — the entry point the shared crawler workflow runs; deletes
-  `index-v*.{yaml,zip}` (never `data/`), runs `Build.run(prune: true)`.
-  Accepts `--types=1,2,3`, `--limit=N`, `--workers=N` for partial crawls.
+  `index-v*.{yaml,zip}` (never `data/`), runs `JianbiaokuBuild.run` then
+  `Build.run(prune: true, index: index, keep: jianbiaoku_paths)`. A partial
+  crawl (`--types`/`--limit`) walks openstd only. Accepts `--types=1,2,3`,
+  `--limit=N`, `--workers=N` for partial crawls.
 - `check_data.rb` — round-trip validator over `data/` through
   `Relaton::Gb::Item` (run by check_data.yml).
 - `.github/workflows/` — Cimas-synced fleet templates: `crawler.yml` (daily
@@ -43,6 +55,10 @@ the relaton#206 shape (manifest + per-query shards served by the shared
   so a partial/`--limit` crawl leaves `data/` untouched.
 - The `T/` group standards (ttbz.org.cn) are out of scope for this crawler:
   the portal serves a bot challenge to non-browser clients.
+- The jianbiaoku.com records carry the base designation as the primary
+  docidentifier (`GB 50016-2014`; pubid cannot parse the site's edition note)
+  and the printed designation (`GB 50016-2014（2018年版）`) as a secondary
+  one. Their `ext.gbtype.topic` is `engineering-and-construction`.
 - `spec/gb_fetcher/build_spec.rb` uses a fixture scraper because the real
   `GbScraper.scrape_doc` hits the network; the scraper always returns the
   recorded GB/T 5606.1-2004 page.

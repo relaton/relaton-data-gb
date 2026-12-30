@@ -29,10 +29,12 @@ module GbFetcher
     # @param limit [Integer, nil] stop after this many documents (partial crawl)
     # @param workers [Integer] concurrent detail fetches
     # @param prune [Boolean] delete data files this run did not write (full crawl)
+    # @param keep [Array<String>] absolute paths of records another source
+    #   wrote in this run (jianbiaoku.com); kept from the prune
     # @return [Integer] documents written
     def run(store: YamlStore.new("data"), index: Indexer.new,
             types: Catalog::TYPES, limit: nil, workers: DEFAULT_WORKERS,
-            page_workers: Catalog::PAGE_WORKERS, prune: false)
+            page_workers: Catalog::PAGE_WORKERS, prune: false, keep: [])
       configure_agent
       seen = {}
       written = []
@@ -50,7 +52,7 @@ module GbFetcher
         break if limit && count >= limit
       end
       index.save
-      prune_stale(store, written) if prune
+      prune_stale(store, written + keep) if prune
       count
     end
 

@@ -19,6 +19,16 @@ Each listing row carries the 32-hex `hcno` that keys the detail page
 The social-group (`T/`) standards are not crawled: the TTbz portal
 (https://www.ttbz.org.cn/) answers this crawler with a bot challenge.
 
+=== Engineering-construction standards (GB 5xxxx)
+
+openstd.samr.gov.cn excludes 工程建设 (engineering-construction) national
+standards, so the GB/GB-T/GB-Z 5xxxx series is crawled from jianbiaoku.com
+(建标库): the category listings under 国家规范 (`/webarbs/list/117/1.shtml` …
+`/887/`) and 施工验收 (`/172/` … `/307/`) enumerate the books, and each book's
+page (`/webarbs/book/<id>.shtml`) plus its first chapter's preamble supply the
+designation, title, publication date, approving ministry and source URL. Only
+bibliographic metadata is recorded, never the standard's text.
+
 == Contents
 
 `data/*.yaml`:: one Relaton YAML document for each standard
@@ -46,7 +56,9 @@ bundle exec ruby crawler.rb --types=3 --limit=50
 `crawler.rb` deletes the old `index-v*.{yaml,zip}` files first and runs the
 crawler in prune mode: prune deletes the files of documents that left the
 catalogue, but only when the run wrote at least 90% of the existing corpus.
-A crawl that stops early keeps `data/` as it was.
+A crawl that stops early keeps `data/` as it was. The full crawl also walks
+the jianbiaoku.com source and keeps its records from the openstd prune; a
+partial crawl (`--types` / `--limit`) walks openstd only.
 
 The daily `Crawler` workflow runs `crawler.rb`, records `provenance.json`, and
 commits the result. `Deploy` then publishes the Pages index.
