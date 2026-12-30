@@ -26,6 +26,8 @@ module GbFetcher
   autoload :Build,          "gb_fetcher/build"
   autoload :YamlStore,      "gb_fetcher/yaml_store"
   autoload :Indexer,        "gb_fetcher/indexer"
-  autoload :Jianbiaoku,     "gb_fetcher/jianbiaoku"
-  autoload :JianbiaokuBuild, "gb_fetcher/jianbiaoku_build"
+  autoload :Mohurd,         "gb_fetcher/mohurd"
+  autoload :Ebook,          "gb_fetcher/ebook"
+  autoload :Official,       "gb_fetcher/official"
+  autoload :OfficialBuild,  "gb_fetcher/official_build"
 end
