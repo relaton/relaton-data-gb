@@ -216,15 +216,18 @@ module GbFetcher
       { title: title, designation: designation.empty? ? nil : designation, chapter_id: chapter_id }
     end
 
-    # The visible text of a chapter page, whitespace-normalized.
+    # The visible text of a chapter page's content container, whitespace-
+    # normalized. Read from the parsed DOM (Moxml), never by stripping tags
+    # with a regexp.
     #
     # @param html [String]
     # @return [String]
     def text_of(html)
-      text = html.gsub(%r{<script.*?</script>}mi, " ")
-                 .gsub(%r{<style.*?</style>}mi, " ")
-                 .gsub(/<[^>]+>/, " ")
-      CGI.unescapeHTML(text).gsub(/[[:space:]]+/, " ").strip
+      node = Moxml.new.parse_html(html)
+                 .at_xpath("//div[contains(@class, 'book-content-text')]")
+      return "" unless node
+
+      CGI.unescapeHTML(node.text.to_s).gsub(/[[:space:]]+/, " ").strip
     end
 
     # The publication date from a standard's preamble: the approving
