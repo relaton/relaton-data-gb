@@ -30,7 +30,7 @@ module GbFetcher
     # @param workers [Integer] concurrent detail fetches
     # @param prune [Boolean] delete data files this run did not write (full crawl)
     # @param keep [Array<String>] absolute paths of records another source
-    #   wrote in this run (jianbiaoku.com); kept from the prune
+    #   wrote in this run (the official GB 5xxxx source); kept from the prune
     # @return [Integer] documents written
     def run(store: YamlStore.new("data"), index: Indexer.new,
             types: Catalog::TYPES, limit: nil, workers: DEFAULT_WORKERS,
