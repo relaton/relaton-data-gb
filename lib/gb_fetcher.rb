@@ -21,9 +21,11 @@ module GbFetcher
   # Pubid::Gb index (`Relaton::Gb::INDEXFILE` once the gem carries it).
   INDEXFILE = "index-v2".freeze
 
-  autoload :Http,      "gb_fetcher/http"
-  autoload :Catalog,   "gb_fetcher/catalog"
-  autoload :Build,     "gb_fetcher/build"
-  autoload :YamlStore, "gb_fetcher/yaml_store"
-  autoload :Indexer,   "gb_fetcher/indexer"
+  autoload :Http,           "gb_fetcher/http"
+  autoload :Catalog,        "gb_fetcher/catalog"
+  autoload :Build,          "gb_fetcher/build"
+  autoload :YamlStore,      "gb_fetcher/yaml_store"
+  autoload :Indexer,        "gb_fetcher/indexer"
+  autoload :Jianbiaoku,     "gb_fetcher/jianbiaoku"
+  autoload :JianbiaokuBuild, "gb_fetcher/jianbiaoku_build"
 end

@@ -36,4 +36,10 @@ end
 # write (withdrawn documents), but only when the run wrote at least 90% of the
 # existing corpus. A crawl that stops early therefore leaves data/ as it was,
 # where an `rm -rf data` would commit and publish a mass deletion.
-GbFetcher::Build.run(prune: true, **options)
+index = GbFetcher::Indexer.new
+# The daily full crawl also walks the jianbiaoku.com engineering-construction
+# source (GB 5xxxx, which openstd.samr.gov.cn excludes) and keeps its records
+# from the openstd prune. A partial crawl (--types/--limit) walks openstd only.
+partial = options.key?(:types) || options.key?(:limit)
+keep = partial ? [] : GbFetcher::JianbiaokuBuild.run(index: index)
+GbFetcher::Build.run(prune: true, index: index, keep: keep, **options)

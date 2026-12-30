@@ -8,6 +8,7 @@ RSpec.describe "crawler.rb" do
   end
 
   before do
+    @argv = ARGV.dup
     FileUtils.mkdir_p "data"
     File.write "data/gb-stale.yaml", "stale"
     %w[index-v2.yaml index-v2.zip index-v1.yaml].each { |f| File.write f, "old" }
@@ -15,15 +16,29 @@ RSpec.describe "crawler.rb" do
     # (the relaton-data-bipm bug).
     File.write "index_builder.rb", "# source"
     allow(GbFetcher::Build).to receive(:run)
+    allow(GbFetcher::JianbiaokuBuild).to receive(:run).and_return([])
   end
+
+  after { ARGV.replace @argv }
 
   def run_crawler
     load File.join(ROOT, "crawler.rb")
   end
 
-  it "crawls the GB catalogue in prune mode" do
+  it "crawls the GB catalogue in prune mode, keeping the jianbiaoku records" do
+    allow(GbFetcher::JianbiaokuBuild).to receive(:run).and_return(["data/gb-51245-2017.yaml"])
     run_crawler
-    expect(GbFetcher::Build).to have_received(:run).with(prune: true)
+    expect(GbFetcher::JianbiaokuBuild).to have_received(:run).with(index: kind_of(GbFetcher::Indexer))
+    expect(GbFetcher::Build).to have_received(:run)
+      .with(prune: true, index: kind_of(GbFetcher::Indexer), keep: ["data/gb-51245-2017.yaml"])
+  end
+
+  it "leaves the jianbiaoku source out of a partial crawl" do
+    ARGV.replace(["--limit=5"])
+    run_crawler
+    expect(GbFetcher::JianbiaokuBuild).not_to have_received(:run)
+    expect(GbFetcher::Build).to have_received(:run)
+      .with(prune: true, index: kind_of(GbFetcher::Indexer), keep: [], limit: 5)
   end
 
   it "keeps data/ and removes only the indexes before the crawl" do
